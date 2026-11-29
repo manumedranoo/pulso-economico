@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:13:58+00:00",
+ "actualizado": "2026-11-29T14:58:02+00:00",
  "noticias": [
   {
    "titulo": "Intervención pública o bajadas de impuestos: la vivienda, eje del choque entre izquierda y derecha este 29N",
@@ -56,15 +56,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4"
   },
   {
-   "titulo": "La coyuntura tras el 29N",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-coyuntura-tras-el-29n.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
-  },
-  {
    "titulo": "Llueve quinoa en el campo español: el superalimento crece gracias a la demanda y la rentabilidad",
    "enlace": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
    "fuente": "Cinco Días",
@@ -72,6 +63,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/423WMLTHXJAARCHMS4LID7OPU4.jpg?auth=fc6881a2c469f546904e5837ca26fd1e1913ce9e46ce458f5e25eed5b3848451"
+  },
+  {
+   "titulo": "La coyuntura tras el 29N",
+   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-coyuntura-tras-el-29n.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-29T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
   },
   {
    "titulo": "Visita guiada al fondo de la ciberseguridad",
@@ -83,13 +83,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/Q32EWAYMCJARPJJUQYQJLDZ4TM.JPG?auth=24f01d7ed731118394335c8bbd5e00472eaa7cd56c8374a8030914f4a71f3a74"
   },
   {
-   "titulo": "La IA, sus agentes y los mandos intermedios",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-ia-sus-agentes-y-los-mandos-intermedios.html",
+   "titulo": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
+   "enlace": "https://elpais.com/economia/negocios/2026-11-29/amy-montagne-presidenta-de-nike-nuestro-futuro-pasa-por-volver-a-poner-al-deportista-en-el-centro.html",
    "fuente": "Cinco Días",
    "fecha": "2026-11-29T04:30:00+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XYFBUCMJ5NAH3LYW2CGKRHEMIA.jpg?auth=ce4bb6a5b7ca6b8711f23a3b6b505e414c7306f99de2de8f02dc92f848443a65"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RPP6JXT675AN5HTIBWPTISWUE4.jpg?auth=1727d97bf2d18fdcf3f4890eb55f1bc3cbffbf3a32a0fda5b7741f0f32b9bf76"
   },
   {
    "titulo": "Fondos para reducir la concentración en tecnología",
@@ -173,15 +173,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/C46OAXQH3FH7ZL6J4B7RUCI4R4.JPG?auth=c37cff4894ba9a43370caa7e41171494444e288af60ccaedb7a1edfbb2365085"
   },
   {
-   "titulo": "Daniel Goleman, psicólogo: “Hay empresas que toleran a los jefes tóxicos. Ascienden a las personas equivocadas”",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-28/daniel-goleman-psicologo-hay-empresas-que-toleran-a-los-jefes-toxicos-ascienden-a-las-personas-equivocadas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-28T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AZ6Q2JIWZVCCZGR4PYV2CR6QRA.jpg?auth=511aa354ebc2be0f9e9d8afcc555ceae91a09948b871a5a316bec8640c275b44"
-  },
-  {
    "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
    "enlace": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
    "fuente": "Cinco Días",
@@ -189,6 +180,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/LUI4RCSOWVC6JMI4NVOCQ2T4MY.jpg?auth=933292089291b8b2b60b5f9c2b9dcc1bf598bb3266f541a12d775653e484e247"
+  },
+  {
+   "titulo": "Daniel Goleman, psicólogo: “Hay empresas que toleran a los jefes tóxicos. Ascienden a las personas equivocadas”",
+   "enlace": "https://elpais.com/economia/negocios/2026-11-28/daniel-goleman-psicologo-hay-empresas-que-toleran-a-los-jefes-toxicos-ascienden-a-las-personas-equivocadas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-28T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AZ6Q2JIWZVCCZGR4PYV2CR6QRA.jpg?auth=511aa354ebc2be0f9e9d8afcc555ceae91a09948b871a5a316bec8640c275b44"
   },
   {
    "titulo": "Plus Ultra busca un comprador entre pequeñas aerolíneas para evitar un largo proceso ante Competencia",
