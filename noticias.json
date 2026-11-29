@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T19:01:43+00:00",
+ "actualizado": "2026-11-29T20:01:48+00:00",
  "noticias": [
   {
    "titulo": "Pensiones 2027: quiénes recibirán una subida por encima del IPC en España",
@@ -83,15 +83,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4"
   },
   {
-   "titulo": "La coyuntura tras el 29N",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-coyuntura-tras-el-29n.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
-  },
-  {
    "titulo": "Llueve quinoa en el campo español: el superalimento crece gracias a la demanda y la rentabilidad",
    "enlace": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
    "fuente": "Cinco Días",
@@ -99,6 +90,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/423WMLTHXJAARCHMS4LID7OPU4.jpg?auth=fc6881a2c469f546904e5837ca26fd1e1913ce9e46ce458f5e25eed5b3848451"
+  },
+  {
+   "titulo": "La coyuntura tras el 29N",
+   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-coyuntura-tras-el-29n.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-29T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
   },
   {
    "titulo": "Visita guiada al fondo de la ciberseguridad",
@@ -432,42 +432,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17958100337217.jpg"
-  },
-  {
-   "titulo": "Opinión | Sostenibilidad en la pyme: por qué el talento pesa más que la tecnología o la regulación",
-   "enlace": "https://www.expansion.com/opinion/2026/11/27/opinion-sostenibilidad-pyme-talento-pesa-tecnologia-regulacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-27T19:53:07+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17958091713510.jpg"
-  },
-  {
-   "titulo": "Puig compra la marca francesa Parfums de Marly por 1.200 millones de euros",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-27/puig-compra-la-marca-francesa-parfums-de-marly-por-2000-millones-de-euros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-27T19:41:21+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ACDDQBBKVNH2BDHPR7ILZAHJSA.jpg?auth=a9b9caeab5efe5548dad3a482205f0cbfb7598b84b2eb4e05b3ae224e6255f2e"
-  },
-  {
-   "titulo": "Puig alcanza un acuerdo para adquirir el 75% de Marly e Initio",
-   "enlace": "https://www.europapress.es/economia/noticia-puig-alcanza-acuerdo-adquirir-75-marly-initio-20261127202925.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-27T19:29:25+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Puig compra el 75% de Parfums de Marly",
-   "enlace": "https://www.expansion.com/catalunya/2026/11/27/puig-compra-75-parfums-marly.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-27T19:20:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17958072175217.jpg"
   }
  ],
  "cambio": {
