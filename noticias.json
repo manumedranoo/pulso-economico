@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:58:02+00:00",
+ "actualizado": "2026-11-29T15:54:43+00:00",
  "noticias": [
   {
    "titulo": "Intervención pública o bajadas de impuestos: la vivienda, eje del choque entre izquierda y derecha este 29N",
@@ -81,6 +81,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/Q32EWAYMCJARPJJUQYQJLDZ4TM.JPG?auth=24f01d7ed731118394335c8bbd5e00472eaa7cd56c8374a8030914f4a71f3a74"
+  },
+  {
+   "titulo": "La IA, sus agentes y los mandos intermedios",
+   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-ia-sus-agentes-y-los-mandos-intermedios.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-29T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XYFBUCMJ5NAH3LYW2CGKRHEMIA.jpg?auth=ce4bb6a5b7ca6b8711f23a3b6b505e414c7306f99de2de8f02dc92f848443a65"
   },
   {
    "titulo": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
@@ -531,15 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/RZEXJ25YTNLOLNAK4JC7ZIWVDY.jpg?auth=859b0f6c2e7dcc68ebb16b218b34bfaf7a335533c7b95a670d21df3f23b2ee39"
-  },
-  {
-   "titulo": "El grupo turco Tosyali visitará las plantas de Tubos Reunidos la próxima semana",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-27/el-grupo-turco-tosyali-visitara-las-plantas-de-tubos-reunidos-la-proxima-semana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-27T16:05:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FJ7Z7EHELJLVVI2TGMUUGIKSDU.jpg?auth=534662a5ef352160c1b8d97727f2eceddb8f35b191040cb173ec281201d47554"
   }
  ],
  "cambio": {
