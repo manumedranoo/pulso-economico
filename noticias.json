@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-11-29T10:58:41+00:00",
+ "actualizado": "2026-11-29T11:56:13+00:00",
  "noticias": [
+  {
+   "titulo": "Intervención pública o bajadas de impuestos: la vivienda, eje del choque entre izquierda y derecha este 29N",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-intervencion-publica-bajadas-impuestos-vivienda-eje-choque-izquierda-derecha-29n-20261129121749.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-29T11:17:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261129121749_120.jpg"
+  },
   {
    "titulo": "Doce chefs europeos con estrella Michelin aspiran a conquistar el título de Chef Balfegó 2026",
    "enlace": "https://www.europapress.es/economia/noticia-doce-chefs-europeos-estrella-michelin-aspiran-conquistar-titulo-chef-balfego-2026-20261129111049.html",
@@ -47,15 +56,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4"
   },
   {
-   "titulo": "Llueve quinoa en el campo español: el superalimento crece gracias a la demanda y la rentabilidad",
-   "enlace": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/423WMLTHXJAARCHMS4LID7OPU4.jpg?auth=fc6881a2c469f546904e5837ca26fd1e1913ce9e46ce458f5e25eed5b3848451"
-  },
-  {
    "titulo": "La coyuntura tras el 29N",
    "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-coyuntura-tras-el-29n.html",
    "fuente": "Cinco Días",
@@ -65,6 +65,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
   },
   {
+   "titulo": "Llueve quinoa en el campo español: el superalimento crece gracias a la demanda y la rentabilidad",
+   "enlace": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-29T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/423WMLTHXJAARCHMS4LID7OPU4.jpg?auth=fc6881a2c469f546904e5837ca26fd1e1913ce9e46ce458f5e25eed5b3848451"
+  },
+  {
    "titulo": "Visita guiada al fondo de la ciberseguridad",
    "enlace": "https://elpais.com/economia/negocios/2026-11-29/visita-guiada-al-fondo-de-la-ciberseguridad.html",
    "fuente": "Cinco Días",
@@ -72,15 +81,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/Q32EWAYMCJARPJJUQYQJLDZ4TM.JPG?auth=24f01d7ed731118394335c8bbd5e00472eaa7cd56c8374a8030914f4a71f3a74"
-  },
-  {
-   "titulo": "La IA, sus agentes y los mandos intermedios",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-ia-sus-agentes-y-los-mandos-intermedios.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XYFBUCMJ5NAH3LYW2CGKRHEMIA.jpg?auth=ce4bb6a5b7ca6b8711f23a3b6b505e414c7306f99de2de8f02dc92f848443a65"
   },
   {
    "titulo": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
