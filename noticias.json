@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-11-30T19:19:32+00:00",
+ "actualizado": "2026-11-30T20:56:44+00:00",
  "noticias": [
+  {
+   "titulo": "Fly2Galicia cancela sus primeros vuelos horas antes de empezar a operar",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/fly2galicia-cancela-sus-primeros-vuelos-horas-antes-de-empezar-a-operar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T20:43:04+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PMLV5B6NTFJILGCA627EDF6PKY.jpg?auth=54694a0d8ca495c7c1ac0560dfba9033674b8b8f5286794dacba42807a722808"
+  },
+  {
+   "titulo": "Govern y Fira se dan dos meses de plazo para definir el futuro de Montmeló",
+   "enlace": "https://www.expansion.com/catalunya/2026/11/30/govern-fira-dan-dos-meses-plazo-definir-futuro-montmelo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T20:41:38+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960712963837.jpg"
+  },
+  {
+   "titulo": "Bruselas da luz verde parcial al último pago a España de fondos europeos",
+   "enlace": "https://www.expansion.com/economia/2026/11/30/bruselas-da-luz-verde-parcial-ultimo-pago-espana-fondos-europeos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T19:40:35+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960676244340.jpg"
+  },
   {
    "titulo": "Cox apuesta por Perú y prevé cerrar nuevos contratos por 150 millones de dólares",
    "enlace": "https://cincodias.elpais.com/companias/2026-11-30/cox-apuesta-por-peru-y-preve-cerrar-nuevos-contratos-por-150-millones-de-dolares.html",
@@ -513,33 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/MPK34M3ANVGDRCJMC6IQF3ACNU.jpeg?auth=0ed3c7a6155c5a042087d1a2bc9b5aff8de9f9de3268b98cfdf4cbe12a8d88a8"
-  },
-  {
-   "titulo": "El Tribunal Supremo exige al Gobierno que pague ya 280 millones a Enagás por el fiasco del Castor",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/el-tribunal-supremo-exige-al-gobierno-que-pague-ya-280-millones-a-enagas-por-el-fiasco-del-castor.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MB6AWSKF7SQWQY5MWK2YWWIWY4.jpg?auth=530a364e0cbb7a1cb14c6664ea5db479a096520db9866d3ffb1fa3e0f14b5539"
-  },
-  {
-   "titulo": "La alerta de Bruselas sobre la prioridad nacional dificulta el plan de Canarias para vetar las compras de vivienda a los no residentes",
-   "enlace": "https://elpais.com/economia/2026-11-30/la-alerta-de-bruselas-a-la-prioridad-nacional-en-vivienda-dificulta-la-norma-de-canarias-para-limitar-las-compras-de-los-no-residentes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:13:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C2MLWLG2TBAB3OZ44TC5BN4BIU.jpg?auth=728080634fe697d1b732083e17ce60a4cc611bb9f2c15d775d1b5231d4c1e946"
-  },
-  {
-   "titulo": "España lidia con tres baterías de aranceles estadounidenses",
-   "enlace": "https://www.expansion.com/economia/2026/11/30/espana-lidia-tres-baterias-aranceles-estadounidenses.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T00:11:44+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959974951606.jpg"
   }
  ],
  "cambio": {
