@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-11-30T12:14:09+00:00",
+ "actualizado": "2026-11-30T13:35:15+00:00",
  "noticias": [
+  {
+   "titulo": "Palladium abrirá en la calle Gran Vía su tercer hotel de la marca Only You en Madrid",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/palladium-abrira-en-la-calle-gran-via-su-tercer-hotel-de-la-marca-only-you-en-madrid.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T12:58:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/V7F4GC5AFFDATO4R3U74M6FJ7U.jpg?auth=f0f4982a322335c8a75995957b8fc0fcbaf60fbee3a4ef56a00c4d959428b628"
+  },
+  {
+   "titulo": "Adif informa de retrasos en la línea Madrid-Barcelona por una incidencia en la infraestructura",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-adif-informa-retrasos-linea-madrid-barcelona-incidencia-infraestructura-20261130135402.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T12:54:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130135402_120.jpg"
+  },
+  {
+   "titulo": "Los accionistas de Cirsa aprueban la fusión con Lottomatica y el reparto de 362 millones en dividendos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/los-accionistas-de-cirsa-aprueban-la-fusion-con-lottomatica-y-el-reparto-de-362-millones-en-dividendos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T12:53:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/X4RVQPBVBRFR7GB33YHUSHYBTI.jpg?auth=8d00b0b6b065688ffd4c074f1e966656dcdd886e2a9827a91741c2a140fb4546"
+  },
+  {
+   "titulo": "Euríbor hoy se despide de noviembre con la tasa mensual más alta desde junio de 2024",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/11/30/euribor-hoy-se-despide-de-noviembre-con-la-tasa-mensual-mas-alta-desde-junio-de-2024.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T12:38:27+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/20/17951765246185.jpg"
+  },
   {
    "titulo": "Alquiler Seguro pide al nuevo Ejecutivo derogar la Ley de Vivienda y las zonas tensionadas",
    "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-alquiler-seguro-pide-nuevo-ejecutivo-derogar-ley-vivienda-zonas-tensionadas-20261130130536.html",
@@ -26,7 +62,7 @@
    "fecha": "2026-11-30T11:58:39+00:00",
    "seccion": "Tus finanzas",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130125839_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130125839_120_v2.jpg"
   },
   {
    "titulo": "La Seguridad Social paga hasta el 100% del sueldo a los padres que reduzcan su jornada para cuidar de un hijo con cáncer o una enfermedad grave",
@@ -54,6 +90,15 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130121859_120.jpg"
+  },
+  {
+   "titulo": "Sánchez dimite como secretario general, no recogerá el acta y el PSOE estará dirigido por una comisión gestora",
+   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T10:40:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130114053_120_v3.jpg"
   },
   {
    "titulo": "Pedro Sánchez dimite como secretario general del PSOE",
@@ -146,15 +191,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/3ZQYRIM7WJOOVBSO7BU4AM5PWM.jpg?auth=9cd4b617772ba951b7c5ba4f63ba0c54f679e056672caf4353cb361479ddcd70"
   },
   {
-   "titulo": "Los españoles prevén gastar 667 euros en regalos esta Navidad, según un estudio de Shein",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-espanoles-preven-gastar-667-euros-regalos-navidad-estudio-shein-20261130104112.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T09:41:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130104112_120.jpg"
-  },
-  {
    "titulo": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
    "enlace": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
    "fuente": "Cinco Días",
@@ -189,15 +225,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/08/17941350024648.jpg"
-  },
-  {
-   "titulo": "Los precios de exportaciones e importaciones industriales registran en octubre su mayor alza en cuatro años",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-precios-exportaciones-importaciones-industriales-registran-octubre-mayor-alza-cuatro-anos-20261130092621.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T08:26:21+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130092621_120_v2.jpg"
   },
   {
    "titulo": "Las autopistas de peaje ganan 127 millones y suben un 6% los ingresos",
@@ -513,33 +540,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959762191008.jpg"
-  },
-  {
-   "titulo": "Pensión máxima en 2026 y 2027: quién cobra 3.359,60 euros, cuánto subirá y cuánto hay que cotizar",
-   "enlace": "https://www.expansion.com/economia/2026/11/29/pension-maxima-2026-2027-cobra-3-359-60-euros-cuanto-subira-cuanto-hay-cotizar.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T18:16:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959761761320.jpg"
-  },
-  {
-   "titulo": "Intervención pública o bajadas de impuestos: la vivienda, eje del choque entre izquierda y derecha este 29N",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-intervencion-publica-bajadas-impuestos-vivienda-eje-choque-izquierda-derecha-29n-20261129121749.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T11:17:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261129121749_120.jpg"
-  },
-  {
-   "titulo": "El Tesoro inaugura el martes las subastas de diciembre",
-   "enlace": "https://www.expansion.com/mercados/2026/11/29/tesoro-inaugura-martes-subastas-diciembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T08:37:58+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/15/17947363460467.jpg"
   }
  ],
  "cambio": {
