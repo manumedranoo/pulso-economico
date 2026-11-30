@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-11-30T22:08:15+00:00",
+ "actualizado": "2026-11-30T23:21:42+00:00",
  "noticias": [
+  {
+   "titulo": "La Generalitat solicita adherirse a los fondos de financiación autonómica de 2027",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/01/generalitat-solicita-adherirse-fondos-financiacion-autonomica-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T23:16:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960805787780.jpg"
+  },
+  {
+   "titulo": "Lagarde se despide de Bruselas apelando a un ajuste cauto de tipos",
+   "enlace": "https://www.expansion.com/mercados/2026/12/01/lagarde-despide-bruselas-apelando-ajuste-cauto-tipos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T23:13:33+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960804079477.jpg"
+  },
+  {
+   "titulo": "España abandera el lujo en Europa gracias al turismo",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/01/espana-abandera-lujo-europa-gracias-turismo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T23:03:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960798034310.jpg"
+  },
+  {
+   "titulo": "Eloy Alvariza: \"Conxemar hoy es Conxemar SA y tenemos superávit\"",
+   "enlace": "https://www.expansion.com/galicia/2026/12/01/eloy-alvariza-conxemar-hoy-conxemar-sa-superavit.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T23:02:19+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960797341988.jpg"
+  },
   {
    "titulo": "Fly2Galicia cancela sus primeros vuelos a pocas horas de su estreno",
    "enlace": "https://cincodias.elpais.com/companias/2026-11-30/fly2galicia-cancela-sus-primeros-vuelos-horas-antes-de-empezar-a-operar.html",
@@ -504,42 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/Z6SMI4DENVC7JAZPMGCS7HKCGY.jpg?auth=b990708764eae978a690106390bbdb96d00e59c4de7369467fef25099dd6dcf7"
-  },
-  {
-   "titulo": "Cómo pagar el Estado del bienestar: el próximo Gobierno se enfrenta al gran reto de las economías europeas",
-   "enlace": "https://elpais.com/economia/2026-11-30/como-pagar-el-estado-del-bienestar-el-proximo-gobierno-se-enfrenta-al-gran-reto-de-las-economias-europeas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:15:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AS4B43O2AZOUFFDLG7OSRHOVVA.jpg?auth=5e3a6fbd995858450bd62e427df575d6ff088ff7882cf18611ec383bf177b200"
-  },
-  {
-   "titulo": "Los grandes fondos castigarán a los consejos del Ibex que no vigilen la IA",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/los-grandes-fondos-castigaran-a-los-consejos-del-ibex-que-no-vigilen-la-ia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:15:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BO3YTZCFNBGF3CN74SUMLFMK6I.jpg?auth=6706e69abee302bcb4826adfbe0ccfd53491f780f4a662ffe6fce4a3eb2d7411"
-  },
-  {
-   "titulo": "Aldi presta 150 millones a su filial española para financiar su plan de aperturas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/aldi-presta-150-millones-a-su-filial-espanola-para-financiar-su-plan-de-aperturas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7P4RPYSQ3BEEPL66DAGOEANBJM.jpg?auth=1e9eddfb4c4e06507b43c8938a19423ae9d981514e87be7269ef16bb2106ca2c"
-  },
-  {
-   "titulo": "Los grandes inversores desarrollan 17.000 nuevas camas ante la alta demanda de residencias de estudiantes",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/los-grandes-inversores-desarrollan-17000-nuevas-camas-ante-la-alta-demanda-de-residencias-de-estudiantes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MPK34M3ANVGDRCJMC6IQF3ACNU.jpeg?auth=0ed3c7a6155c5a042087d1a2bc9b5aff8de9f9de3268b98cfdf4cbe12a8d88a8"
   }
  ],
  "cambio": {
