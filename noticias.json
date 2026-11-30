@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-11-30T06:27:09+00:00",
+ "actualizado": "2026-11-30T08:54:12+00:00",
  "noticias": [
+  {
+   "titulo": "El valor de la Bolsa española más sensible a la política se bloquea",
+   "enlace": "https://www.expansion.com/mercados/2026/11/30/valor-bolsa-espanola-sensible-politica-bloquea.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T08:32:59+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/08/17941350024648.jpg"
+  },
+  {
+   "titulo": "Los precios de exportaciones e importaciones industriales registran en octubre su mayor alza en cuatro años",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-precios-exportaciones-importaciones-industriales-registran-octubre-mayor-alza-cuatro-anos-20261130092621.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T08:26:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130092621_120_v2.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-11-supera-19600-puntos-victoria-pp-elecciones-20261130091858.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T08:18:58+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130091858_120.jpg"
+  },
+  {
+   "titulo": "Las autopistas de peaje ganan 127 millones y suben un 6% los ingresos",
+   "enlace": "https://www.expansion.com/catalunya/2026/11/30/autopistas-peaje-ganan-127-millones-suben-6-ingresos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T08:00:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960256164028.jpg"
+  },
+  {
+   "titulo": "Arteche invertirá 190 millones de 2027 a 2029 con el compromiso de un ‘pay out’ del 30%",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/arteche-invertira-190-millones-de-2027-a-2029-con-el-compromiso-de-un-pay-out-del-30.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T07:44:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JUL3B2TMTRNJ7FPEF2TKYX737U.jpg?auth=05580de40bf3c67a57b56453a4a3dde0d6a44b6690d00bc829f864e9b504f101"
+  },
+  {
+   "titulo": "UGT felicita a Feijóo y ofrece \"plena disposición\" al nuevo Gobierno para negociar acuerdos sociales",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-ugt-felicita-feijoo-ofrece-plena-disposicion-nuevo-gobierno-negociar-acuerdos-sociales-20261130083238.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T07:32:38+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130083238_120.jpg"
+  },
+  {
+   "titulo": "¿Cómo puedo sacar más partido al ahorro para la jubilación?",
+   "enlace": "https://www.expansion.com/mercados/2026/11/30/sacar-partido-ahorro-jubilacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T06:56:41+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960217994824.jpg"
+  },
   {
    "titulo": "Telefónica subirá sus tarifas un 3,2% en enero, por debajo de la inflación y del incremento del año anterior",
    "enlace": "https://elpais.com/economia/2026-11-30/telefonica-subira-sus-tarifas-un-32-en-enero-por-debajo-de-la-inflacion-y-de-los-incrementos-del-ano-anterior.html",
@@ -414,24 +477,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/RFVTLXA24BB7TFDI5P5HOY32GQ.jpg?auth=5be457351ff47a1bc8a025b75e3f130d6a8d4994fed3771305a400abedafb7d8"
-  },
-  {
-   "titulo": "Boris Vujčić: Interview with Kurier",
-   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-11-28T08:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Propuestas económicas 29N: qué propone cada partido sobre vivienda, impuestos, pensiones, empleo, energía y turismo",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-propuestas-economicas-29n-propone-cada-partido-vivienda-impuestos-pensiones-empleo-energia-turismo-20261128085954.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-28T07:59:54+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
