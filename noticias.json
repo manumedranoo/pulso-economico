@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-11-30T18:13:52+00:00",
+ "actualizado": "2026-11-30T19:19:32+00:00",
  "noticias": [
+  {
+   "titulo": "Cox apuesta por Perú y prevé cerrar nuevos contratos por 150 millones de dólares",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/cox-apuesta-por-peru-y-preve-cerrar-nuevos-contratos-por-150-millones-de-dolares.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T18:17:23+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DJDW3XXERRBN3O2UFRZPDW3VDE.jpg?auth=1acb65c48fec81986e040159f2305e68fe7996eaadf4cb7d85c47eaeafbc45b1"
+  },
+  {
+   "titulo": "Trump celebra el resultado electoral: “España puede volver a ser grande otra vez”",
+   "enlace": "https://www.expansion.com/economia/2026/11/30/trump-celebra-resultado-electoral-espana-volver-grande-vez.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T18:15:25+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960625151606.jpg"
+  },
+  {
+   "titulo": "Anthropic retrasa su nuevo modelo de IA por seguridad",
+   "enlace": "https://www.expansion.com/tecnologia/2026/11/30/anthropic-retrasa-nuevo-modelo-ia-seguridad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T18:11:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960622884130.png"
+  },
   {
    "titulo": "Las acciones de las tabacaleras desafían el culto del mercado al crecimiento sin rentabilidad",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/11/30/acciones-tabacaleras-desafian-culto-mercado-crecimiento-rentabilidad.html",
@@ -513,33 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959974951606.jpg"
-  },
-  {
-   "titulo": "La FCA reconoce cálculos erróneos en el ‘caso de los coches’",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/11/30/fca-reconoce-calculos-erroneos-caso-coches.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T00:10:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973829259.jpg"
-  },
-  {
-   "titulo": "Los dividendos extra y el M&A revolucionan el ránking de solvencia de la gran banca",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/11/30/dividendos-extra-m-revolucionan-ranking-solvencia-gran-banca.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T00:09:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973675086.jpg"
-  },
-  {
-   "titulo": "Feijóo da el pistoletazo de salida a la negociación con Vox para formar gobierno",
-   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/30/feijoo-da-pistoletazo-salida-negociacion-vox-formar-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T00:09:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973351465.jpg"
   }
  ],
  "cambio": {
