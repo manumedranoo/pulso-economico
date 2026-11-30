@@ -1,6 +1,114 @@
 {
- "actualizado": "2026-11-30T15:18:17+00:00",
+ "actualizado": "2026-11-30T17:12:38+00:00",
  "noticias": [
+  {
+   "titulo": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+   "enlace": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T17:09:16+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G7M3V3XR7FDI7AB4Y5SDI2MV3M.jpeg?auth=36f50bc963f7811103761f63424ea026030185740241be80be7145be949b6464"
+  },
+  {
+   "titulo": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
+   "enlace": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T17:07:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UNWQL5OGS5HRPPVPKPYLPRMHO4.jpg?auth=8ce5fe504324f96f2dc402b18b2f4802a0d7ebf8209114f46676bb942d8a248a"
+  },
+  {
+   "titulo": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento",
+   "enlace": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T16:54:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VJSJ57D53NGLLNDJ2DFDHHHFFQ.jpg?auth=5190a0e47037b2f202320fd501fae5fd7f154f1f2d19a79dc265eb7dc9811788"
+  },
+  {
+   "titulo": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
+   "enlace": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T16:54:08+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ESWMXEPEKZAF5A3ZOSDDCDWHSM?auth=6735f34c6f90fb0aa9477aae1a6d5c7bac77a9b91e83675b75ba6726ec152836"
+  },
+  {
+   "titulo": "La UE celebra la victoria de Feijóo con recelo sobre la irrupción de Vox",
+   "enlace": "https://www.expansion.com/economia/2026/11/30/ue-celebra-victoria-feijoo-recelo-sobre-irrupcion-vox.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T16:51:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960574895189.jpg"
+  },
+  {
+   "titulo": "Puente de diciembre en España: en qué comunidades es festivo el lunes 7",
+   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T16:50:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M2P6SDBOK5IK7CTISKECAERZ6M.jpg?auth=43983b092d9df081a9b90401a34083cc82371c41d12be1360e082ccddcb914c2"
+  },
+  {
+   "titulo": "Indra sube un 2% tras la victoria del PP y la previsión de aumento del gasto en defensa",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-indra-sube-victoria-pp-prevision-aumento-gasto-defensa-20261130174705.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T16:47:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130174705_120.jpg"
+  },
+  {
+   "titulo": "Bruselas propone dar un respiro a los coches híbridos enchufables hasta 2030",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/11/30/bruselas-propone-dar-respiro-coches-hibridos-enchufables-2030.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T16:39:33+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960567684130.jpg"
+  },
+  {
+   "titulo": "La extrema derecha europea no revivirá el fascismo",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/11/30/extrema-derecha-europea-revivira-fascismo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T16:29:54+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960561826818.jpg"
+  },
+  {
+   "titulo": "Elcano genera caja con la venta del 'Castillo de Villalba' pero se apunta pérdidas",
+   "enlace": "https://www.expansion.com/galicia/2026/11/30/elcano-genera-caja-venta-castillo-villalba-apunta-perdidas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T16:07:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960548695189.jpg"
+  },
+  {
+   "titulo": "Nvidia refuerza sus programas de control de exportaciones y seguridad nacional para supervisar sus chips",
+   "enlace": "https://www.europapress.es/economia/noticia-nvidia-refuerza-programas-control-exportaciones-seguridad-nacional-supervisar-chips-20261130165713.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T15:57:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130165713_120.jpg"
+  },
+  {
+   "titulo": "El nuevo Gobierno, entre las ayudas al coche eléctrico o un plan Renove para todas las tecnologías",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/11/30/nuevo-gobierno-ayudas-coche-electrico-plan-renove-todas-tecnologias.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T15:17:48+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960518651606.jpg"
+  },
   {
    "titulo": "Occident eleva al 3,5% la rentabilidad garantizada de sus seguros de ahorro",
    "enlace": "https://cincodias.elpais.com/companias/2026-11-30/occident-eleva-al-35-la-rentabilidad-garantizada-de-sus-seguros-de-ahorro.html",
@@ -9,6 +117,15 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/FRTUUODNE5EXZN7A3UE5KTVNHE.jpg?auth=d49a72e31ce32661a283415906506a00f2ad5464ac7bb2a3796f461555caa382"
+  },
+  {
+   "titulo": "Lagarde anticipa que el crecimiento de la zona euro en 2026 superará las previsiones del BCE",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-lagarde-anticipa-crecimiento-zona-euro-2026-superara-previsiones-bce-20261130155928.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T14:59:28+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130155928_120.jpg"
   },
   {
    "titulo": "Los mercados amenazan con forzar a los responsables políticos y a las empresas a tomar medidas",
@@ -44,7 +161,7 @@
    "fecha": "2026-11-30T13:52:21+00:00",
    "seccion": "Macroeconomía",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130145221_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130145221_120_v2.jpg"
   },
   {
    "titulo": "Palladium abrirá en la calle Gran Vía su tercer hotel de la marca Only You en Madrid",
@@ -54,15 +171,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/V7F4GC5AFFDATO4R3U74M6FJ7U.jpg?auth=f0f4982a322335c8a75995957b8fc0fcbaf60fbee3a4ef56a00c4d959428b628"
-  },
-  {
-   "titulo": "Adif informa de retrasos en la línea Madrid-Barcelona por una incidencia en la infraestructura",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-adif-informa-retrasos-linea-madrid-barcelona-incidencia-infraestructura-20261130135402.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T12:54:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130135402_120.jpg"
   },
   {
    "titulo": "Los accionistas de Cirsa aprueban la fusión con Lottomatica y el reparto de 362 millones en dividendos",
@@ -164,15 +272,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959957953096.jpg"
   },
   {
-   "titulo": "CEOE y Cepyme tienden la mano al próximo Gobierno para trabajar por el interés común desde el diálogo",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-ceoe-cepyme-tienden-mano-proximo-gobierno-trabajar-interes-comun-dialogo-20261130110727.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T10:07:27+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130110727_120.jpg"
-  },
-  {
    "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
    "enlace": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
    "fuente": "Cinco Días",
@@ -216,15 +315,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130103828_120.jpg"
-  },
-  {
-   "titulo": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
-   "enlace": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T09:21:49+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ESWMXEPEKZAF5A3ZOSDDCDWHSM?auth=6735f34c6f90fb0aa9477aae1a6d5c7bac77a9b91e83675b75ba6726ec152836"
   },
   {
    "titulo": "Cuánto ganan los diputados del Congreso y qué ayudas reciben",
@@ -450,96 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17950350648584.jpg"
-  },
-  {
-   "titulo": "Pablo Hernández de Cos y Óscar Arce: el BCE vuelve a juntar al 'dúo monetario' español",
-   "enlace": "https://www.expansion.com/mercados/2026/11/30/pablo-hernandez-cos-oscar-arce-bce-vuelve-juntar-duo-monetario-espanol.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:49:15+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959961446502.jpg"
-  },
-  {
-   "titulo": "El cambio de Gobierno: una combinación favorable para el mercado español",
-   "enlace": "https://www.expansion.com/inversion/2026/11/30/cambio-gobierno-combinacion-favorable-mercado-espanol.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:43:29+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959957953096.jpg"
-  },
-  {
-   "titulo": "El Gobierno en funciones debe decidir el futuro del blindaje anti-opas en España",
-   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/11/30/gobierno-funciones-debe-decidir-futuro-blindaje-anti-opas-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:33:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959951843105.jpg"
-  },
-  {
-   "titulo": "Oliver Wyman nombra nuevo director general en España y Portugal",
-   "enlace": "https://www.expansion.com/empresas/2026/11/30/oliver-wyman-nombra-nuevo-director-general-espana-portugal.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:32:52+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959951625336.jpg"
-  },
-  {
-   "titulo": "“Vamos a ofrecer gestión de activos a las empresas que aseguramos”",
-   "enlace": "https://www.expansion.com/empresas/seguros/2026/11/30/ofrecer-gestion-activos-empresas-aseguramos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:32:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959951557379.jpg"
-  },
-  {
-   "titulo": "Emérito Quintana (Numania Patrimonio): “Me gusta lo que tiene que ver con Musk por su ritmo de innovación”",
-   "enlace": "https://www.expansion.com/podcasts/en-accion/2026/11/30/emerito-quintana-numania-patrimonio-me-gusta-ver-musk-ritmo-innovacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:32:32+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959951429259.jpg"
-  },
-  {
-   "titulo": "¿Qué cambiará en el nuevo BCE que presidirá el español De Cos?",
-   "enlace": "https://www.expansion.com/mercados/2026/11/30/cambiara-nuevo-bce-presidira-espanol-cos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:32:26+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957365248254.jpg"
-  },
-  {
-   "titulo": "El PP gana en Madrid y avanza hasta los 17 escaños",
-   "enlace": "https://www.expansion.com/economia/2026/11/30/pp-gana-madrid-avanza-17-escanos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:29:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959949355007.jpg"
-  },
-  {
-   "titulo": "Vox avanza a los 52 escaños y será llave para La Moncloa",
-   "enlace": "https://www.expansion.com/economia/2026/11/30/vox-avanza-52-escanos-sera-llave-moncloa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T23:19:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959943729429.jpg"
-  },
-  {
-   "titulo": "El resultado electoral, una combinación favorable para el mercado español",
-   "enlace": "https://www.expansion.com/inversion/2026/11/29/resultado-electoral-combinacion-favorable-mercado-espanol.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T22:37:53+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959918684130.jpg"
   }
  ],
  "cambio": {
