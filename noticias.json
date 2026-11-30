@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-11-30T13:35:15+00:00",
+ "actualizado": "2026-11-30T15:18:17+00:00",
  "noticias": [
+  {
+   "titulo": "Occident eleva al 3,5% la rentabilidad garantizada de sus seguros de ahorro",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/occident-eleva-al-35-la-rentabilidad-garantizada-de-sus-seguros-de-ahorro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T15:12:31+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FRTUUODNE5EXZN7A3UE5KTVNHE.jpg?auth=d49a72e31ce32661a283415906506a00f2ad5464ac7bb2a3796f461555caa382"
+  },
+  {
+   "titulo": "Los mercados amenazan con forzar a los responsables políticos y a las empresas a tomar medidas",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/11/30/mercados-amenazan-forzar-responsables-politicos-empresas-tomar-medidas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T14:54:37+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960504664609.jpg"
+  },
+  {
+   "titulo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-11-30T14:30:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Garamendi ve lógica la marcha de Sánchez, felicita a Feijóo y alaba su mensaje de \"gobernar para todos\"",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-garamendi-ve-logica-marcha-sanchez-felicita-feijoo-alaba-mensaje-gobernar-todos-20261130150320.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T14:03:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130150320_120.jpg"
+  },
+  {
+   "titulo": "El déficit público baja al 1,22% del PIB hasta septiembre, pero el del Estado crece al 1,57% hasta octubre",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deficit-publico-baja-122-pib-septiembre-estado-crece-157-octubre-20261130145221.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T13:52:21+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130145221_120.jpg"
+  },
   {
    "titulo": "Palladium abrirá en la calle Gran Vía su tercer hotel de la marca Only You en Madrid",
    "enlace": "https://cincodias.elpais.com/companias/2026-11-30/palladium-abrira-en-la-calle-gran-via-su-tercer-hotel-de-la-marca-only-you-en-madrid.html",
@@ -36,15 +81,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/20/17951765246185.jpg"
-  },
-  {
-   "titulo": "Alquiler Seguro pide al nuevo Ejecutivo derogar la Ley de Vivienda y las zonas tensionadas",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-alquiler-seguro-pide-nuevo-ejecutivo-derogar-ley-vivienda-zonas-tensionadas-20261130130536.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T12:05:36+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130130536_120.jpg"
   },
   {
    "titulo": "El precio del Bitcoin hoy, 30 de noviembre: el Bitcoin desciende hasta los 59.621,06 dólares",
@@ -119,15 +155,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960346475287.jpg"
   },
   {
-   "titulo": "Ignacio Mendoza, nombrado Head of Legal de Coca-Cola Europacific Partners Iberia",
-   "enlace": "https://www.europapress.es/economia/noticia-ignacio-mendoza-nombrado-head-of-legal-coca-cola-europacific-partners-iberia-20261130112257.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T10:22:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130112257_120.jpg"
-  },
-  {
    "titulo": "Goldman Sachs: con PP y Vox, el Ibex seguirá como la \"Bolsa brillante de Europa\"",
    "enlace": "https://www.expansion.com/mercados/2026/11/30/goldman-sachs-pp-vox-ibex-seguira-bolsa-brillante-europa.html",
    "fuente": "Expansión",
@@ -135,15 +162,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959957953096.jpg"
-  },
-  {
-   "titulo": "UGT reclamará alzas salariales y 37,5 horas semanales en la negociación del convenio de grandes almacenes",
-   "enlace": "https://www.europapress.es/economia/noticia-ugt-reclamara-alzas-salariales-375-horas-semanales-negociacion-convenio-grandes-almacenes-20261130110807.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T10:08:07+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130110807_120.jpg"
   },
   {
    "titulo": "CEOE y Cepyme tienden la mano al próximo Gobierno para trabajar por el interés común desde el diálogo",
@@ -189,6 +207,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/3ZQYRIM7WJOOVBSO7BU4AM5PWM.jpg?auth=9cd4b617772ba951b7c5ba4f63ba0c54f679e056672caf4353cb361479ddcd70"
+  },
+  {
+   "titulo": "Álvarez (UGT) admite que le \"preocupa todo\" de un Gobierno PP-Vox pero aclara: \"Miedo, ninguno\"",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-alvarez-ugt-admite-le-preocupa-todo-gobierno-pp-vox-pide-saber-si-mantendran-reformas-20261130103828.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T09:38:28+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130103828_120.jpg"
   },
   {
    "titulo": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
@@ -513,62 +540,35 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959918684130.jpg"
-  },
-  {
-   "titulo": "El PP mantendría su hegemonía en Andalucía, según los sondeos",
-   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/29/pp-mantendria-hegemonia-andalucia-sondeos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T20:14:46+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959832775608.jpg"
-  },
-  {
-   "titulo": "Pensiones 2027: quiénes recibirán una subida por encima del IPC en España",
-   "enlace": "https://www.expansion.com/economia/2026/11/29/pensiones-2027-quienes-recibiran-subida-encima-ipc-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T18:21:37+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959764839774.jpg"
-  },
-  {
-   "titulo": "Pensión de viudedad en 2027: cuánto subirá por el IPC a partir de enero en España",
-   "enlace": "https://www.expansion.com/economia/2026/11/29/pension-viudedad-2027-cuanto-subira-ipc-partir-enero-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-29T18:17:05+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959762191008.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-11-27",
+  "fecha": "2026-11-30",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0957,
-    "variacion": -0.16
+    "valor": 1.0894,
+    "variacion": -0.57
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83504,
-    "variacion": -0.3
+    "valor": 0.8349,
+    "variacion": -0.02
    },
    {
     "par": "EUR/JPY",
-    "valor": 174.81,
-    "variacion": 0.01
+    "valor": 173.91,
+    "variacion": -0.51
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9157,
-    "variacion": 0.04
+    "valor": 0.9153,
+    "variacion": -0.04
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2912,
-    "variacion": -0.25
+    "valor": 7.2472,
+    "variacion": -0.6
    }
   ]
  }
