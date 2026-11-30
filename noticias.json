@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-11-30T03:12:09+00:00",
+ "actualizado": "2026-11-30T04:28:24+00:00",
  "noticias": [
+  {
+   "titulo": "Cómo pagar el Estado del bienestar: el próximo Gobierno se enfrenta al gran reto de las economías europeas",
+   "enlace": "https://elpais.com/economia/2026-11-30/como-pagar-el-estado-del-bienestar-el-proximo-gobierno-se-enfrenta-al-gran-reto-de-las-economias-europeas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T04:15:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AS4B43O2AZOUFFDLG7OSRHOVVA.jpg?auth=5e3a6fbd995858450bd62e427df575d6ff088ff7882cf18611ec383bf177b200"
+  },
+  {
+   "titulo": "El Sur global contra el abuso fiscal",
+   "enlace": "https://elpais.com/economia/2026-11-30/el-sur-global-contra-el-abuso-fiscal.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T04:15:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Z6SMI4DENVC7JAZPMGCS7HKCGY.jpg?auth=b990708764eae978a690106390bbdb96d00e59c4de7369467fef25099dd6dcf7"
+  },
+  {
+   "titulo": "Los grandes fondos castigarán a los consejos del Ibex que no vigilen la IA",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/los-grandes-fondos-castigaran-a-los-consejos-del-ibex-que-no-vigilen-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BO3YTZCFNBGF3CN74SUMLFMK6I.jpg?auth=6706e69abee302bcb4826adfbe0ccfd53491f780f4a662ffe6fce4a3eb2d7411"
+  },
+  {
+   "titulo": "Aldi presta 150 millones a su filial española para financiar su plan de aperturas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/aldi-presta-150-millones-a-su-filial-espanola-para-financiar-su-plan-de-aperturas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7P4RPYSQ3BEEPL66DAGOEANBJM.jpg?auth=1e9eddfb4c4e06507b43c8938a19423ae9d981514e87be7269ef16bb2106ca2c"
+  },
+  {
+   "titulo": "Los grandes inversores desarrollan 17.000 nuevas camas ante la alta demanda de residencias de estudiantes",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/los-grandes-inversores-desarrollan-17000-nuevas-camas-ante-la-alta-demanda-de-residencias-de-estudiantes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MPK34M3ANVGDRCJMC6IQF3ACNU.jpeg?auth=0ed3c7a6155c5a042087d1a2bc9b5aff8de9f9de3268b98cfdf4cbe12a8d88a8"
+  },
+  {
+   "titulo": "El Tribunal Supremo exige al Gobierno que pague ya 280 millones a Enagás por el fiasco del Castor",
+   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/el-tribunal-supremo-exige-al-gobierno-que-pague-ya-280-millones-a-enagas-por-el-fiasco-del-castor.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MB6AWSKF7SQWQY5MWK2YWWIWY4.jpg?auth=530a364e0cbb7a1cb14c6664ea5db479a096520db9866d3ffb1fa3e0f14b5539"
+  },
+  {
+   "titulo": "La alerta de Bruselas sobre la prioridad nacional dificulta el plan de Canarias para vetar las compras de vivienda a los no residentes",
+   "enlace": "https://elpais.com/economia/2026-11-30/la-alerta-de-bruselas-a-la-prioridad-nacional-en-vivienda-dificulta-la-norma-de-canarias-para-limitar-las-compras-de-los-no-residentes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-30T04:13:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C2MLWLG2TBAB3OZ44TC5BN4BIU.jpg?auth=728080634fe697d1b732083e17ce60a4cc611bb9f2c15d775d1b5231d4c1e946"
+  },
   {
    "titulo": "España lidia con tres baterías de aranceles estadounidenses",
    "enlace": "https://www.expansion.com/economia/2026/11/30/espana-lidia-tres-baterias-aranceles-estadounidenses.html",
@@ -405,60 +468,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/LUI4RCSOWVC6JMI4NVOCQ2T4MY.jpg?auth=933292089291b8b2b60b5f9c2b9dcc1bf598bb3266f541a12d775653e484e247"
-  },
-  {
-   "titulo": "Plus Ultra busca un comprador entre pequeñas aerolíneas para evitar un largo proceso ante Competencia",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-28/plus-ultra-busca-un-comprador-entre-pequenas-aerolineas-para-evitar-un-largo-proceso-ante-competencia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-28T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4RLCG7HGEVHTXKJAY5SBNRXSDI.JPG?auth=aeb711df055526079d5a99647e0ae57d113ed29185bb9224cec59de69abb2949"
-  },
-  {
-   "titulo": "Economía podrá bloquear cuentas y transacciones bancarias si tiene sospechas de blanqueo de capitales",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-28/economia-podra-bloquear-cuentas-y-transacciones-bancarias-si-tiene-sospechas-de-blanqueo-de-capitales.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-28T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/54ZCKXKCHRJVBPAGFUB2TQCYKA.jpg?auth=f6158a8a77dabab200e8ab63218f4c0b1abc04420b8d05c09623b6f4e691a25e"
-  },
-  {
-   "titulo": "La inflación y las elecciones marcan una campaña de Navidad de optimismo moderado en el comercio",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-28/la-inflacion-y-las-elecciones-marcan-una-campana-de-navidad-de-optimismo-moderado-en-el-comercio.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-28T04:15:00+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VXU5WSHZLNIRVLLRLXT2XWIDWA.jpg?auth=fc22444ed2142d53c9d4ba6cd71dd65b42e356c03a26ffb37b970528f971b91c"
-  },
-  {
-   "titulo": "Taco Bell España tira de deuda privada para crecer tras dar entrada a Yum! y a los Cortina Koplowitz",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-28/taco-bell-espana-tira-de-deuda-privada-para-crecer-tras-dar-entrada-a-yum-y-a-los-cortina-koplowitz.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-28T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BSFA7VALXJDZFDS47CSL4VRMBU.jpg?auth=867c531ae47c60f37abc7d6fb2aa584a87b14ffdbec29c66a9d22daec6c5df9b"
-  },
-  {
-   "titulo": "Expedia se lanza a crecer en Europa con la compra de Kiwi ante el veto de la UE a Booking",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-28/expedia-se-lanza-a-crecer-en-europa-con-la-compra-de-kiwi-ante-el-veto-de-la-ue-a-booking.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-28T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IPQT7QHMSRJIXP5HO5DN5B2E2Y.jpg?auth=f4885ecc68bb331a6bc3715238d59e474b06b8ba82c624d003034d2fcd2aff13"
-  },
-  {
-   "titulo": "El negocio de los gimnasios sigue al alza, y seis de cada diez cadenas prevé elevar sus precios",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-28/el-negocio-de-los-gimnasios-sigue-al-alza-y-seis-de-cada-diez-cadenas-preve-elevar-sus-precios.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-28T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VG4WVRC46JHR5BYCPP6MVC6BQM.png?auth=c96ba9f6df38856965903a803eb3555e578f540ff35811e98fb13260bc601247"
   }
  ],
  "cambio": {
