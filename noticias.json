@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-11-29T23:54:49+00:00",
+ "actualizado": "2026-11-30T01:28:20+00:00",
  "noticias": [
+  {
+   "titulo": "España lidia con tres baterías de aranceles estadounidenses",
+   "enlace": "https://www.expansion.com/economia/2026/11/30/espana-lidia-tres-baterias-aranceles-estadounidenses.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T00:11:44+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959974951606.jpg"
+  },
+  {
+   "titulo": "La FCA reconoce cálculos erróneos en el ‘caso de los coches’",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/11/30/fca-reconoce-calculos-erroneos-caso-coches.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T00:10:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973829259.jpg"
+  },
+  {
+   "titulo": "Los dividendos extra y el M&A revolucionan el ránking de solvencia de la gran banca",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/11/30/dividendos-extra-m-revolucionan-ranking-solvencia-gran-banca.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T00:09:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973675086.jpg"
+  },
+  {
+   "titulo": "Feijóo da el pistoletazo de salida a la negociación con Vox para formar gobierno",
+   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/30/feijoo-da-pistoletazo-salida-negociacion-vox-formar-gobierno.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T00:09:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973351465.jpg"
+  },
+  {
+   "titulo": "Las ejecutivas españolas toman asiento en los consejos extranjeros",
+   "enlace": "https://www.expansion.com/empresas/2026/11/30/ejecutivas-espanolas-toman-asiento-consejos-extranjeros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T00:07:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959972483507.png"
+  },
+  {
+   "titulo": "Valor acelera para alcanzar las 50 chocolaterías en dos años",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/11/30/valor-acelera-alcanzar-50-chocolaterias-dos-anos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-29T23:53:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959963875287.jpg"
+  },
+  {
+   "titulo": "EY ficha en PwC para reforzar Ciberseguridad",
+   "enlace": "https://www.expansion.com/empresas/2026/11/30/ey-ficha-pwc-reforzar-ciberseguridad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-29T23:52:06+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959963193421.jpg"
+  },
+  {
+   "titulo": "ACS, Ferrovial y Sacyr disparan cartera en Reino Unido por agua y hospitales",
+   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/11/30/acs-ferrovial-sacyr-disparan-cartera-reino-unido-agua-hospitales.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-29T23:51:28+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959962861320.jpg"
+  },
   {
    "titulo": "La Fed, ante el reto de medir el impacto de los tipos en el mercado",
    "enlace": "https://www.expansion.com/mercados/2026/11/30/fed-reto-medir-impacto-tipos-mercado.html",
@@ -191,15 +263,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4"
   },
   {
-   "titulo": "Llueve quinoa en el campo español: el superalimento crece gracias a la demanda y la rentabilidad",
-   "enlace": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/423WMLTHXJAARCHMS4LID7OPU4.jpg?auth=fc6881a2c469f546904e5837ca26fd1e1913ce9e46ce458f5e25eed5b3848451"
-  },
-  {
    "titulo": "La coyuntura tras el 29N",
    "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-coyuntura-tras-el-29n.html",
    "fuente": "Cinco Días",
@@ -209,6 +272,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
   },
   {
+   "titulo": "Llueve quinoa en el campo español: el superalimento crece gracias a la demanda y la rentabilidad",
+   "enlace": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-11-29T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/423WMLTHXJAARCHMS4LID7OPU4.jpg?auth=fc6881a2c469f546904e5837ca26fd1e1913ce9e46ce458f5e25eed5b3848451"
+  },
+  {
    "titulo": "Visita guiada al fondo de la ciberseguridad",
    "enlace": "https://elpais.com/economia/negocios/2026-11-29/visita-guiada-al-fondo-de-la-ciberseguridad.html",
    "fuente": "Cinco Días",
@@ -216,15 +288,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/Q32EWAYMCJARPJJUQYQJLDZ4TM.JPG?auth=24f01d7ed731118394335c8bbd5e00472eaa7cd56c8374a8030914f4a71f3a74"
-  },
-  {
-   "titulo": "La IA, sus agentes y los mandos intermedios",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-29/la-ia-sus-agentes-y-los-mandos-intermedios.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XYFBUCMJ5NAH3LYW2CGKRHEMIA.jpg?auth=ce4bb6a5b7ca6b8711f23a3b6b505e414c7306f99de2de8f02dc92f848443a65"
   },
   {
    "titulo": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
@@ -387,33 +450,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/VG4WVRC46JHR5BYCPP6MVC6BQM.png?auth=c96ba9f6df38856965903a803eb3555e578f540ff35811e98fb13260bc601247"
-  },
-  {
-   "titulo": "KKR acuerda con OTPP la compra de Logoplaste por 1.200 millones",
-   "enlace": "https://www.expansion.com/empresas/2026/11/28/kkr-acuerda-otpp-compra-logoplaste-1-200-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-28T00:11:36+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958246828740.png"
-  },
-  {
-   "titulo": "Tesla y BYD apuntan a más de 40.000 coches eléctricos en España este año",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/11/28/tesla-byd-apuntan-40-000-coches-electricos-espana-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-28T00:10:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958245920791.jpg"
-  },
-  {
-   "titulo": "Henry Samueli, el inventor multimillonario tras Broadcom",
-   "enlace": "https://www.expansion.com/tecnologia/2026/11/28/henry-samueli-inventor-multimillonario-broadcom.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-28T00:07:47+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958244578688.jpg"
   }
  ],
  "cambio": {
