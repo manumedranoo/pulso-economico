@@ -1,6 +1,204 @@
 {
- "actualizado": "2026-12-01T09:51:26+00:00",
+ "actualizado": "2026-12-01T12:23:41+00:00",
  "noticias": [
+  {
+   "titulo": "Ford pone fin a la producción de coches en Alemania con el cierre de su fábrica en Colonia tras casi 100 años de historia",
+   "enlace": "https://elpais.com/economia/2026-12-01/ford-pone-fin-a-la-produccion-de-coches-en-alemania-con-el-cierre-de-su-fabrica-en-colonia-tras-casi-100-anos-de-historia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T12:08:57+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FHVAAOKXZBLLZC4KBWFM7PDUGI.jpg?auth=a29cac99f5fe6cd91a7ea85eaca37948403374dbebfed0532ae87623c2c898c0"
+  },
+  {
+   "titulo": "Trump sopesa que el Gobierno de EEUU tome una participación en Nvidia, según 'Semafor'",
+   "enlace": "https://www.europapress.es/economia/noticia-trump-sopesa-gobierno-eeuu-tome-participacion-nvidia-semafor-20261201130833.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T12:08:33+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201130833_120.jpg"
+  },
+  {
+   "titulo": "Los coches más vendidos en España en noviembre: un chino y un eléctrico en lo más alto del ránking",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/coches-vendidos-espana-noviembre-chino-electrico-alto-ranking.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T12:05:22+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961267064609.jpg"
+  },
+  {
+   "titulo": "Trump abre la puerta a la entrada del Gobierno estadounidense en el capital de Nvidia",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/trump-abre-la-puerta-a-la-entrada-del-gobierno-estadounidense-en-el-capital-de-nvidia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T11:59:34+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4HQDHQSBBZJJFHECJVMYDRHCJ4.jpg?auth=dcbee04a943b12fa0ad3085ac66c26bc28a4d80ff47ac06222cd2ec8561ad9b0"
+  },
+  {
+   "titulo": "Iata investiga a Willie Walsh, ex-CEO de IAG, por su relación con una empleada",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/01/iata-investiga-willie-walsh-ex-ceo-iag-relacion-empleada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T11:55:29+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961261295189.jpg"
+  },
+  {
+   "titulo": "Indra presenta a Defensa el primer prototipo de vehículo lanzapuentes tras un \"tiempo récord\" de 11 meses",
+   "enlace": "https://www.europapress.es/economia/noticia-indra-presenta-defensa-primer-prototipo-vehiculo-lanzapuentes-tiempo-record-11-meses-20261201124056.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T11:40:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201124056_120.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 se mantiene cerca de los 19.500 en la media sesión, con una subida del 0,44%",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ibex-35-mantiene-cerca-19500-media-sesion-subida-044-20261201123041.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T11:30:41+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201123041_120.jpg"
+  },
+  {
+   "titulo": "Bruselas prevé movilizar 100.000 millones de euros anuales para financiar vivienda asequible",
+   "enlace": "https://www.europapress.es/economia/noticia-bruselas-preve-movilizar-100000-millones-euros-anuales-financiar-vivienda-asequible-20261201122329.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T11:23:29+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201122329_120.jpg"
+  },
+  {
+   "titulo": "La inflación en la zona euro baja al 3,7% en noviembre, el primer retroceso en cinco meses",
+   "enlace": "https://elpais.com/economia/2026-12-01/la-inflacion-en-la-zona-euro-baja-al-37-en-noviembre-el-primer-retroceso-en-cinco-meses.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T11:22:13+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KEIXRHPAJBCCFMJK7FXMAYQM4Q.jpg?auth=7e0587e08e082990c7fb9ddbbe28234d90a7fcbd6119d0eff32cd627a9b9ac42"
+  },
+  {
+   "titulo": "Puig frena el ritmo de compras tras Parfums de Marly e Isidn y mantiene el dividendo",
+   "enlace": "https://www.expansion.com/empresas/2026/12/01/puig-frena-ritmo-compras-parfums-marly-e-isidn-mantiene-dividendo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T11:03:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961230073523.jpg"
+  },
+  {
+   "titulo": "La rentabilidad de las Letras a un año escala al 3,07%",
+   "enlace": "https://www.expansion.com/inversion/2026/12/01/rentabilidad-letras-ano-escala-3-07.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:54:55+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958649362748.jpg"
+  },
+  {
+   "titulo": "Santander facilitará la financiación a las empresas de Defensa en Reino Unido",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/santander-facilitara-financiacion-empresas-defensa-reino-unido.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:54:52+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961224834310.jpg"
+  },
+  {
+   "titulo": "Mercadona confirma de dónde vienen los turrones que vende esta Navidad",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/01/mercadona-confirma-vienen-turrones-vende-navidad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:45:06+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961218986339.jpg"
+  },
+  {
+   "titulo": "Los ETF de bitcoin registran las mayores salidas mensuales de su historia",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/01/etf-bitcoin-registran-mayores-salidas-mensuales-historia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:33:41+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961212119886.jpg"
+  },
+  {
+   "titulo": "Veolia se alía con Schneider en servicios para centro de datos",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/01/veolia-alia-schneider-servicios-centro-datos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:32:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961211291678.jpg"
+  },
+  {
+   "titulo": "Zyon Helmets capta 2,2 millones para llevar al mercado su casco de moto que filtra el aire",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/zyon-helmets-capta-2-2-millones-llevar-mercado-casco-moto-filtra-aire.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:27:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961208291678.jpg"
+  },
+  {
+   "titulo": "El Tesoro adjudica 5.795 millones en letras y eleva la rentabilidad a máximos en más de dos años",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tesoro-adjudica-5795-millones-letras-eleva-rentabilidad-maximos-mas-dos-anos-20261201112508.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T10:25:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201112508_120.jpg"
+  },
+  {
+   "titulo": "Anthropic y OpenAI se unen para reclamar límites a la IA en plena presión de los mercados financieros",
+   "enlace": "https://elpais.com/economia/2026-12-01/anthropic-y-openai-se-unen-para-reclamar-limites-a-la-ia-en-plena-presion-de-los-mercados-financieros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T10:24:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NTPYZINRG5FUBG2IR6RDJGKNTY.jpg?auth=2b5a150755fccc4e2b4393887694233fd23b1422fafb4b476a41bccbe537320b"
+  },
+  {
+   "titulo": "La tasa de inflación de la zona euro se moderó al 3,7% en noviembre",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tasa-inflacion-zona-euro-modero-37-noviembre-20261201111844.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T10:18:44+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201111844_120_v2.jpg"
+  },
+  {
+   "titulo": "El precio del Bitcoin hoy, 1 de diciembre: el Bitcoin asciende de los 61.000 dólares",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/01/precio-bitcoin-hoy-1-diciembre-bitcoin-asciende-61-000-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:16:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961201428187.jpg"
+  },
+  {
+   "titulo": "Un trabajador de baja recibe el alta de la mutua sin estar recuperado: la Seguridad Social explica cómo recurrirla y en qué plazo",
+   "enlace": "https://www.expansion.com/economia/2026/12/01/trabajador-baja-recibe-alta-mutua-recuperado-seguridad-social-explica-recurrirla-plazo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T10:03:31+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961194044596.jpg"
+  },
+  {
+   "titulo": "Christine Lagarde presidirá el Foro de Davos",
+   "enlace": "https://www.expansion.com/economia/2026/12/01/christine-lagarde-presidira-foro-davos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T09:49:21+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961185587560.jpg"
+  },
   {
    "titulo": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
    "enlace": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
@@ -18,6 +216,15 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961180752172.jpg"
+  },
+  {
+   "titulo": "Lagarde asumirá la Presidencia del Foro Económico Mundial",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-lagarde-asumira-presidencia-foro-economico-mundial-20261201103638.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T09:36:38+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201103638_120.jpg"
   },
   {
    "titulo": "Tres razones por las que Vanguard cree que invertir en ETF es más rentable que elegir acciones",
@@ -110,15 +317,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201093301_120.jpg"
   },
   {
-   "titulo": "El PMI manufacturero de España toca máximos desde agosto de 2025 y el empleo sube por primera vez en 15 meses",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pmi-manufacturero-espana-toca-maximos-agosto-2025-empleo-sube-primera-vez-15-meses-20261201092955.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:29:55+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201092955_120.jpg"
-  },
-  {
    "titulo": "CaixaBank reorganiza su negocio de tarjetas",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/caixabank-reorganiza-negocio-tarjetas.html",
    "fuente": "Expansión",
@@ -126,24 +324,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961134687780.jpg"
-  },
-  {
-   "titulo": "Industria reivindica la Marca España como un \"activo estratégico\" para internacionalizar las empresas",
-   "enlace": "https://www.europapress.es/economia/noticia-industria-reivindica-marca-espana-activo-estrategico-internacionalizar-empresas-20261201092413.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:24:13+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201092413_120.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 abre con una subida del 0,5% y se acerca a los 19.500 puntos con el petróleo al alza",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-subida-05-acerca-19500-puntos-petroleo-alza-20261201092214.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:22:14+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201092214_120.jpg"
   },
   {
    "titulo": "Jensen Huang afronta las preguntas del Congreso de EEUU",
@@ -360,186 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864475086.jpg"
-  },
-  {
-   "titulo": "Los empresarios urgen un giro económico y regenerar las instituciones",
-   "enlace": "https://www.expansion.com/economia/2026/12/01/empresarios-urgen-giro-economico-regenerar-instituciones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:54:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864351465.jpg"
-  },
-  {
-   "titulo": "El futuro Gobierno de PP y Vox favorece las alzas en la Bolsa española",
-   "enlace": "https://www.expansion.com/mercados/2026/12/01/futuro-gobierno-pp-vox-favorece-alzas-bolsa-espanola.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:24:33+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960846663837.jpg"
-  },
-  {
-   "titulo": "Los impagadores reincidentes escalan a máximos históricos",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/impagadores-reincidentes-escalan-maximos-historicos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:23:30+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960846048214.jpg"
-  },
-  {
-   "titulo": "LIFT saca a Bolsa su nueva Socimi de vivienda inversa",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/01/lift-saca-bolsa-nueva-socimi-vivienda-inversa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:23:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960845619110.jpg"
-  },
-  {
-   "titulo": "Healthy Poke aterriza en Portugal y crecerá un 42% este año",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/01/healthy-poke-aterriza-portugal-crecera-42-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T23:56:21+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960829719886.png"
-  },
-  {
-   "titulo": "La Generalitat solicita adherirse a los fondos de financiación autonómica de 2027",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/01/generalitat-solicita-adherirse-fondos-financiacion-autonomica-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T23:16:20+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960805787780.jpg"
-  },
-  {
-   "titulo": "Lagarde se despide de Bruselas apelando a un ajuste cauto de tipos",
-   "enlace": "https://www.expansion.com/mercados/2026/12/01/lagarde-despide-bruselas-apelando-ajuste-cauto-tipos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T23:13:33+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960804079477.jpg"
-  },
-  {
-   "titulo": "España abandera el lujo en Europa gracias al turismo",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/01/espana-abandera-lujo-europa-gracias-turismo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T23:03:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960798034310.jpg"
-  },
-  {
-   "titulo": "Eloy Alvariza: \"Conxemar hoy es Conxemar SA y tenemos superávit\"",
-   "enlace": "https://www.expansion.com/galicia/2026/12/01/eloy-alvariza-conxemar-hoy-conxemar-sa-superavit.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T23:02:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960797341988.jpg"
-  },
-  {
-   "titulo": "Fly2Galicia cancela sus primeros vuelos a pocas horas de su estreno",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/fly2galicia-cancela-sus-primeros-vuelos-horas-antes-de-empezar-a-operar.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T20:43:04+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PMLV5B6NTFJILGCA627EDF6PKY.jpg?auth=54694a0d8ca495c7c1ac0560dfba9033674b8b8f5286794dacba42807a722808"
-  },
-  {
-   "titulo": "Govern y Fira se dan dos meses de plazo para definir el futuro de Montmeló",
-   "enlace": "https://www.expansion.com/catalunya/2026/11/30/govern-fira-dan-dos-meses-plazo-definir-futuro-montmelo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T20:41:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960712963837.jpg"
-  },
-  {
-   "titulo": "Bruselas da luz verde parcial al último pago a España de fondos europeos",
-   "enlace": "https://www.expansion.com/economia/2026/11/30/bruselas-da-luz-verde-parcial-ultimo-pago-espana-fondos-europeos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T19:40:35+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960676244340.jpg"
-  },
-  {
-   "titulo": "Cox apuesta por Perú y prevé cerrar nuevos contratos por 150 millones de dólares",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/cox-apuesta-por-peru-y-preve-cerrar-nuevos-contratos-por-150-millones-de-dolares.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T18:17:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DJDW3XXERRBN3O2UFRZPDW3VDE.jpg?auth=1acb65c48fec81986e040159f2305e68fe7996eaadf4cb7d85c47eaeafbc45b1"
-  },
-  {
-   "titulo": "Trump celebra el resultado electoral: “España puede volver a ser grande otra vez”",
-   "enlace": "https://www.expansion.com/economia/2026/11/30/trump-celebra-resultado-electoral-espana-volver-grande-vez.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T18:15:25+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960625151606.jpg"
-  },
-  {
-   "titulo": "Anthropic retrasa su nuevo modelo de IA por seguridad",
-   "enlace": "https://www.expansion.com/tecnologia/2026/11/30/anthropic-retrasa-nuevo-modelo-ia-seguridad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T18:11:35+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960622884130.png"
-  },
-  {
-   "titulo": "Las acciones de las tabacaleras desafían el culto del mercado al crecimiento sin rentabilidad",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/11/30/acciones-tabacaleras-desafian-culto-mercado-crecimiento-rentabilidad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T18:07:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960620641988.jpg"
-  },
-  {
-   "titulo": "Tabaqueras y el sector del vapeo salen en tromba contra el Gobierno por la limitación a los sabores en los vapeadores",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/tabaqueras-y-el-sector-del-vapeo-salen-en-tromba-contra-el-gobierno-por-la-limitacion-a-los-sabores-en-los-vapeadores.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T18:04:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PUNXIVGURFC7THEBYPFJC7BAUA.jpg?auth=7827a4454c608d12962008ecda78fa4137c420625d4212642b87a8c932af281f"
-  },
-  {
-   "titulo": "Airtificial presenta el concurso de acreedores para su negocio de automoción",
-   "enlace": "https://www.expansion.com/empresas/2026/11/30/airtificial-presenta-concurso-acreedores-negocio-automocion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T18:03:50+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960618125683.jpg"
-  },
-  {
-   "titulo": "Lagarde se despide de la Eurocámara pidiendo a la UE que actúe unida ante la creciente competencia geoeconómica",
-   "enlace": "https://elpais.com/economia/2026-11-30/lagarde-se-despide-de-la-eurocamara-pidiendo-a-la-ue-que-actue-unida-ante-la-creciente-competencia-geoeconomica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T17:33:41+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5XQRQIS5CBLOXBU2FDIBJGOSRI.jpg?auth=d873908069d539dbba0e2b5736e67777d07993bd8d65b08999aa576b4dfcef73"
-  },
-  {
-   "titulo": "Puig, Amadeus e IAG se disparan e impulsan al Ibex cerca del 4% en noviembre",
-   "enlace": "https://www.expansion.com/inversion/2026/11/30/puig-amadeus-e-iag-disparan-e-impulsan-ibex-cerca-4-noviembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T17:17:15+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960590222302.jpg"
   }
  ],
  "cambio": {
