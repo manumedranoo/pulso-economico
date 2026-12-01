@@ -1,6 +1,204 @@
 {
- "actualizado": "2026-12-01T06:30:36+00:00",
+ "actualizado": "2026-12-01T09:51:26+00:00",
  "noticias": [
+  {
+   "titulo": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
+   "enlace": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T09:42:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7TXJKIII6FAYLJJ3VUD4NTZVPM.JPG?auth=3675c524200e8e3f7a7ae8ac395cd79568d1267568f4a0b1cd9aba636a3841eb"
+  },
+  {
+   "titulo": "Depósitos: EBN pasa al ataque con la mejor oferta con pasaporte español",
+   "enlace": "https://www.expansion.com/inversion/2026/12/01/depositos-ebn-pasa-ataque-mejor-oferta-pasaporte-espanol.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T09:41:23+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961180752172.jpg"
+  },
+  {
+   "titulo": "Tres razones por las que Vanguard cree que invertir en ETF es más rentable que elegir acciones",
+   "enlace": "https://www.expansion.com/inversion/2026/12/01/tres-razones-vanguard-cree-invertir-etf-rentable-elegir-acciones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T09:33:03+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": null
+  },
+  {
+   "titulo": "Veolia acelera en su apuesta por la eficiencia energética de los centros de datos y prevé duplicar los ingresos en este negocio",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/veolia-acelera-en-su-apuesta-por-la-eficiencia-energetica-de-los-centros-de-datos-y-preve-duplicar-los-ingresos-en-este-negocio.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T09:15:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GPX2S75WKRGXJNOKEKSX3HO7BE.jpeg?auth=7761cdd9b461afad44eb0ad627a6e7c2e7420355817d6715485a855b5f4b00ec"
+  },
+  {
+   "titulo": "Vodafone subirá sus tarifas una media de 1,77 euros al mes a partir de enero de 2027",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/vodafone-subira-sus-tarifas-una-media-de-177-euros-al-mes-a-partir-de-enero-de-2027.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T09:13:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/I2GJVD7BOVCQRGI3TIK5AO2Z54.jpg?auth=a7e100056c287f552c4e6d5333ccacb6b7d9ee60bd932ab7a2ebebfd5aa27493"
+  },
+  {
+   "titulo": "China impone restricciones a la exportación de robots",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-china-impone-restricciones-exportacion-robots-20261201100934.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T09:09:34+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201100934_120.jpg"
+  },
+  {
+   "titulo": "El Foro de Davos elegirá como presidenta a Christine Lagarde esta semana",
+   "enlace": "https://elpais.com/economia/2026-12-01/el-foro-de-davos-elegira-como-presidenta-a-christine-lagarde-esta-semana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T09:05:58+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VUKPOW3HXRWLE4G5V2NVCOEPEA.jpg?auth=d90ed87dbe9dbbd0444afa62b51858e9b5f1e836ea51ef96e2a2060425d5f8f2"
+  },
+  {
+   "titulo": "La baja laboral por menopausia entra hoy en vigor: estos son los casos en los que se puede solicitar a partir del 1 de diciembre",
+   "enlace": "https://www.expansion.com/estilo-vida/salud/2026/12/01/baja-laboral-menopausia-entra-hoy-vigor-son-casos-solicitar-partir-1-diciembre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T08:51:36+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961150830376.jpg"
+  },
+  {
+   "titulo": "Airtificial sufre su mayor desplome desde la pandemia",
+   "enlace": "https://www.expansion.com/mercados/2026/12/01/airtificial-sufre-mayor-desplome-pandemia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T08:49:59+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961149913892.jpg"
+  },
+  {
+   "titulo": "Toyota y Hyundai, en alerta por la ofensiva europea “Made in Europe” contra el coche eléctrico chino",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/toyota-y-hyundai-en-alerta-por-la-ofensiva-europea-made-in-europe-contra-el-coche-electrico-chino.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T08:45:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2LETOBA6GVOJDPWUBWQBIEM6PM.jpg?auth=ae8df4dfd658cc9744df0425e35fe8ba22ea6bf99d08c1840fc8183c72b59df2"
+  },
+  {
+   "titulo": "Nvidia amplía sus controles de seguridad y exportaciones tras la polémica de su CEO por el supuesto espionaje",
+   "enlace": "https://elpais.com/economia/2026-12-01/nvidia-amplia-sus-controles-de-seguridad-y-exportaciones-tras-la-polemica-de-su-ceo-por-el-supuesto-espionaje.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T08:40:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/54HW3RD5ERONDLBBXSXFUTKWL4.jpg?auth=677b4595df0c51fc439306e4390be82b598cc8265cdc9fffcf03146ef2d97dd5"
+  },
+  {
+   "titulo": "CaixaBank reorganiza su negocio de tarjetas y unifica su gestión con el resto del negocio bancario",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-caixabank-reorganiza-negocio-tarjetas-unifica-gestion-resto-negocio-bancario-20261201093301.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T08:33:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201093301_120.jpg"
+  },
+  {
+   "titulo": "El PMI manufacturero de España toca máximos desde agosto de 2025 y el empleo sube por primera vez en 15 meses",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pmi-manufacturero-espana-toca-maximos-agosto-2025-empleo-sube-primera-vez-15-meses-20261201092955.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T08:29:55+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201092955_120.jpg"
+  },
+  {
+   "titulo": "CaixaBank reorganiza su negocio de tarjetas",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/caixabank-reorganiza-negocio-tarjetas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T08:24:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961134687780.jpg"
+  },
+  {
+   "titulo": "Industria reivindica la Marca España como un \"activo estratégico\" para internacionalizar las empresas",
+   "enlace": "https://www.europapress.es/economia/noticia-industria-reivindica-marca-espana-activo-estrategico-internacionalizar-empresas-20261201092413.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T08:24:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201092413_120.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 abre con una subida del 0,5% y se acerca a los 19.500 puntos con el petróleo al alza",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-subida-05-acerca-19500-puntos-petroleo-alza-20261201092214.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T08:22:14+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201092214_120.jpg"
+  },
+  {
+   "titulo": "Jensen Huang afronta las preguntas del Congreso de EEUU",
+   "enlace": "https://www.europapress.es/economia/noticia-jensen-huang-afronta-preguntas-congreso-eeuu-20261201091318.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T08:13:18+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201091318_120.jpg"
+  },
+  {
+   "titulo": "Piero Cipollone: Interview with The Banker",
+   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-01T08:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "JPMorgan elige a IAG como su favorito del sector para 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/01/jpmorgan-elige-iag-favorito-sector-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T07:51:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961114944340.jpg"
+  },
+  {
+   "titulo": "MG, primera marca que sube el precio de sus coches por el cupo de la UE a los híbridos chinos",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/mg-primera-marca-sube-precio-coches-cupo-ue-hibridos-chinos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T07:42:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961109329259.jpg"
+  },
+  {
+   "titulo": "La reconstrucción para revitalizar la economía",
+   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/12/01/reconstruccion-revitalizar-economia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T07:00:47+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961084357379.jpg"
+  },
+  {
+   "titulo": "¿En qué comunidades autónomas es festivo este lunes 7 de diciembre?",
+   "enlace": "https://www.expansion.com/economia/2026/12/01/comunidades-autonomas-festivo-lunes-7-diciembre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T06:56:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961082013892.jpg"
+  },
   {
    "titulo": "Puente de diciembre en España: en qué comunidades es festivo el lunes 7",
    "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
@@ -8,7 +206,7 @@
    "fecha": "2026-12-01T06:00:05+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/M2P6SDBOK5IK7CTISKECAERZ6M.jpg?auth=43983b092d9df081a9b90401a34083cc82371c41d12be1360e082ccddcb914c2"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
   },
   {
    "titulo": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
@@ -17,16 +215,7 @@
    "fecha": "2026-12-01T04:45:01+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2TKJGWBD4JMQXHGDCFU7OMPJR4.jpg?auth=058fee91ba079f4c45ef1e260b0ae496abe1cc5fffac43f4de8ecd35db0e37da"
-  },
-  {
-   "titulo": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
-   "enlace": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7TXJKIII6FAYLJJ3VUD4NTZVPM.JPG?auth=3675c524200e8e3f7a7ae8ac395cd79568d1267568f4a0b1cd9aba636a3841eb"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WUK3B4SJ2JH5PNFCMTO2C7SMHE.jpg?auth=53b67f866f9acfe6de62a8e29099254e866bd7756ccd8280d62df0c6f495a4eb"
   },
   {
    "titulo": "Moeve busca un plan B para sus gasolineras",
@@ -351,195 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960590222302.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 ignora la victoria de PP-Vox en el 29N y cierra plano al borde de los 19.400 puntos",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-ignora-victoria-pp-vox-29n-cierra-plano-borde-19400-puntos-20261130181031.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T17:10:31+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130181031_120.jpg"
-  },
-  {
-   "titulo": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
-   "enlace": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T17:09:16+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/G7M3V3XR7FDI7AB4Y5SDI2MV3M.jpeg?auth=36f50bc963f7811103761f63424ea026030185740241be80be7145be949b6464"
-  },
-  {
-   "titulo": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
-   "enlace": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T17:07:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UNWQL5OGS5HRPPVPKPYLPRMHO4.jpg?auth=8ce5fe504324f96f2dc402b18b2f4802a0d7ebf8209114f46676bb942d8a248a"
-  },
-  {
-   "titulo": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento",
-   "enlace": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T16:54:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VJSJ57D53NGLLNDJ2DFDHHHFFQ.jpg?auth=5190a0e47037b2f202320fd501fae5fd7f154f1f2d19a79dc265eb7dc9811788"
-  },
-  {
-   "titulo": "SpaceX y Tesla aceleran hacia su fusión y negocian un intercambio de acciones",
-   "enlace": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T16:54:08+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ESWMXEPEKZAF5A3ZOSDDCDWHSM?auth=6735f34c6f90fb0aa9477aae1a6d5c7bac77a9b91e83675b75ba6726ec152836"
-  },
-  {
-   "titulo": "La UE celebra la victoria de Feijóo con recelo sobre la irrupción de Vox",
-   "enlace": "https://www.expansion.com/economia/2026/11/30/ue-celebra-victoria-feijoo-recelo-sobre-irrupcion-vox.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T16:51:29+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960574895189.jpg"
-  },
-  {
-   "titulo": "Indra sube un 2% tras la victoria del PP y la previsión de aumento del gasto en defensa",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-indra-sube-victoria-pp-prevision-aumento-gasto-defensa-20261130174705.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T16:47:05+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130174705_120.jpg"
-  },
-  {
-   "titulo": "Bruselas propone dar un respiro a los coches híbridos enchufables hasta 2030",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/11/30/bruselas-propone-dar-respiro-coches-hibridos-enchufables-2030.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T16:39:33+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960567684130.jpg"
-  },
-  {
-   "titulo": "La extrema derecha europea no revivirá el fascismo",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/11/30/extrema-derecha-europea-revivira-fascismo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T16:29:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960561826818.jpg"
-  },
-  {
-   "titulo": "Elcano genera caja con la venta del 'Castillo de Villalba' pero se apunta pérdidas",
-   "enlace": "https://www.expansion.com/galicia/2026/11/30/elcano-genera-caja-venta-castillo-villalba-apunta-perdidas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T16:07:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960548695189.jpg"
-  },
-  {
-   "titulo": "Nvidia refuerza sus programas de control de exportaciones y seguridad nacional para supervisar sus chips",
-   "enlace": "https://www.europapress.es/economia/noticia-nvidia-refuerza-programas-control-exportaciones-seguridad-nacional-supervisar-chips-20261130165713.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T15:57:13+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130165713_120.jpg"
-  },
-  {
-   "titulo": "El nuevo Gobierno, entre las ayudas al coche eléctrico o un plan Renove para todas las tecnologías",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/11/30/nuevo-gobierno-ayudas-coche-electrico-plan-renove-todas-tecnologias.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T15:17:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960518651606.jpg"
-  },
-  {
-   "titulo": "Occident eleva al 3,5% la rentabilidad garantizada de sus seguros de ahorro",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/occident-eleva-al-35-la-rentabilidad-garantizada-de-sus-seguros-de-ahorro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T15:12:31+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FRTUUODNE5EXZN7A3UE5KTVNHE.jpg?auth=d49a72e31ce32661a283415906506a00f2ad5464ac7bb2a3796f461555caa382"
-  },
-  {
-   "titulo": "Lagarde anticipa que el crecimiento de la zona euro en 2026 superará las previsiones del BCE",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-lagarde-anticipa-crecimiento-zona-euro-2026-superara-previsiones-bce-20261130155928.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T14:59:28+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130155928_120.jpg"
-  },
-  {
-   "titulo": "Los mercados amenazan con forzar a los responsables políticos y a las empresas a tomar medidas",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/11/30/mercados-amenazan-forzar-responsables-politicos-empresas-tomar-medidas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T14:54:37+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960504664609.jpg"
-  },
-  {
-   "titulo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-11-30T14:30:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Garamendi ve lógica la marcha de Sánchez, felicita a Feijóo y alaba su mensaje de \"gobernar para todos\"",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-garamendi-ve-logica-marcha-sanchez-felicita-feijoo-alaba-mensaje-gobernar-todos-20261130150320.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T14:03:20+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130150320_120.jpg"
-  },
-  {
-   "titulo": "El déficit público baja al 1,22% del PIB hasta septiembre, pero el del Estado crece al 1,57% hasta octubre",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deficit-publico-baja-122-pib-septiembre-estado-crece-157-octubre-20261130145221.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T13:52:21+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130145221_120_v2.jpg"
-  },
-  {
-   "titulo": "Palladium abrirá en la calle Gran Vía su tercer hotel de la marca Only You en Madrid",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/palladium-abrira-en-la-calle-gran-via-su-tercer-hotel-de-la-marca-only-you-en-madrid.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T12:58:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/V7F4GC5AFFDATO4R3U74M6FJ7U.jpg?auth=f0f4982a322335c8a75995957b8fc0fcbaf60fbee3a4ef56a00c4d959428b628"
-  },
-  {
-   "titulo": "Los accionistas de Cirsa aprueban la fusión con Lottomatica y el reparto de 362 millones en dividendos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/los-accionistas-de-cirsa-aprueban-la-fusion-con-lottomatica-y-el-reparto-de-362-millones-en-dividendos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T12:53:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/X4RVQPBVBRFR7GB33YHUSHYBTI.jpg?auth=8d00b0b6b065688ffd4c074f1e966656dcdd886e2a9827a91741c2a140fb4546"
-  },
-  {
-   "titulo": "Euríbor hoy se despide de noviembre con la tasa mensual más alta desde junio de 2024",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/11/30/euribor-hoy-se-despide-de-noviembre-con-la-tasa-mensual-mas-alta-desde-junio-de-2024.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T12:38:27+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/20/17951765246185.jpg"
   }
  ],
  "cambio": {
