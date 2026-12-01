@@ -1,6 +1,132 @@
 {
- "actualizado": "2026-12-01T15:23:27+00:00",
+ "actualizado": "2026-12-01T18:06:01+00:00",
  "noticias": [
+  {
+   "titulo": "Grifols anuncia la salida de su consejero delegado y empieza la búsqueda de un sustituto",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/grifols-anuncia-la-salida-de-su-consejero-delegado-y-empieza-la-busqueda-de-un-sustituto.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T17:45:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MRNL74BVYNFVDKUYNGS72FWQPU.jpg?auth=79668d7cf3afcf793414052ebb951ce8ac76fe8bdc5c6934db6ad08026ee8547"
+  },
+  {
+   "titulo": "El Ibex 35 repunta un 0,4% y retoma los 19.400 puntos, con el petróleo en 95 dólares",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-repunta-04-retoma-19400-puntos-petroleo-95-dolares-20261201181118.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T17:11:18+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201181118_120.jpg"
+  },
+  {
+   "titulo": "El hotel Majestic de Barcelona ultima su macrorreforma tras invertir 10 millones de euros",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/el-hotel-majestic-de-barcelona-ultima-su-ultima-macrorreforma-tras-invertir-10-millones-de-euros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T17:10:29+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OIXQ6X3VCZG2TGBIFJQ6Y2KW7E.JPG?auth=706b299e50806d45dd911f1ab7138bb748b93a00491377dcd93f6cf6b5c4b75b"
+  },
+  {
+   "titulo": "Grifols no renovará a Nacho Abia como CEO e inicia un proceso de búsqueda",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/01/grifols-renovara-nacho-abia-ceo-e-inicia-proceso-busqueda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T17:08:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961449053096.jpg"
+  },
+  {
+   "titulo": "Iata investiga a su exdirector general Willie Walsh por una posible relación con una empleada",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/iata-investiga-a-su-exdirector-general-willie-walsh-por-una-posible-relacion-con-una-empleada.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T17:01:02+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GZ6HUKN5HOPEQN2ZZAUCIVR67Q.jpg?auth=cd908960dbe43aab579454e55495ef764ef54fe7db7f2558f3680b79677e464b"
+  },
+  {
+   "titulo": "ELE Biotech cierra una ronda para su plataforma de detección de enfermedades neurodegenerativas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/ele-biotech-cierra-una-ronda-para-su-plataforma-de-deteccion-de-enfermedades-neurodegenerativas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T16:25:13+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JIG2TLXUNVHKRI6DMWRS2PRSWY.jpeg?auth=dd7703740499a7427a3a975d104b1c5a519f96e738c0faa53ba2e6c2d46579af"
+  },
+  {
+   "titulo": "Vodafone España incorpora a Pedro Serrahima como asesor en pleno baile directivo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/vodafone-espana-incorpora-a-pedro-serrahima-como-asesor-en-pleno-baile-directivo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T16:18:46+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YNHNRHLDOFJXCNJJ3RFPTA7QIY.jpg?auth=eb7edcb5d16224af40105e88421cb2a88e59f32cdf47e1188a2d88f9c3dfab70"
+  },
+  {
+   "titulo": "Santander plantea un ajuste de 2.308 empleos en el ERE de sus filiales tecnológicas en España",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-plantea-ajuste-2308-empleos-ere-filiales-tecnologicas-espana-20261201171025.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T16:10:25+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201171025_120.jpg"
+  },
+  {
+   "titulo": "Bruselas advierte de que las desigualdades entre regiones persisten pese a la convergencia económica en la UE",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bruselas-advierte-desigualdades-regiones-persisten-pese-convergencia-economica-ue-20261201170010.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T16:00:10+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201170010_120.jpg"
+  },
+  {
+   "titulo": "La UE lanza una plataforma paneuropea para movilizar hasta 100.000 millones en vivienda",
+   "enlace": "https://www.expansion.com/economia/2026/12/01/ue-lanza-plataforma-paneuropea-movilizar-100-000-millones-vivienda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T15:39:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961395544596.jpg"
+  },
+  {
+   "titulo": "Trump baraja que EEUU entre en el capital de Nvidia y alimenta la escalad de la acción",
+   "enlace": "https://www.expansion.com/empresas/2026/12/01/trump-baraja-eeuu-capital-nvidia-alimenta-escalad-accion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T15:31:06+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/12/17944983652225.jpg"
+  },
+  {
+   "titulo": "Trump abre la puerta a la entrada del Gobierno estadounidense en el capital de Nvidia",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/trump-abre-la-puerta-a-la-entrada-del-gobierno-estadounidense-en-el-capital-de-nvidia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T15:27:37+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4HQDHQSBBZJJFHECJVMYDRHCJ4.jpg?auth=dcbee04a943b12fa0ad3085ac66c26bc28a4d80ff47ac06222cd2ec8561ad9b0"
+  },
+  {
+   "titulo": "El Santander plantea 2.308 salidas en el ERE de sus filiales tecnológicas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/el-santander-plantea-2308-despidos-en-el-ere-de-sus-filiales-tecnologicas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T15:23:59+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QGA5K4KMDNA4DAPJ5BCC5VYH2A.jpg?auth=6b19b4c5ca3f3223d63cf3e0ae9797ef6d7f6b34b9a7217f072311684d75e291"
+  },
+  {
+   "titulo": "El Constitucional corrige al Supremo y anula la sentencia que avaló la continuidad de Ence en Pontevedra",
+   "enlace": "https://www.expansion.com/galicia/2026/12/01/constitucional-corrige-supremo-anula-sentencia-avalo-continuidad-ence-pontevedra.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T15:21:51+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961384911663.jpg"
+  },
   {
    "titulo": "Francia amenaza con oponerse al acuerdo sobre el sello ‘Made in Europe’ por la inclusión de Japón y Corea del Sur",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/01/francia-amenaza-oponerse-acuerdo-sobre-sello-made-in-europe-inclusion-japon-corea-sur.html",
@@ -18,6 +144,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C4Q5HE37T5AYVF475E2Y4X3C6U.jpg?auth=a25ca436a6b7d8421b282f2b3127e4c16caff718929ffb5862bbcb4b94748e7f"
+  },
+  {
+   "titulo": "Jensen Huang no cree haber facilitado información sensible a Alice Huang ni que fuera una espía",
+   "enlace": "https://www.europapress.es/economia/noticia-jensen-huang-no-cree-haber-facilitado-informacion-sensible-alice-huang-fuera-espia-20261201155335.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T14:53:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201155335_120.jpg"
   },
   {
    "titulo": "Sánchez no acudirá a la cumbre del G20 en Miami y en su lugar irá el vicepresidente Cuerpo",
@@ -128,15 +263,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/FHVAAOKXZBLLZC4KBWFM7PDUGI.jpg?auth=a29cac99f5fe6cd91a7ea85eaca37948403374dbebfed0532ae87623c2c898c0"
   },
   {
-   "titulo": "Trump sopesa que el Gobierno de EEUU tome una participación en Nvidia, según 'Semafor'",
-   "enlace": "https://www.europapress.es/economia/noticia-trump-sopesa-gobierno-eeuu-tome-participacion-nvidia-semafor-20261201130833.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T12:08:33+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201130833_120.jpg"
-  },
-  {
    "titulo": "Los coches más vendidos en España en noviembre: un chino y un eléctrico en lo más alto del ránking",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/coches-vendidos-espana-noviembre-chino-electrico-alto-ranking.html",
    "fuente": "Expansión",
@@ -144,15 +270,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961267064609.jpg"
-  },
-  {
-   "titulo": "Trump abre la puerta a la entrada del Gobierno estadounidense en el capital de Nvidia",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/trump-abre-la-puerta-a-la-entrada-del-gobierno-estadounidense-en-el-capital-de-nvidia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T11:59:34+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4HQDHQSBBZJJFHECJVMYDRHCJ4.jpg?auth=dcbee04a943b12fa0ad3085ac66c26bc28a4d80ff47ac06222cd2ec8561ad9b0"
   },
   {
    "titulo": "Iata investiga a Willie Walsh, ex-CEO de IAG, por su relación con una empleada",
@@ -171,15 +288,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201124056_120.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 se mantiene cerca de los 19.500 en la media sesión, con una subida del 0,44%",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ibex-35-mantiene-cerca-19500-media-sesion-subida-044-20261201123041.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T11:30:41+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201123041_120.jpg"
   },
   {
    "titulo": "La inflación en la zona euro baja al 3,7% en noviembre, el primer retroceso en cinco meses",
@@ -362,15 +470,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/I2GJVD7BOVCQRGI3TIK5AO2Z54.jpg?auth=a7e100056c287f552c4e6d5333ccacb6b7d9ee60bd932ab7a2ebebfd5aa27493"
   },
   {
-   "titulo": "China impone restricciones a la exportación de robots",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-china-impone-restricciones-exportacion-robots-20261201100934.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T09:09:34+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201100934_120.jpg"
-  },
-  {
    "titulo": "El Foro de Davos elegirá como presidenta a Christine Lagarde esta semana",
    "enlace": "https://elpais.com/economia/2026-12-01/el-foro-de-davos-elegira-como-presidenta-a-christine-lagarde-esta-semana.html",
    "fuente": "Cinco Días",
@@ -425,15 +524,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961134687780.jpg"
   },
   {
-   "titulo": "Jensen Huang afronta las preguntas del Congreso de EEUU",
-   "enlace": "https://www.europapress.es/economia/noticia-jensen-huang-afronta-preguntas-congreso-eeuu-20261201091318.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:13:18+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201091318_120.jpg"
-  },
-  {
    "titulo": "Piero Cipollone: Interview with The Banker",
    "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
    "fuente": "BCE",
@@ -450,96 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961114944340.jpg"
-  },
-  {
-   "titulo": "MG, primera marca que sube el precio de sus coches por el cupo de la UE a los híbridos chinos",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/mg-primera-marca-sube-precio-coches-cupo-ue-hibridos-chinos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T07:42:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961109329259.jpg"
-  },
-  {
-   "titulo": "La reconstrucción para revitalizar la economía",
-   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/12/01/reconstruccion-revitalizar-economia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T07:00:47+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961084357379.jpg"
-  },
-  {
-   "titulo": "¿En qué comunidades autónomas es festivo este lunes 7 de diciembre?",
-   "enlace": "https://www.expansion.com/economia/2026/12/01/comunidades-autonomas-festivo-lunes-7-diciembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T06:56:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961082013892.jpg"
-  },
-  {
-   "titulo": "Puente de diciembre en España: en qué comunidades es festivo el lunes 7",
-   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T06:00:05+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
-  },
-  {
-   "titulo": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-01/el-banco-europeo-de-inversiones-destinara-por-primera-vez-creditos-de-vivienda-asequible-para-la-compra-de-edificios.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WUK3B4SJ2JH5PNFCMTO2C7SMHE.jpg?auth=53b67f866f9acfe6de62a8e29099254e866bd7756ccd8280d62df0c6f495a4eb"
-  },
-  {
-   "titulo": "Moeve busca un plan B para sus gasolineras",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-01/moeve-busca-un-plan-b-para-sus-gasolineras.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WJHIGBHNTFEJVNDV7HHV2RZB6E.jpg?auth=573e7365762dec4b52f038aadc67470bc60d6061df3a48985a73295042d96f8f"
-  },
-  {
-   "titulo": "Soy casera de un piso en una zona tensionada que cumple cinco años en marzo de 2027. ¿A qué estoy obligada?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-01/soy-casera-de-un-piso-en-una-zona-tensionada-que-cumple-cinco-anos-en-marzo-de-2027-a-que-estoy-obligada.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZFVUF7FDQCDFQEEZ7DMJZIJZXQ.jpg?auth=eb4a70c05559c584cb1dd6e876d4bd98e47b17945ad1fd83d11c9ff1206a04dd"
-  },
-  {
-   "titulo": "Apple esquiva la crisis tecnológica y se consolida como la compañía más valiosa con sus nuevos iPhone",
-   "enlace": "https://elpais.com/economia/2026-12-01/apple-esquiva-la-crisis-tecnologica-y-se-consolida-como-la-compania-mas-valiosa-con-sus-nuevos-iphone.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EL47QXX6GZHC5DVWL7NMXUJZ5E.JPG?auth=211be6d879b488c13b2227942430672911aff5e1d98c305e02270bc65f70d3e7"
-  },
-  {
-   "titulo": "Norges, el mayor fondo soberano del mundo, lanzará su propia socimi en la Bolsa española",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/norges-el-mayor-fondo-soberano-del-mundo-lanzara-su-propia-socimi-en-la-bolsa-espanola.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:15:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PHFBYKLFNBGTLNC4SLBJACDUZ4.JPG?auth=26a5803b4ef36d23b1addc997dcc3fd36f9c1ea61bd4773b042bc877044c717b"
-  },
-  {
-   "titulo": "La CNMC y el programa oculto del Partido Popular",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-cnmc-y-el-programa-oculto-del-partido-popular.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZY4PLD7JINNKJHV7LYNWDN3US4.jpg?auth=ac59dfc961a8bdf1f86525b9333acf0192195001e18aa18e44b180664fc64c03"
   }
  ],
  "cambio": {
