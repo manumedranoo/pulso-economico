@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-01T20:09:46+00:00",
+ "actualizado": "2026-12-01T22:03:06+00:00",
  "noticias": [
+  {
+   "titulo": "SolarProfit logra el aval judicial a todos sus planes de reestructuración",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/01/solarprofit-logra-aval-judicial-todos-planes-reestructuracion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T20:35:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961573225517.jpg"
+  },
+  {
+   "titulo": "El restaurante Voro del chef Álvaro Salazar se corona como nuevo tres estrellas Michelin",
+   "enlace": "https://www.europapress.es/economia/noticia-restaurante-voro-chef-alvaro-salazar-corona-nuevo-tres-estrellas-michelin-20261201213035.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T20:30:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201213035_120.jpg"
+  },
+  {
+   "titulo": "Caixa Enginyers ultima un nuevo plan estratégico",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/01/caixa-enginyers-ultima-nuevo-plan-estrategico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T20:24:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961566495700.jpg"
+  },
   {
    "titulo": "Ence asegura que el Constitucional confirma la validez de la pórroga en Pontevedra",
    "enlace": "https://www.expansion.com/galicia/2026/12/01/ence-asegura-constitucional-confirma-validez-porroga-pontevedra.html",
@@ -62,7 +89,7 @@
    "fecha": "2026-12-01T17:10:29+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OIXQ6X3VCZG2TGBIFJQ6Y2KW7E.JPG?auth=706b299e50806d45dd911f1ab7138bb748b93a00491377dcd93f6cf6b5c4b75b"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FSEXBZUWORERLMAQAMLXIAWFHY.jpg?auth=511dd796dfa6a40c24d322bd3c401e603d3c36efe8d6149e991fe4a3ab0a7473"
   },
   {
    "titulo": "Grifols no renovará a Nacho Abia como CEO e inicia un proceso de búsqueda",
@@ -317,15 +344,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961261295189.jpg"
   },
   {
-   "titulo": "Indra presenta a Defensa el primer prototipo de vehículo lanzapuentes tras un \"tiempo récord\" de 11 meses",
-   "enlace": "https://www.europapress.es/economia/noticia-indra-presenta-defensa-primer-prototipo-vehiculo-lanzapuentes-tiempo-record-11-meses-20261201124056.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T11:40:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201124056_120.jpg"
-  },
-  {
    "titulo": "La inflación en la zona euro baja al 3,7% en noviembre, el primer retroceso en cinco meses",
    "enlace": "https://elpais.com/economia/2026-12-01/la-inflacion-en-la-zona-euro-baja-al-37-en-noviembre-el-primer-retroceso-en-cinco-meses.html",
    "fuente": "Cinco Días",
@@ -522,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961150830376.jpg"
-  },
-  {
-   "titulo": "Airtificial sufre su mayor desplome desde la pandemia",
-   "enlace": "https://www.expansion.com/mercados/2026/12/01/airtificial-sufre-mayor-desplome-pandemia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T08:49:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961149913892.jpg"
-  },
-  {
-   "titulo": "Toyota y Hyundai, en alerta por la ofensiva europea “Made in Europe” contra el coche eléctrico chino",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/toyota-y-hyundai-en-alerta-por-la-ofensiva-europea-made-in-europe-contra-el-coche-electrico-chino.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T08:45:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2LETOBA6GVOJDPWUBWQBIEM6PM.jpg?auth=ae8df4dfd658cc9744df0425e35fe8ba22ea6bf99d08c1840fc8183c72b59df2"
   }
  ],
  "cambio": {
