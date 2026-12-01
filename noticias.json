@@ -1,6 +1,123 @@
 {
- "actualizado": "2026-11-30T23:21:42+00:00",
+ "actualizado": "2026-12-01T01:55:19+00:00",
  "noticias": [
+  {
+   "titulo": "Renault, Seat y VW llevan a récord los ingresos del motor en España",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/renault-seat-vw-llevan-record-ingresos-motor-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T01:19:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960879791008.jpg"
+  },
+  {
+   "titulo": "El nuevo Gobierno reconsiderará su presencia en empresas cotizadas",
+   "enlace": "https://www.expansion.com/empresas/2026/12/01/nuevo-gobierno-reconsiderara-presencia-empresas-cotizadas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:55:24+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960865163837.jpg"
+  },
+  {
+   "titulo": "La Bolsa apunta ahora a un \"mercado alcista rotacional\"",
+   "enlace": "https://www.expansion.com/mercados/2026/12/01/bolsa-apunta-mercado-alcista-rotacional.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:55:09+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864975086.jpg"
+  },
+  {
+   "titulo": "Los tres grandes riesgos para la luna de miel de Feijóo con los mercados",
+   "enlace": "https://www.expansion.com/mercados/2026/12/01/tres-grandes-riesgos-luna-miel-feijoo-mercados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:54:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864823549.jpg"
+  },
+  {
+   "titulo": "¿Qué esperar de Inditex ante sus resultados?",
+   "enlace": "https://www.expansion.com/inversion/2026/12/01/esperar-inditex-resultados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:54:49+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864764609.jpg"
+  },
+  {
+   "titulo": "Promotoras y fondos, ante la oportunidad de un giro en política de vivienda",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/01/promotoras-fondos-oportunidad-giro-politica-vivienda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:54:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864725336.jpg"
+  },
+  {
+   "titulo": "Cinco presidentes y 18 consejeros de cotizadas, pendientes del cambio",
+   "enlace": "https://www.expansion.com/empresas/2026/12/01/cinco-presidentes-18-consejeros-cotizadas-pendientes-cambio.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:54:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864449013.jpg"
+  },
+  {
+   "titulo": "Feijóo: domar al dragón de Vox y gobernar para todos los españoles",
+   "enlace": "https://www.expansion.com/opinion/2026/12/01/feijoo-domar-dragon-vox-gobernar-todos-espanoles.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:54:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864475086.jpg"
+  },
+  {
+   "titulo": "Los empresarios urgen un giro económico y regenerar las instituciones",
+   "enlace": "https://www.expansion.com/economia/2026/12/01/empresarios-urgen-giro-economico-regenerar-instituciones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:54:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864351465.jpg"
+  },
+  {
+   "titulo": "El futuro Gobierno de PP y Vox favorece las alzas en la Bolsa española",
+   "enlace": "https://www.expansion.com/mercados/2026/12/01/futuro-gobierno-pp-vox-favorece-alzas-bolsa-espanola.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:24:33+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960846663837.jpg"
+  },
+  {
+   "titulo": "Los impagadores reincidentes escalan a máximos históricos",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/impagadores-reincidentes-escalan-maximos-historicos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:23:30+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960846048214.jpg"
+  },
+  {
+   "titulo": "LIFT saca a Bolsa su nueva Socimi de vivienda inversa",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/01/lift-saca-bolsa-nueva-socimi-vivienda-inversa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T00:23:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960845619110.jpg"
+  },
+  {
+   "titulo": "Healthy Poke aterriza en Portugal y crecerá un 42% este año",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/01/healthy-poke-aterriza-portugal-crecera-42-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-11-30T23:56:21+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960829719886.png"
+  },
   {
    "titulo": "La Generalitat solicita adherirse a los fondos de financiación autonómica de 2027",
    "enlace": "https://www.expansion.com/catalunya/2026/12/01/generalitat-solicita-adherirse-fondos-financiacion-autonomica-2027.html",
@@ -423,123 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130110226_120.jpg"
-  },
-  {
-   "titulo": "Piero Cipollone: Interview with The Asian Banker",
-   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-11-30T10:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Los sindicatos expresan inquietud por la victoria de la derecha: “Es para que los trabajadores de este país estén preocupados”",
-   "enlace": "https://elpais.com/economia/2026-11-30/los-sindicatos-expresan-inquietud-por-la-victoria-de-la-derecha-es-para-que-los-trabajadores-de-este-pais-esten-preocupados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T09:44:48+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3ZQYRIM7WJOOVBSO7BU4AM5PWM.jpg?auth=9cd4b617772ba951b7c5ba4f63ba0c54f679e056672caf4353cb361479ddcd70"
-  },
-  {
-   "titulo": "Álvarez (UGT) admite que le \"preocupa todo\" de un Gobierno PP-Vox pero aclara: \"Miedo, ninguno\"",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-alvarez-ugt-admite-le-preocupa-todo-gobierno-pp-vox-pide-saber-si-mantendran-reformas-20261130103828.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T09:38:28+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130103828_120.jpg"
-  },
-  {
-   "titulo": "Cuánto ganan los diputados del Congreso y qué ayudas reciben",
-   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/30/cuanto-ganan-diputados-congreso-ayudas-reciben.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T09:02:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960293653096.jpg"
-  },
-  {
-   "titulo": "Los valores del Ibex que más suben con el cambio político",
-   "enlace": "https://www.expansion.com/mercados/2026/11/30/valores-ibex-suben-cambio-politico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T08:57:02+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945935531648.jpg"
-  },
-  {
-   "titulo": "El valor de la Bolsa española más sensible a la política se bloquea",
-   "enlace": "https://www.expansion.com/mercados/2026/11/30/valor-bolsa-espanola-sensible-politica-bloquea.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T08:32:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/08/17941350024648.jpg"
-  },
-  {
-   "titulo": "Las autopistas de peaje ganan 127 millones y suben un 6% los ingresos",
-   "enlace": "https://www.expansion.com/catalunya/2026/11/30/autopistas-peaje-ganan-127-millones-suben-6-ingresos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T08:00:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960256164028.jpg"
-  },
-  {
-   "titulo": "Arteche invertirá 190 millones de 2027 a 2029 con el compromiso de un ‘pay out’ del 30%",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-30/arteche-invertira-190-millones-de-2027-a-2029-con-el-compromiso-de-un-pay-out-del-30.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T07:44:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JUL3B2TMTRNJ7FPEF2TKYX737U.jpg?auth=05580de40bf3c67a57b56453a4a3dde0d6a44b6690d00bc829f864e9b504f101"
-  },
-  {
-   "titulo": "¿Cómo puedo sacar más partido al ahorro para la jubilación?",
-   "enlace": "https://www.expansion.com/mercados/2026/11/30/sacar-partido-ahorro-jubilacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T06:56:41+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960217994824.jpg"
-  },
-  {
-   "titulo": "Telefónica subirá sus tarifas un 3,2% en enero, por debajo de la inflación y del incremento del año anterior",
-   "enlace": "https://elpais.com/economia/2026-11-30/telefonica-subira-sus-tarifas-un-32-en-enero-por-debajo-de-la-inflacion-y-de-los-incrementos-del-ano-anterior.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T05:00:00+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KW2AM3JTCJFUVI7ERQ54QXRINI.png?auth=0f29df3281c9670e63e313ee80929b7b24fba26d2936701b30e619d06a3b8862"
-  },
-  {
-   "titulo": "Julio Bruno (Lío Group): “En Casa Gerardo se come una de los mejores fabadas del mundo, si no la mejor”",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-30/julio-bruno-lio-group-en-casa-gerardo-se-come-una-de-los-mejores-fabadas-del-mundo-si-no-la-mejor.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OPXF7JMN35DO3KGMCABMMZD7RU.png?auth=feed9958caec9d0354393a4deedf3312944e28bca739caddc5ee2a91bfcb0361"
-  },
-  {
-   "titulo": "El precio de rechazar a un paciente de VIH en las clínicas de estética",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-30/el-precio-de-rechazar-a-un-paciente-de-vih-en-las-clinicas-de-estetica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6KAAMK4EXZCYTKXD4J55DMN5P4.jpg?auth=f07d7077730a2ea4c4458060e91bcbf9b54b20734dba09880328d825070a8209"
-  },
-  {
-   "titulo": "El Sur global contra el abuso fiscal",
-   "enlace": "https://elpais.com/economia/2026-11-30/el-sur-global-contra-el-abuso-fiscal.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T04:15:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/Z6SMI4DENVC7JAZPMGCS7HKCGY.jpg?auth=b990708764eae978a690106390bbdb96d00e59c4de7369467fef25099dd6dcf7"
   }
  ],
  "cambio": {
