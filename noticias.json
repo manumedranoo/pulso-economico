@@ -1,14 +1,50 @@
 {
- "actualizado": "2026-12-01T18:06:01+00:00",
+ "actualizado": "2026-12-01T20:09:46+00:00",
  "noticias": [
+  {
+   "titulo": "Ence asegura que el Constitucional confirma la validez de la pórroga en Pontevedra",
+   "enlace": "https://www.expansion.com/galicia/2026/12/01/ence-asegura-constitucional-confirma-validez-porroga-pontevedra.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T18:58:38+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961515035068.jpg"
+  },
+  {
+   "titulo": "La Generalitat concede a Isidro Fainé la Medalla de Oro, su máxima distinción",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/generalitat-concede-isidro-faine-medalla-oro-maxima-distincion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T18:22:06+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961493151465.jpg"
+  },
   {
    "titulo": "Grifols anuncia la salida de su consejero delegado y empieza la búsqueda de un sustituto",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-01/grifols-anuncia-la-salida-de-su-consejero-delegado-y-empieza-la-busqueda-de-un-sustituto.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-01T17:45:43+00:00",
+   "fecha": "2026-12-01T18:22:05+00:00",
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/MRNL74BVYNFVDKUYNGS72FWQPU.jpg?auth=79668d7cf3afcf793414052ebb951ce8ac76fe8bdc5c6934db6ad08026ee8547"
+  },
+  {
+   "titulo": "Los proveedores asiáticos de chips son mucho más que una simple apuesta por la IA",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/01/proveedores-asiaticos-chips-son-simple-apuesta-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T18:04:31+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961482564609.jpg"
+  },
+  {
+   "titulo": "Los empresarios advierten al próximo gobierno de que España necesita más mano de obra extranjera",
+   "enlace": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T18:04:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UF74AZ3KAZCUHO2VKDC422FDFI.jpg?auth=b350b7866073330c58106b980c17831e10a5546b89cd279d3dc9981735fd8207"
   },
   {
    "titulo": "El Ibex 35 repunta un 0,4% y retoma los 19.400 puntos, con el petróleo en 95 dólares",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/2LETOBA6GVOJDPWUBWQBIEM6PM.jpg?auth=ae8df4dfd658cc9744df0425e35fe8ba22ea6bf99d08c1840fc8183c72b59df2"
-  },
-  {
-   "titulo": "Nvidia amplía sus controles de seguridad y exportaciones tras la polémica de su CEO por el supuesto espionaje",
-   "enlace": "https://elpais.com/economia/2026-12-01/nvidia-amplia-sus-controles-de-seguridad-y-exportaciones-tras-la-polemica-de-su-ceo-por-el-supuesto-espionaje.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T08:40:27+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/54HW3RD5ERONDLBBXSXFUTKWL4.jpg?auth=677b4595df0c51fc439306e4390be82b598cc8265cdc9fffcf03146ef2d97dd5"
-  },
-  {
-   "titulo": "CaixaBank reorganiza su negocio de tarjetas",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/caixabank-reorganiza-negocio-tarjetas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T08:24:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961134687780.jpg"
-  },
-  {
-   "titulo": "Piero Cipollone: Interview with The Banker",
-   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-01T08:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "JPMorgan elige a IAG como su favorito del sector para 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/01/jpmorgan-elige-iag-favorito-sector-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T07:51:52+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961114944340.jpg"
   }
  ],
  "cambio": {
