@@ -1,6 +1,105 @@
 {
- "actualizado": "2026-12-01T04:11:03+00:00",
+ "actualizado": "2026-12-01T06:30:36+00:00",
  "noticias": [
+  {
+   "titulo": "Puente de diciembre en España: en qué comunidades es festivo el lunes 7",
+   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T06:00:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M2P6SDBOK5IK7CTISKECAERZ6M.jpg?auth=43983b092d9df081a9b90401a34083cc82371c41d12be1360e082ccddcb914c2"
+  },
+  {
+   "titulo": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-01/el-banco-europeo-de-inversiones-destinara-por-primera-vez-creditos-de-vivienda-asequible-para-la-compra-de-edificios.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2TKJGWBD4JMQXHGDCFU7OMPJR4.jpg?auth=058fee91ba079f4c45ef1e260b0ae496abe1cc5fffac43f4de8ecd35db0e37da"
+  },
+  {
+   "titulo": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
+   "enlace": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7TXJKIII6FAYLJJ3VUD4NTZVPM.JPG?auth=3675c524200e8e3f7a7ae8ac395cd79568d1267568f4a0b1cd9aba636a3841eb"
+  },
+  {
+   "titulo": "Moeve busca un plan B para sus gasolineras",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-01/moeve-busca-un-plan-b-para-sus-gasolineras.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WJHIGBHNTFEJVNDV7HHV2RZB6E.jpg?auth=573e7365762dec4b52f038aadc67470bc60d6061df3a48985a73295042d96f8f"
+  },
+  {
+   "titulo": "Soy casera de un piso en una zona tensionada que cumple cinco años en marzo de 2027. ¿A qué estoy obligada?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-01/soy-casera-de-un-piso-en-una-zona-tensionada-que-cumple-cinco-anos-en-marzo-de-2027-a-que-estoy-obligada.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZFVUF7FDQCDFQEEZ7DMJZIJZXQ.jpg?auth=eb4a70c05559c584cb1dd6e876d4bd98e47b17945ad1fd83d11c9ff1206a04dd"
+  },
+  {
+   "titulo": "Apple esquiva la crisis tecnológica y se consolida como la compañía más valiosa con sus nuevos iPhone",
+   "enlace": "https://elpais.com/economia/2026-12-01/apple-esquiva-la-crisis-tecnologica-y-se-consolida-como-la-compania-mas-valiosa-con-sus-nuevos-iphone.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EL47QXX6GZHC5DVWL7NMXUJZ5E.JPG?auth=211be6d879b488c13b2227942430672911aff5e1d98c305e02270bc65f70d3e7"
+  },
+  {
+   "titulo": "Norges, el mayor fondo soberano del mundo, lanzará su propia socimi en la Bolsa española",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/norges-el-mayor-fondo-soberano-del-mundo-lanzara-su-propia-socimi-en-la-bolsa-espanola.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PHFBYKLFNBGTLNC4SLBJACDUZ4.JPG?auth=26a5803b4ef36d23b1addc997dcc3fd36f9c1ea61bd4773b042bc877044c717b"
+  },
+  {
+   "titulo": "La CNMC y el programa oculto del Partido Popular",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-cnmc-y-el-programa-oculto-del-partido-popular.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZY4PLD7JINNKJHV7LYNWDN3US4.jpg?auth=ac59dfc961a8bdf1f86525b9333acf0192195001e18aa18e44b180664fc64c03"
+  },
+  {
+   "titulo": "La banca confía en que el nuevo Gobierno ponga fin al impuesto al sector en los próximos meses",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-banca-confia-en-que-el-nuevo-gobierno-ponga-fin-al-impuesto-al-sector-en-los-proximos-meses.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AAOQGIXURREONFJCEUG2KLM4SM.jpg?auth=8a3e049e2a00d391d12eec53c7455afc973e4ca5941980d121d2c5b87e2d1d37"
+  },
+  {
+   "titulo": "La crisis del fuel se ceba con las ‘low cost’ y acelera la integración del sector aéreo en Europa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-crisis-del-fuel-se-ceba-con-las-low-cost-y-acelera-la-integracion-del-sector-aereo-en-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BROZGEIKJRHTTKXMNLFLKXVZQ4.jpg?auth=c3585362c2d99d4350dfcaffceb9b78cef89e5b40f21bccdec9bb6d17cdbe03b"
+  },
+  {
+   "titulo": "El cambio de Gobierno deja en la cuerda floja a cinco presidentes del Ibex",
+   "enlace": "https://elpais.com/economia/2026-12-01/el-cambio-de-gobierno-deja-en-la-cuerda-floja-a-cinco-presidentes-del-ibex.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AHUEW5FZCZBG7JYLV7PFS4WE7Q.JPG?auth=2f411962e6ad96074a5851b9386a8c554abb73576fe27d24b6eb7796f7050bd5"
+  },
   {
    "titulo": "Renault, Seat y VW llevan a récord los ingresos del motor en España",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/renault-seat-vw-llevan-record-ingresos-motor-espana.html",
@@ -308,15 +407,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960574895189.jpg"
   },
   {
-   "titulo": "Puente de diciembre en España: en qué comunidades es festivo el lunes 7",
-   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T16:50:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/M2P6SDBOK5IK7CTISKECAERZ6M.jpg?auth=43983b092d9df081a9b90401a34083cc82371c41d12be1360e082ccddcb914c2"
-  },
-  {
    "titulo": "Indra sube un 2% tras la victoria del PP y la previsión de aumento del gasto en defensa",
    "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-indra-sube-victoria-pp-prevision-aumento-gasto-defensa-20261130174705.html",
    "fuente": "Europa Press",
@@ -450,96 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/20/17951765246185.jpg"
-  },
-  {
-   "titulo": "El precio del Bitcoin hoy, 30 de noviembre: el Bitcoin desciende hasta los 59.621,06 dólares",
-   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/11/30/precio-bitcoin-hoy-30-noviembre-bitcoin-desciende-59-621-06-dolares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T12:02:55+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945649550087.jpg"
-  },
-  {
-   "titulo": "El Euríbor cierra noviembre en el 3,314%, su valor más alto desde julio de 2024",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-euribor-cierra-noviembre-3314-valor-mas-alto-julio-2024-20261130125839.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T11:58:39+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130125839_120_v2.jpg"
-  },
-  {
-   "titulo": "La Seguridad Social paga hasta el 100% del sueldo a los padres que reduzcan su jornada para cuidar de un hijo con cáncer o una enfermedad grave",
-   "enlace": "https://www.expansion.com/economia/2026/11/30/seguridad-social-paga-100-sueldo-padres-reduzcan-jornada-cuidar-hijo-cancer-enfermedad-grave.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T11:57:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960398295189.jpg"
-  },
-  {
-   "titulo": "La encuesta del CIS de Tezanos falló por 66 escaños y más de 15 puntos",
-   "enlace": "https://www.expansion.com/elecciones/2026/11/30/encuesta-cis-tezanos-fallo-66-escanos-15-puntos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T11:40:16+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960388063837.jpg"
-  },
-  {
-   "titulo": "Sánchez dimite como secretario general, no recogerá el acta y el PSOE estará dirigido por una comisión gestora",
-   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T10:40:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130114053_120_v3.jpg"
-  },
-  {
-   "titulo": "Pedro Sánchez dimite como secretario general del PSOE",
-   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/30/pedro-sanchez-dimite-secretario-general-psoe.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T10:34:37+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960348656573.jpg"
-  },
-  {
-   "titulo": "NatWest ficha a la exdirectora financiera de BBVA",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/11/30/natwest-ficha-exdirectora-financiera-bbva.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T10:30:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960346475287.jpg"
-  },
-  {
-   "titulo": "Goldman Sachs: con PP y Vox, el Ibex seguirá como la \"Bolsa brillante de Europa\"",
-   "enlace": "https://www.expansion.com/mercados/2026/11/30/goldman-sachs-pp-vox-ibex-seguira-bolsa-brillante-europa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-11-30T10:14:23+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959957953096.jpg"
-  },
-  {
-   "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-30T10:04:30+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LUI4RCSOWVC6JMI4NVOCQ2T4MY.jpg?auth=933292089291b8b2b60b5f9c2b9dcc1bf598bb3266f541a12d775653e484e247"
-  },
-  {
-   "titulo": "Qué empresas del Ibex 35 se pueden beneficiar tras la victoria del PP en las elecciones",
-   "enlace": "https://www.europapress.es/economia/noticia-empresas-ibex-35-pueden-beneficiar-victoria-pp-elecciones-20261130110226.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T10:02:26+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261130110226_120.jpg"
   }
  ],
  "cambio": {
