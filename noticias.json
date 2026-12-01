@@ -1,6 +1,123 @@
 {
- "actualizado": "2026-12-01T12:23:41+00:00",
+ "actualizado": "2026-12-01T15:23:27+00:00",
  "noticias": [
+  {
+   "titulo": "Francia amenaza con oponerse al acuerdo sobre el sello ‘Made in Europe’ por la inclusión de Japón y Corea del Sur",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/01/francia-amenaza-oponerse-acuerdo-sobre-sello-made-in-europe-inclusion-japon-corea-sur.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T15:04:28+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961374580321.jpg"
+  },
+  {
+   "titulo": "El Constitucional anula la sentencia que prorrogó la concesión de la fábrica de papel de la ría de Pontevedra",
+   "enlace": "https://elpais.com/economia/2026-12-01/el-constitucional-anula-la-sentencia-que-prorrogo-la-concesion-de-la-fabrica-de-papel-de-la-ria-de-pontevedra.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T14:57:34+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C4Q5HE37T5AYVF475E2Y4X3C6U.jpg?auth=a25ca436a6b7d8421b282f2b3127e4c16caff718929ffb5862bbcb4b94748e7f"
+  },
+  {
+   "titulo": "Sánchez no acudirá a la cumbre del G20 en Miami y en su lugar irá el vicepresidente Cuerpo",
+   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-no-acudira-cumbre-g20-miami-lugar-ira-vicepresidente-cuerpo-20261201153508.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T14:35:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201153508_120.jpg"
+  },
+  {
+   "titulo": "Ibercaja Gestión identifica sus apuestas en Bolsa para 2027: tecnología, industria y banca europea",
+   "enlace": "https://www.expansion.com/inversion/2026/12/01/ibercaja-gestion-identifica-apuestas-bolsa-2027-tecnologia-industria-banca-europea.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T14:29:59+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961353819110.jpg"
+  },
+  {
+   "titulo": "Huang declara ante el Congreso de EEUU: \"No creí que fuera una espía. Nvidia cumplió la ley\"",
+   "enlace": "https://www.expansion.com/empresas/2026/12/01/huang-declara-congreso-eeuu-crei-fuera-espia-nvidia-cumplio-ley.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T14:22:39+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/26/17956909335746.jpg"
+  },
+  {
+   "titulo": "Ford dejará de producir coches en Alemania después de 100 años",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/ford-dejara-producir-coches-alemania-despues-100-anos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T14:18:53+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961347275202.jpg"
+  },
+  {
+   "titulo": "Indexa Capital recibe luz verde para cotizar mañana en el Mercado Continuo",
+   "enlace": "https://www.expansion.com/inversion/2026/12/01/indexa-capital-recibe-luz-verde-cotizar-manana-mercado-continuo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T13:53:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961332287780.jpg"
+  },
+  {
+   "titulo": "El salto de Onitsuka Tiger de las zapatillas a los zapatos con talón descubierto",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/01/salto-onitsuka-tiger-zapatillas-zapatos-talon-descubierto.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T13:36:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961321995189.png"
+  },
+  {
+   "titulo": "Cuál será la pensión de Pedro Sánchez como expresidente: los sueldos públicos de un jefe del Ejecutivo cuando deja el cargo",
+   "enlace": "https://www.expansion.com/economia/2026/12/01/sera-pension-pedro-sanchez-expresidente-sueldos-publicos-jefe-ejecutivo-deja-cargo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T13:04:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961302428195.jpg"
+  },
+  {
+   "titulo": "Euríbor hoy, 1 de diciembre: el mes que decide tu cuota de enero empieza en el 3,324%",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/01/euribor-hoy-1-diciembre-mes-decide-cuota-enero-empieza-3-324.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T12:53:02+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961295754408.png"
+  },
+  {
+   "titulo": "Las ventas de coches nuevos vuelven a crecer en noviembre, con los electrificados suponiendo casi un tercio del mercado",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/las-ventas-de-coches-nuevos-vuelven-a-crecer-en-noviembre-con-los-electrificados-suponiendo-casi-un-tercio-del-mercado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-01T12:47:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RW6LLEIVPBH6PKPXRLT3FVUHQE.JPG?auth=222d6c6e296a45e7772cb1f2931cb432fd0c32d7a136f0061f59d322c03ecaed"
+  },
+  {
+   "titulo": "Centros de datos: el daño ya está hecho",
+   "enlace": "https://www.expansion.com/empresas/2026/12/01/centros-datos-dano-hecho.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-01T12:45:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961291459383.jpg"
+  },
+  {
+   "titulo": "Puente reprocha al presidente de la CEOE que haya estado \"calladito\" con la necesidad de inmigrantes",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-puente-reprocha-presidente-ceoe-haya-estado-calladito-necesidad-inmigrantes-20261201131749.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T12:17:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201131749_120.jpg"
+  },
   {
    "titulo": "Ford pone fin a la producción de coches en Alemania con el cierre de su fábrica en Colonia tras casi 100 años de historia",
    "enlace": "https://elpais.com/economia/2026-12-01/ford-pone-fin-a-la-produccion-de-coches-en-alemania-con-el-cierre-de-su-fabrica-en-colonia-tras-casi-100-anos-de-historia.html",
@@ -65,15 +182,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201123041_120.jpg"
   },
   {
-   "titulo": "Bruselas prevé movilizar 100.000 millones de euros anuales para financiar vivienda asequible",
-   "enlace": "https://www.europapress.es/economia/noticia-bruselas-preve-movilizar-100000-millones-euros-anuales-financiar-vivienda-asequible-20261201122329.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T11:23:29+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201122329_120.jpg"
-  },
-  {
    "titulo": "La inflación en la zona euro baja al 3,7% en noviembre, el primer retroceso en cinco meses",
    "enlace": "https://elpais.com/economia/2026-12-01/la-inflacion-en-la-zona-euro-baja-al-37-en-noviembre-el-primer-retroceso-en-cinco-meses.html",
    "fuente": "Cinco Días",
@@ -81,6 +189,15 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/KEIXRHPAJBCCFMJK7FXMAYQM4Q.jpg?auth=7e0587e08e082990c7fb9ddbbe28234d90a7fcbd6119d0eff32cd627a9b9ac42"
+  },
+  {
+   "titulo": "Las inmobiliarias piden al próximo Gobierno situar la vivienda como \"prioridad de Estado\"",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-inmobiliarias-piden-proximo-gobierno-situar-vivienda-prioridad-estado-20261201122103.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T11:21:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201122103_120.jpg"
   },
   {
    "titulo": "Puig frena el ritmo de compras tras Parfums de Marly e Isidn y mantiene el dividendo",
@@ -146,15 +263,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961208291678.jpg"
   },
   {
-   "titulo": "El Tesoro adjudica 5.795 millones en letras y eleva la rentabilidad a máximos en más de dos años",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tesoro-adjudica-5795-millones-letras-eleva-rentabilidad-maximos-mas-dos-anos-20261201112508.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T10:25:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201112508_120.jpg"
-  },
-  {
    "titulo": "Anthropic y OpenAI se unen para reclamar límites a la IA en plena presión de los mercados financieros",
    "enlace": "https://elpais.com/economia/2026-12-01/anthropic-y-openai-se-unen-para-reclamar-limites-a-la-ia-en-plena-presion-de-los-mercados-financieros.html",
    "fuente": "Cinco Días",
@@ -170,7 +278,7 @@
    "fecha": "2026-12-01T10:18:44+00:00",
    "seccion": "Macroeconomía",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201111844_120_v2.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201111844_120_v3.jpg"
   },
   {
    "titulo": "El precio del Bitcoin hoy, 1 de diciembre: el Bitcoin asciende de los 61.000 dólares",
@@ -308,15 +416,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/54HW3RD5ERONDLBBXSXFUTKWL4.jpg?auth=677b4595df0c51fc439306e4390be82b598cc8265cdc9fffcf03146ef2d97dd5"
   },
   {
-   "titulo": "CaixaBank reorganiza su negocio de tarjetas y unifica su gestión con el resto del negocio bancario",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-caixabank-reorganiza-negocio-tarjetas-unifica-gestion-resto-negocio-bancario-20261201093301.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:33:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201093301_120.jpg"
-  },
-  {
    "titulo": "CaixaBank reorganiza su negocio de tarjetas",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/caixabank-reorganiza-negocio-tarjetas.html",
    "fuente": "Expansión",
@@ -441,134 +540,35 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZY4PLD7JINNKJHV7LYNWDN3US4.jpg?auth=ac59dfc961a8bdf1f86525b9333acf0192195001e18aa18e44b180664fc64c03"
-  },
-  {
-   "titulo": "La banca confía en que el nuevo Gobierno ponga fin al impuesto al sector en los próximos meses",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-banca-confia-en-que-el-nuevo-gobierno-ponga-fin-al-impuesto-al-sector-en-los-proximos-meses.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AAOQGIXURREONFJCEUG2KLM4SM.jpg?auth=8a3e049e2a00d391d12eec53c7455afc973e4ca5941980d121d2c5b87e2d1d37"
-  },
-  {
-   "titulo": "La crisis del fuel se ceba con las ‘low cost’ y acelera la integración del sector aéreo en Europa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/la-crisis-del-fuel-se-ceba-con-las-low-cost-y-acelera-la-integracion-del-sector-aereo-en-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BROZGEIKJRHTTKXMNLFLKXVZQ4.jpg?auth=c3585362c2d99d4350dfcaffceb9b78cef89e5b40f21bccdec9bb6d17cdbe03b"
-  },
-  {
-   "titulo": "El cambio de Gobierno deja en la cuerda floja a cinco presidentes del Ibex",
-   "enlace": "https://elpais.com/economia/2026-12-01/el-cambio-de-gobierno-deja-en-la-cuerda-floja-a-cinco-presidentes-del-ibex.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T04:15:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AHUEW5FZCZBG7JYLV7PFS4WE7Q.JPG?auth=2f411962e6ad96074a5851b9386a8c554abb73576fe27d24b6eb7796f7050bd5"
-  },
-  {
-   "titulo": "Renault, Seat y VW llevan a récord los ingresos del motor en España",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/renault-seat-vw-llevan-record-ingresos-motor-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T01:19:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960879791008.jpg"
-  },
-  {
-   "titulo": "El nuevo Gobierno reconsiderará su presencia en empresas cotizadas",
-   "enlace": "https://www.expansion.com/empresas/2026/12/01/nuevo-gobierno-reconsiderara-presencia-empresas-cotizadas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:55:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960865163837.jpg"
-  },
-  {
-   "titulo": "La Bolsa apunta ahora a un \"mercado alcista rotacional\"",
-   "enlace": "https://www.expansion.com/mercados/2026/12/01/bolsa-apunta-mercado-alcista-rotacional.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:55:09+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864975086.jpg"
-  },
-  {
-   "titulo": "Los tres grandes riesgos para la luna de miel de Feijóo con los mercados",
-   "enlace": "https://www.expansion.com/mercados/2026/12/01/tres-grandes-riesgos-luna-miel-feijoo-mercados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:54:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864823549.jpg"
-  },
-  {
-   "titulo": "¿Qué esperar de Inditex ante sus resultados?",
-   "enlace": "https://www.expansion.com/inversion/2026/12/01/esperar-inditex-resultados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:54:49+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864764609.jpg"
-  },
-  {
-   "titulo": "Promotoras y fondos, ante la oportunidad de un giro en política de vivienda",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/01/promotoras-fondos-oportunidad-giro-politica-vivienda.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:54:42+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864725336.jpg"
-  },
-  {
-   "titulo": "Cinco presidentes y 18 consejeros de cotizadas, pendientes del cambio",
-   "enlace": "https://www.expansion.com/empresas/2026/12/01/cinco-presidentes-18-consejeros-cotizadas-pendientes-cambio.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:54:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864449013.jpg"
-  },
-  {
-   "titulo": "Feijóo: domar al dragón de Vox y gobernar para todos los españoles",
-   "enlace": "https://www.expansion.com/opinion/2026/12/01/feijoo-domar-dragon-vox-gobernar-todos-espanoles.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T00:54:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960864475086.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0894,
-    "variacion": -0.57
+    "valor": 1.0907,
+    "variacion": 0.12
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.8349,
-    "variacion": -0.02
+    "valor": 0.83543,
+    "variacion": 0.06
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.91,
-    "variacion": -0.51
+    "valor": 174.37,
+    "variacion": 0.26
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9153,
-    "variacion": -0.04
+    "valor": 0.9193,
+    "variacion": 0.44
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2472,
-    "variacion": -0.6
+    "valor": 7.2691,
+    "variacion": 0.3
    }
   ]
  }
