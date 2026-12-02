@@ -1,6 +1,195 @@
 {
- "actualizado": "2026-12-02T07:33:03+00:00",
+ "actualizado": "2026-12-02T10:42:06+00:00",
  "noticias": [
+  {
+   "titulo": "Indra se asocia con Inveready para crear un fondo de inversión en defensa de 300 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/indra-se-asocia-con-inveready-para-crear-un-fondo-de-inversion-en-defensa-de-300-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T10:35:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WXWOBXMJ4NDA5KFIHGBXANVG2U.JPG?auth=b6ace18a9ce93d7e9306a92d5b6ce5b0676377f497eac0bf9d19bb7a68588faf"
+  },
+  {
+   "titulo": "¿De qué ha muerto Warren Buffett? Lo que se sabe",
+   "enlace": "https://www.expansion.com/inversion/2026/12/02/muerto-warren-buffett.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T10:32:36+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962075450419.jpg"
+  },
+  {
+   "titulo": "Hernández Quero (Vox) reprocha a Garamendi que quiera inmigrantes \"para que los salarios no suban jamás\"",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-hernandez-quero-vox-reprocha-garamendi-quiera-inmigrantes-salarios-no-suban-jamas-20261202113209.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T10:32:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202113209_120.jpg"
+  },
+  {
+   "titulo": "Pontegadea ultima comprar en Fráncfort un edificio de oficinas y comercial por 280 millones",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/02/pontegadea-ultima-comprar-francfort-edificio-oficinas-comercial-280-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T10:31:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962074525683.jpg"
+  },
+  {
+   "titulo": "Hisdesat (Indra) se alía con el operador de satélites de Omán para proyectos de observación de la Tierra",
+   "enlace": "https://www.expansion.com/empresas/2026/12/02/hisdesat-indra-alia-operador-satelites-oman-proyectos-observacion-tierra.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T10:11:48+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Indra e Inveready crean un fondo de 300 millones para invertir en tecnologías de Defensa",
+   "enlace": "https://www.expansion.com/empresas/2026/12/02/indra-e-inveready-crean-fondo-300-millones-invertir-tecnologias-defensa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T10:00:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962056087560.jpg"
+  },
+  {
+   "titulo": "La llegada de turistas se acelera en octubre y apunta a un récord de 101 millones de viajeros en 2026",
+   "enlace": "https://elpais.com/economia/2026-12-02/la-llegada-de-turistas-se-acelera-en-octubre-y-apunta-a-un-record-de-101-millones-de-viajeros-en-2026.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T09:29:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PB3ZOJ26EJHQBJYH273VN5BZQQ.jpg?auth=996791f5507a9fb4ad8c831345de9f98f273fc11fdd9520107d1793bbcaf9576"
+  },
+  {
+   "titulo": "Wall Street, Silicon Valley y Washington declaran su admiración a Buffett en su adiós al 'Oráculo de Omaha'",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-wall-street-silicon-valley-washington-declaran-admiracion-buffett-adios-oraculo-omaha-20261202101252.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T09:12:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202101252_120_v2.jpg"
+  },
+  {
+   "titulo": "ECB publishes new digital euro progress report",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-02T09:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "‘Regla número 1: Nunca pierdas dinero’: 15 aforismos de Warren Buffett sobre negocios, inversiones y vida",
+   "enlace": "https://elpais.com/economia/2026-12-02/regla-numero-1-nunca-pierdas-dinero-15-aforismos-de-warren-buffett-sobre-negocios-inversiones-y-vida.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T08:56:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/A64QCOMJSRPXRJJKSAJJEFPI5M.jpg?auth=4c4a9f134519d3fde278a1c77298ecbcd1acd79edcfb0e336a94d3706f4ffbbf"
+  },
+  {
+   "titulo": "Repsol alcanza los 11 millones de usuarios en su aplicación de pago y fidelización, Waylet",
+   "enlace": "https://www.europapress.es/economia/noticia-repsol-alcanza-11-millones-usuarios-aplicacion-pago-fidelizacion-waylet-20261202095535.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T08:55:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202095535_120.jpg"
+  },
+  {
+   "titulo": "Grifols cae más de un 5% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-grifols-deploma-mas-anunciar-salida-consejero-delegado-jose-ignacio-abia-20261202094405.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T08:44:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202094405_120.jpg"
+  },
+  {
+   "titulo": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-02T08:40:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "España roza los 90 millones de turistas hasta octubre y gastaron 7,5 % más, cifras récord",
+   "enlace": "https://www.expansion.com/economia/2026/12/02/espana-roza-90-millones-turistas-octubre-gastaron-7-5-cifras-record.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T08:34:31+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962004676682.jpg"
+  },
+  {
+   "titulo": "Amazon reta a Nvidia con un nuevo chip mientras dispara a 200.000 millones su captación de fondos en 2026",
+   "enlace": "https://elpais.com/economia/2026-12-02/amazon-reta-a-nvidia-con-un-nuevo-chip-mientras-dispara-a-200000-millones-su-captacion-de-fondos-en-2026.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T08:32:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TEGSFNJL7BM3NJ4KLFWBBR7CV4.jpg?auth=32e22fb0fb1606ff7f8729e101b77bd764151283a029a5cbc42a2399be10d2d4"
+  },
+  {
+   "titulo": "El Ibex 35 abre plano, cerca de los 19.500 puntos, con Inditex subiendo un 2%",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-plano-cerca-19500-puntos-inditex-subiendo-20261202092259.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T08:22:59+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202092259_120.jpg"
+  },
+  {
+   "titulo": "El paro baja en 4.234 personas en noviembre y la Seguridad Social pierde 11.036 afiliados",
+   "enlace": "https://www.expansion.com/economia/2026/12/02/paro-baja-4-234-personas-noviembre-seguridad-social-pierde-11-036-afiliados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T08:18:48+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961995125517.jpg"
+  },
+  {
+   "titulo": "España recibió 90 millones de turistas hasta octubre y su gasto se disparó a máximos de 127.524 millones",
+   "enlace": "https://www.europapress.es/economia/noticia-espana-recibio-90-millones-turistas-octubre-gasto-disparo-maximos-127524-millones-20261202091332.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T08:13:32+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202091332_120.jpg"
+  },
+  {
+   "titulo": "El empleo baja en 11.036 personas en noviembre pero se mantiene en más de 22,6 millones por los extranjeros",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-empleo-baja-11036-personas-noviembre-mantiene-mas-226-millones-extranjeros-20261202090028.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T08:00:28+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202090028_120_v3.jpg"
+  },
+  {
+   "titulo": "El paro cae en 4.234 personas en noviembre, su menor descenso en este mes de los últimos seis años",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-paro-cae-4234-personas-noviembre-menor-descenso-mes-ultimos-seis-anos-20261202090015.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T08:00:15+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202090015_120_v3.jpg"
+  },
+  {
+   "titulo": "La regularización de extranjeros atenúa la caída del empleo en noviembre y ya aporta más de medio millón de cotizantes",
+   "enlace": "https://elpais.com/economia/2026-12-02/la-regularizacion-de-extranjeros-atenua-la-caida-del-empleo-en-noviembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T08:00:13+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OBWJHVKQPRF4XGQ42CRXEAGE5Q.jpg?auth=11cc5c7bf8517672fe026c4cdc61642494a7f0702026fa5fb866554077d3bc46"
+  },
   {
    "titulo": "¿En qué valores invierto en la recta final de año?",
    "enlace": "https://www.expansion.com/mercados/2026/12/02/valores-invierto-recta-final-ano.html",
@@ -53,7 +242,7 @@
    "fecha": "2026-12-02T06:56:32+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202075632_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202075632_120_v2.jpg"
   },
   {
    "titulo": "Inditex bate previsiones y logra el trimestre con más beneficios de su historia",
@@ -335,15 +524,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961692548214.jpg"
   },
   {
-   "titulo": "Muere a los 96 años el histórico inversor estadounidense Warren Buffett",
-   "enlace": "https://www.europapress.es/internacional/noticia-muere-96-anos-historico-inversor-estadounidense-warren-buffett-20261202003510.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T23:35:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202003510_120.jpg"
-  },
-  {
    "titulo": "Warren Buffet, faro de los inversores del mundo, fallece a los 96 años",
    "enlace": "https://www.expansion.com/mercados/2026/12/02/warren-buffet-faro-inversores-mundo-fallece-96-anos.html",
    "fuente": "Expansión",
@@ -360,186 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961663450419.jpg"
-  },
-  {
-   "titulo": "OK Mobility aspira a la rentabilidad tras tres años en pérdidas",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/02/ok-mobility-aspira-rentabilidad-tres-anos-perdidas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T23:05:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961663263837.jpg"
-  },
-  {
-   "titulo": "SolarProfit logra el aval judicial a todos sus planes de reestructuración",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/01/solarprofit-logra-aval-judicial-todos-planes-reestructuracion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T20:35:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961573225517.jpg"
-  },
-  {
-   "titulo": "El restaurante Voro del chef Álvaro Salazar se corona como nuevo tres estrellas Michelin",
-   "enlace": "https://www.europapress.es/economia/noticia-restaurante-voro-chef-alvaro-salazar-corona-nuevo-tres-estrellas-michelin-20261201213035.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T20:30:35+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201213035_120.jpg"
-  },
-  {
-   "titulo": "Caixa Enginyers ultima un nuevo plan estratégico",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/01/caixa-enginyers-ultima-nuevo-plan-estrategico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T20:24:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961566495700.jpg"
-  },
-  {
-   "titulo": "Ence asegura que el Constitucional confirma la validez de la pórroga en Pontevedra",
-   "enlace": "https://www.expansion.com/galicia/2026/12/01/ence-asegura-constitucional-confirma-validez-porroga-pontevedra.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T18:58:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961515035068.jpg"
-  },
-  {
-   "titulo": "La Generalitat concede a Isidro Fainé la Medalla de Oro, su máxima distinción",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/01/generalitat-concede-isidro-faine-medalla-oro-maxima-distincion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T18:22:06+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961493151465.jpg"
-  },
-  {
-   "titulo": "Grifols anuncia la salida de su consejero delegado y empieza la búsqueda de un sustituto",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/grifols-anuncia-la-salida-de-su-consejero-delegado-y-empieza-la-busqueda-de-un-sustituto.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T18:22:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MRNL74BVYNFVDKUYNGS72FWQPU.jpg?auth=79668d7cf3afcf793414052ebb951ce8ac76fe8bdc5c6934db6ad08026ee8547"
-  },
-  {
-   "titulo": "Los proveedores asiáticos de chips son mucho más que una simple apuesta por la IA",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/01/proveedores-asiaticos-chips-son-simple-apuesta-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T18:04:31+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961482564609.jpg"
-  },
-  {
-   "titulo": "Los empresarios advierten al próximo gobierno de que España necesita más mano de obra extranjera",
-   "enlace": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T18:04:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UF74AZ3KAZCUHO2VKDC422FDFI.jpg?auth=b350b7866073330c58106b980c17831e10a5546b89cd279d3dc9981735fd8207"
-  },
-  {
-   "titulo": "El Ibex 35 repunta un 0,4% y retoma los 19.400 puntos, con el petróleo en 95 dólares",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-repunta-04-retoma-19400-puntos-petroleo-95-dolares-20261201181118.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T17:11:18+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201181118_120.jpg"
-  },
-  {
-   "titulo": "El hotel Majestic de Barcelona ultima su macrorreforma tras invertir 10 millones de euros",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/el-hotel-majestic-de-barcelona-ultima-su-ultima-macrorreforma-tras-invertir-10-millones-de-euros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T17:10:29+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FSEXBZUWORERLMAQAMLXIAWFHY.jpg?auth=511dd796dfa6a40c24d322bd3c401e603d3c36efe8d6149e991fe4a3ab0a7473"
-  },
-  {
-   "titulo": "Grifols no renovará a Nacho Abia como CEO e inicia un proceso de búsqueda",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/01/grifols-renovara-nacho-abia-ceo-e-inicia-proceso-busqueda.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T17:08:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961449053096.jpg"
-  },
-  {
-   "titulo": "Iata investiga a su exdirector general Willie Walsh por una posible relación con una empleada",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/iata-investiga-a-su-exdirector-general-willie-walsh-por-una-posible-relacion-con-una-empleada.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T17:01:02+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GZ6HUKN5HOPEQN2ZZAUCIVR67Q.jpg?auth=cd908960dbe43aab579454e55495ef764ef54fe7db7f2558f3680b79677e464b"
-  },
-  {
-   "titulo": "La start-up biotecnológica española ELE Biotech ha cerrado una ronda de más de un millón de euros",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/ele-biotech-cierra-una-ronda-para-su-plataforma-de-deteccion-de-enfermedades-neurodegenerativas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T16:25:13+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Vodafone España incorpora a Pedro Serrahima como asesor en pleno baile directivo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/vodafone-espana-incorpora-a-pedro-serrahima-como-asesor-en-pleno-baile-directivo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T16:18:46+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YNHNRHLDOFJXCNJJ3RFPTA7QIY.jpg?auth=eb7edcb5d16224af40105e88421cb2a88e59f32cdf47e1188a2d88f9c3dfab70"
-  },
-  {
-   "titulo": "Bruselas advierte de que las desigualdades entre regiones persisten pese a la convergencia económica en la UE",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bruselas-advierte-desigualdades-regiones-persisten-pese-convergencia-economica-ue-20261201170010.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T16:00:10+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201170010_120.jpg"
-  },
-  {
-   "titulo": "La UE lanza una plataforma paneuropea para movilizar hasta 100.000 millones en vivienda",
-   "enlace": "https://www.expansion.com/economia/2026/12/01/ue-lanza-plataforma-paneuropea-movilizar-100-000-millones-vivienda.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T15:39:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961395544596.jpg"
-  },
-  {
-   "titulo": "Trump baraja que EEUU entre en el capital de Nvidia y alimenta la escalad de la acción",
-   "enlace": "https://www.expansion.com/empresas/2026/12/01/trump-baraja-eeuu-capital-nvidia-alimenta-escalad-accion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T15:31:06+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/12/17944983652225.jpg"
-  },
-  {
-   "titulo": "Trump abre la puerta a la entrada del Gobierno estadounidense en el capital de Nvidia",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/trump-abre-la-puerta-a-la-entrada-del-gobierno-estadounidense-en-el-capital-de-nvidia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T15:27:37+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4HQDHQSBBZJJFHECJVMYDRHCJ4.jpg?auth=dcbee04a943b12fa0ad3085ac66c26bc28a4d80ff47ac06222cd2ec8561ad9b0"
-  },
-  {
-   "titulo": "El Santander plantea 2.308 salidas en el ERE de sus filiales tecnológicas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/el-santander-plantea-2308-despidos-en-el-ere-de-sus-filiales-tecnologicas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T15:23:59+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QGA5K4KMDNA4DAPJ5BCC5VYH2A.jpg?auth=6b19b4c5ca3f3223d63cf3e0ae9797ef6d7f6b34b9a7217f072311684d75e291"
   }
  ],
  "cambio": {
