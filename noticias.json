@@ -1,6 +1,105 @@
 {
- "actualizado": "2026-12-02T02:19:26+00:00",
+ "actualizado": "2026-12-02T05:14:46+00:00",
  "noticias": [
+  {
+   "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate sobre el turismo masivo",
+   "enlace": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IQB4LJRGPZHNXF3QXZWPS45R7M.jpg?auth=1803e172549624d82e816a6eb39acd061a4160c1c20936713386e97ddd064609"
+  },
+  {
+   "titulo": "¿Qué comunidades gastan más en vivienda? Canarias multiplica por 15 el desembolso por habitante de Aragón",
+   "enlace": "https://elpais.com/economia/2026-12-02/que-comunidades-gastan-mas-en-vivienda-canarias-multiplica-por-15-el-desembolso-por-habitante-de-aragon.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SX7E7NUYLJDGVMYUPGQSEQNL6Y.jpg?auth=c0c659da9863338e2c68b870ddc2c56271ab824b967fcb91f97037265805743f"
+  },
+  {
+   "titulo": "Dos tercios de los beneficiarios de viviendas públicas del Ayuntamiento de Almería renuncian por sus precios inaccesibles",
+   "enlace": "https://elpais.com/espana/andalucia/2026-12-02/dos-tercios-de-los-beneficiarios-de-viviendas-publicas-del-ayuntamiento-de-almeria-renuncian-por-sus-precios-inaccesibles.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MKS6RQGWWJEG5G7UQLSBROCA4M.jpg?auth=7b786a138600dcd65d07f25d22099b569cc81a601a694dd35122e878d227eb14"
+  },
+  {
+   "titulo": "El nuevo dueño de Springfield y Cortefiel pasa al ataque",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-02/el-nuevo-dueno-de-springfield-y-cortefiel-pasa-al-ataque.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/T2CUTUTATVH6VG24CKMSC7U474.jpg?auth=38b1b050e2e8f2b8c21a95334e3f40acbb49b88165d5069c3aa7f5678ee6b307"
+  },
+  {
+   "titulo": "La casa de baños municipal anexa a mi vivienda provoca humedades y los pequeños arreglos no las eliminan. ¿Podemos denunciar?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-02/la-casa-de-banos-municipal-anexa-a-mi-vivienda-provoca-humedades-y-los-pequenos-arreglos-no-las-eliminan-podemos-denunciar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZBS6L2FVJJFCVAVW7SN3HYWE3I.JPG?auth=b024e97089cd8fe0998893ea920ae91c8a84a4ee8167b704f0134a07611cccb0"
+  },
+  {
+   "titulo": "La batalla judicial en el Supremo por la opa sobre Talgo se enreda en la pruebas del caso",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/la-batalla-judicial-en-el-supremo-por-la-opa-sobre-talgo-se-enreda-en-la-pruebas-del-caso.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ERSHLVLO5VBUTGRH3POENTMT2Y.jpg?auth=2f25cd5fac6f5335d266b46f64a708a4032e70c21ea7f61db0c3e8f1fb31a8c2"
+  },
+  {
+   "titulo": "CaixaBank incorpora el servicio de videointerpretación en lengua de signos a su atención telefónica",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/caixabank-incorpora-el-servicio-de-videointerpretacion-en-lengua-de-signos-a-su-atencion-telefonica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5EI7KHCYMBGC5MODZXO5SATO2A.jpg?auth=55baf9eb98ff861cecafb42d602c96d18dc48020e9b57d2c7642172d638a1a3d"
+  },
+  {
+   "titulo": "Las primeras viviendas en el barrio de Retamar llegarán en 2029 y con VPO de Casa 47",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/las-primeras-viviendas-en-el-barrio-de-retamar-llegaran-en-2029-y-con-vpo-de-casa-47.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KCEPG27UH5HNDLYJFDHJUP2IDM.jpg?auth=7f5bea7948255b7ad66965bddc577070d75a660df0ddad2596cae2f351f4a1cd"
+  },
+  {
+   "titulo": "Un nuevo Gobierno de PP y Vox puede desencallar la venta de grandes carteras de vivienda en alquiler",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/la-victoria-de-pp-y-vox-desencallara-los-procesos-de-venta-de-grandes-carteras-de-vivienda-en-alquiler.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LRZSRYI5QZCTZDO5IC2VYUVZJA.jpg?auth=4aac1f6a0f1db4970927dc9513d13adb3858c40e31b660eef2b50555a1ff61a3"
+  },
+  {
+   "titulo": "Siete empresas de banca y petróleo copan el 60% del aumento de los beneficios",
+   "enlace": "https://elpais.com/economia/2026-12-02/hacienda-desvela-una-recaudacion-record-por-los-beneficios-de-grandes-bancos-y-petroleras.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EDQV7APZGND4BPJJSI5S6YVTLM.jpg?auth=169ce483c534d654a7221b099e855342fe4fe32227092cb0cc7f83b471e08252"
+  },
+  {
+   "titulo": "ELE Biotech cierra una nueva ronda para su plataforma de enfermedades neurodegenerativas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/ele-biotech-cierra-una-nueva-ronda-para-su-plataforma-de-enfermedades-neurodegenerativas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JIG2TLXUNVHKRI6DMWRS2PRSWY.jpeg?auth=dd7703740499a7427a3a975d104b1c5a519f96e738c0faa53ba2e6c2d46579af"
+  },
   {
    "titulo": "Dónde meter la paga extra: las cuentas y depósitos que pagan más del 3% en diciembre",
    "enlace": "https://www.expansion.com/inversion/2026/12/02/meter-paga-extra-cuentas-depositos-pagan-3-diciembre.html",
@@ -299,13 +398,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/GZ6HUKN5HOPEQN2ZZAUCIVR67Q.jpg?auth=cd908960dbe43aab579454e55495ef764ef54fe7db7f2558f3680b79677e464b"
   },
   {
-   "titulo": "ELE Biotech cierra una ronda para su plataforma de detección de enfermedades neurodegenerativas",
+   "titulo": "La start-up biotecnológica española ELE Biotech ha cerrado una ronda de más de un millón de euros",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-01/ele-biotech-cierra-una-ronda-para-su-plataforma-de-deteccion-de-enfermedades-neurodegenerativas.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-01T16:25:13+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JIG2TLXUNVHKRI6DMWRS2PRSWY.jpeg?auth=dd7703740499a7427a3a975d104b1c5a519f96e738c0faa53ba2e6c2d46579af"
+   "imagen": null
   },
   {
    "titulo": "Vodafone España incorpora a Pedro Serrahima como asesor en pleno baile directivo",
@@ -441,105 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961347275202.jpg"
-  },
-  {
-   "titulo": "Indexa Capital recibe luz verde para cotizar mañana en el Mercado Continuo",
-   "enlace": "https://www.expansion.com/inversion/2026/12/01/indexa-capital-recibe-luz-verde-cotizar-manana-mercado-continuo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T13:53:52+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961332287780.jpg"
-  },
-  {
-   "titulo": "El salto de Onitsuka Tiger de las zapatillas a los zapatos con talón descubierto",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/01/salto-onitsuka-tiger-zapatillas-zapatos-talon-descubierto.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T13:36:42+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961321995189.png"
-  },
-  {
-   "titulo": "Cuál será la pensión de Pedro Sánchez como expresidente: los sueldos públicos de un jefe del Ejecutivo cuando deja el cargo",
-   "enlace": "https://www.expansion.com/economia/2026/12/01/sera-pension-pedro-sanchez-expresidente-sueldos-publicos-jefe-ejecutivo-deja-cargo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T13:04:16+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961302428195.jpg"
-  },
-  {
-   "titulo": "Euríbor hoy, 1 de diciembre: el mes que decide tu cuota de enero empieza en el 3,324%",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/01/euribor-hoy-1-diciembre-mes-decide-cuota-enero-empieza-3-324.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T12:53:02+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961295754408.png"
-  },
-  {
-   "titulo": "Las ventas de coches nuevos vuelven a crecer en noviembre, con los electrificados suponiendo casi un tercio del mercado",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-01/las-ventas-de-coches-nuevos-vuelven-a-crecer-en-noviembre-con-los-electrificados-suponiendo-casi-un-tercio-del-mercado.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T12:47:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RW6LLEIVPBH6PKPXRLT3FVUHQE.JPG?auth=222d6c6e296a45e7772cb1f2931cb432fd0c32d7a136f0061f59d322c03ecaed"
-  },
-  {
-   "titulo": "Centros de datos: el daño ya está hecho",
-   "enlace": "https://www.expansion.com/empresas/2026/12/01/centros-datos-dano-hecho.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T12:45:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961291459383.jpg"
-  },
-  {
-   "titulo": "Ford pone fin a la producción de coches en Alemania con el cierre de su fábrica en Colonia tras casi 100 años de historia",
-   "enlace": "https://elpais.com/economia/2026-12-01/ford-pone-fin-a-la-produccion-de-coches-en-alemania-con-el-cierre-de-su-fabrica-en-colonia-tras-casi-100-anos-de-historia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T12:08:57+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FHVAAOKXZBLLZC4KBWFM7PDUGI.jpg?auth=a29cac99f5fe6cd91a7ea85eaca37948403374dbebfed0532ae87623c2c898c0"
-  },
-  {
-   "titulo": "Los coches más vendidos en España en noviembre: un chino y un eléctrico en lo más alto del ránking",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/coches-vendidos-espana-noviembre-chino-electrico-alto-ranking.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T12:05:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961267064609.jpg"
-  },
-  {
-   "titulo": "Iata investiga a Willie Walsh, ex-CEO de IAG, por su relación con una empleada",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/01/iata-investiga-willie-walsh-ex-ceo-iag-relacion-empleada.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T11:55:29+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961261295189.jpg"
-  },
-  {
-   "titulo": "La inflación en la zona euro baja al 3,7% en noviembre, el primer retroceso en cinco meses",
-   "enlace": "https://elpais.com/economia/2026-12-01/la-inflacion-en-la-zona-euro-baja-al-37-en-noviembre-el-primer-retroceso-en-cinco-meses.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T11:22:13+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KEIXRHPAJBCCFMJK7FXMAYQM4Q.jpg?auth=7e0587e08e082990c7fb9ddbbe28234d90a7fcbd6119d0eff32cd627a9b9ac42"
-  },
-  {
-   "titulo": "Las inmobiliarias piden al próximo Gobierno situar la vivienda como \"prioridad de Estado\"",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-inmobiliarias-piden-proximo-gobierno-situar-vivienda-prioridad-estado-20261201122103.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T11:21:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201122103_120.jpg"
   }
  ],
  "cambio": {
