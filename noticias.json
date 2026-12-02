@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-02T21:14:17+00:00",
+ "actualizado": "2026-12-02T22:59:05+00:00",
  "noticias": [
+  {
+   "titulo": "Plus Ultra prevé presentar el concurso de acreedores este viernes y admite que no puede pagar las nóminas",
+   "enlace": "https://www.europapress.es/economia/noticia-plus-ultra-preve-presentar-concurso-acreedores-viernes-admite-no-puede-pagar-nominas-20261202233046.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T22:30:46+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202233046_120.jpg"
+  },
+  {
+   "titulo": "Los bajistas se equivocan: un colapso en Bolsa no es probable",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/02/bajistas-equivocan-colapso-bolsa-probable.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T21:47:18+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962480287560.jpg"
+  },
+  {
+   "titulo": "Plus Ultra presentará el concurso el viernes",
+   "enlace": "https://www.expansion.com/empresas/2026/12/02/plus-ultra-presentara-concurso-viernes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T21:13:11+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962459833793.jpg"
+  },
   {
    "titulo": "Plus Ultra prevé presentar el concurso de acreedores este viernes, según los sindicatos",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html",
@@ -513,33 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202104619_120.jpg"
-  },
-  {
-   "titulo": "La llegada de turistas se acelera en octubre y apunta a un récord de 101 millones de viajeros en 2026",
-   "enlace": "https://elpais.com/economia/2026-12-02/la-llegada-de-turistas-se-acelera-en-octubre-y-apunta-a-un-record-de-101-millones-de-viajeros-en-2026.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T09:29:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PB3ZOJ26EJHQBJYH273VN5BZQQ.jpg?auth=996791f5507a9fb4ad8c831345de9f98f273fc11fdd9520107d1793bbcaf9576"
-  },
-  {
-   "titulo": "Wall Street, Silicon Valley y Washington declaran su admiración a Buffett en su adiós al 'Oráculo de Omaha'",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-wall-street-silicon-valley-washington-declaran-admiracion-buffett-adios-oraculo-omaha-20261202101252.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T09:12:52+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202101252_120_v2.jpg"
-  },
-  {
-   "titulo": "ECB publishes new digital euro progress report",
-   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-02T09:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
