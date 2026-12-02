@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-02T05:14:46+00:00",
+ "actualizado": "2026-12-02T07:33:03+00:00",
  "noticias": [
+  {
+   "titulo": "¿En qué valores invierto en la recta final de año?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/02/valores-invierto-recta-final-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T07:20:53+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961960495189.jpg"
+  },
+  {
+   "titulo": "Triodos constata que la capacidad de ahorro de los españoles está en retroceso",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/02/triodos-constata-capacidad-ahorro-espanoles-retroceso.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T07:18:44+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961959135068.jpg"
+  },
+  {
+   "titulo": "La baja laboral por menopausia entra en vigor: estos son los casos en los que se puede solicitar a partir del 1 de diciembre",
+   "enlace": "https://www.expansion.com/estilo-vida/salud/2026/12/01/baja-laboral-menopausia-entra-hoy-vigor-son-casos-solicitar-partir-1-diciembre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T07:09:47+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961150830376.jpg"
+  },
+  {
+   "titulo": "La Seguridad Social paga hasta el 100% del sueldo a los padres que reduzcan su jornada para cuidar de un hijo con cáncer o una enfermedad grave",
+   "enlace": "https://www.expansion.com/economia/2026/11/30/seguridad-social-paga-100-sueldo-padres-reduzcan-jornada-cuidar-hijo-cancer-enfermedad-grave.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T07:09:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960398295189.jpg"
+  },
+  {
+   "titulo": "La banca española sigue bien soportada",
+   "enlace": "https://www.expansion.com/mercados/2026/12/02/banca-espanola-sigue-bien-soportada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T07:05:04+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961950992940.jpg"
+  },
+  {
+   "titulo": "Inditex gana 4.982 millones hasta octubre, un 7,8% más, y eleva un 8,4% sus ventas",
+   "enlace": "https://www.europapress.es/economia/noticia-inditex-gana-4982-millones-octubre-78-mas-eleva-84-ventas-20261202075632.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T06:56:32+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202075632_120.jpg"
+  },
+  {
+   "titulo": "Inditex bate previsiones y logra el trimestre con más beneficios de su historia",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/02/inditex-bate-previsiones-logra-trimestre-beneficios-historia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T06:40:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961936119110.jpg"
+  },
+  {
+   "titulo": "Inditex sortea los efectos del conflicto en Irán con récord de ventas y beneficios hasta el tercer trimestre",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T06:34:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DOWSZTZHAVH3BKM54K6LEQZDUY.jpg?auth=315147ec601cf4038a9cda73b11f356d555eb11ec5a5396fadae990847b27770"
+  },
+  {
+   "titulo": "Puente de diciembre en España: en qué comunidades es festivo el lunes 7",
+   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T06:20:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
+  },
   {
    "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate sobre el turismo masivo",
    "enlace": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
@@ -47,7 +128,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZBS6L2FVJJFCVAVW7SN3HYWE3I.JPG?auth=b024e97089cd8fe0998893ea920ae91c8a84a4ee8167b704f0134a07611cccb0"
   },
   {
-   "titulo": "La batalla judicial en el Supremo por la opa sobre Talgo se enreda en la pruebas del caso",
+   "titulo": "La batalla judicial en el Supremo por la opa sobre Talgo se enreda en las pruebas del caso",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-02/la-batalla-judicial-en-el-supremo-por-la-opa-sobre-talgo-se-enreda-en-la-pruebas-del-caso.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-02T04:15:00+00:00",
@@ -416,15 +497,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/YNHNRHLDOFJXCNJJ3RFPTA7QIY.jpg?auth=eb7edcb5d16224af40105e88421cb2a88e59f32cdf47e1188a2d88f9c3dfab70"
   },
   {
-   "titulo": "Santander plantea un ajuste de 2.308 empleos en el ERE de sus filiales tecnológicas en España",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-plantea-ajuste-2308-empleos-ere-filiales-tecnologicas-espana-20261201171025.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T16:10:25+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201171025_120.jpg"
-  },
-  {
    "titulo": "Bruselas advierte de que las desigualdades entre regiones persisten pese a la convergencia económica en la UE",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bruselas-advierte-desigualdades-regiones-persisten-pese-convergencia-economica-ue-20261201170010.html",
    "fuente": "Europa Press",
@@ -468,78 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/QGA5K4KMDNA4DAPJ5BCC5VYH2A.jpg?auth=6b19b4c5ca3f3223d63cf3e0ae9797ef6d7f6b34b9a7217f072311684d75e291"
-  },
-  {
-   "titulo": "El Constitucional corrige al Supremo y anula la sentencia que avaló la continuidad de Ence en Pontevedra",
-   "enlace": "https://www.expansion.com/galicia/2026/12/01/constitucional-corrige-supremo-anula-sentencia-avalo-continuidad-ence-pontevedra.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T15:21:51+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961384911663.jpg"
-  },
-  {
-   "titulo": "Francia amenaza con oponerse al acuerdo sobre el sello ‘Made in Europe’ por la inclusión de Japón y Corea del Sur",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/01/francia-amenaza-oponerse-acuerdo-sobre-sello-made-in-europe-inclusion-japon-corea-sur.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T15:04:28+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961374580321.jpg"
-  },
-  {
-   "titulo": "El Constitucional anula la sentencia que prorrogó la concesión de la fábrica de papel de la ría de Pontevedra",
-   "enlace": "https://elpais.com/economia/2026-12-01/el-constitucional-anula-la-sentencia-que-prorrogo-la-concesion-de-la-fabrica-de-papel-de-la-ria-de-pontevedra.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-01T14:57:34+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C4Q5HE37T5AYVF475E2Y4X3C6U.jpg?auth=a25ca436a6b7d8421b282f2b3127e4c16caff718929ffb5862bbcb4b94748e7f"
-  },
-  {
-   "titulo": "Jensen Huang no cree haber facilitado información sensible a Alice Huang ni que fuera una espía",
-   "enlace": "https://www.europapress.es/economia/noticia-jensen-huang-no-cree-haber-facilitado-informacion-sensible-alice-huang-fuera-espia-20261201155335.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T14:53:35+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201155335_120.jpg"
-  },
-  {
-   "titulo": "Sánchez no acudirá a la cumbre del G20 en Miami y en su lugar irá el vicepresidente Cuerpo",
-   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-no-acudira-cumbre-g20-miami-lugar-ira-vicepresidente-cuerpo-20261201153508.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T14:35:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261201153508_120.jpg"
-  },
-  {
-   "titulo": "Ibercaja Gestión identifica sus apuestas en Bolsa para 2027: tecnología, industria y banca europea",
-   "enlace": "https://www.expansion.com/inversion/2026/12/01/ibercaja-gestion-identifica-apuestas-bolsa-2027-tecnologia-industria-banca-europea.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T14:29:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961353819110.jpg"
-  },
-  {
-   "titulo": "Huang declara ante el Congreso de EEUU: \"No creí que fuera una espía. Nvidia cumplió la ley\"",
-   "enlace": "https://www.expansion.com/empresas/2026/12/01/huang-declara-congreso-eeuu-crei-fuera-espia-nvidia-cumplio-ley.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T14:22:39+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/26/17956909335746.jpg"
-  },
-  {
-   "titulo": "Ford dejará de producir coches en Alemania después de 100 años",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/01/ford-dejara-producir-coches-alemania-despues-100-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T14:18:53+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961347275202.jpg"
   }
  ],
  "cambio": {
