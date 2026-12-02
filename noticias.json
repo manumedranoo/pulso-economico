@@ -1,6 +1,159 @@
 {
- "actualizado": "2026-12-02T10:42:06+00:00",
+ "actualizado": "2026-12-02T13:18:28+00:00",
  "noticias": [
+  {
+   "titulo": "El oráculo de Omaha que ha hecho historia en Wall Street",
+   "enlace": "https://www.expansion.com/inversion/album/2026/12/02/oraculo-omaha-hecho-historia-wall-street.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T13:07:15+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962168244340.jpg"
+  },
+  {
+   "titulo": "La DGT desvela que ya hay más de 100 coches autónomos circulando por España",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/02/dgt-desvela-hay-100-coches-autonomos-circulando-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T13:04:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962166375086.png"
+  },
+  {
+   "titulo": "Euríbor hoy: El Euríbor continua con caídas en el arranque de diciembre",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/02/euribor-hoy-euribor-continua-caidas-arranque-diciembre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T12:40:22+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962152028187.jpg"
+  },
+  {
+   "titulo": "Auren crea una nueva área de inteligencia artificial y transformación digital",
+   "enlace": "https://www.expansion.com/empresas/2026/12/02/auren-crea-nueva-area-inteligencia-artificial-transformacion-digital.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T12:30:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962146434310.jpg"
+  },
+  {
+   "titulo": "Grifols no renovará a Nacho Abia como CEO e inicia un proceso de búsqueda",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/01/grifols-renovara-nacho-abia-ceo-e-inicia-proceso-busqueda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T12:30:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961449053096.jpg"
+  },
+  {
+   "titulo": "BBVA AM prevé rentabilidades de entre el 5% y el 16% en las bolsas en 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/02/bbva-am-preve-rentabilidades-5-16-bolsas-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T12:25:29+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962143261320.jpg"
+  },
+  {
+   "titulo": "Indexa Capital salta al Mercado Continuo con el foco en adquisiciones",
+   "enlace": "https://www.expansion.com/mercados/2026/12/02/indexa-capital-salta-mercado-continuo-foco-adquisiciones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T12:25:06+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962142963837.jpg"
+  },
+  {
+   "titulo": "Warren Buffett: El mejor inversor de todos los tiempos",
+   "enlace": "https://www.expansion.com/mercados/2026/12/02/warren-buffett-mejor-inversor-todos-tiempos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T12:16:44+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962137820972.jpg"
+  },
+  {
+   "titulo": "Ignacio Solsona, abogado experto en pensiones, sobre el subsidio para mayores de 52 años en 2027: \"Cuentan para el límite de rentas los alquileres, los dividendos y las cuentas remuneradas\"",
+   "enlace": "https://www.expansion.com/economia/2026/12/02/ignacio-solsona-abogado-experto-pensiones-sobre-subsidio-mayores-52-anos-2027-cuentan-limite-rentas-alquileres-dividendos-cuentas-remuneradas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T12:12:40+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962135464609.png"
+  },
+  {
+   "titulo": "Acciona gana un contrato de 1.960 millones que ha amasado durante casi tres años en el metro de Toronto",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/acciona-gana-un-contrato-de-1960-millones-en-el-metro-de-toronto.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T11:34:50+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6YT33Y2VKNATLKAWMYPR7FEIUM.jpg?auth=4b5710a50f6708cd8c6c01234302b60b1ee6d71baf035e2adcf7e3fae7c96056"
+  },
+  {
+   "titulo": "Relevo generacional en Lactalis: con 28 años, Thomas Besnier da el primer paso para tomar las riendas del gigante lácteo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/relevo-generacional-en-lactalis-con-28-anos-thomas-besnier-da-el-primer-paso-para-tomar-las-riendas-del-gigante-lacteo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T11:31:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/26O3LLEM65DFZIICOJAWFKDEAQ.jpg?auth=6b66d3a02ec25ecaf9f17fe815624b8af68119ceceb6bf850adde449c8fab3b4"
+  },
+  {
+   "titulo": "Acciona se alza con un contrato del Metro de Toronto por 1.960 millones",
+   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/02/acciona-alza-contrato-metro-toronto-1-960-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T11:27:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945269417737.jpg"
+  },
+  {
+   "titulo": "Las frases más célebres de Warren Buffet: \"Regla número uno: nunca pierdas dinero, regla número dos: nunca olvides la regla número uno\"",
+   "enlace": "https://www.expansion.com/inversion/2026/12/02/frases-celebres-warren-buffet-regla-numero-nunca-pierdas-dinero-regla-numero-dos-nunca-olvides-regla-numero.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T11:21:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962104529259.jpg"
+  },
+  {
+   "titulo": "Warren Buffett: la integridad y el sentido común baten al mercado",
+   "enlace": "https://www.expansion.com/mercados/2026/12/02/warren-buffett-integridad-sentido-comun-baten-mercado.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T11:18:09+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962102844596.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 retoma los 19.600 puntos en la media sesión (+0,88%) con Inditex subiendo un 4%",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retoma-19600-puntos-media-sesion-088-inditex-subiendo-20261202120942.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T11:09:42+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202120942_120.jpg"
+  },
+  {
+   "titulo": "La oportunidad para cambiar el modelo económico",
+   "enlace": "https://www.expansion.com/opinion/2026/12/02/oportunidad-cambiar-modelo-economico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T11:05:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962094933793.jpg"
+  },
+  {
+   "titulo": "La provisionalidad de los incentivos al alquiler",
+   "enlace": "https://www.expansion.com/opinion/2026/12/02/provisionalidad-incentivos-alquiler.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T10:42:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962081463837.jpg"
+  },
   {
    "titulo": "Indra se asocia con Inveready para crear un fondo de inversión en defensa de 300 millones",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-02/indra-se-asocia-con-inveready-para-crear-un-fondo-de-inversion-en-defensa-de-300-millones.html",
@@ -56,6 +209,24 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962056087560.jpg"
   },
   {
+   "titulo": "Trabajo da por finalizado el impacto de la regularización en el paro tras bajar la cifra en noviembre",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-trabajo-da-finalizado-impacto-regularizacion-paro-bajar-cifra-noviembre-20261202105920.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T09:59:20+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202105920_120.jpg"
+  },
+  {
+   "titulo": "Inditex destaca los \"sólidos\" resultados y oportunidades de crecimiento pese al conflicto de Oriente Medio",
+   "enlace": "https://www.europapress.es/economia/noticia-inditex-destaca-solidos-resultados-oportunidades-crecimiento-pese-conflicto-oriente-medio-20261202104619.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-02T09:46:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202104619_120.jpg"
+  },
+  {
    "titulo": "La llegada de turistas se acelera en octubre y apunta a un récord de 101 millones de viajeros en 2026",
    "enlace": "https://elpais.com/economia/2026-12-02/la-llegada-de-turistas-se-acelera-en-octubre-y-apunta-a-un-record-de-101-millones-de-viajeros-en-2026.html",
    "fuente": "Cinco Días",
@@ -90,15 +261,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/A64QCOMJSRPXRJJKSAJJEFPI5M.jpg?auth=4c4a9f134519d3fde278a1c77298ecbcd1acd79edcfb0e336a94d3706f4ffbbf"
-  },
-  {
-   "titulo": "Repsol alcanza los 11 millones de usuarios en su aplicación de pago y fidelización, Waylet",
-   "enlace": "https://www.europapress.es/economia/noticia-repsol-alcanza-11-millones-usuarios-aplicacion-pago-fidelizacion-waylet-20261202095535.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T08:55:35+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202095535_120.jpg"
   },
   {
    "titulo": "Grifols cae más de un 5% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
@@ -137,15 +299,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TEGSFNJL7BM3NJ4KLFWBBR7CV4.jpg?auth=32e22fb0fb1606ff7f8729e101b77bd764151283a029a5cbc42a2399be10d2d4"
   },
   {
-   "titulo": "El Ibex 35 abre plano, cerca de los 19.500 puntos, con Inditex subiendo un 2%",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-plano-cerca-19500-puntos-inditex-subiendo-20261202092259.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T08:22:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202092259_120.jpg"
-  },
-  {
    "titulo": "El paro baja en 4.234 personas en noviembre y la Seguridad Social pierde 11.036 afiliados",
    "enlace": "https://www.expansion.com/economia/2026/12/02/paro-baja-4-234-personas-noviembre-seguridad-social-pierde-11-036-afiliados.html",
    "fuente": "Expansión",
@@ -155,22 +308,13 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961995125517.jpg"
   },
   {
-   "titulo": "España recibió 90 millones de turistas hasta octubre y su gasto se disparó a máximos de 127.524 millones",
-   "enlace": "https://www.europapress.es/economia/noticia-espana-recibio-90-millones-turistas-octubre-gasto-disparo-maximos-127524-millones-20261202091332.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T08:13:32+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202091332_120.jpg"
-  },
-  {
    "titulo": "El empleo baja en 11.036 personas en noviembre pero se mantiene en más de 22,6 millones por los extranjeros",
    "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-empleo-baja-11036-personas-noviembre-mantiene-mas-226-millones-extranjeros-20261202090028.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-02T08:00:28+00:00",
    "seccion": "Macroeconomía",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202090028_120_v3.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202090028_120_v4.jpg"
   },
   {
    "titulo": "El paro cae en 4.234 personas en noviembre, su menor descenso en este mes de los últimos seis años",
@@ -396,150 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961718151465.jpg"
-  },
-  {
-   "titulo": "El oro y la plata pueden volver a brillar tras su desplome",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/oro-plata-volver-brillar-desplome.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:06:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961700049013.jpg"
-  },
-  {
-   "titulo": "PP y Vox: la simbiosis en sus programas electorales que acerca el acuerdo de Gobierno",
-   "enlace": "https://www.expansion.com/economia/2026/12/02/pp-vox-simbiosis-programas-electorales-acerca-acuerdo-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:06:42+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699857379.jpg"
-  },
-  {
-   "titulo": "Ferrovial se salva de la exclusión del Nasdaq 100 y relega a CoreWeave",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/ferrovial-salva-exclusion-nasdaq-100-relega-coreweave.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:06:08+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699675202.jpg"
-  },
-  {
-   "titulo": "El valor del Ibex que rebota un 8% y tiene un recorrido adicional del 45%",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/valor-ibex-rebota-8-recorrido-adicional-45.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:06:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699561320.jpg"
-  },
-  {
-   "titulo": "Pensionistas: las cinco grandes decisiones que tendrá que tomar el nuevo Gobierno",
-   "enlace": "https://www.expansion.com/economia/2026/12/02/pensionistas-cinco-grandes-decisiones-tendra-tomar-nuevo-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:05:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699487780.jpg"
-  },
-  {
-   "titulo": "Banca March quiere que las comisiones superen el 50% de ingresos",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/02/banca-march-quiere-comisiones-superen-50-ingresos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:05:46+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699348017.jpg"
-  },
-  {
-   "titulo": "Nepi negocia la compra de Diagonal Mar por cerca de 500 millones",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/02/nepi-negocia-compra-diagonal-mar-cerca-500-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:05:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699226818.jpg"
-  },
-  {
-   "titulo": "Las 'telecos' se libran de la obligación de instalar baterías en las torres de móviles",
-   "enlace": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/02/telecos-libran-obligacion-instalar-baterias-torres-moviles.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:05:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699191678.jpg"
-  },
-  {
-   "titulo": "Alvarez & Marsal elige Madrid para su centro global de IA",
-   "enlace": "https://www.expansion.com/empresas/2026/12/02/alvarez-marsal-elige-madrid-centro-global-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:05:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961699055007.jpg"
-  },
-  {
-   "titulo": "Acciona pacta 540 millones más para acabar un ecoparque en Londres",
-   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/02/acciona-pacta-540-millones-acabar-ecoparque-londres.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:05:11+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945269417737.jpg"
-  },
-  {
-   "titulo": "Toyota conquistará el mercado español de coches por quinto año consecutivo",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/02/toyota-conquistara-mercado-espanol-coches-quinto-ano-consecutivo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:05:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961698963837.png"
-  },
-  {
-   "titulo": "Nueva fiscalidad del alquiler desde hoy: premios y castigos por el precio",
-   "enlace": "https://www.expansion.com/economia/2026/12/02/nueva-fiscalidad-alquiler-hoy-premios-castigos-precio.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T00:04:48+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961698834310.jpg"
-  },
-  {
-   "titulo": "Ferrovial entra en otro contrato marco de Thames Water por 1.200 millones",
-   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/02/ferrovial-entra-contrato-marco-thames-water-1-200-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T23:59:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961695623549.jpg"
-  },
-  {
-   "titulo": "La francesa Serris vende el parque comercial Nou Centre de Figueres",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/02/francesa-serris-vende-parque-comercial-nou-centre-figueres.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T23:54:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961692548214.jpg"
-  },
-  {
-   "titulo": "Warren Buffet, faro de los inversores del mundo, fallece a los 96 años",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/warren-buffet-faro-inversores-mundo-fallece-96-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T23:14:47+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961668753096.jpg"
-  },
-  {
-   "titulo": "Retamar de la Huerta tendrá listas sus viviendas para 2029",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/02/retamar-huerta-tendra-listas-viviendas-2029.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-01T23:05:56+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961663450419.jpg"
   }
  ],
  "cambio": {
