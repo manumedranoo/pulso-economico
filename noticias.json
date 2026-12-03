@@ -1,6 +1,186 @@
 {
- "actualizado": "2026-12-03T06:30:45+00:00",
+ "actualizado": "2026-12-03T09:52:43+00:00",
  "noticias": [
+  {
+   "titulo": "Beatriz Corredor dejará la presidencia de Red Eléctrica tras pedir su reingreso al Registro de la Propiedad",
+   "enlace": "https://elpais.com/economia/2026-12-03/beatriz-corredor-deja-la-presidencia-de-red-electrica-tras-pedir-su-reingreso-al-registro-de-la-propiedad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T09:32:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NOWVG6E4JRDG7M5SBTRB5NFZ24.jpg?auth=b0f8b8bd3335afd72d4d3bd335b002873b93689955a9176747cf92ed9207d65e"
+  },
+  {
+   "titulo": "Amper y el fondo de Pablo Casado compran el 80% de la firma de radares ART por 32 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/03/amper-fondo-pablo-casado-compran-80-firma-radares-art-32-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T09:02:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962885544340.jpg"
+  },
+  {
+   "titulo": "Las herencias disparan el número de multimillonarios hasta un máximo histórico",
+   "enlace": "https://elpais.com/economia/2026-12-03/las-herencias-disparan-el-numero-de-multimillonarios-hasta-un-maximo-historico.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T09:01:42+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AFL26SZD2FOWPCUQ77EKQUVGJE.jpg?auth=5fb0b84d9d542b225c10d33d5a3ac41fa71a114f3833ac0d4a94aa3dd546b69f"
+  },
+  {
+   "titulo": "La riqueza de los multimillonarios españoles se dispara un 34,4%en 2026, la subida más intensa de Europa Occidental",
+   "enlace": "https://www.expansion.com/economia/2026/12/03/riqueza-multimillonarios-espanoles-dispara-34-4-2026-subida-intensa-europa-occidental.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T09:00:26+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962884176935.jpg"
+  },
+  {
+   "titulo": "Guía Repsol selecciona a 280 nuevos 'Soletes' para poner sabor y recorrer España durante Navidad",
+   "enlace": "https://www.europapress.es/economia/noticia-guia-repsol-selecciona-280-nuevos-soletes-poner-sabor-recorrer-espana-navidad-20261203095642.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T08:56:42+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203095642_120.jpg"
+  },
+  {
+   "titulo": "Beatriz Corredor sale de Redeia y vuelve a su plaza de registradora de la propiedad",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/03/beatriz-corredor-sale-redeia-vuelve-plaza-registradora-propiedad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T08:55:26+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962881143184.jpg"
+  },
+  {
+   "titulo": "Amper y el fondo de Pablo Casado compran ART por 32 millones y se refuerzan en defensa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/amper-y-el-fondo-de-pablo-casado-compran-art-por-32-millones-y-se-refuerzan-en-defensa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T08:48:44+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AYFEMBQ3PJH2BFHW5KOZBJYHSM.jpg?auth=a66167e597dea60ce5fee7dbbad2ba39bcbfa01800ddc99aaa56b51c32100ace"
+  },
+  {
+   "titulo": "Garamendi (CEOE) afirma que \"siempre\" ha defendido la inmigración legal y pide \"dejar de ser populistas\"",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-garamendi-ceoe-afirma-siempre-defendido-inmigracion-legal-pide-dejar-ser-populistas-20261203094309.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T08:43:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203094309_120.jpg"
+  },
+  {
+   "titulo": "Jensen Huang defenderá ante el Senado que Nvidia no facilitó el desvío de chips hacia China",
+   "enlace": "https://www.europapress.es/economia/noticia-jensen-huang-defendera-senado-nvidia-no-facilito-desvio-chips-china-20261203094301.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T08:43:01+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203094301_120.jpg"
+  },
+  {
+   "titulo": "El precio de la gasolina suma un abaratamiento del 23% y se acerca a niveles preconflicto de Oriente Próximo",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-precio-gasolina-suma-abaratamiento-23-acerca-niveles-preconflicto-oriente-proximo-20261203092804.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T08:28:04+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203092804_120_v2.jpg"
+  },
+  {
+   "titulo": "El stock de mercancías en el comercio sube un 6,6% en el tercer trimestre, su mayor alza en 3 años",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-stock-mercancias-comercio-sube-66-tercer-trimestre-mayor-alza-anos-20261203092426.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T08:24:26+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203092426_120.jpg"
+  },
+  {
+   "titulo": "La industria tecnológica reclama una soberanía digital adaptada al tejido productivo de España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-industria-tecnologica-reclama-una-soberania-digital-adaptada-al-tejido-productivo-de-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T08:19:45+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DZ6AYYQ6LZEL7GXGE5F4KP2QDE.jpg?auth=ea46a545e3002b5375c4172ea3dc54fbc6891c5fadca8f246be0acc365576624"
+  },
+  {
+   "titulo": "Garamendi insta a Vox a “dejar de ser populista” e insiste en que “hay sitio” para más extranjeros",
+   "enlace": "https://elpais.com/economia/2026-12-03/garamendi-insta-a-vox-a-dejar-de-ser-populista-e-insiste-en-que-hay-sitio-para-mas-extranjeros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T08:19:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M5ZR3O23ZNLXJCRLZGGCZRH674.jpg?auth=0a1b97f3fbf7241d170436ac825cdfee2fa4cf49f92c8fcf7022359bed8c8e22"
+  },
+  {
+   "titulo": "El Ibex 35 abre plano, en los 19.640 puntos, con el crudo a 95 dólares",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-plano-19640-puntos-crudo-95-dolares-20261203091614.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T08:16:14+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203091614_120.jpg"
+  },
+  {
+   "titulo": "El CEO de Stellantis y nuevo presidente de ACEA pide a Bruselas \"medidas rápidas y decididas\"",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/03/ceo-stellantis-nuevo-presidente-acea-pide-bruselas-medidas-rapidas-decididas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T07:58:30+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962847032298.jpg"
+  },
+  {
+   "titulo": "Los alimentos frescos navideños disparan sus precios un 8,6% anual, su mayor alza desde 2018, según la OCU",
+   "enlace": "https://www.europapress.es/economia/noticia-alimentos-frescos-navidenos-disparan-precios-86-anual-mayor-alza-2018-ocu-20261203083418.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T07:34:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203083418_120.jpg"
+  },
+  {
+   "titulo": "El Dax 40 vuelve a apoyarse en el soporte de largo plazo",
+   "enlace": "https://www.expansion.com/mercados/2026/12/03/dax-40-vuelve-apoyarse-soporte-plazo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T07:06:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962815992940.jpg"
+  },
+  {
+   "titulo": "Puente de diciembre en España: en qué comunidades será festivo el lunes 7",
+   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T06:42:37+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
+  },
+  {
+   "titulo": "La ciberseguridad domina un mapa de riesgos empresariales cada vez más interconectados",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-ciberseguridad-domina-un-mapa-de-riesgos-empresariales-cada-vez-mas-interconectados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T06:40:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AFTFIHH3G5DYNH7NPTTAMQKHUA.jpg?auth=5915d5fab2c758620c9b34080c021e6524f9d0ce2e8a936738faf39529d298c1"
+  },
+  {
+   "titulo": "Empresas chinas habrían influido en las condiciones de EEUU para la venta de chips de IA de Nvidia, según el Congreso",
+   "enlace": "https://www.europapress.es/internacional/noticia-empresas-chinas-habrian-influido-condiciones-eeuu-venta-chips-ia-nvidia-congreso-20261203073002.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T06:30:02+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203073002_120.jpg"
+  },
   {
    "titulo": "Ola Källenius, presidente de la patronal europea del automóvil: “El sector requiere más inversión que en los últimos cien años”",
    "enlace": "https://elpais.com/economia/2026-12-03/olla-kallenius-presidente-de-la-patronal-europea-del-automovil-el-sector-requiere-mas-inversion-que-en-los-ultimos-cien-anos.html",
@@ -83,15 +263,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ANKY6HMXCZC3JM3OVUOW2DGX6U.jpg?auth=d10740a5d92656de4bd1de7bce92836c02c1873b272215cd8c92afe1bb64e3ee"
   },
   {
-   "titulo": "Marriott, Wyndham, Four Seasons y Hilton y Hyatt acaparan las ‘branded residences’ en España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/marriott-wyndham-four-seasons-y-hilton-y-hyatt-acaparan-las-branded-residences-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NSRK3RMST5CYTJOUI3J2WMVI74.jpg?auth=5e57d91eb3bda45bd7a8850d582b236ac12f7ee8e2ff0694fb0f0d8946c7ed9f"
-  },
-  {
    "titulo": "InmoCaixa compra un edificio de oficinas en Madrid por 100 millones mientras negocia Torre Sarrià en Barcelona",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-03/inmocaixa-compra-un-edificio-de-oficinas-en-madrid-por-100-millones-mientras-negocia-torre-sarria-en-barcelona.html",
    "fuente": "Cinco Días",
@@ -99,6 +270,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/STH4WLM6MRI3XKXK5NWQ4J3PM4.jpg?auth=e8168a166fed1fd0189a7628566d06b258252b003fe863ecb51487156f9dcbc4"
+  },
+  {
+   "titulo": "Marriott, Wyndham, Four Seasons, Hilton y Hyatt acaparan las ‘branded residences’ en España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/marriott-wyndham-four-seasons-y-hilton-y-hyatt-acaparan-las-branded-residences-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NSRK3RMST5CYTJOUI3J2WMVI74.jpg?auth=5e57d91eb3bda45bd7a8850d582b236ac12f7ee8e2ff0694fb0f0d8946c7ed9f"
   },
   {
    "titulo": "Grifols amplía la drástica renovación de su consejo desde la crisis Gotham con la salida de Nacho Abia",
@@ -344,15 +524,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962414655852.jpg"
   },
   {
-   "titulo": "De Cos, alineado con la postura del BCE ante la crisis por la guerra de Irán",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cos-alineado-postura-bce-crisis-guerra-iran-20261202204956.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T19:49:56+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202204956_120.jpg"
-  },
-  {
    "titulo": "Jainaga y sus socios quieren controlar el consejo de Azkoyen con diez de sus quince miembros",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-02/jainaga-y-sus-socios-quieren-controlar-el-consejo-de-azkoyen-con-diez-de-sus-quince-miembros.html",
    "fuente": "Cinco Días",
@@ -369,177 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/O7BW5XAKDNDSZK53VWQYCCFPAU.JPG?auth=0b496b4b81c4ebb7c12042c86ffdc597abc1f39bccd6b330da143b13444b2811"
-  },
-  {
-   "titulo": "El consejo de Azkoyen respalda la oferta de la opa de Jainaga y el Gobierno vasco de 10 euros por título",
-   "enlace": "https://www.expansion.com/empresas/2026/12/02/consejo-azkoyen-respalda-oferta-opa-jainaga-gobierno-vasco-10-euros-titulo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T18:41:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962368826818.jpg"
-  },
-  {
-   "titulo": "Vanguard apuesta por Europa para diversificar en 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/vanguard-apuesta-europa-diversificar-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T18:40:28+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962368151465.jpg"
-  },
-  {
-   "titulo": "EEUU celebra los 100 primeros días de la operación 'Paria Económico': \"La economía iraní está devastada\"",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-eeuu-celebra-100-primeros-dias-operacion-paria-economico-economia-irani-devastada-20261202193606.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T18:36:06+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202193606_120.jpg"
-  },
-  {
-   "titulo": "Arcano aconseja destinar el 50-70% de la cartera a activos europeos en 2027",
-   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/02/arcano-aconseja-destinar-50-70-cartera-activos-europeos-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T18:13:35+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962352051465.jpg"
-  },
-  {
-   "titulo": "Quiénes son los herederos de la inmensa fortuna de Warren Buffett",
-   "enlace": "https://www.expansion.com/economia/2026/12/02/quienes-son-herederos-inmensa-fortuna-warren-buffett.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T17:51:42+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962338922302.jpg"
-  },
-  {
-   "titulo": "Moody’s alerta del riesgo de que los planes de PP y Vox encarezcan la vivienda",
-   "enlace": "https://elpais.com/economia/2026-12-02/moodys-alerta-del-riesgo-de-que-los-planes-de-pp-y-vox-encarezcan-la-vivienda.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T17:51:18+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/S6TA5WC7OBH3PO2LQL3H7REPII.jpg?auth=eb205298084b756b4020cb22f3737ac0b068f1c5304ed3c9f48099bfb7253471"
-  },
-  {
-   "titulo": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-02T17:30:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Bruselas propone que la UE refuerce sus reservas de diésel y queroseno",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/02/bruselas-propone-ue-refuerce-reservas-diesel-queroseno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T17:26:53+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962324055007.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 sostiene los 19.600 puntos, con un alza del 0,91%, en el día de Inditex",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sostiene-19600-puntos-alza-091-dia-inditex-20261202181901.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T17:19:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202181901_120.jpg"
-  },
-  {
-   "titulo": "La IA convierte el Black Friday en un momento aún más oscuro para los minoristas",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/02/ia-convierte-black-friday-momento-aun-oscuro-minoristas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T17:15:15+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962317051465.jpg"
-  },
-  {
-   "titulo": "El Supremo admite los recursos contra el decreto de centros de datos",
-   "enlace": "https://www.expansion.com/empresas/2026/12/02/supremo-admite-recursos-decreto-centros-datos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T17:03:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962309935068.png"
-  },
-  {
-   "titulo": "Vía libre a la opa de Intesa Sanpaolo sobre MPS, pero con condiciones",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/02/via-libre-opa-intesa-sanpaolo-sobre-mps-condiciones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T17:03:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962309987780.jpg"
-  },
-  {
-   "titulo": "Orange aplicará una subida media a sus tarifas del 3% en 2027, por debajo del incremento anterior",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/orange-aplicara-una-subida-media-del-3-en-2027-por-debajo-del-incremento-anterior.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T17:00:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AS3FLMAZVJDWJNCY2SB2SF7QOM.jpg?auth=329d1106513270a04d856afa897f6e869916a9f8f642faf9f54b45cfa80d2326"
-  },
-  {
-   "titulo": "El legado de Warren Buffett: cómo se convirtió en un referente de la inversión y cuáles son sus reglas para invertir",
-   "enlace": "https://www.europapress.es/economia/noticia-legado-warren-buffett-convirtio-referente-inversion-cuales-son-reglas-invertir-20261202175657.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T16:56:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202175657_120.jpg"
-  },
-  {
-   "titulo": "Inditex sortea los efectos del conflicto en Irán con récord de ventas y beneficios hasta el tercer trimestre",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T16:52:45+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EVT3M3ER2NBOPGSYP4M6YIUTO4.png?auth=4cfa9f6058edaf79f908e08ce273f7bdfe2dba57d4d6addcedb4fd38edb1f057"
-  },
-  {
-   "titulo": "Armengol (Sabadell) se muestra “esperanzado” de que el PP elimine el impuesto a la banca",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/02/armengol-sabadell-muestra-esperanzado-pp-elimine-impuesto-banca.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T16:48:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962300938723.jpg"
-  },
-  {
-   "titulo": "Amancio Ortega invertirá 280 millones en un edificio de oficinas y tiendas en la zona de lujo de Fráncfort",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/amancio-ortega-invertira-280-millones-en-un-edificio-de-oficinas-y-tiendas-en-la-zona-de-lujo-de-francfort.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T16:19:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/COQBIRIGYBCDVEYRPW2X4P4LH4.jpg?auth=db5bfe5d4c6511bb5f3e68c3744f6b7bfff3fcae910bcadff12bd6b079fc72d8"
-  },
-  {
-   "titulo": "MG, BYD, Omoda, Leapmotor y Geely disparan las ventas de coches chinos en España",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/02/mg-byd-omoda-leapmotor-geely-disparan-ventas-coches-chinos-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T16:17:45+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962282438723.jpg"
-  },
-  {
-   "titulo": "El Supremo confirma las condenas a tres años de prisión a la excúpula de iDental por fraude a la Seguridad Social",
-   "enlace": "https://elpais.com/economia/2026-12-02/el-supremo-confirma-las-condenas-a-tres-anos-de-prision-a-la-excupula-de-idental-por-fraude-a-la-seguridad-social.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T16:06:48+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C6C3OIV4MS46VVE2QS7TBYBVX4.jpg?auth=16ce04bf2b6c1fc524f6b3d828a7f64d97c0da696dc3bae663b708e2e5c2ae9c"
   }
  ],
  "cambio": {
