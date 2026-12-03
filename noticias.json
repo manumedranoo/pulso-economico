@@ -1,6 +1,150 @@
 {
- "actualizado": "2026-12-02T22:59:05+00:00",
+ "actualizado": "2026-12-03T01:07:02+00:00",
  "noticias": [
+  {
+   "titulo": "Las inversiones 'value' dan un sorpasso histórico a las de crecimiento",
+   "enlace": "https://www.expansion.com/mercados/2026/12/03/inversiones-value-dan-sorpasso-historico-crecimiento.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:57:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962594238723.jpg"
+  },
+  {
+   "titulo": "Santander y BBVA prestan 85.600 millones a las grandes empresas de EEUU",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/03/santander-bbva-prestan-85-600-millones-grandes-empresas-eeuu.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:56:37+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962593811548.jpg"
+  },
+  {
+   "titulo": "La historia marca la fecha final al 'rally' de la IA en Bolsa",
+   "enlace": "https://www.expansion.com/mercados/2026/12/03/historia-marca-fecha-final-rally-ia-bolsa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:20:41+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962572225517.jpg"
+  },
+  {
+   "titulo": "El decreto ‘Maricarmen’ frena 5.500 millones de inversión en vivienda",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/03/decreto-maricarmen-frena-5-500-millones-inversion-vivienda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:20:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962572064028.jpg"
+  },
+  {
+   "titulo": "Guía para propietarios: cómo actuar ante una regulación del alquiler con los días contados",
+   "enlace": "https://www.expansion.com/economia/2026/12/03/guia-propietarios-actuar-regulacion-alquiler-dias-contados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:20:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962572034310.jpg"
+  },
+  {
+   "titulo": "La subida de las pensiones con el IPC dispara el coste: casi 250.000 millones en 2027",
+   "enlace": "https://www.expansion.com/economia/2026/12/03/subida-pensiones-ipc-dispara-coste-250-000-millones-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:20:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571979062.jpg"
+  },
+  {
+   "titulo": "Adiós a Buffett, el maestro de la inversión que hizo ganar 700 dólares por cada centavo",
+   "enlace": "https://www.expansion.com/mercados/2026/12/03/adios-buffett-maestro-inversion-hizo-ganar-700-dolares-centavo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:19:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571819480.jpg"
+  },
+  {
+   "titulo": "“La nueva estrategia de seguridad energética de la UE aliviará la presión de los precios”",
+   "enlace": "https://www.expansion.com/economia/2026/12/03/nueva-estrategia-seguridad-energetica-ue-aliviara-presion-precios.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:19:43+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571776682.jpg"
+  },
+  {
+   "titulo": "El BCE, partidario de subir tipos, según el economista jefe",
+   "enlace": "https://www.expansion.com/mercados/2026/12/03/bce-partidario-subir-tipos-economista-jefe.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:19:36+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571644596.jpg"
+  },
+  {
+   "titulo": "Warren Buffett: “Le echaremos muchísimo de menos”, dicen Gates y Dimon",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/03/warren-buffett-le-echaremos-muchisimo-dicen-gates-dimon.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:12:39+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962567519480.jpg"
+  },
+  {
+   "titulo": "Maslow Capital alcanza en España los 500 millones de financiación",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/03/maslow-capital-alcanza-espana-500-millones-financiacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:02:26+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962561375086.jpg"
+  },
+  {
+   "titulo": "Changan nombra a dos codirectores para su desembarco en España",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/03/changan-nombra-dos-codirectores-desembarco-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T00:01:46+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962560955007.jpg"
+  },
+  {
+   "titulo": "Asterion encarga a BBVA el proceso de venta de Axion por 300 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/03/asterion-encarga-bbva-proceso-venta-axion-300-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T23:44:19+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962550476935.jpg"
+  },
+  {
+   "titulo": "Santander reordena el negocio de ‘leasing’ para reducir costes",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/03/santander-reordena-negocio-leasing-reducir-costes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T23:14:21+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962532579062.jpg"
+  },
+  {
+   "titulo": "La mutación del empleo en tiempos de la IA: 16 millones menos de puestos de oficina y 30 millones más en sanidad y construcción",
+   "enlace": "https://elpais.com/economia/2026-12-03/la-mutacion-del-empleo-en-tiempos-de-la-ia-16-millones-menos-de-puestos-de-oficina-y-30-millones-mas-en-sanidad-y-construccion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-02T23:01:00+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JHCYLRIQ4ZEYND4V53VQOWSJZ4.jpg?auth=4fba3b61fea8b41c74bcebdb224e8d19e67d51b69652f36f84b2879477e48b30"
+  },
+  {
+   "titulo": "BlackRock, optimista con las acciones estadounidenses",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/02/blackrock-optimista-acciones-estadounidenses.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-02T22:59:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962523764609.jpg"
+  },
   {
    "titulo": "Plus Ultra prevé presentar el concurso de acreedores este viernes y admite que no puede pagar las nóminas",
    "enlace": "https://www.europapress.es/economia/noticia-plus-ultra-preve-presentar-concurso-acreedores-viernes-admite-no-puede-pagar-nominas-20261202233046.html",
@@ -396,150 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962143261320.jpg"
-  },
-  {
-   "titulo": "Indexa Capital salta al Mercado Continuo con el foco en adquisiciones",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/indexa-capital-salta-mercado-continuo-foco-adquisiciones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T12:25:06+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962142963837.jpg"
-  },
-  {
-   "titulo": "Warren Buffett: El mejor inversor de todos los tiempos",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/warren-buffett-mejor-inversor-todos-tiempos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T12:16:44+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962137820972.jpg"
-  },
-  {
-   "titulo": "Ignacio Solsona, abogado experto en pensiones, sobre el subsidio para mayores de 52 años en 2027: \"Cuentan para el límite de rentas los alquileres, los dividendos y las cuentas remuneradas\"",
-   "enlace": "https://www.expansion.com/economia/2026/12/02/ignacio-solsona-abogado-experto-pensiones-sobre-subsidio-mayores-52-anos-2027-cuentan-limite-rentas-alquileres-dividendos-cuentas-remuneradas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T12:12:40+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962135464609.png"
-  },
-  {
-   "titulo": "Acciona gana un contrato de 1.960 millones que ha amasado durante casi tres años en el metro de Toronto",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/acciona-gana-un-contrato-de-1960-millones-en-el-metro-de-toronto.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T11:34:50+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6YT33Y2VKNATLKAWMYPR7FEIUM.jpg?auth=4b5710a50f6708cd8c6c01234302b60b1ee6d71baf035e2adcf7e3fae7c96056"
-  },
-  {
-   "titulo": "Relevo generacional en Lactalis: con 28 años, Thomas Besnier da el primer paso para tomar las riendas del gigante lácteo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/relevo-generacional-en-lactalis-con-28-anos-thomas-besnier-da-el-primer-paso-para-tomar-las-riendas-del-gigante-lacteo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T11:31:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/26O3LLEM65DFZIICOJAWFKDEAQ.jpg?auth=6b66d3a02ec25ecaf9f17fe815624b8af68119ceceb6bf850adde449c8fab3b4"
-  },
-  {
-   "titulo": "Acciona se alza con un contrato del Metro de Toronto por 1.960 millones",
-   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/02/acciona-alza-contrato-metro-toronto-1-960-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T11:27:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945269417737.jpg"
-  },
-  {
-   "titulo": "Las frases más célebres de Warren Buffet: \"Regla número uno: nunca pierdas dinero, regla número dos: nunca olvides la regla número uno\"",
-   "enlace": "https://www.expansion.com/inversion/2026/12/02/frases-celebres-warren-buffet-regla-numero-nunca-pierdas-dinero-regla-numero-dos-nunca-olvides-regla-numero.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T11:21:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962104529259.jpg"
-  },
-  {
-   "titulo": "Warren Buffett: la integridad y el sentido común baten al mercado",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/warren-buffett-integridad-sentido-comun-baten-mercado.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T11:18:09+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962102844596.jpg"
-  },
-  {
-   "titulo": "La oportunidad para cambiar el modelo económico",
-   "enlace": "https://www.expansion.com/opinion/2026/12/02/oportunidad-cambiar-modelo-economico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T11:05:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962094933793.jpg"
-  },
-  {
-   "titulo": "La provisionalidad de los incentivos al alquiler",
-   "enlace": "https://www.expansion.com/opinion/2026/12/02/provisionalidad-incentivos-alquiler.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T10:42:33+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962081463837.jpg"
-  },
-  {
-   "titulo": "Indra se asocia con Inveready para crear un fondo de inversión en defensa de 300 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/indra-se-asocia-con-inveready-para-crear-un-fondo-de-inversion-en-defensa-de-300-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T10:35:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WXWOBXMJ4NDA5KFIHGBXANVG2U.JPG?auth=b6ace18a9ce93d7e9306a92d5b6ce5b0676377f497eac0bf9d19bb7a68588faf"
-  },
-  {
-   "titulo": "¿De qué ha muerto Warren Buffett? Lo que se sabe",
-   "enlace": "https://www.expansion.com/inversion/2026/12/02/muerto-warren-buffett.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T10:32:36+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962075450419.jpg"
-  },
-  {
-   "titulo": "Pontegadea ultima comprar en Fráncfort un edificio de oficinas y comercial por 280 millones",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/02/pontegadea-ultima-comprar-francfort-edificio-oficinas-comercial-280-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T10:31:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962074525683.jpg"
-  },
-  {
-   "titulo": "Hisdesat (Indra) se alía con el operador de satélites de Omán para proyectos de observación de la Tierra",
-   "enlace": "https://www.expansion.com/empresas/2026/12/02/hisdesat-indra-alia-operador-satelites-oman-proyectos-observacion-tierra.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T10:11:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Indra e Inveready crean un fondo de 300 millones para invertir en tecnologías de Defensa",
-   "enlace": "https://www.expansion.com/empresas/2026/12/02/indra-e-inveready-crean-fondo-300-millones-invertir-tecnologias-defensa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T10:00:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962056087560.jpg"
-  },
-  {
-   "titulo": "Inditex destaca los \"sólidos\" resultados y oportunidades de crecimiento pese al conflicto de Oriente Medio",
-   "enlace": "https://www.europapress.es/economia/noticia-inditex-destaca-solidos-resultados-oportunidades-crecimiento-pese-conflicto-oriente-medio-20261202104619.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T09:46:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202104619_120.jpg"
   }
  ],
  "cambio": {
