@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-03T22:00:20+00:00",
+ "actualizado": "2026-12-03T23:54:48+00:00",
  "noticias": [
+  {
+   "titulo": "El turismo exige mejorar las infraestructuras para sostener 100 millones de turistas al año",
+   "enlace": "https://www.expansion.com/economia/2026/12/04/turismo-exige-mejorar-infraestructuras-sostener-100-millones-turistas-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:09:58+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963393864028.jpg"
+  },
   {
    "titulo": "BBVA Research: buenos augurios para la economía catalana pero con deberes pendientes",
    "enlace": "https://www.expansion.com/catalunya/2026/12/03/bbva-research-buenos-augurios-economia-catalana-deberes-pendientes.html",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203103052_120.jpg"
-  },
-  {
-   "titulo": "Amper y el fondo de Pablo Casado compran el 80% de la firma de radares ART por 32 millones",
-   "enlace": "https://www.expansion.com/empresas/2026/12/03/amper-fondo-pablo-casado-compran-80-firma-radares-art-32-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T09:02:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962885544340.jpg"
   }
  ],
  "cambio": {
