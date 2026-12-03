@@ -1,6 +1,141 @@
 {
- "actualizado": "2026-12-03T03:44:32+00:00",
+ "actualizado": "2026-12-03T06:30:45+00:00",
  "noticias": [
+  {
+   "titulo": "Ola Källenius, presidente de la patronal europea del automóvil: “El sector requiere más inversión que en los últimos cien años”",
+   "enlace": "https://elpais.com/economia/2026-12-03/olla-kallenius-presidente-de-la-patronal-europea-del-automovil-el-sector-requiere-mas-inversion-que-en-los-ultimos-cien-anos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EXAVL2OV6NDIJGTRWUQRTJQCMU.jpg?auth=19cb7ce997283a4e49fe3774509faeb2c3eadaf3fdac05c90ede72d4729fef9a"
+  },
+  {
+   "titulo": "¿En qué trabajan los extranjeros regularizados? Del 18% de la hostelería al 5% de la industria",
+   "enlace": "https://elpais.com/economia/2026-12-03/en-que-trabajan-los-extranjeros-regularizados-del-18-de-la-hosteleria-al-5-de-la-industria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5NTHE6YWI5CW7HCK7GGU6TVTLM.jpg?auth=d4de5333332295d4996faee21dedd7f62fd7c42d3510e6943364cb3711c5606b"
+  },
+  {
+   "titulo": "Buffett, el inversor que se enamoró de Apple antes de que fuera la mayor compañía del mundo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/buffett-el-inversor-que-se-enamoro-de-apple-antes-de-que-fuera-la-mayor-compania-del-mundo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:30:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SFIRAGC6WBGG7E57E646UTNNZI.png?auth=5ac4884b7d5b7df17ac8c6e2f4c88d7a56a246c16a01539f429aec5b07c9dfdb"
+  },
+  {
+   "titulo": "Cloud y Olé: el guardián digital de las empresas",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-03/cloud-y-ole-el-guardian-digital-de-las-empresas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GNF6KLHWABBY3IFLOK4U47RT3Y.jpg?auth=4a15501b9dd8b995e9d647bfeb917834ea653e7a85ad402e563ffbfc704c02d5"
+  },
+  {
+   "titulo": "Hemos colocado cámaras en el edificio. ¿Cómo podemos saber si vulneramos la ley de protección de datos?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-03/hemos-colocado-camaras-en-el-edificio-como-podemos-saber-si-vulneramos-la-ley-de-proteccion-de-datos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KN7AI5U2R7EJOR4SOZ2M7IQ6JI.jpg?auth=8031a0a7d9b25f9e0434d7939d5f031acc572e759982b876cb6a168f946b6adc"
+  },
+  {
+   "titulo": "Vale La Pierna, la agencia publicitaria que redefine la discapacidad en el deporte de élite",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-03/vale-la-pierna-la-agencia-publicitaria-que-normaliza-la-discapacidad-en-el-deporte-de-elite.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P4FPF4DWFZEW7GAEIHNW2AEOBE.jpg?auth=d568cd88f152ee2a71926e3c5b73bf4985febea91dbb255fb24cbf63127a8cb2"
+  },
+  {
+   "titulo": "Así será la nueva tienda de Uniqlo en Madrid: casi 1.000 metros cuadrados y apertura en primavera",
+   "enlace": "https://elpais.com/economia/2026-12-03/asi-sera-la-nueva-tienda-de-uniqlo-en-madrid-casi-1000-metros-cuadrados-y-apertura-en-primavera.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SR5V7X7DWFAM5K6TJE22UKEPP4.png?auth=f19401796ff13550872e04d50d6e05c74fb3ccf027331c4f856ae53682719447"
+  },
+  {
+   "titulo": "La quiebra de la ‘low cost’ Norse refuerza el ciclo de concentración del transporte aéreo en Europa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-quiebra-de-la-low-cost-norse-refuerza-el-ciclo-de-concentracion-del-transporte-aereo-en-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5R42XSDREVILVFS2KRJDMVMGL4.jpg?auth=017ba8e8212283b29b828859be4608212af38fa9a0844a2ac158035521bfefa6"
+  },
+  {
+   "titulo": "El automóvil español se juega inversiones por más de 25.000 millones en el eléctrico: sus peticiones al nuevo Gobierno",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/el-automovil-espanol-se-juega-inversiones-por-mas-de-25000-millones-en-el-electrico-sus-peticiones-al-nuevo-gobierno.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ANKY6HMXCZC3JM3OVUOW2DGX6U.jpg?auth=d10740a5d92656de4bd1de7bce92836c02c1873b272215cd8c92afe1bb64e3ee"
+  },
+  {
+   "titulo": "Marriott, Wyndham, Four Seasons y Hilton y Hyatt acaparan las ‘branded residences’ en España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/marriott-wyndham-four-seasons-y-hilton-y-hyatt-acaparan-las-branded-residences-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NSRK3RMST5CYTJOUI3J2WMVI74.jpg?auth=5e57d91eb3bda45bd7a8850d582b236ac12f7ee8e2ff0694fb0f0d8946c7ed9f"
+  },
+  {
+   "titulo": "InmoCaixa compra un edificio de oficinas en Madrid por 100 millones mientras negocia Torre Sarrià en Barcelona",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/inmocaixa-compra-un-edificio-de-oficinas-en-madrid-por-100-millones-mientras-negocia-torre-sarria-en-barcelona.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/STH4WLM6MRI3XKXK5NWQ4J3PM4.jpg?auth=e8168a166fed1fd0189a7628566d06b258252b003fe863ecb51487156f9dcbc4"
+  },
+  {
+   "titulo": "Grifols amplía la drástica renovación de su consejo desde la crisis Gotham con la salida de Nacho Abia",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/grifols-amplia-la-drastica-renovacion-de-su-consejo-desde-la-crisis-gotham-con-la-salida-de-nacho-abia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RDQKCRYBPRC4ZC23GQZDBDMSCM.jpg?auth=6baaf5c2608dc170768897a05d3e754aef3073bc922be97ed0531765ff8e27c3"
+  },
+  {
+   "titulo": "Inditex acelera el crecimiento pese a sufrir el mayor alza de costes en más de tres años",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/inditex-acelera-el-crecimiento-pese-a-sufrir-el-mayor-alza-de-costes-en-mas-de-tres-anos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YDN3BZTN7JHBTAZ45TZ7DHUS64.png?auth=105517addb63548adfd84eb2f294a570963e497d5d9ea775388d02e92ad8c0ae"
+  },
+  {
+   "titulo": "La industria de defensa, a la espera de si Feijóo eleva el gasto hasta el 5% del PIB en línea con la OTAN",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-industria-de-defensa-a-la-espera-de-si-feijoo-eleva-el-gasto-hasta-el-5-del-pib-en-linea-con-la-otan.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YJBPK6MPUJANZFX7DZQOLFQR3Q.jpeg?auth=f6b3868424ecd082ef752862335bde9fd3b766174f30212da5fc419afb81262f"
+  },
+  {
+   "titulo": "Oliu propondrá a la junta del Sabadell continuar cuatro años más como presidente del banco",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/oliu-propondra-a-la-junta-del-sabadell-continuar-cuatro-anos-mas-como-presidente-del-banco.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O35IGSXRCVAKZB4MTH5JSJBNBI.jpg?auth=a7db822b028fdd53f867d9d9275541c6aa3a59dfa42b49b63b4882b60f1609f1"
+  },
   {
    "titulo": "Las inversiones 'value' dan un sorpasso histórico a las de crecimiento",
    "enlace": "https://www.expansion.com/mercados/2026/12/03/inversiones-value-dan-sorpasso-historico-crecimiento.html",
@@ -405,141 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C6C3OIV4MS46VVE2QS7TBYBVX4.jpg?auth=16ce04bf2b6c1fc524f6b3d828a7f64d97c0da696dc3bae663b708e2e5c2ae9c"
-  },
-  {
-   "titulo": "Philip R. Lane: Interview with Die Zeit",
-   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-02T16:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Trump y Huang no pueden salvarse el uno al otro",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/02/trump-huang-salvarse.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T15:41:35+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/12/17944983652225.jpg"
-  },
-  {
-   "titulo": "Las lecciones que el santo laico del mercado deja a la generación ‘criptobro’",
-   "enlace": "https://elpais.com/economia/2026-12-02/las-lecciones-que-el-santo-laico-del-mercado-deja-a-la-generacion-criptobro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T15:40:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7TA7ADTXGJMZJLFG5JVDJC4W2I.jpg?auth=a15a80e66719384e042e40c92bb9f852b2927eb6368ee16cf685e337a78d439e"
-  },
-  {
-   "titulo": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-02T15:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La UCO atribuye a Sánchez un papel \"relevante\" en la trama de Leire Díez y plantea investigarle",
-   "enlace": "https://www.expansion.com/economia/2026/12/02/uco-atribuye-sanchez-papel-relevante-trama-leire-diez-plantea-investigarle.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T14:05:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962203421718.jpg"
-  },
-  {
-   "titulo": "Marco Rubio pide exigir responsabilidades en caso de que los chips de Nvidia llegaran a China",
-   "enlace": "https://www.europapress.es/economia/noticia-marco-rubio-pide-exigir-responsabilidades-caso-chips-nvidia-llegaran-china-20261202143154.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T13:31:54+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202143154_120.jpg"
-  },
-  {
-   "titulo": "El Constitucional declara ilegal que Hacienda cobre intereses de demora cuando el error es de la Administración",
-   "enlace": "https://elpais.com/economia/2026-12-02/el-constitucional-declara-ilegal-que-hacienda-cobre-intereses-de-demora-cuando-el-error-es-de-la-administracion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T13:24:20+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C2VVQKHSPJDPDKELTVAWUSMDIM.jpg?auth=ad4346e61a10365c7412a2376af3a1ae8afd3c0af757f57f13e3d934f1a9a653"
-  },
-  {
-   "titulo": "El TC declara inconstitucional que Hacienda cobre intereses de demora por sus propios defectos formales",
-   "enlace": "https://www.europapress.es/economia/legal-00345/noticia-tc-declara-inconstitucional-hacienda-cobre-intereses-demora-propios-defectos-formales-20261202141757.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-02T13:17:57+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261202141757_120.jpg"
-  },
-  {
-   "titulo": "Telecom obtiene el permiso definitivo para la compra de Telefónica Argentina",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-02/telecom-obtiene-el-permiso-definitivo-para-la-compra-de-telefonica-argentina.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-02T13:16:15+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NZKROOT7OVA4LD5KM2NU5EPPWU.png?auth=253006f4a183082ce47a67575a9c5eb2232abd928b8a9ee2f646efd43e234d2c"
-  },
-  {
-   "titulo": "El oráculo de Omaha que ha hecho historia en Wall Street",
-   "enlace": "https://www.expansion.com/inversion/album/2026/12/02/oraculo-omaha-hecho-historia-wall-street.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T13:07:15+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962168244340.jpg"
-  },
-  {
-   "titulo": "La DGT desvela que ya hay más de 100 coches autónomos circulando por España",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/02/dgt-desvela-hay-100-coches-autonomos-circulando-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T13:04:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962166375086.png"
-  },
-  {
-   "titulo": "Euríbor hoy: El Euríbor continua con caídas en el arranque de diciembre",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/02/euribor-hoy-euribor-continua-caidas-arranque-diciembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T12:40:22+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962152028187.jpg"
-  },
-  {
-   "titulo": "Auren crea una nueva área de inteligencia artificial y transformación digital",
-   "enlace": "https://www.expansion.com/empresas/2026/12/02/auren-crea-nueva-area-inteligencia-artificial-transformacion-digital.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T12:30:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962146434310.jpg"
-  },
-  {
-   "titulo": "Grifols no renovará a Nacho Abia como CEO e inicia un proceso de búsqueda",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/01/grifols-renovara-nacho-abia-ceo-e-inicia-proceso-busqueda.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T12:30:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961449053096.jpg"
-  },
-  {
-   "titulo": "BBVA AM prevé rentabilidades de entre el 5% y el 16% en las bolsas en 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/02/bbva-am-preve-rentabilidades-5-16-bolsas-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-02T12:25:29+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962143261320.jpg"
   }
  ],
  "cambio": {
