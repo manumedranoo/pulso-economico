@@ -1,6 +1,114 @@
 {
- "actualizado": "2026-12-03T15:40:24+00:00",
+ "actualizado": "2026-12-03T18:07:33+00:00",
  "noticias": [
+  {
+   "titulo": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
+   "enlace": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T17:47:47+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VIWPFA24WFINVKG42TGB6QW74A.jpg?auth=441ebececced7dd47f4406f9110a7d7c63bbd140302f6210d6331f898ea18990"
+  },
+  {
+   "titulo": "Gonzalez&Co abre su buque insignia en Barcelona y tantea el modelo de franquicias",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/03/gonzalez-co-abre-buque-insignia-barcelona-tantea-modelo-franquicias.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T17:47:29+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963200463837.jpg"
+  },
+  {
+   "titulo": "Mecalux estrena un centro tecnológico de IA en la antigua sede de Duro Felguera en Gijón",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/03/mecalux-estrena-centro-tecnologico-ia-antigua-sede-duro-felguera-gijon.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T17:30:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963190444596.jpg"
+  },
+  {
+   "titulo": "Transportes anuncia el fin de las obras en la alta velocidad Madrid-Andalucía, sin fecha de reapertura",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/03/transportes-anuncia-obras-alta-velocidad-madrid-andalucia-fecha-reapertura.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T17:26:46+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963187925336.jpg"
+  },
+  {
+   "titulo": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
+   "enlace": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T17:25:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
+  },
+  {
+   "titulo": "Su aburrido fondo de renta fija puede estar convirtiéndose en una apuesta por la IA",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/03/aburrido-fondo-renta-fija-convirtiendose-apuesta-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T17:19:31+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963183613892.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 retrocede un 0,29% y roza los 19.600 puntos ante los riesgos de la IA y el cifrado",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retrocede-029-roza-19600-puntos-riesgos-ia-cifrado-20261203181428.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T17:14:28+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203181428_120.jpg"
+  },
+  {
+   "titulo": "Los concesionarios piden 800 millones en ayudas a la compra: la mitad para eléctricos y la otra para coches de combustión nuevos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/los-concesionarios-piden-800-millones-en-ayudas-a-la-compra-la-mitad-para-electricos-y-la-otra-para-coches-de-combustion-nuevos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T16:57:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2UJ65WA3LVAZLPYGF2WU2BGKMU.jpg?auth=bf0181533396ad37a8f58a2b002c4e646e01e94acdecab3fa47aedd4e1163ffe"
+  },
+  {
+   "titulo": "Ayuso confirma que aspirará a ser reelegida como presidenta del PP de Madrid",
+   "enlace": "https://www.expansion.com/economia/politica/2026/12/03/ayuso-confirma-aspirara-reelegida-presidenta-pp-madrid.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T16:42:34+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963161444340.jpg"
+  },
+  {
+   "titulo": "¿Qué queda del Trumpismo?",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/03/queda-trumpismo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T16:09:11+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963141430376.jpg"
+  },
+  {
+   "titulo": "El Supremo avala el plan nuclear del Gobierno y respalda el rechazo definitivo al cementerio en Villar de Cañas",
+   "enlace": "https://elpais.com/economia/2026-12-03/el-supremo-avala-el-plan-nuclear-del-gobierno-y-respalda-el-rechazo-definitivo-al-cementerio-en-villar-de-canas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T15:59:45+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OJLN22CRXZFOTNWEDU4C27EEQ4.jpeg?auth=16a64c19a70fe921a964fc43c306e2afc3ef44c0ace9a1ebf57d9357d6b1589e"
+  },
+  {
+   "titulo": "Aena aplaza la presentación de su plan estratégico por el cambio de Gobierno",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/03/aena-aplaza-presentacion-plan-estrategico-cambio-gobierno.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T15:36:29+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963121887560.jpg"
+  },
   {
    "titulo": "Anged vincula la mejora de sueldos en el convenio de El Corte Inglés o Ikea a revisar el complemento por incapacidad",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-03/anged-vincula-la-mejora-de-sueldos-en-el-convenio-de-el-corte-ingles-o-ikea-a-revisar-el-complemento-por-incapacidad.html",
@@ -27,15 +135,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/UMQPWWUAZFAFVOZPWZMVSQE4PQ.jpg?auth=c25bb5b7f0435c2c35c61d30ba53cbe6e31865fbd23b78ca9e21124479f5a2c9"
-  },
-  {
-   "titulo": "Anthropic se dispara un 62% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
-   "enlace": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T14:52:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VIWPFA24WFINVKG42TGB6QW74A.jpg?auth=441ebececced7dd47f4406f9110a7d7c63bbd140302f6210d6331f898ea18990"
   },
   {
    "titulo": "ING refuerza su Cuenta Nómina con cuatro planes de suscripción",
@@ -65,7 +164,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963054033793.jpg"
   },
   {
-   "titulo": "El Banco de España pide al futuro gobierno rigor fiscal para evitar daños al sistema financiero",
+   "titulo": "El Banco de España pide al futuro Gobierno rigor fiscal para evitar daños al sistema financiero",
    "enlace": "https://elpais.com/economia/2026-12-03/el-banco-de-espana-pide-al-futuro-gobierno-rigor-fiscal-para-evitar-danos-al-sistema-financiero.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-03T13:31:53+00:00",
@@ -119,7 +218,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/RGLCMS7QDNOT7OWC3S6H7C4T5I.jpg?auth=0cd7fe97ad0875c832d38e6fe310158aaac1d29c4c21cf7fc4c878e9e9cea8e9"
   },
   {
-   "titulo": "El ‘hub’ de innovación de Repsol, Iberia y ArcelorMittal valida cinco tecnologías para descarbonizar la industria",
+   "titulo": "El ‘hub’ de innovación de Repsol, Iberia, ArcelorMittal y Holcim valida cinco tecnologías para descarbonizar la industria",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-03/el-hub-de-innovacion-de-repsol-iberia-y-arcelormittal-valida-cinco-tecnologias-para-descarbonizar-la-industria.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-03T13:09:36+00:00",
@@ -252,15 +351,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962974063837.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 corrige un 0,75% en la media sesión y se apoya en los 19.500 puntos",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-corrige-075-media-sesion-apoya-19500-puntos-20261203121807.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T11:18:07+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203121807_120.jpg"
   },
   {
    "titulo": "Bruselas detecta “millones de estafas” en Facebook e Instagram y amenaza a Meta con una multa millonaria",
@@ -450,96 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203083418_120.jpg"
-  },
-  {
-   "titulo": "El Dax 40 vuelve a apoyarse en el soporte de largo plazo",
-   "enlace": "https://www.expansion.com/mercados/2026/12/03/dax-40-vuelve-apoyarse-soporte-plazo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T07:06:52+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962815992940.jpg"
-  },
-  {
-   "titulo": "La ciberseguridad domina un mapa de riesgos empresariales cada vez más interconectados",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-ciberseguridad-domina-un-mapa-de-riesgos-empresariales-cada-vez-mas-interconectados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T06:40:55+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFTFIHH3G5DYNH7NPTTAMQKHUA.jpg?auth=5915d5fab2c758620c9b34080c021e6524f9d0ce2e8a936738faf39529d298c1"
-  },
-  {
-   "titulo": "Empresas chinas habrían influido en las condiciones de EEUU para la venta de chips de IA de Nvidia, según el Congreso",
-   "enlace": "https://www.europapress.es/internacional/noticia-empresas-chinas-habrian-influido-condiciones-eeuu-venta-chips-ia-nvidia-congreso-20261203073002.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T06:30:02+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203073002_120.jpg"
-  },
-  {
-   "titulo": "Ola Källenius, presidente de la patronal europea del automóvil: “El sector requiere más inversión que en los últimos cien años”",
-   "enlace": "https://elpais.com/economia/2026-12-03/olla-kallenius-presidente-de-la-patronal-europea-del-automovil-el-sector-requiere-mas-inversion-que-en-los-ultimos-cien-anos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EXAVL2OV6NDIJGTRWUQRTJQCMU.jpg?auth=19cb7ce997283a4e49fe3774509faeb2c3eadaf3fdac05c90ede72d4729fef9a"
-  },
-  {
-   "titulo": "¿En qué trabajan los extranjeros regularizados? Del 18% de la hostelería al 5% de la industria",
-   "enlace": "https://elpais.com/economia/2026-12-03/en-que-trabajan-los-extranjeros-regularizados-del-18-de-la-hosteleria-al-5-de-la-industria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5NTHE6YWI5CW7HCK7GGU6TVTLM.jpg?auth=d4de5333332295d4996faee21dedd7f62fd7c42d3510e6943364cb3711c5606b"
-  },
-  {
-   "titulo": "Buffett, el inversor que se enamoró de Apple antes de que fuera la mayor compañía del mundo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/buffett-el-inversor-que-se-enamoro-de-apple-antes-de-que-fuera-la-mayor-compania-del-mundo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:30:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SFIRAGC6WBGG7E57E646UTNNZI.png?auth=5ac4884b7d5b7df17ac8c6e2f4c88d7a56a246c16a01539f429aec5b07c9dfdb"
-  },
-  {
-   "titulo": "Cloud y Olé: el guardián digital de las empresas",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-03/cloud-y-ole-el-guardian-digital-de-las-empresas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GNF6KLHWABBY3IFLOK4U47RT3Y.jpg?auth=4a15501b9dd8b995e9d647bfeb917834ea653e7a85ad402e563ffbfc704c02d5"
-  },
-  {
-   "titulo": "Hemos colocado cámaras en el edificio. ¿Cómo podemos saber si vulneramos la ley de protección de datos?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-03/hemos-colocado-camaras-en-el-edificio-como-podemos-saber-si-vulneramos-la-ley-de-proteccion-de-datos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KN7AI5U2R7EJOR4SOZ2M7IQ6JI.jpg?auth=8031a0a7d9b25f9e0434d7939d5f031acc572e759982b876cb6a168f946b6adc"
-  },
-  {
-   "titulo": "Vale La Pierna, la agencia publicitaria que redefine la discapacidad en el deporte de élite",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-03/vale-la-pierna-la-agencia-publicitaria-que-normaliza-la-discapacidad-en-el-deporte-de-elite.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P4FPF4DWFZEW7GAEIHNW2AEOBE.jpg?auth=d568cd88f152ee2a71926e3c5b73bf4985febea91dbb255fb24cbf63127a8cb2"
-  },
-  {
-   "titulo": "Así será la nueva tienda de Uniqlo en Madrid: casi 1.000 metros cuadrados y apertura en primavera",
-   "enlace": "https://elpais.com/economia/2026-12-03/asi-sera-la-nueva-tienda-de-uniqlo-en-madrid-casi-1000-metros-cuadrados-y-apertura-en-primavera.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SR5V7X7DWFAM5K6TJE22UKEPP4.png?auth=f19401796ff13550872e04d50d6e05c74fb3ccf027331c4f856ae53682719447"
   }
  ],
  "cambio": {
