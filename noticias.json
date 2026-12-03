@@ -1,6 +1,195 @@
 {
- "actualizado": "2026-12-03T12:28:39+00:00",
+ "actualizado": "2026-12-03T15:40:24+00:00",
  "noticias": [
+  {
+   "titulo": "Anged vincula la mejora de sueldos en el convenio de El Corte Inglés o Ikea a revisar el complemento por incapacidad",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/anged-vincula-la-mejora-de-sueldos-en-el-convenio-de-el-corte-ingles-o-ikea-a-revisar-el-complemento-por-incapacidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T15:26:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VXU5WSHZLNIRVLLRLXT2XWIDWA.jpg?auth=fc22444ed2142d53c9d4ba6cd71dd65b42e356c03a26ffb37b970528f971b91c"
+  },
+  {
+   "titulo": "Jensen Huang: “Nvidia no ha vendido chips restringidos a ningún cliente que sospechara que estaba desviándolos a China”",
+   "enlace": "https://www.expansion.com/empresas/2026/12/03/jensen-huang-nvidia-vendido-chips-restringidos-cliente-sospechara-desviandolos-china.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T15:26:40+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963115947349.jpg"
+  },
+  {
+   "titulo": "ING activa sus planes de suscripción en España y mantiene el pulso a los neobancos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/ing-activa-sus-planes-de-suscripcion-en-espana-y-mantiene-el-pulso-a-los-neobancos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T15:22:56+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UMQPWWUAZFAFVOZPWZMVSQE4PQ.jpg?auth=c25bb5b7f0435c2c35c61d30ba53cbe6e31865fbd23b78ca9e21124479f5a2c9"
+  },
+  {
+   "titulo": "Anthropic se dispara un 62% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
+   "enlace": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T14:52:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VIWPFA24WFINVKG42TGB6QW74A.jpg?auth=441ebececced7dd47f4406f9110a7d7c63bbd140302f6210d6331f898ea18990"
+  },
+  {
+   "titulo": "ING refuerza su Cuenta Nómina con cuatro planes de suscripción",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/03/ing-refuerza-cuenta-nomina-cuatro-planes-suscripcion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T14:01:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963064650419.jpg"
+  },
+  {
+   "titulo": "El jefe de Tecnología de la banca retail de Santander ficha por Nexi",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/03/jefe-tecnologia-banca-retail-santander-ficha-nexi.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T13:49:07+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963057387780.jpg"
+  },
+  {
+   "titulo": "Las marcas chinas ya tienen 1.300 concesionarios en España, un cuarto del total",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/03/marcas-chinas-1-300-concesionarios-espana-cuarto-total.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T13:43:30+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963054033793.jpg"
+  },
+  {
+   "titulo": "El Banco de España pide al futuro gobierno rigor fiscal para evitar daños al sistema financiero",
+   "enlace": "https://elpais.com/economia/2026-12-03/el-banco-de-espana-pide-al-futuro-gobierno-rigor-fiscal-para-evitar-danos-al-sistema-financiero.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T13:31:53+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FVYIVCWWDBHJPLDXY4ALMAOVXA.jpg?auth=9b7a6911bab8c8b8c60047a51066c8483dde910732fe6fb8dbea260f05061e71"
+  },
+  {
+   "titulo": "Las ventas de coches subirán un 1% en 2027 por el cupo a los modelos híbridos",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/03/ventas-coches-subiran-1-2027-cupo-modelos-hibridos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T13:30:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963046020972.jpg"
+  },
+  {
+   "titulo": "Amazon calienta su carrera espacial con un acuerdo con Blue Origin para 120 nuevos lanzamientos y 5.000 satélites",
+   "enlace": "https://elpais.com/economia/2026-12-03/amazon-calienta-su-carrera-espacial-con-un-acuerdo-con-blue-origin-para-120-nuevos-lanzamientos-y-5000-satelites.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T13:27:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UVIZ4L3INFP23I4QLTWLY4DZ7E.jpg?auth=e6a2f2668d038b05bf952a35780ea995421b5c5d9dcf8d6eb9cad0a48fd20567"
+  },
+  {
+   "titulo": "Ibosa compra las dos primeras parcelas residenciales de Madrid Nuevo Norte",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/03/ibosa-compra-dos-primeras-parcelas-residenciales-madrid-nuevo-norte.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T13:24:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963042676935.jpg"
+  },
+  {
+   "titulo": "El bitcoin cae a mínimos de 2024 y toca los 51.000 dólares ante las dudas sobre la seguridad cripto",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bitcoin-cae-minimos-2024-toca-51000-dolares-dudas-seguridad-cripto-20261203142357.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T13:23:57+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203142357_120.jpg"
+  },
+  {
+   "titulo": "El Santander crea un nuevo vehículo para construir viviendas junto al fondo Patron Capital",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/el-santander-crea-un-nuevo-vehiculo-para-construir-viviendas-junto-al-fondo-patron-capital.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T13:20:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RGLCMS7QDNOT7OWC3S6H7C4T5I.jpg?auth=0cd7fe97ad0875c832d38e6fe310158aaac1d29c4c21cf7fc4c878e9e9cea8e9"
+  },
+  {
+   "titulo": "El ‘hub’ de innovación de Repsol, Iberia y ArcelorMittal valida cinco tecnologías para descarbonizar la industria",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/el-hub-de-innovacion-de-repsol-iberia-y-arcelormittal-valida-cinco-tecnologias-para-descarbonizar-la-industria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T13:09:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AQSHBV2PW5GCZEACMTRB2TW7AE.jpg?auth=29112d02c972191df0be1235c8fe716d9c820f18dd10dcbb7b57a5ae82491118"
+  },
+  {
+   "titulo": "Ibosa se adjudica los primeros suelos para vivienda de Madrid Nuevo Norte",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/ibosa-se-adjudica-los-primeros-suelos-para-vivienda-de-madrid-nuevo-norte.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T13:06:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CLN2DSWA7FAP5FIROTHJWAUNQQ.jpg?auth=1bc8961a440bcba28546632e02b7adeaa63074bd2fcbdaab93460f8d66e8537c"
+  },
+  {
+   "titulo": "Puente de diciembre en España: en qué comunidades será festivo el lunes 7",
+   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T13:04:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
+  },
+  {
+   "titulo": "Euríbor hoy, 3 de diciembre: vuelve a subir hasta el 3,359% y se acerca al máximo del año",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/03/euribor-hoy-3-diciembre-vuelve-subir-3-359-acerca-maximo-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T12:44:44+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963018752172.png"
+  },
+  {
+   "titulo": "InmoCaixa compra un edificio de oficinas en Madrid por 125 millones mientras negocia Torre Sarrià en Barcelona",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/inmocaixa-compra-un-edificio-de-oficinas-en-madrid-por-100-millones-mientras-negocia-torre-sarria-en-barcelona.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T12:36:02+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/STH4WLM6MRI3XKXK5NWQ4J3PM4.jpg?auth=e8168a166fed1fd0189a7628566d06b258252b003fe863ecb51487156f9dcbc4"
+  },
+  {
+   "titulo": "BBVA Research se suma a la patronal al sostener que frenar la inmigración agravará el problema de la mano de obra",
+   "enlace": "https://elpais.com/economia/2026-12-03/bbva-research-se-suma-a-la-patronal-al-sostener-que-frenar-la-inmigracion-agravara-el-problema-de-la-mano-de-obra.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T12:35:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2V5KPZBEYZP5FB6EWH2E5ZK2BY.jpg?auth=9e18969cbf776c57205646bc4da8e2c5d77213bbb75dcde49329630711ac4da6"
+  },
+  {
+   "titulo": "Aldesa se adjudica un tramo del tren Querétaro-Saltillo en México por 313 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/aldesa-se-adjudica-un-tramo-del-tren-queretaro-saltillo-en-mexico-por-313-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T12:32:16+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/L3UMLZEQBRGPDNBD4ZZZFHIXXA.jpeg?auth=cd258c1fb0d5166ee7fb99875b27d916592556f196faf96c4b08b5afa127ce4d"
+  },
+  {
+   "titulo": "Los bancos acusan en Bolsa los riesgos sobre el cifrado",
+   "enlace": "https://www.expansion.com/mercados/2026/12/03/bancos-acusan-bolsa-riesgos-sobre-cifrado.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T12:31:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963010587780.jpg"
+  },
   {
    "titulo": "La actividad económica de la eurozona repunta en noviembre y apunta a una expansión del PIB del 0,3% en el trimestre",
    "enlace": "https://www.expansion.com/economia/2026/12/03/actividad-economica-eurozona-repunta-noviembre-apunta-expansion-pib-0-3-trimestre.html",
@@ -9,6 +198,24 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963006880321.jpg"
+  },
+  {
+   "titulo": "Banco de España avisa de que geopolítica, IA y deuda pueden desatar nuevos riesgos casi sin margen de maniobra",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-avisa-geopolitica-ia-deuda-pueden-desatar-nuevos-riesgos-casi-margen-maniobra-20261203131154.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T12:11:54+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203131154_120.jpg"
+  },
+  {
+   "titulo": "Banco de España aprecia desacople entre precios de vivienda y salarios, pero descarta 'burbuja inmobiliaria'",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-aprecia-desacople-precios-vivienda-salarios-descarta-burbuja-inmobiliaria-20261203131110.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-03T12:11:10+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203131110_120.jpg"
   },
   {
    "titulo": "Finsa entra en la construcción industrializada en madera con la compra de la vasca Egoin",
@@ -99,15 +306,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/BJTZTRELDJCY3OBS7SBYKI3W54.JPG?auth=494d24c95604534e7a29da47a3a911f289e19ac3fc844db6efb7177d17c53f78"
-  },
-  {
-   "titulo": "Anthropic se dispara un 58% en Bolsa en una semana desde su mínimo histórico y supera los 1,5 billones de capitalización",
-   "enlace": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T10:48:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VIWPFA24WFINVKG42TGB6QW74A.jpg?auth=441ebececced7dd47f4406f9110a7d7c63bbd140302f6210d6331f898ea18990"
   },
   {
    "titulo": "El paro de la eurozona sube al 6,6% hasta máximos de tres años",
@@ -218,24 +416,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203094301_120.jpg"
   },
   {
-   "titulo": "El precio de la gasolina suma un abaratamiento del 23% y se acerca a niveles preconflicto de Oriente Próximo",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-precio-gasolina-suma-abaratamiento-23-acerca-niveles-preconflicto-oriente-proximo-20261203092804.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T08:28:04+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203092804_120_v2.jpg"
-  },
-  {
-   "titulo": "El stock de mercancías en el comercio sube un 6,6% en el tercer trimestre, su mayor alza en 3 años",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-stock-mercancias-comercio-sube-66-tercer-trimestre-mayor-alza-anos-20261203092426.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T08:24:26+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203092426_120.jpg"
-  },
-  {
    "titulo": "La industria tecnológica reclama una soberanía digital adaptada al tejido productivo de España",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-industria-tecnologica-reclama-una-soberania-digital-adaptada-al-tejido-productivo-de-espana.html",
    "fuente": "Cinco Días",
@@ -279,15 +459,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962815992940.jpg"
-  },
-  {
-   "titulo": "Puente de diciembre en España: en qué comunidades será festivo el lunes 7",
-   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T06:42:37+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
   },
   {
    "titulo": "La ciberseguridad domina un mapa de riesgos empresariales cada vez más interconectados",
@@ -369,206 +540,35 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR5V7X7DWFAM5K6TJE22UKEPP4.png?auth=f19401796ff13550872e04d50d6e05c74fb3ccf027331c4f856ae53682719447"
-  },
-  {
-   "titulo": "La quiebra de la ‘low cost’ Norse refuerza el ciclo de concentración del transporte aéreo en Europa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-quiebra-de-la-low-cost-norse-refuerza-el-ciclo-de-concentracion-del-transporte-aereo-en-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5R42XSDREVILVFS2KRJDMVMGL4.jpg?auth=017ba8e8212283b29b828859be4608212af38fa9a0844a2ac158035521bfefa6"
-  },
-  {
-   "titulo": "El automóvil español se juega inversiones por más de 25.000 millones en el eléctrico: sus peticiones al nuevo Gobierno",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/el-automovil-espanol-se-juega-inversiones-por-mas-de-25000-millones-en-el-electrico-sus-peticiones-al-nuevo-gobierno.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ANKY6HMXCZC3JM3OVUOW2DGX6U.jpg?auth=d10740a5d92656de4bd1de7bce92836c02c1873b272215cd8c92afe1bb64e3ee"
-  },
-  {
-   "titulo": "InmoCaixa compra un edificio de oficinas en Madrid por 100 millones mientras negocia Torre Sarrià en Barcelona",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/inmocaixa-compra-un-edificio-de-oficinas-en-madrid-por-100-millones-mientras-negocia-torre-sarria-en-barcelona.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/STH4WLM6MRI3XKXK5NWQ4J3PM4.jpg?auth=e8168a166fed1fd0189a7628566d06b258252b003fe863ecb51487156f9dcbc4"
-  },
-  {
-   "titulo": "Marriott, Wyndham, Four Seasons, Hilton y Hyatt acaparan las ‘branded residences’ en España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/marriott-wyndham-four-seasons-y-hilton-y-hyatt-acaparan-las-branded-residences-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NSRK3RMST5CYTJOUI3J2WMVI74.jpg?auth=5e57d91eb3bda45bd7a8850d582b236ac12f7ee8e2ff0694fb0f0d8946c7ed9f"
-  },
-  {
-   "titulo": "Grifols amplía la drástica renovación de su consejo desde la crisis Gotham con la salida de Nacho Abia",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/grifols-amplia-la-drastica-renovacion-de-su-consejo-desde-la-crisis-gotham-con-la-salida-de-nacho-abia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RDQKCRYBPRC4ZC23GQZDBDMSCM.jpg?auth=6baaf5c2608dc170768897a05d3e754aef3073bc922be97ed0531765ff8e27c3"
-  },
-  {
-   "titulo": "Inditex acelera el crecimiento pese a sufrir el mayor alza de costes en más de tres años",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/inditex-acelera-el-crecimiento-pese-a-sufrir-el-mayor-alza-de-costes-en-mas-de-tres-anos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YDN3BZTN7JHBTAZ45TZ7DHUS64.png?auth=105517addb63548adfd84eb2f294a570963e497d5d9ea775388d02e92ad8c0ae"
-  },
-  {
-   "titulo": "La industria de defensa, a la espera de si Feijóo eleva el gasto hasta el 5% del PIB en línea con la OTAN",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/la-industria-de-defensa-a-la-espera-de-si-feijoo-eleva-el-gasto-hasta-el-5-del-pib-en-linea-con-la-otan.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YJBPK6MPUJANZFX7DZQOLFQR3Q.jpeg?auth=f6b3868424ecd082ef752862335bde9fd3b766174f30212da5fc419afb81262f"
-  },
-  {
-   "titulo": "Oliu propondrá a la junta del Sabadell continuar cuatro años más como presidente del banco",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/oliu-propondra-a-la-junta-del-sabadell-continuar-cuatro-anos-mas-como-presidente-del-banco.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/O35IGSXRCVAKZB4MTH5JSJBNBI.jpg?auth=a7db822b028fdd53f867d9d9275541c6aa3a59dfa42b49b63b4882b60f1609f1"
-  },
-  {
-   "titulo": "Las inversiones 'value' dan un sorpasso histórico a las de crecimiento",
-   "enlace": "https://www.expansion.com/mercados/2026/12/03/inversiones-value-dan-sorpasso-historico-crecimiento.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:57:20+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962594238723.jpg"
-  },
-  {
-   "titulo": "Santander y BBVA prestan 85.600 millones a las grandes empresas de EEUU",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/03/santander-bbva-prestan-85-600-millones-grandes-empresas-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:56:37+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962593811548.jpg"
-  },
-  {
-   "titulo": "La historia marca la fecha final al 'rally' de la IA en Bolsa",
-   "enlace": "https://www.expansion.com/mercados/2026/12/03/historia-marca-fecha-final-rally-ia-bolsa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:20:41+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962572225517.jpg"
-  },
-  {
-   "titulo": "El decreto ‘Maricarmen’ frena 5.500 millones de inversión en vivienda",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/03/decreto-maricarmen-frena-5-500-millones-inversion-vivienda.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:20:15+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962572064028.jpg"
-  },
-  {
-   "titulo": "Guía para propietarios: cómo actuar ante una regulación del alquiler con los días contados",
-   "enlace": "https://www.expansion.com/economia/2026/12/03/guia-propietarios-actuar-regulacion-alquiler-dias-contados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:20:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962572034310.jpg"
-  },
-  {
-   "titulo": "La subida de las pensiones con el IPC dispara el coste: casi 250.000 millones en 2027",
-   "enlace": "https://www.expansion.com/economia/2026/12/03/subida-pensiones-ipc-dispara-coste-250-000-millones-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:20:00+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571979062.jpg"
-  },
-  {
-   "titulo": "Adiós a Buffett, el maestro de la inversión que hizo ganar 700 dólares por cada centavo",
-   "enlace": "https://www.expansion.com/mercados/2026/12/03/adios-buffett-maestro-inversion-hizo-ganar-700-dolares-centavo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:19:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571819480.jpg"
-  },
-  {
-   "titulo": "“La nueva estrategia de seguridad energética de la UE aliviará la presión de los precios”",
-   "enlace": "https://www.expansion.com/economia/2026/12/03/nueva-estrategia-seguridad-energetica-ue-aliviara-presion-precios.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:19:43+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571776682.jpg"
-  },
-  {
-   "titulo": "El BCE, partidario de subir tipos, según el economista jefe",
-   "enlace": "https://www.expansion.com/mercados/2026/12/03/bce-partidario-subir-tipos-economista-jefe.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:19:36+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962571644596.jpg"
-  },
-  {
-   "titulo": "Warren Buffett: “Le echaremos muchísimo de menos”, dicen Gates y Dimon",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/03/warren-buffett-le-echaremos-muchisimo-dicen-gates-dimon.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:12:39+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962567519480.jpg"
-  },
-  {
-   "titulo": "Maslow Capital alcanza en España los 500 millones de financiación",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/03/maslow-capital-alcanza-espana-500-millones-financiacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T00:02:26+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962561375086.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0856,
-    "variacion": -0.47
+    "valor": 1.0827,
+    "variacion": -0.27
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83385,
-    "variacion": -0.19
+    "valor": 0.834,
+    "variacion": 0.02
    },
    {
     "par": "EUR/JPY",
-    "valor": 175.17,
-    "variacion": 0.46
+    "valor": 173.61,
+    "variacion": -0.89
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9223,
-    "variacion": 0.33
+    "valor": 0.9187,
+    "variacion": -0.39
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2306,
-    "variacion": -0.53
+    "valor": 7.2094,
+    "variacion": -0.29
    }
   ]
  }
