@@ -1,6 +1,141 @@
 {
- "actualizado": "2026-12-03T23:54:48+00:00",
+ "actualizado": "2026-12-04T02:27:02+00:00",
  "noticias": [
+  {
+   "titulo": "Sabadell impulsa el crédito a grandes empresas tras vender TSB",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/04/sabadell-impulsa-credito-grandes-empresas-vender-tsb.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T00:30:21+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949571154784.jpg"
+  },
+  {
+   "titulo": "Valores para apostar en Bolsa por la computación cuántica",
+   "enlace": "https://www.expansion.com/mercados/2026/12/04/valores-apostar-bolsa-computacion-cuantica.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:56:31+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421864028.jpg"
+  },
+  {
+   "titulo": "Los cuatro países con más riesgo de contagio si estalla la crisis en Francia",
+   "enlace": "https://www.expansion.com/mercados/2026/12/04/cuatro-paises-riesgo-contagio-estalla-crisis-francia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:56:13+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421679062.jpg"
+  },
+  {
+   "titulo": "Dia revisará al alza los objetivos de su plan estratégico en 2027",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/04/dia-revisara-alza-objetivos-plan-estrategico-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:55:37+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421233793.jpg"
+  },
+  {
+   "titulo": "España superará las 100 marcas de coches en 2027, más del doble que en 2017, y la mitad serán chinas",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/04/espana-superara-100-marcas-coches-2027-doble-2017-mitad-seran-chinas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:55:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421241664.jpg"
+  },
+  {
+   "titulo": "La gestión activa gana la partida en renta fija, pero la pierde en acciones, según Pimco",
+   "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/04/gestion-activa-gana-partida-renta-fija-pierde-acciones-pimco.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:55:27+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421157129.jpg"
+  },
+  {
+   "titulo": "El empleo enfila una Navidad récord con casi 600.000 nuevos contratos",
+   "enlace": "https://www.expansion.com/economia/2026/12/04/empleo-enfila-navidad-record-600-000-nuevos-contratos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:55:19+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421064435.jpg"
+  },
+  {
+   "titulo": "Advent y Blackstone se disputan la compra de esPublico por 1.000 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/04/advent-blackstone-disputan-compra-espublico-1-000-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:55:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421018300.jpg"
+  },
+  {
+   "titulo": "Abac sube su apuesta por las dos ruedas con la compra de Moto-Ocasión",
+   "enlace": "https://www.expansion.com/empresas/2026/12/04/abac-sube-apuesta-dos-ruedas-compra-moto-ocasion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:55:06+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420920425.jpg"
+  },
+  {
+   "titulo": "Si el PSOE quiere resucitar tiene que enterrar el sanchismo",
+   "enlace": "https://www.expansion.com/opinion/2026/12/04/psoe-quiere-resucitar-enterrar-sanchismo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:54:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962963695189.jpg"
+  },
+  {
+   "titulo": "Las lecciones del 29-N",
+   "enlace": "https://www.expansion.com/opinion/2026/12/04/lecciones-29-n.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:54:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420848824.jpg"
+  },
+  {
+   "titulo": "Aena y Redeia anticipan un tsunami en las empresas públicas",
+   "enlace": "https://www.expansion.com/empresas/2026/12/04/aena-redeia-anticipan-tsunami-empresas-publicas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:54:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420757299.jpg"
+  },
+  {
+   "titulo": "Un ex-Banco de España crea un “banquero central de IA”",
+   "enlace": "https://www.expansion.com/mercados/2026/12/04/ex-banco-espana-crea-banquero-central-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:54:33+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420521718.jpg"
+  },
+  {
+   "titulo": "Inditex convence a la banca de Wall Street tras sus resultados",
+   "enlace": "https://www.expansion.com/mercados/2026/12/04/inditex-convence-banca-wall-street-resultados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:54:14+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420476682.jpg"
+  },
+  {
+   "titulo": "La construcción pide inmigrantes para levantar un millón de viviendas",
+   "enlace": "https://www.expansion.com/economia/2026/12/04/construccion-pide-inmigrantes-levantar-millon-viviendas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-03T23:53:55+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420295189.jpg"
+  },
   {
    "titulo": "El turismo exige mejorar las infraestructuras para sostener 100 millones de turistas al año",
    "enlace": "https://www.expansion.com/economia/2026/12/04/turismo-exige-mejorar-infraestructuras-sostener-100-millones-turistas-ano.html",
@@ -405,141 +540,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963006880321.jpg"
-  },
-  {
-   "titulo": "Banco de España avisa de que geopolítica, IA y deuda pueden desatar nuevos riesgos casi sin margen de maniobra",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-avisa-geopolitica-ia-deuda-pueden-desatar-nuevos-riesgos-casi-margen-maniobra-20261203131154.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T12:11:54+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203131154_120.jpg"
-  },
-  {
-   "titulo": "Banco de España aprecia desacople entre precios de vivienda y salarios, pero descarta 'burbuja inmobiliaria'",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-aprecia-desacople-precios-vivienda-salarios-descarta-burbuja-inmobiliaria-20261203131110.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T12:11:10+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203131110_120.jpg"
-  },
-  {
-   "titulo": "Finsa entra en la construcción industrializada en madera con la compra de la vasca Egoin",
-   "enlace": "https://www.expansion.com/galicia/2026/12/03/finsa-entra-construccion-industrializada-madera-compra-vasca-egoin.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T12:09:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962997664609.jpg"
-  },
-  {
-   "titulo": "Anfac pide al Gobierno de PP y Vox renovar las ayudas al coche eléctrico y activar un Plan Renove para otras tecnologías",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/03/anfac-pide-gobierno-pp-vox-renovar-ayudas-coche-electrico-activar-plan-renove-tecnologias.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T11:48:45+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962985144596.jpg"
-  },
-  {
-   "titulo": "CAF gana en México su mayor contrato en señalización ferroviaria",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/caf-gana-en-mexico-su-mayor-contrato-en-senalizacion-ferroviaria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T11:36:44+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AQUCH2FK4VGTNGVX2WPWWNE5RQ.jpg?auth=090e7813f8817833ce8cf91ae8f5ad3eba0954bdf3ab7b9b4516e5ae9ca81931"
-  },
-  {
-   "titulo": "Indra firma un plan de negocio con AWS para internacionalizar su tecnología y perfilarse para grandes programas",
-   "enlace": "https://www.expansion.com/empresas/2026/12/03/indra-firma-plan-negocio-aws-internacionalizar-tecnologia-perfilarse-grandes-programas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T11:30:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962974063837.jpg"
-  },
-  {
-   "titulo": "Bruselas detecta “millones de estafas” en Facebook e Instagram y amenaza a Meta con una multa millonaria",
-   "enlace": "https://www.expansion.com/empresas/2026/12/03/bruselas-detecta-millones-estafas-facebook-e-instagram-amenaza-meta-multa-millonaria.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T11:07:27+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962960364609.jpg"
-  },
-  {
-   "titulo": "¿Puede la IA romper el cifrado de Internet? Guía para entender la nueva amenaza",
-   "enlace": "https://www.expansion.com/tecnologia/2026/12/03/ia-romper-cifrado-internet-guia-entender-nueva-amenaza.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T11:04:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La Seguridad Social puede retirar la pensión no contributiva si pasas más de 90 días al año fuera de España",
-   "enlace": "https://www.expansion.com/economia/2026/12/03/seguridad-social-retirar-pension-contributiva-pasas-90-dias-ano-fuera-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T11:02:58+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962957654408.jpg"
-  },
-  {
-   "titulo": "Warren Buffett, un legado muy presente",
-   "enlace": "https://www.expansion.com/opinion/2026/12/03/warren-buffett-legado-presente.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T10:56:23+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962953795700.jpg"
-  },
-  {
-   "titulo": "Los seguros con precio blindado durante tres años impulsan el crecimiento de Sabadell y Zurich",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/los-seguros-con-precio-blindado-durante-tres-anos-impulsan-el-crecimiento-de-sabadell-y-zurich.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T10:50:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BJTZTRELDJCY3OBS7SBYKI3W54.JPG?auth=494d24c95604534e7a29da47a3a911f289e19ac3fc844db6efb7177d17c53f78"
-  },
-  {
-   "titulo": "El paro de la eurozona sube al 6,6% hasta máximos de tres años",
-   "enlace": "https://www.expansion.com/economia/2026/12/03/paro-eurozona-sube-6-6-maximos-tres-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T10:28:53+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962937248017.jpg"
-  },
-  {
-   "titulo": "El bitcoin se derrumba con las alertas de seguridad sobre el encriptado",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/03/bitcoin-derrumba-alertas-seguridad-sobre-encriptado.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T10:15:38+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962929332078.jpg"
-  },
-  {
-   "titulo": "Beatriz Corredor dejará la presidencia de Red Eléctrica tras pedir su reingreso al Registro de la Propiedad",
-   "enlace": "https://elpais.com/economia/2026-12-03/beatriz-corredor-deja-la-presidencia-de-red-electrica-tras-pedir-su-reingreso-al-registro-de-la-propiedad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T09:32:07+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NOWVG6E4JRDG7M5SBTRB5NFZ24.jpg?auth=b0f8b8bd3335afd72d4d3bd335b002873b93689955a9176747cf92ed9207d65e"
-  },
-  {
-   "titulo": "Beatriz Corredor, presidenta de Redeia, solicita volver a su plaza en el Registro de la Propiedad de Madrid",
-   "enlace": "https://www.europapress.es/economia/noticia-beatriz-corredor-presidenta-redeia-solicita-volver-plaza-registro-propiedad-madrid-20261203103052.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T09:30:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203103052_120.jpg"
   }
  ],
  "cambio": {
