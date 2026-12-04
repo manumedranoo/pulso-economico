@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-04T20:58:43+00:00",
+ "actualizado": "2026-12-04T21:59:21+00:00",
  "noticias": [
+  {
+   "titulo": "Urgencias económicas para el futuro Gobierno",
+   "enlace": "https://www.expansion.com/opinion/2026/12/04/urgencias-economicas-futuro-gobierno.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T21:56:14+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964213632298.jpg"
+  },
   {
    "titulo": "De la tecnología al carrito de la compra",
    "enlace": "https://www.expansion.com/mercados/2026/12/04/tecnologia-carrito-compra.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421233793.jpg"
-  },
-  {
-   "titulo": "España superará las 100 marcas de coches en 2027, más del doble que en 2017, y la mitad serán chinas",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/04/espana-superara-100-marcas-coches-2027-doble-2017-mitad-seran-chinas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:55:35+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421241664.jpg"
   }
  ],
  "cambio": {
