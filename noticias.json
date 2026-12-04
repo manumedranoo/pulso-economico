@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-04T15:19:32+00:00",
+ "actualizado": "2026-12-04T17:13:50+00:00",
  "noticias": [
+  {
+   "titulo": "Nvidia se desploma en Bolsa ante el posible retraso de su informe trimestral a la SEC",
+   "enlace": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T16:31:53+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KTL5WU2VLJKRLDF6J7VYOZD2Y4.jpg?auth=720a827e4db1edfd031b17b39c50307ea3c9e0f828c4a54f50e4466c24add220"
+  },
+  {
+   "titulo": "Amancio Ortega se convierte en la mayor fortuna de Europa",
+   "enlace": "https://www.europapress.es/economia/noticia-amancio-ortega-convierte-mayor-fortuna-europa-20261204172220.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T16:22:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204172220_120.jpg"
+  },
+  {
+   "titulo": "Amancio Ortega supera a Bernard Arnault como la mayor fortuna de Europa",
+   "enlace": "https://www.expansion.com/empresas/2026/12/04/amancio-ortega-supera-bernard-arnault-mayor-fortuna-europa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T16:18:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964010864435.jpg"
+  },
+  {
+   "titulo": "El BEI, el ICO y otras entidades públicas europeas invertirán 500 millones en dos fondos de seguridad y defensa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/el-bei-el-ico-y-otras-entidades-publicas-europeas-invertiran-500-millones-en-dos-fondos-de-seguridad-y-defensa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T16:09:22+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WV5DWWDCAZEX7FAVOHNST2BTFY.jpg?auth=9de5dcf62ebac40b6e5edc470258e7ca47b48dadda9253c5d7ad4c2463662ac7"
+  },
+  {
+   "titulo": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
+   "enlace": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T16:05:25+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TBYRJKWSZJMWFBTFUOP4FLOFTU.jpg?auth=9ac61735c241287c1cba238bb2c724e23f6c93ef0b4af83c4e51bd5414c4eed8"
+  },
+  {
+   "titulo": "El Santander ajusta su reporte financiero tras la compra de Webster y coloca en el área de ‘retail’ parte del negocio de Openbank",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/el-santander-ajusta-su-reporte-financiero-tras-la-compra-de-webster-y-coloca-en-el-area-de-retail-parte-del-negocio-de-openbank.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T15:54:05+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NRHBYKLY3JG4LNL2WCUGRB7N6M.jpg?auth=a5378b4f0d1fdc1d28c099f1c62bd20f34e91036c34c3333222b883d2526b8bc"
+  },
+  {
+   "titulo": "MatHolding se hace con el líder mundial de riego Netafim por 775 millones de euros",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/04/matholding-lider-mundial-riego-netafim-775-millones-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T15:49:51+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963993888046.jpg"
+  },
+  {
+   "titulo": "Nvidia se desploma hasta un 8% ante las dudas sobre el posible retraso de un informe trimestral",
+   "enlace": "https://www.europapress.es/economia/noticia-nvidia-desploma-dudas-posible-retraso-informe-trimestral-20261204162404.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T15:24:04+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204162404_120.jpg"
+  },
   {
    "titulo": "Plus Ultra aplaza su entrada en concurso mientras los sindicatos le exigen que reinicie el ajuste de empleo",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
@@ -47,7 +119,7 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204144204_120_v2.jpg"
   },
   {
-   "titulo": "Plus Ultra no solicitará el concurso de acreedores este viernes tras comunicarlo a los sindicatos",
+   "titulo": "Plus Ultra aplaza la solicitud del concurso de acreedores y los sindicatos deciden personarse en el proceso",
    "enlace": "https://www.europapress.es/economia/noticia-plus-ultra-no-solicitara-concurso-acreedores-viernes-comunicarlo-sindicatos-20261204143744.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-04T13:37:44+00:00",
@@ -155,15 +227,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963872154789.jpg"
   },
   {
-   "titulo": "El BEI, el ICO y otras entidades públicas europeas invertirán 500 millones en dos fondos de seguridad y defensa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/el-bei-el-ico-y-otras-entidades-publicas-europeas-invertiran-500-millones-en-dos-fondos-de-seguridad-y-defensa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T12:24:50+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RPDGNWJCNZJ7RBCYTAVJVQFDIM.jpg?auth=23654ed1742ba508f5f425cf8d8995dd6f2ddcc77364ed53b65b961d8da16693"
-  },
-  {
    "titulo": "Tardía advertencia del Banco de España",
    "enlace": "https://www.expansion.com/opinion/2026/12/04/tardia-advertencia-banco-espana.html",
    "fuente": "Expansión",
@@ -198,15 +261,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204124112_120.jpg"
-  },
-  {
-   "titulo": "Los ingresos de OpenAI se estacan en los 50.000 millones de dólares, menos de lo esperado por la firma",
-   "enlace": "https://www.europapress.es/economia/noticia-ingresos-openai-estacan-50000-millones-dolares-menos-esperado-firma-20261204123555.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T11:35:55+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204123555_120.jpg"
   },
   {
    "titulo": "Suecia abre la puerta a vender cerveza fría en su monopolio estatal del alcohol y estudiará la adopción del euro",
@@ -380,15 +434,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963712176682.jpg"
   },
   {
-   "titulo": "Santander ajusta su reporte financiero en EEUU tras comprar Webster y coloca en 'Retail' parte de Openbank US",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-ajusta-reporte-financiero-eeuu-comprar-webster-coloca-retail-parte-openbank-us-20261204082708.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T07:27:08+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204082708_120.jpg"
-  },
-  {
    "titulo": "Segittur busca evitar la saturación turística con datos compartidos entre destinos",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-04/segittur-busca-evitar-la-saturacion-turistica-con-datos-compartidos-entre-destinos.html",
    "fuente": "Cinco Días",
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421018300.jpg"
-  },
-  {
-   "titulo": "Abac sube su apuesta por las dos ruedas con la compra de Moto-Ocasión",
-   "enlace": "https://www.expansion.com/empresas/2026/12/04/abac-sube-apuesta-dos-ruedas-compra-moto-ocasion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:55:06+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420920425.jpg"
-  },
-  {
-   "titulo": "Si el PSOE quiere resucitar tiene que enterrar el sanchismo",
-   "enlace": "https://www.expansion.com/opinion/2026/12/04/psoe-quiere-resucitar-enterrar-sanchismo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:54:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962963695189.jpg"
-  },
-  {
-   "titulo": "Las lecciones del 29-N",
-   "enlace": "https://www.expansion.com/opinion/2026/12/04/lecciones-29-n.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:54:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420848824.jpg"
-  },
-  {
-   "titulo": "Aena y Redeia anticipan un tsunami en las empresas públicas",
-   "enlace": "https://www.expansion.com/empresas/2026/12/04/aena-redeia-anticipan-tsunami-empresas-publicas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:54:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420757299.jpg"
-  },
-  {
-   "titulo": "Un ex-Banco de España crea un “banquero central de IA”",
-   "enlace": "https://www.expansion.com/mercados/2026/12/04/ex-banco-espana-crea-banquero-central-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:54:33+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420521718.jpg"
   }
  ],
  "cambio": {
