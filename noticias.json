@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-04T02:27:02+00:00",
+ "actualizado": "2026-12-04T04:26:46+00:00",
  "noticias": [
+  {
+   "titulo": "Un nuevo hotel en la Gran Vía de Madrid albergará el desembarco de la marca argentina Grand Brizo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/un-nuevo-hotel-en-la-gran-via-de-madrid-albergara-el-desembarco-de-la-marca-argentina-grand-brizo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T04:15:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4PHN3XPWLVEQ3NNJFJZ2RLWQKU.jpg?auth=60f125f8a8d1d9b970e2d56b3f2c86ba1184a0f1a537c4528312b72d16b59f60"
+  },
+  {
+   "titulo": "Inditex adjudicará a grupos logísticos la operativa de sus mega almacenes de Sagunto",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/inditex-adjudicara-a-grupos-logisticos-la-operativa-de-sus-mega-almacenes-de-sagunto.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DDR2RNF2EVLTJBQGQQLXXJ3I7U.jpg?auth=4f11a5cad088161ea29b8000f0e2a1e1ac7889ddcb811a314472553b6f4da7be"
+  },
+  {
+   "titulo": "El turismo exige al nuevo Gobierno más fondos públicos y mantener el IVA reducido del 10%",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/el-turismo-exige-al-nuevo-gobierno-mas-fondos-publicos-y-mantener-el-iva-reducido-del-10.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SUFUJ2L65NHR7JUE5JCP6YRSUU.jpg?auth=a0007b9006d47e0ac279c5cf62244506470a1e33eec2a2d9db02807b9a3799c1"
+  },
   {
    "titulo": "Sabadell impulsa el crédito a grandes empresas tras vender TSB",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/04/sabadell-impulsa-credito-grandes-empresas-vender-tsb.html",
@@ -513,33 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/2V5KPZBEYZP5FB6EWH2E5ZK2BY.jpg?auth=9e18969cbf776c57205646bc4da8e2c5d77213bbb75dcde49329630711ac4da6"
-  },
-  {
-   "titulo": "Aldesa se adjudica un tramo del tren Querétaro-Saltillo en México por 313 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/aldesa-se-adjudica-un-tramo-del-tren-queretaro-saltillo-en-mexico-por-313-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T12:32:16+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/L3UMLZEQBRGPDNBD4ZZZFHIXXA.jpeg?auth=cd258c1fb0d5166ee7fb99875b27d916592556f196faf96c4b08b5afa127ce4d"
-  },
-  {
-   "titulo": "Los bancos acusan en Bolsa los riesgos sobre el cifrado",
-   "enlace": "https://www.expansion.com/mercados/2026/12/03/bancos-acusan-bolsa-riesgos-sobre-cifrado.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T12:31:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963010587780.jpg"
-  },
-  {
-   "titulo": "La actividad económica de la eurozona repunta en noviembre y apunta a una expansión del PIB del 0,3% en el trimestre",
-   "enlace": "https://www.expansion.com/economia/2026/12/03/actividad-economica-eurozona-repunta-noviembre-apunta-expansion-pib-0-3-trimestre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T12:24:57+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963006880321.jpg"
   }
  ],
  "cambio": {
