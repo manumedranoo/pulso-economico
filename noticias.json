@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-04T18:10:07+00:00",
+ "actualizado": "2026-12-04T19:17:42+00:00",
  "noticias": [
+  {
+   "titulo": "Lagarde, elegida por unanimidad para presidir el Foro de Davos",
+   "enlace": "https://www.expansion.com/mercados/2026/12/04/lagarde-elegida-unanimidad-presidir-foro-davos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T18:37:48+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964094518300.jpg"
+  },
+  {
+   "titulo": "Plus Ultra retrasa hasta la próxima semana la presentación del concurso de acreedores",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/04/plus-ultra-retrasa-proxima-semana-presentacion-concurso-acreedores.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T18:32:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949603589197.jpg"
+  },
   {
    "titulo": "El Supremo abre la puerta a que los particulares alquilen por su cuenta sus apartamentos en complejos turísticos en Canarias",
    "enlace": "https://elpais.com/economia/2026-12-04/el-supremo-abre-la-puerta-a-que-los-particulares-alquilen-por-su-cuenta-sus-apartamentos-en-complejos-turisticos-de-canarias.html",
@@ -522,24 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta fija",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421157129.jpg"
-  },
-  {
-   "titulo": "El empleo enfila una Navidad récord con casi 600.000 nuevos contratos",
-   "enlace": "https://www.expansion.com/economia/2026/12/04/empleo-enfila-navidad-record-600-000-nuevos-contratos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:55:19+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421064435.jpg"
-  },
-  {
-   "titulo": "Advent y Blackstone se disputan la compra de esPublico por 1.000 millones",
-   "enlace": "https://www.expansion.com/empresas/2026/12/04/advent-blackstone-disputan-compra-espublico-1-000-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:55:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421018300.jpg"
   }
  ],
  "cambio": {
