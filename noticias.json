@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-04T13:35:36+00:00",
+ "actualizado": "2026-12-04T15:19:32+00:00",
  "noticias": [
+  {
+   "titulo": "Plus Ultra aplaza su entrada en concurso mientras los sindicatos le exigen que reinicie el ajuste de empleo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T14:10:04+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7P4WHXPTM5FVNIKMPNJ3YBXL7M.JPG?auth=2e1c02e647d6537166865d1555a5b75758f0416551afecd51e3dcbf4bc736201"
+  },
+  {
+   "titulo": "El mercado laboral de EEUU sorprende a la baja con la pérdida de 6.000 empleos",
+   "enlace": "https://www.expansion.com/economia/2026/12/04/mercado-laboral-eeuu-sorprende-baja-perdida-6-000-empleos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T13:49:45+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963921726818.jpg"
+  },
+  {
+   "titulo": "Euríbor hoy, 4 de diciembre: repite en el 3,359%",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/04/euribor-hoy-4-diciembre-repite-3-359.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T13:47:49+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963920561647.png"
+  },
+  {
+   "titulo": "Los centros de datos de Google en Arabia Saudí compran cobertura frente a la violencia política",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/04/centros-datos-google-arabia-saudi-compran-cobertura-frente-violencia-politica.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T13:42:13+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963917243184.jpg"
+  },
+  {
+   "titulo": "El mercado laboral de EEUU se estanca inesperadamente en noviembre y pierde 6.000 puestos de trabajo",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-mercado-laboral-eeuu-estanca-inesperadamente-noviembre-pierde-6000-puestos-trabajo-20261204144204.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T13:42:04+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204144204_120_v2.jpg"
+  },
+  {
+   "titulo": "Plus Ultra no solicitará el concurso de acreedores este viernes tras comunicarlo a los sindicatos",
+   "enlace": "https://www.europapress.es/economia/noticia-plus-ultra-no-solicitara-concurso-acreedores-viernes-comunicarlo-sindicatos-20261204143744.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T13:37:44+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204143744_120.jpg"
+  },
+  {
+   "titulo": "El precio del Bitcoin hoy, 4 de diciembre: el Bitcoin desciende de los 51.000 dólares",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/04/precio-bitcoin-hoy-4-diciembre-bitcoin-desciende-51-000-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T13:35:08+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
+  },
+  {
+   "titulo": "El mercado laboral de Estados Unidos se estancó en un noviembre marcado por las elecciones y la festividad de Acción de Gracias",
+   "enlace": "https://elpais.com/economia/2026-12-04/el-mercado-laboral-de-estados-unidos-se-estanco-en-un-noviembre-marcado-por-las-elecciones-y-la-festividad-de-accion-de-gracias.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T13:34:57+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VAKVEAIVF5LETPWOTCASHRW27U.jpg?auth=0bca1846cbeca2b9f43866dd0c4506f0e930e2aed85dbb8323ad05b0492429e4"
+  },
   {
    "titulo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
    "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
@@ -18,15 +90,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963890331077.jpg"
-  },
-  {
-   "titulo": "La UE desembolsa 337 millones para apoyar las reformas en Albania, Montenegro y Macedonia del Norte",
-   "enlace": "https://www.europapress.es/economia/noticia-ue-desembolsa-337-millones-apoyar-reformas-albania-montenegro-macedonia-norte-20261204135034.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T12:50:34+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204135034_120.jpg"
   },
   {
    "titulo": "Enaire baja un 4% las tarifas del control aéreo de ruta para 2027 y mantiene las de aproximación",
@@ -272,15 +335,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/5EXA3QD4CND25KJD2LMFGHPOE4.jpg?auth=cccf0e9886ea3a3065eb0f37acd31454c3d3a731c95c972de3882fdbc6e40287"
   },
   {
-   "titulo": "La vivienda se encarece un 11,9% en el tercer trimestre de 2026 mientras aumentan las ejecuciones hipotecarias",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T09:33:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NQWBHZSJDFC2DKQSUFQM4YBJHQ.jpg?auth=23cb678601fba50329724949445852a831da8fc11bd139cbb2c7e558abf96888"
-  },
-  {
    "titulo": "Abertis estudia la compra de las autopistas de Globalvia",
    "enlace": "https://www.expansion.com/empresas/2026/12/04/abertis-estudia-compra-autopistas-globalvia.html",
    "fuente": "Expansión",
@@ -288,15 +342,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963754830376.png"
-  },
-  {
-   "titulo": "Las ejecuciones hipotecarias sobre viviendas habituales marcan récord en 10 años para un tercer trimestre",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-ejecuciones-hipotecarias-viviendas-habituales-marcan-record-10-anos-tercer-trimestre-20261204093451.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T08:34:51+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204093451_120.jpg"
   },
   {
    "titulo": "Cabify prepara un ERE para hasta 130 empleados en España",
@@ -495,80 +540,35 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420521718.jpg"
-  },
-  {
-   "titulo": "Inditex convence a la banca de Wall Street tras sus resultados",
-   "enlace": "https://www.expansion.com/mercados/2026/12/04/inditex-convence-banca-wall-street-resultados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:54:14+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420476682.jpg"
-  },
-  {
-   "titulo": "La construcción pide inmigrantes para levantar un millón de viviendas",
-   "enlace": "https://www.expansion.com/economia/2026/12/04/construccion-pide-inmigrantes-levantar-millon-viviendas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:53:55+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963420295189.jpg"
-  },
-  {
-   "titulo": "El turismo exige mejorar las infraestructuras para sostener 100 millones de turistas al año",
-   "enlace": "https://www.expansion.com/economia/2026/12/04/turismo-exige-mejorar-infraestructuras-sostener-100-millones-turistas-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:09:58+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963393864028.jpg"
-  },
-  {
-   "titulo": "BBVA Research: buenos augurios para la economía catalana pero con deberes pendientes",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/03/bbva-research-buenos-augurios-economia-catalana-deberes-pendientes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T21:16:36+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963325857117.jpg"
-  },
-  {
-   "titulo": "Sara Degli-Esposti (CSIC): “Debemos plantearnos qué ganamos y qué perdemos cuando automatizamos”",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/sara-degli-esposti-csic-debemos-plantearnos-que-ganamos-y-que-perdemos-cuando-automatizamos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T20:43:35+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5SYYFM6ROZDSXO2QQ367RI6FSI.JPG?auth=960b85f079fc9298760290d0942fc81b1b66a9be56cedd23c7339f7dba150a55"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0827,
-    "variacion": -0.27
+    "valor": 1.0801,
+    "variacion": -0.24
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.834,
+    "valor": 0.83413,
     "variacion": 0.02
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.61,
-    "variacion": -0.89
+    "valor": 173.95,
+    "variacion": 0.2
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9187,
-    "variacion": -0.39
+    "valor": 0.9223,
+    "variacion": 0.39
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2094,
-    "variacion": -0.29
+    "valor": 7.2049,
+    "variacion": -0.06
    }
   ]
  }
