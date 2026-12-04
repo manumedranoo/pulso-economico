@@ -1,14 +1,95 @@
 {
- "actualizado": "2026-12-04T07:34:53+00:00",
+ "actualizado": "2026-12-04T09:22:08+00:00",
  "noticias": [
   {
-   "titulo": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+   "titulo": "Abertis estudia la compra de las autopistas de Globalvia",
+   "enlace": "https://www.expansion.com/empresas/2026/12/04/abertis-estudia-compra-autopistas-globalvia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T09:11:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963754830376.png"
+  },
+  {
+   "titulo": "Las ejecuciones hipotecarias sobre viviendas habituales marcan récord en 10 años para un tercer trimestre",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-ejecuciones-hipotecarias-viviendas-habituales-marcan-record-10-anos-tercer-trimestre-20261204093451.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T08:34:51+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204093451_120.jpg"
+  },
+  {
+   "titulo": "Cabify prepara un ERE para hasta 130 empleados en España",
+   "enlace": "https://elpais.com/economia/2026-12-04/cabify-prepara-un-ere-para-hasta-130-empleados-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T08:27:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2CTGIIQDHRDKZFVFYJCGZAR4KI.jpg?auth=e208ab6c0257baddd14fc634572b62bede5ddd165026fed500c4105d4a664d6b"
+  },
+  {
+   "titulo": "El Ibex 35 baja un 0,4% en la apertura pero mantiene los 19.500 puntos",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-baja-04-apertura-mantiene-19500-puntos-20261204092151.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T08:21:51+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204092151_120.jpg"
+  },
+  {
+   "titulo": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-04T08:15:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "El PP busca un tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
    "enlace": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-04T06:52:22+00:00",
+   "fecha": "2026-12-04T08:06:18+00:00",
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/GQYQHIDJYRF3VDTQT5JYNLQA34.jpeg?auth=554472afd3b3db76535a47bc26fcd665e2077145faf58850a85be458f7264c78"
+  },
+  {
+   "titulo": "El precio de la vivienda sube un 11,9% en el tercer trimestre, su menor alza en casi dos años",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-vivienda-sube-119-tercer-trimestre-menor-alza-casi-dos-anos-ine-20261204090037.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T08:00:37+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204090037_120_v2.jpg"
+  },
+  {
+   "titulo": "Mango lanza una ofensiva en moda juvenil con Rilly",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/04/mango-lanza-ofensiva-moda-juvenil-rilly.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T08:00:21+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963712176682.jpg"
+  },
+  {
+   "titulo": "Puente de diciembre en España: en qué comunidades será festivo el próximo lunes 7",
+   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T07:37:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
+  },
+  {
+   "titulo": "Santander ajusta su reporte financiero en EEUU tras comprar Webster y coloca en 'Retail' parte de Openbank US",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-ajusta-reporte-financiero-eeuu-comprar-webster-coloca-retail-parte-openbank-us-20261204082708.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T07:27:08+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204082708_120.jpg"
   },
   {
    "titulo": "El fiasco de Fly2Galicia: la operadora suspende vuelos y venta de billetes pero aún aspira a despegar",
@@ -27,15 +108,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/4TJRZOFCYVBFPKV3SDLTAYLQOY.jpg?auth=4243438eb25ee590c2a921d48ed4c2400ee29718589b976b5ac1e64b003f2d95"
-  },
-  {
-   "titulo": "¿Puedo solicitar la prórroga extraordinaria de dos años en un contrato de alquiler que se renueva cada mes?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-04/puedo-solicitar-la-prorroga-extraordinaria-de-dos-anos-en-un-contrato-de-alquiler-que-se-renueva-cada-mes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YJQALOG7FZHH7PNIATVMVJ3QVI.jpg?auth=b482340f5ccd14db09668465b6226e8fc6b08094aa8ddab3840b66c1e87ed2ec"
   },
   {
    "titulo": "Un nuevo hotel en la Gran Vía de Madrid albergará el desembarco de la marca argentina Grand Brizo",
@@ -63,6 +135,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SUFUJ2L65NHR7JUE5JCP6YRSUU.jpg?auth=a0007b9006d47e0ac279c5cf62244506470a1e33eec2a2d9db02807b9a3799c1"
+  },
+  {
+   "titulo": "El Senado de EEUU ordenará comparecer al secretario de Comercio si no acude a una próxima audiencia por el caso Nvidia",
+   "enlace": "https://www.europapress.es/internacional/noticia-senado-eeuu-ordenara-comparecer-secretario-comercio-si-no-acude-proxima-audiencia-caso-nvidia-20261204040629.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T03:06:29+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204040629_120.jpg"
   },
   {
    "titulo": "Sabadell impulsa el crédito a grandes empresas tras vender TSB",
@@ -335,6 +416,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963187925336.jpg"
   },
   {
+   "titulo": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
+   "enlace": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-03T17:25:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
+  },
+  {
    "titulo": "Su aburrido fondo de renta fija puede estar convirtiéndose en una apuesta por la IA",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/03/aburrido-fondo-renta-fija-convirtiendose-apuesta-ia.html",
    "fuente": "Expansión",
@@ -342,15 +432,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta fija",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963183613892.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 retrocede un 0,29% y roza los 19.600 puntos ante los riesgos de la IA y el cifrado",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retrocede-029-roza-19600-puntos-riesgos-ia-cifrado-20261203181428.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T17:14:28+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203181428_120.jpg"
   },
   {
    "titulo": "Los concesionarios piden 800 millones en ayudas a la compra: la mitad para eléctricos y la otra para coches de combustión nuevos",
@@ -459,87 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/FVYIVCWWDBHJPLDXY4ALMAOVXA.jpg?auth=9b7a6911bab8c8b8c60047a51066c8483dde910732fe6fb8dbea260f05061e71"
-  },
-  {
-   "titulo": "Las ventas de coches subirán un 1% en 2027 por el cupo a los modelos híbridos",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/03/ventas-coches-subiran-1-2027-cupo-modelos-hibridos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T13:30:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963046020972.jpg"
-  },
-  {
-   "titulo": "Amazon calienta su carrera espacial con un acuerdo con Blue Origin para 120 nuevos lanzamientos y 5.000 satélites",
-   "enlace": "https://elpais.com/economia/2026-12-03/amazon-calienta-su-carrera-espacial-con-un-acuerdo-con-blue-origin-para-120-nuevos-lanzamientos-y-5000-satelites.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T13:27:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UVIZ4L3INFP23I4QLTWLY4DZ7E.jpg?auth=e6a2f2668d038b05bf952a35780ea995421b5c5d9dcf8d6eb9cad0a48fd20567"
-  },
-  {
-   "titulo": "Ibosa compra las dos primeras parcelas residenciales de Madrid Nuevo Norte",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/03/ibosa-compra-dos-primeras-parcelas-residenciales-madrid-nuevo-norte.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T13:24:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963042676935.jpg"
-  },
-  {
-   "titulo": "El bitcoin cae a mínimos de 2024 y toca los 51.000 dólares ante las dudas sobre la seguridad cripto",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bitcoin-cae-minimos-2024-toca-51000-dolares-dudas-seguridad-cripto-20261203142357.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T13:23:57+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261203142357_120.jpg"
-  },
-  {
-   "titulo": "El Santander crea un nuevo vehículo para construir viviendas junto al fondo Patron Capital",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/el-santander-crea-un-nuevo-vehiculo-para-construir-viviendas-junto-al-fondo-patron-capital.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T13:20:52+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RGLCMS7QDNOT7OWC3S6H7C4T5I.jpg?auth=0cd7fe97ad0875c832d38e6fe310158aaac1d29c4c21cf7fc4c878e9e9cea8e9"
-  },
-  {
-   "titulo": "El ‘hub’ de innovación de Repsol, Iberia, ArcelorMittal y Holcim valida cinco tecnologías para descarbonizar la industria",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/el-hub-de-innovacion-de-repsol-iberia-y-arcelormittal-valida-cinco-tecnologias-para-descarbonizar-la-industria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T13:09:36+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AQSHBV2PW5GCZEACMTRB2TW7AE.jpg?auth=29112d02c972191df0be1235c8fe716d9c820f18dd10dcbb7b57a5ae82491118"
-  },
-  {
-   "titulo": "Ibosa se adjudica los primeros suelos para vivienda de Madrid Nuevo Norte",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/ibosa-se-adjudica-los-primeros-suelos-para-vivienda-de-madrid-nuevo-norte.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T13:06:52+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/CLN2DSWA7FAP5FIROTHJWAUNQQ.jpg?auth=1bc8961a440bcba28546632e02b7adeaa63074bd2fcbdaab93460f8d66e8537c"
-  },
-  {
-   "titulo": "Puente de diciembre en España: en qué comunidades será festivo el lunes 7",
-   "enlace": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T13:04:35+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RRI3GYJ3NFCNDH7HNIYNWQ662U.jpg?auth=6a0deaf1a46241efe190e42b63e36ba2f8b77ce364d10fcad13719843b3670b8"
-  },
-  {
-   "titulo": "Euríbor hoy, 3 de diciembre: vuelve a subir hasta el 3,359% y se acerca al máximo del año",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/03/euribor-hoy-3-diciembre-vuelve-subir-3-359-acerca-maximo-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T12:44:44+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963018752172.png"
   }
  ],
  "cambio": {
