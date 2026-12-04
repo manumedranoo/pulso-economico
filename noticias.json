@@ -1,6 +1,114 @@
 {
- "actualizado": "2026-12-04T09:22:08+00:00",
+ "actualizado": "2026-12-04T11:08:45+00:00",
  "noticias": [
+  {
+   "titulo": "La subida de las pensiones del 3,5% permitirá jubilarse seis meses antes sin penalización",
+   "enlace": "https://www.expansion.com/economia/2026/12/04/subida-pensiones-3-5-permitira-jubilarse-seis-meses-penalizacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T11:05:20+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963823157117.jpg"
+  },
+  {
+   "titulo": "Citi rebaja su recomendación sobre el Ibex para 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/04/citi-rebaja-recomendacion-sobre-ibex-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T10:39:13+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/08/17941350024648.jpg"
+  },
+  {
+   "titulo": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
+   "enlace": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T10:26:03+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/K2CZWOHSNJIN3NV7X5ARFOS32A.jpg?auth=5ca9507d44e16b37f76f60ff5f4124963877320cf504fa609ff737b424f983d1"
+  },
+  {
+   "titulo": "Así será la gestora del PSOE liderada por Armengol y con la presencia de un ministro",
+   "enlace": "https://www.expansion.com/economia/2026/12/04/asi-sera-gestora-psoe-liderada-armengol-presencia-ministro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T10:10:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962531348017.jpg"
+  },
+  {
+   "titulo": "Abertis analiza la compra del negocio de autopistas de Globalvía en una operación de alta complejidad",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/abertis-analiza-la-compra-del-negocio-de-autopistas-de-globalvia-en-una-operacion-de-alta-complejidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T10:05:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ITEMZ3Z4YNF7XFAE2OMD7CAGXI.jpg?auth=7f50ad926798e141c3531b2be3b3ec97a846ae652bf56f65cff7943775587152"
+  },
+  {
+   "titulo": "Peninsula Capital entra en el capital de Burger King España con un 15%",
+   "enlace": "https://www.expansion.com/empresas/2026/12/04/peninsula-capital-entra-capital-burger-king-espana-15.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T10:05:39+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963787387780.jpg"
+  },
+  {
+   "titulo": "La OCDE pone deberes al nuevo Gobierno en control del gasto, vivienda, productividad...",
+   "enlace": "https://www.expansion.com/economia/2026/12/04/ocde-pone-deberes-nuevo-gobierno-control-gasto-vivienda-productividad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T10:00:20+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963784157117.jpg"
+  },
+  {
+   "titulo": "Moody’s degrada la nota de Nike ante una recuperación más larga de lo previsto",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/moodys-degrada-la-nota-de-nike-ante-una-recuperacion-mas-larga-de-lo-previsto.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T09:55:38+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VWSU2U4SU5ODDNPGP77LRXXMSU.jpg?auth=e0cacd437fc72d40712bf5b5dbbda3aeb8e09340fa4b586fa6b3e2b03643dae1"
+  },
+  {
+   "titulo": "Corredor dice a la CNMV que no ha presentado su renuncia como presidenta de Red Eléctrica",
+   "enlace": "https://elpais.com/economia/2026-12-04/corredor-dice-a-la-cnmv-que-no-ha-presentado-su-renuncia-como-presidenta-de-red-electrica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T09:46:30+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4RIAYTR3XRFA7FHWPZUWXNBW2M.jpg?auth=b342004bce5462b43e4b08621c52ab317234ee96b3f350651286031ee11a3356"
+  },
+  {
+   "titulo": "Marc Murtra defiende que Telefónica “trabaja con los gobiernos” pese a los procesos electorales",
+   "enlace": "https://elpais.com/economia/2026-12-04/marc-murtra-defiende-su-continuidad-al-frente-de-telefonica-pese-al-cambio-de-gobierno.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T09:44:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VC3SPHOHEFFB5BRSJ6NGKAK7XM.jpg?auth=49ade98278ee658fa5dc1d17f8276473fc24d8fbccdd3b5cd1f5559b209a5769"
+  },
+  {
+   "titulo": "Amancio Ortega supera a Bernard Arnault y se convierte en la mayor fortuna de Europa",
+   "enlace": "https://cincodias.elpais.com/economia/2026-12-04/amancio-ortega-supera-a-bernard-arnault-y-se-convierte-en-la-mayor-fortuna-de-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T09:35:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5EXA3QD4CND25KJD2LMFGHPOE4.jpg?auth=cccf0e9886ea3a3065eb0f37acd31454c3d3a731c95c972de3882fdbc6e40287"
+  },
+  {
+   "titulo": "La vivienda se encarece un 11,9% en el tercer trimestre de 2026 mientras aumentan las ejecuciones hipotecarias",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T09:33:54+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NQWBHZSJDFC2DKQSUFQM4YBJHQ.jpg?auth=23cb678601fba50329724949445852a831da8fc11bd139cbb2c7e558abf96888"
+  },
   {
    "titulo": "Abertis estudia la compra de las autopistas de Globalvia",
    "enlace": "https://www.expansion.com/empresas/2026/12/04/abertis-estudia-compra-autopistas-globalvia.html",
@@ -9,6 +117,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963754830376.png"
+  },
+  {
+   "titulo": "El precio medio diario impulsará los hoteles europeos en 2027 ante una oferta contenida",
+   "enlace": "https://www.europapress.es/economia/noticia-precio-medio-diario-impulsara-hoteles-europeos-2027-oferta-contenida-20261204094911.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T08:49:11+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204094911_120.jpg"
   },
   {
    "titulo": "Las ejecuciones hipotecarias sobre viviendas habituales marcan récord en 10 años para un tercer trimestre",
@@ -45,6 +162,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": null
+  },
+  {
+   "titulo": "Swiss Re lanzará una recompra de acciones extraordinaria de 924 millones",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-swiss-re-lanzara-recompra-acciones-extraordinaria-924-millones-20261204090631.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T08:06:31+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204090631_120.jpg"
   },
   {
    "titulo": "El PP busca un tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
@@ -90,15 +216,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204082708_120.jpg"
-  },
-  {
-   "titulo": "El fiasco de Fly2Galicia: la operadora suspende vuelos y venta de billetes pero aún aspira a despegar",
-   "enlace": "https://elpais.com/economia/2026-12-04/el-fiasco-de-fly2galicia-la-operadora-suspende-vuelos-y-venta-de-billetes-pero-aun-aspira-a-despegar.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/CPZMEE7DJNJPHLHCKOLYKDGKLE.jpg?auth=9c7c1c8388c76e7a63883fdb77b9fc6c3ae7441af4cf9340ca85b0b7decb98a2"
   },
   {
    "titulo": "Segittur busca evitar la saturación turística con datos compartidos entre destinos",
@@ -416,15 +533,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963187925336.jpg"
   },
   {
-   "titulo": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
-   "enlace": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T17:25:33+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
-  },
-  {
    "titulo": "Su aburrido fondo de renta fija puede estar convirtiéndose en una apuesta por la IA",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/03/aburrido-fondo-renta-fija-convirtiendose-apuesta-ia.html",
    "fuente": "Expansión",
@@ -432,114 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta fija",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963183613892.jpg"
-  },
-  {
-   "titulo": "Los concesionarios piden 800 millones en ayudas a la compra: la mitad para eléctricos y la otra para coches de combustión nuevos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/los-concesionarios-piden-800-millones-en-ayudas-a-la-compra-la-mitad-para-electricos-y-la-otra-para-coches-de-combustion-nuevos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T16:57:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2UJ65WA3LVAZLPYGF2WU2BGKMU.jpg?auth=bf0181533396ad37a8f58a2b002c4e646e01e94acdecab3fa47aedd4e1163ffe"
-  },
-  {
-   "titulo": "Ayuso confirma que aspirará a ser reelegida como presidenta del PP de Madrid",
-   "enlace": "https://www.expansion.com/economia/politica/2026/12/03/ayuso-confirma-aspirara-reelegida-presidenta-pp-madrid.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T16:42:34+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963161444340.jpg"
-  },
-  {
-   "titulo": "¿Qué queda del Trumpismo?",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/03/queda-trumpismo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T16:09:11+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963141430376.jpg"
-  },
-  {
-   "titulo": "El Supremo avala el plan nuclear del Gobierno y respalda el rechazo definitivo al cementerio en Villar de Cañas",
-   "enlace": "https://elpais.com/economia/2026-12-03/el-supremo-avala-el-plan-nuclear-del-gobierno-y-respalda-el-rechazo-definitivo-al-cementerio-en-villar-de-canas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T15:59:45+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OJLN22CRXZFOTNWEDU4C27EEQ4.jpeg?auth=16a64c19a70fe921a964fc43c306e2afc3ef44c0ace9a1ebf57d9357d6b1589e"
-  },
-  {
-   "titulo": "Aena aplaza la presentación de su plan estratégico por el cambio de Gobierno",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/03/aena-aplaza-presentacion-plan-estrategico-cambio-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T15:36:29+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963121887560.jpg"
-  },
-  {
-   "titulo": "Anged vincula la mejora de sueldos en el convenio de El Corte Inglés o Ikea a revisar el complemento por incapacidad",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/anged-vincula-la-mejora-de-sueldos-en-el-convenio-de-el-corte-ingles-o-ikea-a-revisar-el-complemento-por-incapacidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T15:26:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VXU5WSHZLNIRVLLRLXT2XWIDWA.jpg?auth=fc22444ed2142d53c9d4ba6cd71dd65b42e356c03a26ffb37b970528f971b91c"
-  },
-  {
-   "titulo": "Jensen Huang: “Nvidia no ha vendido chips restringidos a ningún cliente que sospechara que estaba desviándolos a China”",
-   "enlace": "https://www.expansion.com/empresas/2026/12/03/jensen-huang-nvidia-vendido-chips-restringidos-cliente-sospechara-desviandolos-china.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T15:26:40+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963115947349.jpg"
-  },
-  {
-   "titulo": "ING activa sus planes de suscripción en España y mantiene el pulso a los neobancos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-03/ing-activa-sus-planes-de-suscripcion-en-espana-y-mantiene-el-pulso-a-los-neobancos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T15:22:56+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UMQPWWUAZFAFVOZPWZMVSQE4PQ.jpg?auth=c25bb5b7f0435c2c35c61d30ba53cbe6e31865fbd23b78ca9e21124479f5a2c9"
-  },
-  {
-   "titulo": "ING refuerza su Cuenta Nómina con cuatro planes de suscripción",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/03/ing-refuerza-cuenta-nomina-cuatro-planes-suscripcion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T14:01:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963064650419.jpg"
-  },
-  {
-   "titulo": "El jefe de Tecnología de la banca retail de Santander ficha por Nexi",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/03/jefe-tecnologia-banca-retail-santander-ficha-nexi.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T13:49:07+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963057387780.jpg"
-  },
-  {
-   "titulo": "Las marcas chinas ya tienen 1.300 concesionarios en España, un cuarto del total",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/03/marcas-chinas-1-300-concesionarios-espana-cuarto-total.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T13:43:30+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963054033793.jpg"
-  },
-  {
-   "titulo": "El Banco de España pide al futuro Gobierno rigor fiscal para evitar daños al sistema financiero",
-   "enlace": "https://elpais.com/economia/2026-12-03/el-banco-de-espana-pide-al-futuro-gobierno-rigor-fiscal-para-evitar-danos-al-sistema-financiero.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-03T13:31:53+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FVYIVCWWDBHJPLDXY4ALMAOVXA.jpg?auth=9b7a6911bab8c8b8c60047a51066c8483dde910732fe6fb8dbea260f05061e71"
   }
  ],
  "cambio": {
