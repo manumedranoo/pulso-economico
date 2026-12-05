@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-04T23:02:11+00:00",
+ "actualizado": "2026-12-05T00:01:38+00:00",
  "noticias": [
+  {
+   "titulo": "Vass revisa su estrategia y aparca las compras",
+   "enlace": "https://www.expansion.com/tecnologia/2026/12/05/vass-revisa-estrategia-aparca-compras.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:03:38+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964254179062.jpg"
+  },
+  {
+   "titulo": "Las cotizadas ganan un récord de 67.700 millones y crecen un 9%",
+   "enlace": "https://www.expansion.com/empresas/2026/12/05/cotizadas-ganan-record-67-700-millones-crecen-9.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:02:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959957953096.jpg"
+  },
+  {
+   "titulo": "A la caza de los 4.000 millones en dividendos que llegan",
+   "enlace": "https://www.expansion.com/mercados/2026/12/05/caza-4-000-millones-dividendos-llegan.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:02:30+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253365267.jpg"
+  },
+  {
+   "titulo": "La amenaza cuántica pone en jaque al Bitcoin, rey de las criptomonedas",
+   "enlace": "https://www.expansion.com/mercados/2026/12/05/amenaza-cuantica-pone-jaque-bitcoin-rey-criptomonedas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:02:18+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963251844340.jpg"
+  },
+  {
+   "titulo": "Sheila Johnson, la violinista convertida en magnate hotelera",
+   "enlace": "https://www.expansion.com/empresas/2026/12/05/sheila-johnson-violinista-convertida-magnate-hotelera.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:02:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253230376.jpg"
+  },
+  {
+   "titulo": "Inditex, Uniqlo y Adidas alzan el vuelo en un textil a dos velocidades",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/05/inditex-uniqlo-adidas-alzan-vuelo-textil-dos-velocidades.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:01:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253033793.jpg"
+  },
+  {
+   "titulo": "Al Ibex le importa más Fráncfort que La Moncloa",
+   "enlace": "https://www.expansion.com/mercados/2026/12/05/ibex-le-importa-francfort-moncloa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:01:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253064028.jpg"
+  },
+  {
+   "titulo": "Los valores ganadores en Bolsa tras las elecciones generales",
+   "enlace": "https://www.expansion.com/mercados/2026/12/05/valores-ganadores-bolsa-elecciones-generales.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:01:31+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964252879062.jpg"
+  },
+  {
+   "titulo": "La banca duplicará la inversión en ciberseguridad por el avance de la IA",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/05/banca-duplicara-inversion-ciberseguridad-avance-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-04T23:01:28+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964252732078.jpg"
+  },
   {
    "titulo": "Urgencias económicas para el futuro Gobierno",
    "enlace": "https://www.expansion.com/opinion/2026/12/04/urgencias-economicas-futuro-gobierno.html",
@@ -459,87 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204090037_120_v2.jpg"
-  },
-  {
-   "titulo": "Mango lanza una ofensiva en moda juvenil con Rilly",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/04/mango-lanza-ofensiva-moda-juvenil-rilly.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T08:00:21+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963712176682.jpg"
-  },
-  {
-   "titulo": "Segittur busca evitar la saturación turística con datos compartidos entre destinos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/segittur-busca-evitar-la-saturacion-turistica-con-datos-compartidos-entre-destinos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T04:30:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261204/1246015_065606_still.0000001.jpg"
-  },
-  {
-   "titulo": "Un nuevo hotel en la Gran Vía de Madrid albergará el desembarco de la marca argentina Grand Brizo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/un-nuevo-hotel-en-la-gran-via-de-madrid-albergara-el-desembarco-de-la-marca-argentina-grand-brizo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4PHN3XPWLVEQ3NNJFJZ2RLWQKU.jpg?auth=60f125f8a8d1d9b970e2d56b3f2c86ba1184a0f1a537c4528312b72d16b59f60"
-  },
-  {
-   "titulo": "Inditex adjudicará a grupos logísticos la operativa de sus mega almacenes de Sagunto",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/inditex-adjudicara-a-grupos-logisticos-la-operativa-de-sus-mega-almacenes-de-sagunto.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DDR2RNF2EVLTJBQGQQLXXJ3I7U.jpg?auth=4f11a5cad088161ea29b8000f0e2a1e1ac7889ddcb811a314472553b6f4da7be"
-  },
-  {
-   "titulo": "El turismo exige al nuevo Gobierno más fondos públicos y mantener el IVA reducido del 10%",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/el-turismo-exige-al-nuevo-gobierno-mas-fondos-publicos-y-mantener-el-iva-reducido-del-10.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SUFUJ2L65NHR7JUE5JCP6YRSUU.jpg?auth=a0007b9006d47e0ac279c5cf62244506470a1e33eec2a2d9db02807b9a3799c1"
-  },
-  {
-   "titulo": "Sabadell impulsa el crédito a grandes empresas tras vender TSB",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/04/sabadell-impulsa-credito-grandes-empresas-vender-tsb.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T00:30:21+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949571154784.jpg"
-  },
-  {
-   "titulo": "Valores para apostar en Bolsa por la computación cuántica",
-   "enlace": "https://www.expansion.com/mercados/2026/12/04/valores-apostar-bolsa-computacion-cuantica.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:56:31+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421864028.jpg"
-  },
-  {
-   "titulo": "Los cuatro países con más riesgo de contagio si estalla la crisis en Francia",
-   "enlace": "https://www.expansion.com/mercados/2026/12/04/cuatro-paises-riesgo-contagio-estalla-crisis-francia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:56:13+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421679062.jpg"
-  },
-  {
-   "titulo": "Dia revisará al alza los objetivos de su plan estratégico en 2027",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/04/dia-revisara-alza-objetivos-plan-estrategico-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-03T23:55:37+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963421233793.jpg"
   }
  ],
  "cambio": {
