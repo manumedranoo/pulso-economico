@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-05T10:02:30+00:00",
+ "actualizado": "2026-12-05T11:03:09+00:00",
  "noticias": [
+  {
+   "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
+   "enlace": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T11:00:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
+  },
   {
    "titulo": "La Seguridad Social paga el 60% de la base reguladora desde el día 15 de baja y el 75% desde el día 21: cuánto cobra un trabajador en cada tramo",
    "enlace": "https://www.expansion.com/economia/2026/12/05/seguridad-social-paga-60-base-reguladora-dia-15-baja-75-dia-21-cuanto-cobra-trabajador-tramo.html",
@@ -9,15 +18,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964549171374.jpg"
-  },
-  {
-   "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las relaciones de su CEO y amplía el escándalo",
-   "enlace": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T05:32:36+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
   },
   {
    "titulo": "Wall Street se prepara para trasnochar",
