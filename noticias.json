@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-05T06:16:10+00:00",
+ "actualizado": "2026-12-05T07:31:21+00:00",
  "noticias": [
+  {
+   "titulo": "La Seguridad Social paga el 60% de la base reguladora desde el día 15 de baja y el 75% desde el día 21: cuánto cobra un trabajador en cada tramo",
+   "enlace": "https://www.expansion.com/economia/2026/12/05/seguridad-social-paga-60-base-reguladora-dia-15-baja-75-dia-21-cuanto-cobra-trabajador-tramo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-05T07:15:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964549171374.jpg"
+  },
   {
    "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las relaciones de su CEO y amplía el escándalo",
    "enlace": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ITEMZ3Z4YNF7XFAE2OMD7CAGXI.jpg?auth=7f50ad926798e141c3531b2be3b3ec97a846ae652bf56f65cff7943775587152"
-  },
-  {
-   "titulo": "Peninsula Capital entra en el capital de Burger King España con un 15%",
-   "enlace": "https://www.expansion.com/empresas/2026/12/04/peninsula-capital-entra-capital-burger-king-espana-15.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T10:05:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963787387780.jpg"
   }
  ],
  "cambio": {
