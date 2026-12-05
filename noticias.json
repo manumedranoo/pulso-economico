@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-05T15:56:12+00:00",
+ "actualizado": "2026-12-05T16:58:19+00:00",
  "noticias": [
+  {
+   "titulo": "¿Volar volverá a ser solo para ricos? Las aerolíneas suben los precios de los billetes (y no solo por el encarecimiento del combustible)",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T16:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EMUHDQGTKZFMJN4PSGVUGMJXLA.jpg?auth=8858372b89b840f531aaaa2b0c89a3c9db1bbf223029477882240427c1d52633"
+  },
   {
    "titulo": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
    "enlace": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
@@ -99,15 +108,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/5UPYEOOLS5GYVHBUE3AMUURFU4.jpg?auth=66933d553377a63ac6f8347e032a5e8e16f50117918fea45d9aff41fd8a5befc"
-  },
-  {
-   "titulo": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EHVKLY4IFBCXJHGZ4MUBCMQTY4.jpg?auth=8a160d551c29dd4b997e4e73736e8efb09c948f0087417f71665518cf26d7897"
   },
   {
    "titulo": "La construcción espera una reforma de la contratación y más negocio concesional con el macroplán de obras de Feijóo",
@@ -341,7 +341,7 @@
    "fecha": "2026-12-04T15:24:04+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204162404_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Plus Ultra aplaza su entrada en concurso mientras los sindicatos le exigen que reinicie el ajuste de empleo",
