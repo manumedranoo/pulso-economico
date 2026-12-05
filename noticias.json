@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-05T13:13:48+00:00",
+ "actualizado": "2026-12-05T14:19:03+00:00",
  "noticias": [
+  {
+   "titulo": "La CNMV simplifica la publicación de cuentas semestrales y la supervisión de las gestoras de fondos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/la-cnmv-simplifica-la-publicacion-de-cuentas-semestrales-y-la-supervision-de-las-gestoras-de-fondos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T13:11:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IYXVA3PVDBELNAAEWFRD3MME7E.jpeg?auth=60980cdaba9fc0c4b04a515b1ab1f1ef0a0d3e9add7fee16e3e8597826330457"
+  },
   {
    "titulo": "El BOE publica circulares de CNMV para simplificar trámites a gestoras de fondos y sobre informes financieros",
    "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-boe-publica-circulares-cnmv-simplificar-tramites-gestoras-fondos-informes-financieros-20261205123110.html",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962531348017.jpg"
-  },
-  {
-   "titulo": "Abertis analiza la compra del negocio de autopistas de Globalvía en una operación de alta complejidad",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/abertis-analiza-la-compra-del-negocio-de-autopistas-de-globalvia-en-una-operacion-de-alta-complejidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T10:05:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ITEMZ3Z4YNF7XFAE2OMD7CAGXI.jpg?auth=7f50ad926798e141c3531b2be3b3ec97a846ae652bf56f65cff7943775587152"
   }
  ],
  "cambio": {
