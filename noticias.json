@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-05T11:03:09+00:00",
+ "actualizado": "2026-12-05T11:59:26+00:00",
  "noticias": [
+  {
+   "titulo": "El BOE publica circulares de CNMV para simplificar trámites a gestoras de fondos y sobre informes financieros",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-boe-publica-circulares-cnmv-simplificar-tramites-gestoras-fondos-informes-financieros-20261205123110.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-05T11:31:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261205123110_120.jpg"
+  },
   {
    "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
    "enlace": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
@@ -479,15 +488,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963856787780.jpg"
   },
   {
-   "titulo": "El Gobierno en funciones prorrogará las cuotas de autónomos en 2027 por segundo año consecutivo",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-funciones-prorrogara-cuotas-autonomos-2027-segundo-ano-consecutivo-20261204124112.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T11:41:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204124112_120.jpg"
-  },
-  {
    "titulo": "Suecia abre la puerta a vender cerveza fría en su monopolio estatal del alcohol y estudiará la adopción del euro",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-suecia-abre-puerta-vender-cerveza-fria-monopolio-estatal-alcohol-estudiara-adopcion-euro-20261204122122.html",
    "fuente": "Europa Press",
@@ -521,7 +521,7 @@
    "fecha": "2026-12-04T10:11:45+00:00",
    "seccion": "Macroeconomía",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204111145_120_v2.jpg"
+   "imagen": null
   },
   {
    "titulo": "Así será la gestora del PSOE liderada por Armengol y con la presencia de un ministro",
