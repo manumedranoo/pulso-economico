@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-05T05:16:59+00:00",
+ "actualizado": "2026-12-05T06:16:10+00:00",
  "noticias": [
+  {
+   "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las relaciones de su CEO y amplía el escándalo",
+   "enlace": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T05:32:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
+  },
   {
    "titulo": "Wall Street se prepara para trasnochar",
    "enlace": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963787387780.jpg"
-  },
-  {
-   "titulo": "La OCDE pone deberes al nuevo Gobierno en control del gasto, vivienda, productividad...",
-   "enlace": "https://www.expansion.com/economia/2026/12/04/ocde-pone-deberes-nuevo-gobierno-control-gasto-vivienda-productividad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T10:00:20+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963784157117.jpg"
   }
  ],
  "cambio": {
