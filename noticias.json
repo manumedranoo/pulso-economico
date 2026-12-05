@@ -1,6 +1,105 @@
 {
- "actualizado": "2026-12-05T04:14:23+00:00",
+ "actualizado": "2026-12-05T05:16:59+00:00",
  "noticias": [
+  {
+   "titulo": "Wall Street se prepara para trasnochar",
+   "enlace": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:45:01+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030"
+  },
+  {
+   "titulo": "No rompan el crecimiento económico",
+   "enlace": "https://elpais.com/economia/2026-12-05/no-rompan-el-crecimiento-economico.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:45:01+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M2Z3KHY33BCH3CQLCRG4XZQ2UQ.jpg?auth=f7c984bee499271ac55f0432b755d2b2122043ef17b802858933f069cbd32612"
+  },
+  {
+   "titulo": "Álvaro Sánchez, consejero delegado de Integrasys: “Es importante que España llegue al 5% del PIB en defensa para posicionarse bien”",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/alvaro-sanchez-consejero-delegado-de-integrasys-es-importante-que-espana-llegue-al-5-del-pib-en-defensa-para-posicionarse-bien.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:45:01+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DSZBWTCRARA47NYXNFOXOH7I2U.jpg?auth=d734b638d9e8de5ac5f7fb79d219df16e63ba6d564c54962af3d74dd490f0eb3"
+  },
+  {
+   "titulo": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+   "enlace": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ISWQISRSQNBP3M7IDQ2XJ6U6W4.jpg?auth=92cf3ae3b51fc95aa64dc4617b0aef698d72e8e9b208478acc54c80eefcc130a"
+  },
+  {
+   "titulo": "Un acuerdo con Shein da la puntilla a 170 años de comercio en París",
+   "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-05/un-acuerdo-con-shein-da-la-puntilla-a-170-anos-de-comercio-en-paris.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:30:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5UPYEOOLS5GYVHBUE3AMUURFU4.jpg?auth=66933d553377a63ac6f8347e032a5e8e16f50117918fea45d9aff41fd8a5befc"
+  },
+  {
+   "titulo": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EHVKLY4IFBCXJHGZ4MUBCMQTY4.jpg?auth=8a160d551c29dd4b997e4e73736e8efb09c948f0087417f71665518cf26d7897"
+  },
+  {
+   "titulo": "La construcción espera una reforma de la contratación y más negocio concesional con el macroplán de obras de Feijóo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/la-construccion-espera-una-reforma-de-la-contratacion-y-mas-negocio-concesional-con-el-macroplan-de-obras-de-feijoo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EBZY3V2YLVBWZDNX4GHXR2OSCA.JPG?auth=e94500b8899a7d916781a47fd78154bfd021881fd92a3ea0b9eb94c76bc35327"
+  },
+  {
+   "titulo": "El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5OPNPECMO5JB7JVN3FK3GSA454.jpg?auth=dd439887e29da06a5f6a395faad2d73e6db831a84f531185bd95f858d8a175ad"
+  },
+  {
+   "titulo": "Los fondos que compraron la deuda de dos radiales quebradas de Madrid ganan al Estado en el Supremo y reclaman 920 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/los-fondos-que-compraron-la-deuda-de-dos-radiales-quebradas-de-madrid-ganan-al-estado-en-el-supremo-y-reclaman-920-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6LVJAHZPNWVSYNWKZWF2QNIN6Y.jpg?auth=020ad47281d93bd0663636d23dae2b49aa3b21c183d4f522cdd475bffb31e2df"
+  },
+  {
+   "titulo": "Gaiarooms duplicará su cartera hotelera en 2026 hasta sumar 2.300 habitaciones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/gaiarooms-duplicara-su-cartera-hotelera-en-2026-hasta-sumar-2300-habitaciones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/K7ARX4SMSNA7NKOQ6YWTXOZJ54.jpg?auth=30e37b90597f49583c9c83357c1b734289f1327d219f3bcf883026b62889208c"
+  },
   {
    "titulo": "Vass revisa su estrategia y aparca las compras",
    "enlace": "https://www.expansion.com/tecnologia/2026/12/05/vass-revisa-estrategia-aparca-compras.html",
@@ -272,15 +371,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
   },
   {
-   "titulo": "El mercado laboral de Estados Unidos se estancó en un noviembre marcado por las elecciones y la festividad de Acción de Gracias",
-   "enlace": "https://elpais.com/economia/2026-12-04/el-mercado-laboral-de-estados-unidos-se-estanco-en-un-noviembre-marcado-por-las-elecciones-y-la-festividad-de-accion-de-gracias.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T13:34:57+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VAKVEAIVF5LETPWOTCASHRW27U.jpg?auth=0bca1846cbeca2b9f43866dd0c4506f0e930e2aed85dbb8323ad05b0492429e4"
-  },
-  {
    "titulo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
    "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
    "fuente": "BCE",
@@ -306,15 +396,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/JVDFSJ376XLB5A45M5ZLD4W7M4.jpg?auth=7559909723fa96478a9ac0ab6d9edadec41d7bad691582755e93afb710f320cc"
-  },
-  {
-   "titulo": "Los turistas británicos y estadounidenses alegran las cuentas de las hoteleras en el cierre de 2026",
-   "enlace": "https://cincodias.elpais.com/economia/2026-12-04/los-turistas-britanicos-y-estadounidenses-alegran-las-cuentas-de-las-hoteleras-en-el-cierre-de-2026.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T12:41:23+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PKCOODNNAZETDHYIYJP72W5ITY.jpg?auth=20e0b6108ee47472019c2c3beaebec27c779f12e81eb8e870f5be35746a5dc17"
   },
   {
    "titulo": "El índice del miedo en bitcoin toca fondo",
@@ -380,15 +461,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963856787780.jpg"
   },
   {
-   "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-   "enlace": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T11:42:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LUI4RCSOWVC6JMI4NVOCQ2T4MY.jpg?auth=933292089291b8b2b60b5f9c2b9dcc1bf598bb3266f541a12d775653e484e247"
-  },
-  {
    "titulo": "El Gobierno en funciones prorrogará las cuotas de autónomos en 2027 por segundo año consecutivo",
    "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-funciones-prorrogara-cuotas-autonomos-2027-segundo-ano-consecutivo-20261204124112.html",
    "fuente": "Europa Press",
@@ -423,15 +495,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/08/17941350024648.jpg"
-  },
-  {
-   "titulo": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
-   "enlace": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T10:26:03+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/K2CZWOHSNJIN3NV7X5ARFOS32A.jpg?auth=5ca9507d44e16b37f76f60ff5f4124963877320cf504fa609ff737b424f983d1"
   },
   {
    "titulo": "La OCDE prevé una moderación del crecimiento de España desde el 2,6% este año al 1,9% en 2027 y 1,8% en 2028",
@@ -477,69 +540,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963784157117.jpg"
-  },
-  {
-   "titulo": "Moody’s degrada la nota de Nike ante una recuperación más larga de lo previsto",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/moodys-degrada-la-nota-de-nike-ante-una-recuperacion-mas-larga-de-lo-previsto.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T09:55:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VWSU2U4SU5ODDNPGP77LRXXMSU.jpg?auth=e0cacd437fc72d40712bf5b5dbbda3aeb8e09340fa4b586fa6b3e2b03643dae1"
-  },
-  {
-   "titulo": "Corredor dice a la CNMV que no ha presentado su renuncia como presidenta de Red Eléctrica",
-   "enlace": "https://elpais.com/economia/2026-12-04/corredor-dice-a-la-cnmv-que-no-ha-presentado-su-renuncia-como-presidenta-de-red-electrica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T09:46:30+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4RIAYTR3XRFA7FHWPZUWXNBW2M.jpg?auth=b342004bce5462b43e4b08621c52ab317234ee96b3f350651286031ee11a3356"
-  },
-  {
-   "titulo": "Marc Murtra defiende que Telefónica “trabaja con los gobiernos” pese a los procesos electorales",
-   "enlace": "https://elpais.com/economia/2026-12-04/marc-murtra-defiende-su-continuidad-al-frente-de-telefonica-pese-al-cambio-de-gobierno.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T09:44:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VC3SPHOHEFFB5BRSJ6NGKAK7XM.jpg?auth=49ade98278ee658fa5dc1d17f8276473fc24d8fbccdd3b5cd1f5559b209a5769"
-  },
-  {
-   "titulo": "Abertis estudia la compra de las autopistas de Globalvia",
-   "enlace": "https://www.expansion.com/empresas/2026/12/04/abertis-estudia-compra-autopistas-globalvia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T09:11:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963754830376.png"
-  },
-  {
-   "titulo": "Cabify prepara un ERE para hasta 130 empleados en España",
-   "enlace": "https://elpais.com/economia/2026-12-04/cabify-prepara-un-ere-para-hasta-130-empleados-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T08:27:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2CTGIIQDHRDKZFVFYJCGZAR4KI.jpg?auth=e208ab6c0257baddd14fc634572b62bede5ddd165026fed500c4105d4a664d6b"
-  },
-  {
-   "titulo": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-04T08:15:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "El precio de la vivienda sube un 11,9% en el tercer trimestre, su menor alza en casi dos años",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-vivienda-sube-119-tercer-trimestre-menor-alza-casi-dos-anos-ine-20261204090037.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T08:00:37+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261204090037_120_v2.jpg"
   }
  ],
  "cambio": {
