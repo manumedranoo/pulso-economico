@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:55:56+00:00",
+ "actualizado": "2026-12-06T16:57:07+00:00",
  "noticias": [
   {
    "titulo": "Feijóo quiere cerrar el acuerdo programático con Abascal para el 23 de diciembre y sitúa su investidura tras Reyes",
@@ -170,7 +170,7 @@
    "fecha": "2026-12-05T11:31:10+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261205123110_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
@@ -432,42 +432,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": null
-  },
-  {
-   "titulo": "Nvidia se desploma en Bolsa ante el posible retraso de su informe trimestral a la SEC",
-   "enlace": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T16:31:53+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KTL5WU2VLJKRLDF6J7VYOZD2Y4.jpg?auth=720a827e4db1edfd031b17b39c50307ea3c9e0f828c4a54f50e4466c24add220"
-  },
-  {
-   "titulo": "Amancio Ortega se convierte en la mayor fortuna de Europa",
-   "enlace": "https://www.europapress.es/economia/noticia-amancio-ortega-convierte-mayor-fortuna-europa-20261204172220.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T16:22:20+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Amancio Ortega supera a Bernard Arnault como la mayor fortuna de Europa",
-   "enlace": "https://www.expansion.com/empresas/2026/12/04/amancio-ortega-supera-bernard-arnault-mayor-fortuna-europa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T16:18:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964010864435.jpg"
-  },
-  {
-   "titulo": "El BEI, el ICO y otras entidades públicas europeas invertirán 500 millones en dos fondos de seguridad y defensa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/el-bei-el-ico-y-otras-entidades-publicas-europeas-invertiran-500-millones-en-dos-fondos-de-seguridad-y-defensa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T16:09:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WV5DWWDCAZEX7FAVOHNST2BTFY.jpg?auth=9de5dcf62ebac40b6e5edc470258e7ca47b48dadda9253c5d7ad4c2463662ac7"
   }
  ],
  "cambio": {
