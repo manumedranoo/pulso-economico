@@ -1,6 +1,150 @@
 {
- "actualizado": "2026-12-06T22:55:35+00:00",
+ "actualizado": "2026-12-06T23:53:36+00:00",
  "noticias": [
+  {
+   "titulo": "Andrea Rossi (M&G): \"El ahorro puede dar más rentabilidad y apoyar la economía europea\"",
+   "enlace": "https://www.expansion.com/mercados/2026/12/07/andrea-rossi-m-g-ahorro-dar-rentabilidad-apoyar-economia-europea.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:14:28+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965988531490.jpg"
+  },
+  {
+   "titulo": "José Ramon Iturriaga (Abante): “Estamos en el inicio de un ciclo económico próspero”",
+   "enlace": "https://www.expansion.com/podcasts/en-accion/2026/12/07/jose-ramon-iturriaga-abante-inicio-ciclo-economico-prospero.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:10:10+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965985964435.jpg"
+  },
+  {
+   "titulo": "¿Cuánto tiene que facturar la IA para justificar la mayor inversión tecnológica de la historia?",
+   "enlace": "https://www.expansion.com/tecnologia/2026/12/07/cuanto-facturar-ia-justificar-mayor-inversion-tecnologica-historia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:08:28+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965984992492.jpg"
+  },
+  {
+   "titulo": "Dos valores del Ibex entran en la lista europea de favoritos de Citi para 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/07/dos-valores-ibex-entran-lista-europea-favoritos-citi-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:07:34+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945935531648.jpg"
+  },
+  {
+   "titulo": "Santander dispara un 15% los depósitos en España en un año",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/07/santander-dispara-15-depositos-espana-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:04:44+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965982726247.jpg"
+  },
+  {
+   "titulo": "Puig, Estée Lauder, L’Oréal y Henkel disparan compras hasta 12.000 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/07/puig-estee-lauder-l-oreal-henkel-disparan-compras-12-000-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:01:04+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965980525843.jpg"
+  },
+  {
+   "titulo": "Altria-Imperial Brands: una fusión tabaquera a 5 bandas por 50.000 millones de euros",
+   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/07/altria-imperial-brands-fusion-tabaquera-5-bandas-50-000-millones-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:00:37+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965980241664.jpg"
+  },
+  {
+   "titulo": "Váradi: \"Wizz Air crecerá a 30 millones de plazas en España en 2030, el doble que ahora\"",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/06/varadi-wizz-air-crecera-30-millones-plazas-espana-2030-doble.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T23:00:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965980078286.jpg"
+  },
+  {
+   "titulo": "El fondo francés Siparex analiza la venta de Pharmactive",
+   "enlace": "https://www.expansion.com/empresas/2026/12/06/fondo-frances-siparex-analiza-venta-pharmactive.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:59:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965979711629.jpg"
+  },
+  {
+   "titulo": "HIG puja por el negocio de ingeniería de Sacyr",
+   "enlace": "https://www.expansion.com/empresas/2026/12/06/hig-puja-negocio-ingenieria-sacyr.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:59:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965979689098.jpg"
+  },
+  {
+   "titulo": "Las cotizadas avanzan hacia la separación de cargos",
+   "enlace": "https://www.expansion.com/empresas/2026/12/06/cotizadas-avanzan-separacion-cargos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:57:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965978657703.jpg"
+  },
+  {
+   "titulo": "Wall Street arranca la negociación de 23 horas",
+   "enlace": "https://www.expansion.com/mercados/2026/12/06/wall-street-arranca-negociacion-23-horas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:57:41+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965978545790.jpg"
+  },
+  {
+   "titulo": "Las empresas volverán al Constitucional por los pagos fraccionados de Montoro",
+   "enlace": "https://www.expansion.com/economia/2026/12/06/empresas-volveran-constitucional-pagos-fraccionados-montoro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:57:40+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965978448824.jpg"
+  },
+  {
+   "titulo": "La recomposición total de la política catalana",
+   "enlace": "https://www.expansion.com/economia/politica/2026/12/06/recomposicion-total-politica-catalana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:57:27+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965978315929.jpg"
+  },
+  {
+   "titulo": "Las causas económicas del giro a la derecha en España",
+   "enlace": "https://www.expansion.com/economia/2026/12/06/causas-economicas-giro-derecha-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:57:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965978217015.jpg"
+  },
+  {
+   "titulo": "Apaciguamiento en Ucrania",
+   "enlace": "https://www.expansion.com/opinion/2026/12/06/apaciguamiento-ucrania.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T22:57:21+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965978281036.jpg"
+  },
   {
    "titulo": "La cadena Beauvallon crecerá en el sur de Europa con una filial en Barcelona",
    "enlace": "https://www.expansion.com/catalunya/2026/12/06/cadena-beauvallon-crecera-sur-europa-filial-barcelona.html",
@@ -101,6 +245,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
+  },
+  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -117,15 +270,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
-  },
-  {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -306,87 +450,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/K7ARX4SMSNA7NKOQ6YWTXOZJ54.jpg?auth=30e37b90597f49583c9c83357c1b734289f1327d219f3bcf883026b62889208c"
-  },
-  {
-   "titulo": "Vass revisa su estrategia y aparca las compras",
-   "enlace": "https://www.expansion.com/tecnologia/2026/12/05/vass-revisa-estrategia-aparca-compras.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:03:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964254179062.jpg"
-  },
-  {
-   "titulo": "Las cotizadas ganan un récord de 67.700 millones y crecen un 9%",
-   "enlace": "https://www.expansion.com/empresas/2026/12/05/cotizadas-ganan-record-67-700-millones-crecen-9.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:02:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959957953096.jpg"
-  },
-  {
-   "titulo": "A la caza de los 4.000 millones en dividendos que llegan",
-   "enlace": "https://www.expansion.com/mercados/2026/12/05/caza-4-000-millones-dividendos-llegan.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:02:30+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253365267.jpg"
-  },
-  {
-   "titulo": "La amenaza cuántica pone en jaque al Bitcoin, rey de las criptomonedas",
-   "enlace": "https://www.expansion.com/mercados/2026/12/05/amenaza-cuantica-pone-jaque-bitcoin-rey-criptomonedas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:02:18+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963251844340.jpg"
-  },
-  {
-   "titulo": "Sheila Johnson, la violinista convertida en magnate hotelera",
-   "enlace": "https://www.expansion.com/empresas/2026/12/05/sheila-johnson-violinista-convertida-magnate-hotelera.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:02:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253230376.jpg"
-  },
-  {
-   "titulo": "Inditex, Uniqlo y Adidas alzan el vuelo en un textil a dos velocidades",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/05/inditex-uniqlo-adidas-alzan-vuelo-textil-dos-velocidades.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:01:55+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253033793.jpg"
-  },
-  {
-   "titulo": "Al Ibex le importa más Fráncfort que La Moncloa",
-   "enlace": "https://www.expansion.com/mercados/2026/12/05/ibex-le-importa-francfort-moncloa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:01:52+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964253064028.jpg"
-  },
-  {
-   "titulo": "Los valores ganadores en Bolsa tras las elecciones generales",
-   "enlace": "https://www.expansion.com/mercados/2026/12/05/valores-ganadores-bolsa-elecciones-generales.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:01:31+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964252879062.jpg"
-  },
-  {
-   "titulo": "La banca duplicará la inversión en ciberseguridad por el avance de la IA",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/05/banca-duplicara-inversion-ciberseguridad-avance-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T23:01:28+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964252732078.jpg"
   }
  ],
  "cambio": {
