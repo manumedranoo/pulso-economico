@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-06T11:56:55+00:00",
+ "actualizado": "2026-12-06T13:08:36+00:00",
  "noticias": [
+  {
+   "titulo": "Feijóo quiere cerrar el acuerdo programático con Abascal para el 23 de diciembre y sitúa su investidura tras Reyes",
+   "enlace": "https://www.expansion.com/economia/2026/12/06/feijoo-quiere-cerrar-acuerdo-programatico-abascal-23-diciembre-situa-investidura-reyes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T12:56:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965617615929.png"
+  },
   {
    "titulo": "La Bolsa española abrirá los festivos del lunes 7 y martes 8 de diciembre",
    "enlace": "https://www.expansion.com/mercados/2026/12/06/bolsa-espanola-abrira-festivos-lunes-7-martes-8-diciembre.html",
@@ -74,6 +83,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
+  },
+  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -90,15 +108,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
-  },
-  {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -529,15 +538,6 @@
    "fuente": "Europa Press",
    "fecha": "2026-12-04T13:42:04+00:00",
    "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Plus Ultra aplaza la solicitud del concurso de acreedores y los sindicatos deciden personarse en el proceso",
-   "enlace": "https://www.europapress.es/economia/noticia-plus-ultra-no-solicitara-concurso-acreedores-viernes-comunicarlo-sindicatos-20261204143744.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T13:37:44+00:00",
-   "seccion": "España",
    "subseccion": null,
    "imagen": null
   }
