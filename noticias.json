@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-06T04:05:54+00:00",
+ "actualizado": "2026-12-06T05:13:26+00:00",
  "noticias": [
+  {
+   "titulo": "La inmigración y el ciclo expansivo",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:40:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d"
+  },
+  {
+   "titulo": "La IA se cuela en la botica",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/la-ia-se-cuela-en-la-botica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MK2CVRTSXVDK5K56D46WL3ITOQ.jpg?auth=36f4ce0b6c6169f10c72f34bb78b5ee41e209f72e5c9abf2df08a59d22764aba"
+  },
+  {
+   "titulo": "Rosalía y la economía",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/rosalia-y-la-economia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
+  },
+  {
+   "titulo": "Francia, el elefante en la habitación",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6HCPN5VVVZJDNPSJ7NQOLFRP3A.jpg?auth=8577c79bfc54c9894a8272c6f8647783ecbfe1ab949cc789ec87ae7520157ef5"
+  },
+  {
+   "titulo": "Pistas para no aburrirse en Navidad en Madrid",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/pistas-para-no-aburrirse-en-navidad-en-madrid.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
+  },
+  {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
+  },
+  {
+   "titulo": "Gobernar mejor en la era de la IA",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/gobernar-mejor-en-la-era-de-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PETBUVDIDVB5JAT5GHAYFMORRU.jpg?auth=7e7041589e68693a411e5a7609326ee54819e797ed7e41bbdff0160a99b9ec7c"
+  },
+  {
+   "titulo": "Grecia: transición exprés del carbón al sol",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/grecia-una-transicion-expres-del-carbon-al-sol.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NDDJ7ZA3N5C67HBIDRMRJVK2EE.JPG?auth=02f2b99c1ff799b1e44deda311f8458c79c00a7f13dfee8a142181c85d8159ff"
+  },
   {
    "titulo": "Las grandes apuestas de las gestoras de fondos para 2027",
    "enlace": "https://www.expansion.com/mercados/fondos/2026/12/05/grandes-apuestas-gestoras-fondos-2027.html",
@@ -117,6 +189,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/5UPYEOOLS5GYVHBUE3AMUURFU4.jpg?auth=66933d553377a63ac6f8347e032a5e8e16f50117918fea45d9aff41fd8a5befc"
+  },
+  {
+   "titulo": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-05T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EHVKLY4IFBCXJHGZ4MUBCMQTY4.jpg?auth=8a160d551c29dd4b997e4e73736e8efb09c948f0087417f71665518cf26d7897"
   },
   {
    "titulo": "La construcción espera una reforma de la contratación y más negocio concesional con el macroplán de obras de Feijóo",
@@ -272,6 +353,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949603589197.jpg"
   },
   {
+   "titulo": "El Supremo abre la puerta a que los particulares alquilen por su cuenta sus apartamentos en complejos turísticos en Canarias",
+   "enlace": "https://elpais.com/economia/2026-12-04/el-supremo-abre-la-puerta-a-que-los-particulares-alquilen-por-su-cuenta-sus-apartamentos-en-complejos-turisticos-de-canarias.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T17:54:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C763VU6FXRDCRFP52DYMR64XSE.JPG?auth=612e2c7862ec6e48af8bc43508010103010f8577724e1d7118f831d278a3413f"
+  },
+  {
    "titulo": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
    "enlace": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
    "fuente": "Cinco Días",
@@ -416,6 +506,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
   },
   {
+   "titulo": "El mercado laboral de Estados Unidos se estancó en un noviembre marcado por las elecciones y la festividad de Acción de Gracias",
+   "enlace": "https://elpais.com/economia/2026-12-04/el-mercado-laboral-de-estados-unidos-se-estanco-en-un-noviembre-marcado-por-las-elecciones-y-la-festividad-de-accion-de-gracias.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-04T13:34:57+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VAKVEAIVF5LETPWOTCASHRW27U.jpg?auth=0bca1846cbeca2b9f43866dd0c4506f0e930e2aed85dbb8323ad05b0492429e4"
+  },
+  {
    "titulo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
    "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
    "fuente": "BCE",
@@ -441,105 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/JVDFSJ376XLB5A45M5ZLD4W7M4.jpg?auth=7559909723fa96478a9ac0ab6d9edadec41d7bad691582755e93afb710f320cc"
-  },
-  {
-   "titulo": "El índice del miedo en bitcoin toca fondo",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/04/indice-miedo-bitcoin-toca-fondo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T12:40:09+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963880032298.jpg"
-  },
-  {
-   "titulo": "Dimite el secretario del consejo de la CNMC para incorporarse a un despacho de abogados",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/dimite-el-secretario-del-consejo-de-la-cnmc-para-incorporarse-a-un-despacho-de-abogados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T12:33:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4NSD6F5XWFCZPE46E2MMIUVT5M.jpg?auth=dd4f8bf519777af4bd6894702dbede34e6b5b5f4c09c8a23f907b030d0e61bdf"
-  },
-  {
-   "titulo": "Victoria’s Secret se desploma en Bolsa tras no cumplir las previsiones de beneficios por primera vez en años",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/victorias-secret-se-desploma-en-bolsa-tras-no-cumplir-las-previsiones-de-beneficios-por-primera-vez-en-anos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T12:30:08+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3YJ6PPDIOND3NBKHLDMNCOBHUM.jpg?auth=5b8718131224cea3ec53d6c4947bcfc43eed81178c96266e9745d78dc9fd5144"
-  },
-  {
-   "titulo": "Bosch nombra a Carlos Jardim nuevo presidente de la compañía alemana para España y Portugal",
-   "enlace": "https://www.expansion.com/empresas/2026/12/04/bosch-nombra-carlos-jardim-nuevo-presidente-compania-alemana-espana-portugal.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T12:29:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963873578286.jpg"
-  },
-  {
-   "titulo": "Un choque de realidad en política migratoria",
-   "enlace": "https://www.expansion.com/opinion/2026/12/04/choque-realidad-politica-migratoria.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T12:27:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963872154789.jpg"
-  },
-  {
-   "titulo": "Tardía advertencia del Banco de España",
-   "enlace": "https://www.expansion.com/opinion/2026/12/04/tardia-advertencia-banco-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T12:14:34+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963864654297.jpg"
-  },
-  {
-   "titulo": "España, Alemania, Francia, Italia, Polonia y el BEI comprometen 500 millones para dos nuevos fondos especializados en Defensa",
-   "enlace": "https://www.expansion.com/economia/2026/12/04/espana-alemania-francia-italia-polonia-bei-invertiran-500-millones-dos-nuevos-fondos-especializados-defensa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T12:01:18+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963856787780.jpg"
-  },
-  {
-   "titulo": "Suecia abre la puerta a vender cerveza fría en su monopolio estatal del alcohol y estudiará la adopción del euro",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-suecia-abre-puerta-vender-cerveza-fria-monopolio-estatal-alcohol-estudiara-adopcion-euro-20261204122122.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T11:21:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La subida de las pensiones del 3,5% permitirá jubilarse seis meses antes sin penalización",
-   "enlace": "https://www.expansion.com/economia/2026/12/04/subida-pensiones-3-5-permitira-jubilarse-seis-meses-penalizacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T11:05:20+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963823157117.jpg"
-  },
-  {
-   "titulo": "Citi rebaja su recomendación sobre el Ibex para 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/04/citi-rebaja-recomendacion-sobre-ibex-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T10:39:13+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/08/17941350024648.jpg"
-  },
-  {
-   "titulo": "La OCDE prevé una moderación del crecimiento de España desde el 2,6% este año al 1,9% en 2027 y 1,8% en 2028",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ocde-preve-moderacion-crecimiento-espana-26-ano-19-2027-18-2028-20261204111145.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T10:11:45+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
