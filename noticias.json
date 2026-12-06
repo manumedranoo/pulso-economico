@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T17:54:18+00:00",
+ "actualizado": "2026-12-06T19:01:14+00:00",
  "noticias": [
   {
    "titulo": "Trump presiona a la Fed antes de su reunión y exige una rebaja \"enorme\" de los tipos de interés",
@@ -92,6 +92,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
+  },
+  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -108,15 +117,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
-  },
-  {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -396,24 +396,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964152619886.jpg"
-  },
-  {
-   "titulo": "Lagarde, elegida por unanimidad para presidir el Foro de Davos",
-   "enlace": "https://www.expansion.com/mercados/2026/12/04/lagarde-elegida-unanimidad-presidir-foro-davos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T18:37:48+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964094518300.jpg"
-  },
-  {
-   "titulo": "Plus Ultra retrasa hasta la próxima semana la presentación del concurso de acreedores",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/04/plus-ultra-retrasa-proxima-semana-presentacion-concurso-acreedores.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T18:32:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949603589197.jpg"
   }
  ],
  "cambio": {
