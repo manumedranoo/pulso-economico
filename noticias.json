@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-06T16:57:07+00:00",
+ "actualizado": "2026-12-06T17:54:18+00:00",
  "noticias": [
+  {
+   "titulo": "Trump presiona a la Fed antes de su reunión y exige una rebaja \"enorme\" de los tipos de interés",
+   "enlace": "https://www.expansion.com/economia/2026/12/06/trump-presiona-fed-reunion-exige-rebaja-enorme-tipos-interes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T17:26:49+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965780070677.jpg"
+  },
   {
    "titulo": "Feijóo quiere cerrar el acuerdo programático con Abascal para el 23 de diciembre y sitúa su investidura tras Reyes",
    "enlace": "https://www.expansion.com/economia/2026/12/06/feijoo-quiere-cerrar-acuerdo-programatico-abascal-23-diciembre-situa-investidura-reyes.html",
@@ -83,15 +92,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
-  },
-  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -108,6 +108,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
+  },
+  {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -405,33 +414,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949603589197.jpg"
-  },
-  {
-   "titulo": "El Supremo abre la puerta a que los particulares alquilen por su cuenta sus apartamentos en complejos turísticos en Canarias",
-   "enlace": "https://elpais.com/economia/2026-12-04/el-supremo-abre-la-puerta-a-que-los-particulares-alquilen-por-su-cuenta-sus-apartamentos-en-complejos-turisticos-de-canarias.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T17:54:16+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C763VU6FXRDCRFP52DYMR64XSE.JPG?auth=612e2c7862ec6e48af8bc43508010103010f8577724e1d7118f831d278a3413f"
-  },
-  {
-   "titulo": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
-   "enlace": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T17:15:21+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TBYRJKWSZJMWFBTFUOP4FLOFTU.jpg?auth=9ac61735c241287c1cba238bb2c724e23f6c93ef0b4af83c4e51bd5414c4eed8"
-  },
-  {
-   "titulo": "El Ibex 35 digiere sin sobresaltos (+0,4%) la resaca electoral del 29N y se resiste a los 19.500 puntos",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-digiere-sobresaltos-04-resaca-electoral-29n-resiste-19500-puntos-20261204181109.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T17:11:09+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": null
   }
  ],
  "cambio": {
