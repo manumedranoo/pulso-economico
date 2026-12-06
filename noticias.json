@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-06T08:59:56+00:00",
+ "actualizado": "2026-12-06T10:00:22+00:00",
  "noticias": [
+  {
+   "titulo": "El Tesoro celebra esta semana las dos últimas subastas de 2026",
+   "enlace": "https://www.expansion.com/mercados/2026/12/06/tesoro-celebra-semana-dos-ultimas-subastas-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T09:34:40+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/15/17947363460467.jpg"
+  },
   {
    "titulo": "La Seguridad Social le retira la incapacidad permanente a un trabajador y la Justicia se la devuelve: las claves de la sentencia",
    "enlace": "https://www.expansion.com/economia/2026/12/06/seguridad-social-le-retira-incapacidad-permanente-trabajador-justicia-devuelve-claves-sentencia.html",
@@ -47,15 +56,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
-  },
-  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -72,6 +72,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
+  },
+  {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -531,15 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/VAKVEAIVF5LETPWOTCASHRW27U.jpg?auth=0bca1846cbeca2b9f43866dd0c4506f0e930e2aed85dbb8323ad05b0492429e4"
-  },
-  {
-   "titulo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "fuente": "BCE",
-   "fecha": "2026-12-04T13:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
