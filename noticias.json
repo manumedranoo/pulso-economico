@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-06T07:22:11+00:00",
+ "actualizado": "2026-12-06T08:59:56+00:00",
  "noticias": [
+  {
+   "titulo": "La Seguridad Social le retira la incapacidad permanente a un trabajador y la Justicia se la devuelve: las claves de la sentencia",
+   "enlace": "https://www.expansion.com/economia/2026/12/06/seguridad-social-le-retira-incapacidad-permanente-trabajador-justicia-devuelve-claves-sentencia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-06T08:08:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965444971374.jpg"
+  },
+  {
+   "titulo": "Cesta de Navidad más cara: qué alimentos se disparan y los dos únicos que bajan",
+   "enlace": "https://www.europapress.es/economia/noticia-cesta-navidad-mas-cara-alimentos-disparan-dos-unicos-bajan-20261206085953.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-06T07:59:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261206085953_120.jpg"
+  },
   {
    "titulo": "La inmigración y el ciclo expansivo",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
@@ -29,6 +47,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
+  },
+  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -45,15 +72,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
-  },
-  {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -522,24 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "Lucena se inclina por una transición ordenada en Aena hasta que el PP nombre nuevo presidente",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/04/lucena-inclina-transicion-ordenada-aena-pp-nombre-nuevo-presidente.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-04T12:57:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963890331077.jpg"
-  },
-  {
-   "titulo": "Enaire baja un 4% las tarifas del control aéreo de ruta para 2027 y mantiene las de aproximación",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-04/enaire-baja-un-4-las-tarifas-del-control-aereo-de-ruta-para-2027-y-mantiene-las-de-aproximacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-04T12:41:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JVDFSJ376XLB5A45M5ZLD4W7M4.jpg?auth=7559909723fa96478a9ac0ab6d9edadec41d7bad691582755e93afb710f320cc"
   }
  ],
  "cambio": {
