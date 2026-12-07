@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-07T12:10:39+00:00",
+ "actualizado": "2026-12-07T13:31:48+00:00",
  "noticias": [
+  {
+   "titulo": "Airbnb prohíbe exigir tareas de limpieza al huésped:adiós a fregar platos y quitar sábanas antes del check-out",
+   "enlace": "https://www.europapress.es/economia/noticia-airbnb-prohibe-exigir-tareas-limpieza-huespedadios-fregar-platos-quitar-sabanas-antes-check-out-20261207132336.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T12:23:36+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207132336_120.jpg"
+  },
+  {
+   "titulo": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
+   "enlace": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T12:12:59+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AFL26SZD2FOWPCUQ77EKQUVGJE.jpg?auth=5fb0b84d9d542b225c10d33d5a3ac41fa71a114f3833ac0d4a94aa3dd546b69f"
+  },
   {
    "titulo": "Ribera advierte de que las nuevas reglas de fusiones entre empresas “no son un cheque en blanco” para crear oligopolios",
    "enlace": "https://elpais.com/economia/2026-12-07/ribera-advierte-de-que-las-nuevas-reglas-de-fusiones-entre-empresas-no-son-un-cheque-en-blanco-para-crear-oligopolios.html",
@@ -47,6 +65,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/B2XLDXU43NGRDEBCULQ2ZVZYJU.jpg?auth=b545f3df844459730749890b6c9859a8b138a8e7429e2e9505aa2d0145390554"
   },
   {
+   "titulo": "Los trabajadores extranjeros ganan peso en el mercado laboral español ante la falta de profesionales",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-trabajadores-extranjeros-ganan-peso-mercado-laboral-espanol-falta-profesionales-20261207111152.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T10:11:52+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207111152_120.jpg"
+  },
+  {
    "titulo": "Novo lanzará la píldora de Wegovy en Dinamarca justo antes de Navidad",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-07/novo-lanzara-la-pildora-de-wegovy-en-dinamarca-justo-antes-de-navidad.html",
    "fuente": "Cinco Días",
@@ -90,6 +117,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966349264435.jpg"
+  },
+  {
+   "titulo": "Mapa | Propiedades de Amancio Ortega 2026: torres en Chicago, complejo en Londres, el Zara de Lisboa y oficinas en París",
+   "enlace": "https://www.europapress.es/economia/noticia-mapa-propiedades-amancio-ortega-2026-torres-chicago-complejo-londres-zara-lisboa-oficinas-paris-20261207092954.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T08:29:54+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207092954_120.jpg"
   },
   {
    "titulo": "Carlos Cuerpo planea retirarse a su casa tras dejar el Gobierno y \"por ahora\" no se afiliará al PSOE",
@@ -164,6 +200,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TYQPLMECIRAN2WH26HXMZCHCM4.jpg?auth=126175e6b556168334ebdaa28acb4edafcc8397b40759a52761fd1e80adfb9e1"
   },
   {
+   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
+  },
+  {
    "titulo": "El automóvil español se acerca a recuperar las ventas prepandemia, pero frena en seco la producción",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
    "fuente": "Cinco Días",
@@ -180,15 +225,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C6VZGEQUA5EK7E2PVLYJR64PRU.JPG?auth=80c1c9503ed1cb3ace7a089f82d7b230cbcfcae3decc31a9109a762082524131"
-  },
-  {
-   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   },
   {
    "titulo": "Juan José Cercadillo (Hercesa): “En España pudimos hacer 600.000 viviendas al año porque había un millón de rumanos y 600.000 polacos en la construcción”",
@@ -443,6 +479,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
+  },
+  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -459,15 +504,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
-  },
-  {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -504,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/EMUHDQGTKZFMJN4PSGVUGMJXLA.jpg?auth=8858372b89b840f531aaaa2b0c89a3c9db1bbf223029477882240427c1d52633"
-  },
-  {
-   "titulo": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
-   "enlace": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T14:54:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C3OWOTR4GBAFZL4G2IJW334ZKU.jpg?auth=8b8ef513c8ea84bafba50da6e2de26481b2d8c7a99de564c4c2a600eaca61577"
-  },
-  {
-   "titulo": "La CNMV simplifica la publicación de cuentas semestrales y la supervisión de las gestoras de fondos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/la-cnmv-simplifica-la-publicacion-de-cuentas-semestrales-y-la-supervision-de-las-gestoras-de-fondos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T13:11:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IYXVA3PVDBELNAAEWFRD3MME7E.jpeg?auth=60980cdaba9fc0c4b04a515b1ab1f1ef0a0d3e9add7fee16e3e8597826330457"
   }
  ],
  "cambio": {
