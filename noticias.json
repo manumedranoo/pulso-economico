@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-07T15:17:27+00:00",
+ "actualizado": "2026-12-07T17:12:00+00:00",
  "noticias": [
+  {
+   "titulo": "Accenture despide al CEO de su división americana por mantener una relación secreta con una empleada",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/accenture-despide-al-ceo-de-su-division-americana-por-mantener-una-relacion-secreta-con-una-empleada.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T17:00:26+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DUQJYKHJTJORNH6AB73SVTJMEU.jpg?auth=d1563dae37f7d3abd6aedbdc4534e12af6d9c3356f6a26931a332a44c819c495"
+  },
+  {
+   "titulo": "Telefónica Alemania encarga a Ericsson la modernización de su red troncal 5G",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/telefonica-alemania-encarga-a-ericsson-la-modernizacion-de-su-red-troncal-5g.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T16:34:19+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FO6ERSI2TRHEJKLLNLF5FEUTZQ.png?auth=c6fca1e2e7439458fabb86e3a358cec1047f475fcd684c70494afdbd24acea7a"
+  },
+  {
+   "titulo": "El empresario francés Vincent Bolloré, agredido en su juicio por presunta corrupción en Togo",
+   "enlace": "https://www.expansion.com/empresas/2026/12/07/empresario-frances-vincent-bollore-agredido-juicio-presunta-corrupcion-togo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T16:20:44+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966604320755.jpg"
+  },
+  {
+   "titulo": "Air Europa amplía su pedido en firme a 40 aviones Airbus para competir con Iberia",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/07/air-europa-amplia-pedido-firme-40-aviones-airbus-competir-iberia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T16:16:13+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966601620425.jpg"
+  },
+  {
+   "titulo": "Blue Origin capta más de 10.000 millones de dólares en la primera ronda de financiación de su historia",
+   "enlace": "https://elpais.com/economia/2026-12-07/blue-origin-capta-mas-de-10000-millones-de-dolares-en-la-primera-ronda-de-financiacion-de-su-historia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T15:51:14+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6AOIZJPASFFSTF556I6IALYAMQ.jpeg?auth=a954c61e1f75c87c2f4387af8dbf0adeda09627f6b11da1a751103a57194509c"
+  },
+  {
+   "titulo": "The New York Times compra la red social de cine Letterboxd por 300 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/07/the-new-york-times-compra-red-social-cine-letterboxd-300-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T15:40:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966580211190.png"
+  },
   {
    "titulo": "China exhibe cazas furtivos y robots humanoides en la feria aeronáutica de Zhuhai",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/china-exhibe-cazas-furtivos-robots-humanoides-feria-aeronautica-zhuhai.html",
@@ -27,6 +81,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": null
+  },
+  {
+   "titulo": "De Cos se compromete a actuar con contundencia para garantizar la estabilidad de precios al frente del BCE",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cos-compromete-actuar-contundencia-garantizar-estabilidad-precios-frente-bce-20261207152859.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T14:28:59+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207152859_120.jpg"
   },
   {
    "titulo": "Hernández de Cos se compromete con el control de la inflación: “En un mundo volátil, garantizar la estabilidad de precios es aún más importante”",
@@ -236,15 +299,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TYQPLMECIRAN2WH26HXMZCHCM4.jpg?auth=126175e6b556168334ebdaa28acb4edafcc8397b40759a52761fd1e80adfb9e1"
   },
   {
-   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
-  },
-  {
    "titulo": "El automóvil español se acerca a recuperar las ventas prepandemia, pero frena en seco la producción",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
    "fuente": "Cinco Días",
@@ -261,6 +315,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C6VZGEQUA5EK7E2PVLYJR64PRU.JPG?auth=80c1c9503ed1cb3ace7a089f82d7b230cbcfcae3decc31a9109a762082524131"
+  },
+  {
+   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   },
   {
    "titulo": "Juan José Cercadillo (Hercesa): “En España pudimos hacer 600.000 viviendas al año porque había un millón de rumanos y 600.000 polacos en la construcción”",
@@ -477,69 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965444971374.jpg"
-  },
-  {
-   "titulo": "Cesta de Navidad más cara: qué alimentos se disparan y los dos únicos que bajan",
-   "enlace": "https://www.europapress.es/economia/noticia-cesta-navidad-mas-cara-alimentos-disparan-dos-unicos-bajan-20261206085953.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-06T07:59:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La inmigración y el ciclo expansivo",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:40:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d"
-  },
-  {
-   "titulo": "La IA se cuela en la botica",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/la-ia-se-cuela-en-la-botica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MK2CVRTSXVDK5K56D46WL3ITOQ.jpg?auth=36f4ce0b6c6169f10c72f34bb78b5ee41e209f72e5c9abf2df08a59d22764aba"
-  },
-  {
-   "titulo": "Rosalía y la economía",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/rosalia-y-la-economia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
-  },
-  {
-   "titulo": "Francia, el elefante en la habitación",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6HCPN5VVVZJDNPSJ7NQOLFRP3A.jpg?auth=8577c79bfc54c9894a8272c6f8647783ecbfe1ab949cc789ec87ae7520157ef5"
-  },
-  {
-   "titulo": "Pistas para no aburrirse en Navidad en Madrid",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/pistas-para-no-aburrirse-en-navidad-en-madrid.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
-  },
-  {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   }
  ],
  "cambio": {
