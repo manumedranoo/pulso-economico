@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-07T17:12:00+00:00",
+ "actualizado": "2026-12-07T18:11:56+00:00",
  "noticias": [
+  {
+   "titulo": "El empresario francés Vincent Bolloré, abofeteado a las puertas de un tribunal que lo juzga por “corrupción de funcionario público extranjero”",
+   "enlace": "https://elpais.com/economia/2026-12-07/el-empresario-frances-vincent-bollore-abofeteado-a-las-puertas-de-un-tribunal-que-lo-juzga-por-corrupcion-de-funcionario-publico-extranjero.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T18:04:42+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P6LS7SFW7ZNBHH6JZGVGEIH4KA.jpg?auth=c09220286ff2cd186213d24d6455402698a73eaca7fa4dc8f3c63d2d6fd85a35"
+  },
+  {
+   "titulo": "El lujo recurre a las recetas tradicionales para enderezar el rumbo",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/lujo-recurre-recetas-tradicionales-enderezar-rumbo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T17:57:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966662657129.jpg"
+  },
+  {
+   "titulo": "Vestas cae con fuerza en Bolsa tras romperse una pala en un parque eólico en Holanda",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/vestas-cae-con-fuerza-en-bolsa-tras-romperse-una-pala-en-un-parque-eolico-en-holanda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T17:30:14+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4FADHMDXUFBKVIB6EIY6S2FZKE.jpg?auth=c6e1acb7cc8d3a3a64e9c6dba00a9345f0f74b72b679679190d4f92ea0c699a7"
+  },
+  {
+   "titulo": "Los trabajadores de Mercedes en Alemania tendrán que trabajar dos horas más sin salario adicional",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/07/trabajadores-mercedes-alemania-tendran-trabajar-dos-horas-salario-adicional.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T17:13:06+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966635754593.jpg"
+  },
   {
    "titulo": "Accenture despide al CEO de su división americana por mantener una relación secreta con una empleada",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-07/accenture-despide-al-ceo-de-su-division-americana-por-mantener-una-relacion-secreta-con-una-empleada.html",
@@ -125,7 +161,7 @@
    "fecha": "2026-12-07T11:48:21+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5JZMPSWAQVNNPHLMTIVQ3GERUY.jpg?auth=7eb0fb88bc985fa950f4f79ea3db4840e39f1b48bb50ab8d445d657b24d26d8d"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5OPQNSYDRBA5DGR344YKZAVMLE.jpg?auth=353f4cf48e8f453b04a254aa42cfc0c274dd29ded6f031e60784d06fdf3c78d2"
   },
   {
    "titulo": "El IESE lidera el ranking europeo de escuelas de negocios del ‘Financial Times’ en 2026",
@@ -144,15 +180,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966419020425.jpg"
-  },
-  {
-   "titulo": "Vestas cae con fuerza en Bolsa tras romperse una pala en un parque eólico en Holanda",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/vestas-cae-con-fuerza-en-bolsa-tras-romperse-una-pala-en-un-parque-eolico-en-holanda.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T10:48:28+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4FADHMDXUFBKVIB6EIY6S2FZKE.jpg?auth=c6e1acb7cc8d3a3a64e9c6dba00a9345f0f74b72b679679190d4f92ea0c699a7"
   },
   {
    "titulo": "Técnicas Reunidas se adjudica la ingeniería conceptual para una planta de reciclaje químico en Alemania",
@@ -315,15 +342,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C6VZGEQUA5EK7E2PVLYJR64PRU.JPG?auth=80c1c9503ed1cb3ace7a089f82d7b230cbcfcae3decc31a9109a762082524131"
-  },
-  {
-   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   },
   {
    "titulo": "Juan José Cercadillo (Hercesa): “En España pudimos hacer 600.000 viviendas al año porque había un millón de rumanos y 600.000 polacos en la construcción”",
@@ -522,24 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/15/17947363460467.jpg"
-  },
-  {
-   "titulo": "Qué supermercados abren en el puente de diciembre 2026: horarios de Mercadona, Carrefour, Lidl y Supercor",
-   "enlace": "https://www.europapress.es/economia/noticia-supermercados-abren-puente-diciembre-2026-horarios-mercadona-carrefour-lidl-supercor-20261206092950.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-06T08:29:50+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La Seguridad Social le retira la incapacidad permanente a un trabajador y la Justicia se la devuelve: las claves de la sentencia",
-   "enlace": "https://www.expansion.com/economia/2026/12/06/seguridad-social-le-retira-incapacidad-permanente-trabajador-justicia-devuelve-claves-sentencia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-06T08:08:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965444971374.jpg"
   }
  ],
  "cambio": {
