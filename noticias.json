@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-07T10:29:12+00:00",
+ "actualizado": "2026-12-07T12:10:39+00:00",
  "noticias": [
+  {
+   "titulo": "Ribera advierte de que las nuevas reglas de fusiones entre empresas “no son un cheque en blanco” para crear oligopolios",
+   "enlace": "https://elpais.com/economia/2026-12-07/ribera-advierte-de-que-las-nuevas-reglas-de-fusiones-entre-empresas-no-son-un-cheque-en-blanco-para-crear-oligopolios.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T11:48:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5JZMPSWAQVNNPHLMTIVQ3GERUY.jpg?auth=7eb0fb88bc985fa950f4f79ea3db4840e39f1b48bb50ab8d445d657b24d26d8d"
+  },
+  {
+   "titulo": "El IESE lidera el ranking europeo de escuelas de negocios del ‘Financial Times’ en 2026",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-iese-lidera-el-ranking-europeo-de-escuelas-de-negocios-del-financial-times-en-2026.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T11:44:46+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BDQVVU5NEXLTLQBTH6JLXQM6NM.jpg?auth=dc5d1748bd9624bf7a9d53dd0fadad086a1169645355e77f1d03c51d1b5ac690"
+  },
+  {
+   "titulo": "El titán defensivo del Ibex que más gusta para capear el temporal el próximo año",
+   "enlace": "https://www.expansion.com/inversion/2026/12/07/titan-defensivo-ibex-gusta-capear-temporal-proximo-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T11:11:56+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966419020425.jpg"
+  },
+  {
+   "titulo": "Vestas cae con fuerza en Bolsa tras romperse una pala en un parque eólico en Holanda",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/vestas-cae-con-fuerza-en-bolsa-tras-romperse-una-pala-en-un-parque-eolico-en-holanda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T10:48:28+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4FADHMDXUFBKVIB6EIY6S2FZKE.jpg?auth=c6e1acb7cc8d3a3a64e9c6dba00a9345f0f74b72b679679190d4f92ea0c699a7"
+  },
+  {
+   "titulo": "Técnicas Reunidas se adjudica la ingeniería conceptual para una planta de reciclaje químico en Alemania",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/tecnicas-reunidas-se-adjudica-la-ingenieria-conceptual-para-una-planta-de-reciclaje-quimico-en-alemania.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T10:35:59+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/B2XLDXU43NGRDEBCULQ2ZVZYJU.jpg?auth=b545f3df844459730749890b6c9859a8b138a8e7429e2e9505aa2d0145390554"
+  },
   {
    "titulo": "Novo lanzará la píldora de Wegovy en Dinamarca justo antes de Navidad",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-07/novo-lanzara-la-pildora-de-wegovy-en-dinamarca-justo-antes-de-navidad.html",
@@ -477,24 +522,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/IYXVA3PVDBELNAAEWFRD3MME7E.jpeg?auth=60980cdaba9fc0c4b04a515b1ab1f1ef0a0d3e9add7fee16e3e8597826330457"
-  },
-  {
-   "titulo": "El BOE publica circulares de CNMV para simplificar trámites a gestoras de fondos y sobre informes financieros",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-boe-publica-circulares-cnmv-simplificar-tramites-gestoras-fondos-informes-financieros-20261205123110.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-05T11:31:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-   "enlace": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T11:00:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
   }
  ],
  "cambio": {
