@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-07T06:26:59+00:00",
+ "actualizado": "2026-12-07T08:53:35+00:00",
  "noticias": [
+  {
+   "titulo": "Carlos Cuerpo planea retirarse a su casa tras dejar el Gobierno y \"por ahora\" no se afiliará al PSOE",
+   "enlace": "https://www.expansion.com/economia/2026/12/07/carlos-cuerpo-planea-retirarse-casa-dejar-gobierno-afiliara-psoe.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T07:40:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966291920425.jpg"
+  },
+  {
+   "titulo": "El Gobierno autoriza al gasoducto argelino de Medgaz su máxima capacidad de transporte",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T07:00:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GB3TZH54UNHVNG7WNIFALFCQTY.jpeg?auth=5378f75b55df5207a943499defc1af1df1b0f0d695a28987deb7b69facdf45e1"
+  },
   {
    "titulo": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
    "enlace": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
@@ -432,15 +450,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
-  },
-  {
-   "titulo": "La Seguridad Social paga el 60% de la base reguladora desde el día 15 de baja y el 75% desde el día 21: cuánto cobra un trabajador en cada tramo",
-   "enlace": "https://www.expansion.com/economia/2026/12/05/seguridad-social-paga-60-base-reguladora-dia-15-baja-75-dia-21-cuanto-cobra-trabajador-tramo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-05T07:15:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964549171374.jpg"
   }
  ],
  "cambio": {
