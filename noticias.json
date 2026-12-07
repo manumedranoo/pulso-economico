@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-07T08:53:35+00:00",
+ "actualizado": "2026-12-07T10:29:12+00:00",
  "noticias": [
+  {
+   "titulo": "Novo lanzará la píldora de Wegovy en Dinamarca justo antes de Navidad",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/novo-lanzara-la-pildora-de-wegovy-en-dinamarca-justo-antes-de-navidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T09:52:02+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WJVIJBOWWZLXXAY6DHGQPIZSQY.jpg?auth=6cffde1021e88a4833b3e7ea2ec8b4dd36291d974552401d32e39439a3683bcc"
+  },
+  {
+   "titulo": "PP y Vox impulsarán una comisión de investigación sobre las garantías del sistema electoral e impugarán los resultados de Melilla",
+   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/12/07/pp-vox-impulsaran-comision-investigacion-sobre-garantias-sistema-electoral-e-impugaran-resultados-melilla.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T09:50:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966370086857.jpg"
+  },
+  {
+   "titulo": "El bitcoin sale de mínimos al rebotar hasta un 10%",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/07/bitcoin-sale-minimos-rebotar-10.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T09:41:10+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966364639110.jpg"
+  },
+  {
+   "titulo": "Trump advierte a Maria Corina Machado de que \"no ponga en riesgo\" los acuerdos petroleros de EEUU en Venezuela",
+   "enlace": "https://www.expansion.com/economia/2026/12/07/trump-advierte-maria-corina-machado-ponga-riesgo-acuerdos-petroleros-eeuu-venezuela.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T09:18:57+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966351278286.jpg"
+  },
+  {
+   "titulo": "Bruselas abre la mano con las fusiones para crear gigantes empresariales en la UE",
+   "enlace": "https://www.expansion.com/empresas/2026/12/07/bruselas-abre-mano-fusiones-crear-gigantes-empresariales-ue.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T09:15:38+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966349264435.jpg"
+  },
   {
    "titulo": "Carlos Cuerpo planea retirarse a su casa tras dejar el Gobierno y \"por ahora\" no se afiliará al PSOE",
    "enlace": "https://www.expansion.com/economia/2026/12/07/carlos-cuerpo-planea-retirarse-casa-dejar-gobierno-afiliara-psoe.html",
@@ -74,15 +119,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TYQPLMECIRAN2WH26HXMZCHCM4.jpg?auth=126175e6b556168334ebdaa28acb4edafcc8397b40759a52761fd1e80adfb9e1"
   },
   {
-   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
-  },
-  {
    "titulo": "El automóvil español se acerca a recuperar las ventas prepandemia, pero frena en seco la producción",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
    "fuente": "Cinco Días",
@@ -99,6 +135,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C6VZGEQUA5EK7E2PVLYJR64PRU.JPG?auth=80c1c9503ed1cb3ace7a089f82d7b230cbcfcae3decc31a9109a762082524131"
+  },
+  {
+   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   },
   {
    "titulo": "Juan José Cercadillo (Hercesa): “En España pudimos hacer 600.000 viviendas al año porque había un millón de rumanos y 600.000 polacos en la construcción”",
@@ -305,7 +350,7 @@
    "fecha": "2026-12-06T08:29:50+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261206092950_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "La Seguridad Social le retira la incapacidad permanente a un trabajador y la Justicia se la devuelve: las claves de la sentencia",
@@ -323,7 +368,7 @@
    "fecha": "2026-12-06T07:59:53+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261206085953_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "La inmigración y el ciclo expansivo",
