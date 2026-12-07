@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-07T13:31:48+00:00",
+ "actualizado": "2026-12-07T15:17:27+00:00",
  "noticias": [
+  {
+   "titulo": "China exhibe cazas furtivos y robots humanoides en la feria aeronáutica de Zhuhai",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/china-exhibe-cazas-furtivos-robots-humanoides-feria-aeronautica-zhuhai.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T15:05:59+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966559515869.jpg"
+  },
+  {
+   "titulo": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
+   "enlace": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T14:54:28+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AFL26SZD2FOWPCUQ77EKQUVGJE.jpg?auth=5fb0b84d9d542b225c10d33d5a3ac41fa71a114f3833ac0d4a94aa3dd546b69f"
+  },
+  {
+   "titulo": "De Cos promete “actuar de forma decisiva” para defender la estabilidad al frente del BCE",
+   "enlace": "https://www.expansion.com/mercados/2026/12/07/cos-promete-actuar-forma-decisiva-defender-estabilidad-frente-bce.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T14:49:31+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Hernández de Cos se compromete con el control de la inflación: “En un mundo volátil, garantizar la estabilidad de precios es aún más importante”",
+   "enlace": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-detalla-ante-el-parlamento-europeo-sus-prioridades-al-frente-del-bce.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T13:58:07+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BYF3JLZLUVAPPGOIWUW66I2URU.jpg?auth=55a87aea374eb2a1e5a26d0a39cb69eb6053ef8fc0733e61277c06313bbb6b93"
+  },
+  {
+   "titulo": "China apunta a una política fiscal más flexible en 2027",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/china-apunta-politica-fiscal-flexible-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T13:46:40+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966511818300.jpg"
+  },
   {
    "titulo": "Airbnb prohíbe exigir tareas de limpieza al huésped:adiós a fregar platos y quitar sábanas antes del check-out",
    "enlace": "https://www.europapress.es/economia/noticia-airbnb-prohibe-exigir-tareas-limpieza-huespedadios-fregar-platos-quitar-sabanas-antes-check-out-20261207132336.html",
@@ -9,15 +54,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207132336_120.jpg"
-  },
-  {
-   "titulo": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
-   "enlace": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T12:12:59+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFL26SZD2FOWPCUQ77EKQUVGJE.jpg?auth=5fb0b84d9d542b225c10d33d5a3ac41fa71a114f3833ac0d4a94aa3dd546b69f"
   },
   {
    "titulo": "Ribera advierte de que las nuevas reglas de fusiones entre empresas “no son un cheque en blanco” para crear oligopolios",
@@ -479,15 +515,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
-  },
-  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -506,69 +533,42 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
   },
   {
-   "titulo": "Gobernar mejor en la era de la IA",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/gobernar-mejor-en-la-era-de-la-ia.html",
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-06T04:30:00+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PETBUVDIDVB5JAT5GHAYFMORRU.jpg?auth=7e7041589e68693a411e5a7609326ee54819e797ed7e41bbdff0160a99b9ec7c"
-  },
-  {
-   "titulo": "Grecia: transición exprés del carbón al sol",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/grecia-una-transicion-expres-del-carbon-al-sol.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NDDJ7ZA3N5C67HBIDRMRJVK2EE.JPG?auth=02f2b99c1ff799b1e44deda311f8458c79c00a7f13dfee8a142181c85d8159ff"
-  },
-  {
-   "titulo": "Las grandes apuestas de las gestoras de fondos para 2027",
-   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/05/grandes-apuestas-gestoras-fondos-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-05T18:00:32+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964936257703.jpg"
-  },
-  {
-   "titulo": "¿Volar volverá a ser solo para ricos? Las aerolíneas suben los precios de los billetes (y no solo por el encarecimiento del combustible)",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T16:45:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EMUHDQGTKZFMJN4PSGVUGMJXLA.jpg?auth=8858372b89b840f531aaaa2b0c89a3c9db1bbf223029477882240427c1d52633"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-07",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0801,
-    "variacion": -0.24
+    "valor": 1.0865,
+    "variacion": 0.59
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83413,
-    "variacion": 0.02
+    "valor": 0.8367,
+    "variacion": 0.31
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.95,
-    "variacion": 0.2
+    "valor": 174.31,
+    "variacion": 0.21
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9223,
+    "valor": 0.9259,
     "variacion": 0.39
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2049,
-    "variacion": -0.06
+    "valor": 7.2423,
+    "variacion": 0.52
    }
   ]
  }
