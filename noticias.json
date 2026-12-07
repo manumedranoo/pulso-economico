@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T22:12:06+00:00",
+ "actualizado": "2026-12-07T23:16:39+00:00",
  "noticias": [
   {
    "titulo": "Los 93 requerimientos del PP al Gobierno en funciones antes del traspaso de poderes",
@@ -162,6 +162,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": null
+  },
+  {
+   "titulo": "De Cos se compromete a actuar con contundencia para garantizar la estabilidad de precios al frente del BCE",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cos-compromete-actuar-contundencia-garantizar-estabilidad-precios-frente-bce-20261207152859.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T14:28:59+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207152859_120.jpg"
   },
   {
    "titulo": "China apunta a una política fiscal más flexible en 2027",
@@ -362,13 +371,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TYQPLMECIRAN2WH26HXMZCHCM4.jpg?auth=126175e6b556168334ebdaa28acb4edafcc8397b40759a52761fd1e80adfb9e1"
   },
   {
-   "titulo": "El automóvil español se acerca a recuperar las ventas prepandemia, pero frena en seco la producción",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
+   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-07T04:15:00+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/S4WB73LILFPP7IKWLCOGWJRSKA.jpg?auth=9a3f8453723be70d4b640edb390771f2109a37fd195cf8cf3d951dfdebc5e51a"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   },
   {
    "titulo": "Los empresarios canarios en África piden un “visado formativo”: “Yo no busco un inmigrante, busco a alguien que venga a formarse y vuelva”",
@@ -378,15 +387,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C6VZGEQUA5EK7E2PVLYJR64PRU.JPG?auth=80c1c9503ed1cb3ace7a089f82d7b230cbcfcae3decc31a9109a762082524131"
-  },
-  {
-   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   },
   {
    "titulo": "Juan José Cercadillo (Hercesa): “En España pudimos hacer 600.000 viviendas al año porque había un millón de rumanos y 600.000 polacos en la construcción”",
