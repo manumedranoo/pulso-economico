@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-07T04:25:59+00:00",
+ "actualizado": "2026-12-07T06:26:59+00:00",
  "noticias": [
+  {
+   "titulo": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
+   "enlace": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:45:01+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/56FBJJJHYVKLVGKBCFEEHWMU4M.jpg?auth=6df6e10250c10b7127ae87306eaf0b6c9b038458b03701c79c8c36519f35fbc2"
+  },
+  {
+   "titulo": "Bruselas culmina la reforma que facilitará las fusiones para crear grandes empresas europeas",
+   "enlace": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:45:01+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UZNS5WPYHVPAZEOYKECQ5RO3GY.jpg?auth=ba432fdbba2f3264c16efee2406708a833452f40578bbf2f5fee7452410a3079"
+  },
+  {
+   "titulo": "Economía del genocidio en Gaza",
+   "enlace": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5GA3ENHN65JTJGSI2FZWBP2BYM.jpg?auth=bb2392e9b4b66c1ca0792513e32f6162f0b3259c719932546006d6af51a33824"
+  },
+  {
+   "titulo": "Jorge Jiménez (Beiersdorf): “Nunca salgo de casa sin protector solar”",
+   "enlace": "https://elpais.com/economia/negocios/entrevistas-afterwork/2026-12-07/jorge-jimenez-beiersdorf-nunca-salgo-de-casa-sin-protector-solar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RYZJWYO3IRDFFKTHGJA75BRX7E.jpg?auth=897c26dd7eee0a5a4a4a2895d79e3089e60368ca5c55357fa80685893e6539d5"
+  },
+  {
+   "titulo": "El cambio se abre paso en Redeia",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PR2YV6OIY5CZHIP4HUEXHYW5GY.jpg?auth=628fc57708134f6e6b7cbd129903fd9176fadc4e97b61c391a66e162d7010cbc"
+  },
   {
    "titulo": "La alerta cuántica lleva a la industria de la ciberseguridad a máximos históricos ante un nuevo ciclo inversor",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-07/la-alerta-cuantica-lleva-a-la-industria-de-la-ciberseguridad-a-maximos-historicos-ante-un-nuevo-ciclo-inversor.html",
@@ -290,15 +335,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da"
   },
   {
-   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-06T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
-  },
-  {
    "titulo": "Francia, el elefante en la habitación",
    "enlace": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
    "fuente": "Cinco Días",
@@ -315,6 +351,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SR7U5E5FDNAIPCJ3YHKM7HSZGY.jpg?auth=68865fd969685e2e0bb2cfad7440b017232cf35e15211a57cd47c89de2cabf09"
+  },
+  {
+   "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-06T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56H6DQEC5BJZBUH3MRG6IXUM4.jpg?auth=1ef907344242dc0435ae029203c0fd10771aad9e55e9094dea53a8c13fa87efc"
   },
   {
    "titulo": "Gobernar mejor en la era de la IA",
@@ -396,69 +441,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964549171374.jpg"
-  },
-  {
-   "titulo": "Wall Street se prepara para trasnochar",
-   "enlace": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:45:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030"
-  },
-  {
-   "titulo": "No rompan el crecimiento económico",
-   "enlace": "https://elpais.com/economia/2026-12-05/no-rompan-el-crecimiento-economico.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:45:01+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/M2Z3KHY33BCH3CQLCRG4XZQ2UQ.jpg?auth=f7c984bee499271ac55f0432b755d2b2122043ef17b802858933f069cbd32612"
-  },
-  {
-   "titulo": "Álvaro Sánchez, consejero delegado de Integrasys: “Es importante que España llegue al 5% del PIB en defensa para posicionarse bien”",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-05/alvaro-sanchez-consejero-delegado-de-integrasys-es-importante-que-espana-llegue-al-5-del-pib-en-defensa-para-posicionarse-bien.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:45:01+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DSZBWTCRARA47NYXNFOXOH7I2U.jpg?auth=d734b638d9e8de5ac5f7fb79d219df16e63ba6d564c54962af3d74dd490f0eb3"
-  },
-  {
-   "titulo": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
-   "enlace": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ISWQISRSQNBP3M7IDQ2XJ6U6W4.jpg?auth=92cf3ae3b51fc95aa64dc4617b0aef698d72e8e9b208478acc54c80eefcc130a"
-  },
-  {
-   "titulo": "Un acuerdo con Shein da la puntilla a 170 años de comercio en París",
-   "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-05/un-acuerdo-con-shein-da-la-puntilla-a-170-anos-de-comercio-en-paris.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:30:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5UPYEOOLS5GYVHBUE3AMUURFU4.jpg?auth=66933d553377a63ac6f8347e032a5e8e16f50117918fea45d9aff41fd8a5befc"
-  },
-  {
-   "titulo": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-05T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EHVKLY4IFBCXJHGZ4MUBCMQTY4.jpg?auth=8a160d551c29dd4b997e4e73736e8efb09c948f0087417f71665518cf26d7897"
   }
  ],
  "cambio": {
