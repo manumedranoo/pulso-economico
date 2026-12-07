@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-07T18:11:56+00:00",
+ "actualizado": "2026-12-07T19:33:40+00:00",
  "noticias": [
+  {
+   "titulo": "Trump asegura que retirará tropas de Europa, la OTAN, Ucrania y Asia si hay cierre de Gobierno",
+   "enlace": "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-07T18:59:41+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966699778286.jpg"
+  },
+  {
+   "titulo": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
+   "enlace": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T18:41:39+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P2THBETVLNGW3NRNO7FETIKCG4.jpg?auth=205f3307dcfa90a1877c959f0aa029306b90a2e82470087fa33650cd2bd302ad"
+  },
+  {
+   "titulo": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
+   "enlace": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-detalla-ante-el-parlamento-europeo-sus-prioridades-al-frente-del-bce.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T18:28:17+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C5V3PLYQQZFTPGGBS2JZNNEP54.jpg?auth=e22c4b86a2150c69fd36706ec61bf0e4b3a574aafc00386c27efdbc304f9dc96"
+  },
   {
    "titulo": "El empresario francés Vincent Bolloré, abofeteado a las puertas de un tribunal que lo juzga por “corrupción de funcionario público extranjero”",
    "enlace": "https://elpais.com/economia/2026-12-07/el-empresario-frances-vincent-bollore-abofeteado-a-las-puertas-de-un-tribunal-que-lo-juzga-por-corrupcion-de-funcionario-publico-extranjero.html",
@@ -126,15 +153,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207152859_120.jpg"
-  },
-  {
-   "titulo": "Hernández de Cos se compromete con el control de la inflación: “En un mundo volátil, garantizar la estabilidad de precios es aún más importante”",
-   "enlace": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-detalla-ante-el-parlamento-europeo-sus-prioridades-al-frente-del-bce.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T13:58:07+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BYF3JLZLUVAPPGOIWUW66I2URU.jpg?auth=55a87aea374eb2a1e5a26d0a39cb69eb6053ef8fc0733e61277c06313bbb6b93"
   },
   {
    "titulo": "China apunta a una política fiscal más flexible en 2027",
@@ -297,6 +315,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/5GA3ENHN65JTJGSI2FZWBP2BYM.jpg?auth=bb2392e9b4b66c1ca0792513e32f6162f0b3259c719932546006d6af51a33824"
+  },
+  {
+   "titulo": "Los gigantes del mercado de armas disparan sus ingresos en plena escalada bélica",
+   "enlace": "https://elpais.com/internacional/2026-12-07/los-gigantes-del-mercado-de-armas-disparan-sus-ingresos-en-plena-escalada-belica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TNHBHAG43RDURCQSINGPQXLTQM.jpg?auth=e89812b1323dd21536b5cc0356403192580914c3ccb3ef7160308c1b36327893"
   },
   {
    "titulo": "Jorge Jiménez (Beiersdorf): “Nunca salgo de casa sin protector solar”",
@@ -513,33 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965780070677.jpg"
-  },
-  {
-   "titulo": "Feijóo quiere cerrar el acuerdo programático con Abascal para el 23 de diciembre y sitúa su investidura tras Reyes",
-   "enlace": "https://www.expansion.com/economia/2026/12/06/feijoo-quiere-cerrar-acuerdo-programatico-abascal-23-diciembre-situa-investidura-reyes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-06T12:56:13+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965617615929.png"
-  },
-  {
-   "titulo": "La Bolsa española abrirá los festivos del lunes 7 y martes 8 de diciembre",
-   "enlace": "https://www.expansion.com/mercados/2026/12/06/bolsa-espanola-abrira-festivos-lunes-7-martes-8-diciembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-06T10:31:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965530539110.jpg"
-  },
-  {
-   "titulo": "El Tesoro celebra esta semana las dos últimas subastas de 2026",
-   "enlace": "https://www.expansion.com/mercados/2026/12/06/tesoro-celebra-semana-dos-ultimas-subastas-2026.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-06T09:34:40+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/15/17947363460467.jpg"
   }
  ],
  "cambio": {
