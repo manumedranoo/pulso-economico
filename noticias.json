@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-08T18:01:37+00:00",
+ "actualizado": "2026-12-08T19:11:15+00:00",
  "noticias": [
+  {
+   "titulo": "Financial Times: El próximo presidente del Gobierno de España heredará una economía en desaceleración y una montaña de deuda",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/08/financial-times-proximo-presidente-gobierno-espana-heredara-economia-desaceleracion-montana-deuda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T18:57:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966898364242.jpg"
+  },
   {
    "titulo": "Muere el consejero del grupo IAG Bruno Matheu",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-08/muere-el-consejero-del-grupo-iag-bruno-matheu.html",
@@ -29,6 +38,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/29/17932893263787.jpg"
   },
   {
+   "titulo": "El Ibex 35 retrocede un 0,51% al cierre de este martes, hasta los 19.399 puntos",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retrocede-051-cierre-martes-19399-puntos-20261208182030.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T17:20:30+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208182030_120.jpg"
+  },
+  {
    "titulo": "El Ibex se deja un 0,51% y pierde los 19.400 puntos",
    "enlace": "https://www.expansion.com/mercados/cronica-bolsa/2026/12/08/ibex-deja-0-51-pierde-19-400-puntos.html",
    "fuente": "Expansión",
@@ -36,6 +54,24 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967498456556.jpg"
+  },
+  {
+   "titulo": "IAG comunica el fallecimiento de su consejero externo dominical, Bruno Matheu",
+   "enlace": "https://www.europapress.es/economia/noticia-iag-comunica-fallecimiento-consejero-externo-dominical-bruno-matheu-20261208180753.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T17:07:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208180753_120.jpg"
+  },
+  {
+   "titulo": "Airbus supera el 50% de su primer tramo del programa de recompra de más de 5.000 millones",
+   "enlace": "https://www.europapress.es/economia/noticia-airbus-supera-50-primer-tramo-programa-recompra-mas-5000-millones-20261208174548.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T16:45:48+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208174548_120.jpg"
   },
   {
    "titulo": "Los coches eléctricos superarán las 150.000 ventas en España en 2026",
@@ -47,6 +83,33 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967483211629.jpg"
   },
   {
+   "titulo": "Microsoft apuesta por limitar el desarrollo y uso de capacidades \"más peligrosas\" de la IA",
+   "enlace": "https://www.europapress.es/economia/noticia-microsoft-apuesta-limitar-desarrollo-uso-capacidades-mas-peligrosas-ia-20261208172436.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T16:24:36+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208172436_120.jpg"
+  },
+  {
+   "titulo": "Hyatt incorpora tres resorts de Grupo Hotelero Santa Fe en México a su marca Unscripted by Hyatt",
+   "enlace": "https://www.europapress.es/economia/noticia-hyatt-incorpora-tres-resorts-grupo-hotelero-santa-fe-mexico-marca-unscripted-by-hyatt-20261208164247.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T15:42:47+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208164247_120.jpg"
+  },
+  {
+   "titulo": "La producción de combustible de aviación sostenible crecerá por debajo de su potencial en 2027, según IATA",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-produccion-combustible-aviacion-sostenible-crecera-debajo-potencial-2027-iata-20261208161907.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T15:19:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208161907_120.jpg"
+  },
+  {
    "titulo": "Macron confirma la construcción de ocho reactores nucleares para garantizar la soberanía energética de Francia",
    "enlace": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html",
    "fuente": "Cinco Días",
@@ -56,6 +119,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/V2JMET6LRVOQJOFJ7WIB35NTNM.jpg?auth=1e301d0293c00a1b70fb34db3ccfb5137e963368042010f1d63440f61f8761ab"
   },
   {
+   "titulo": "Ilari Kinnunen, nuevo CEO de Eurobattery Minerals (mina de A Gudiña), tras el cese de Roberto García",
+   "enlace": "https://www.europapress.es/economia/noticia-ilari-kinnunen-nuevo-ceo-eurobattery-minerals-mina-gudina-cese-roberto-garcia-20261208153223.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T14:32:23+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208153223_120.jpg"
+  },
+  {
    "titulo": "La inversión extranjera mundial se hunde un 79% desde 2015",
    "enlace": "https://www.expansion.com/economia/2026/12/08/inversion-extranjera-mundial-hunde-79-2015.html",
    "fuente": "Expansión",
@@ -63,6 +135,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967377932346.jpg"
+  },
+  {
+   "titulo": "El fabricante chino Comac cierra pedidos nacionales por 210 aviones C919 y 10 aeronaves C909",
+   "enlace": "https://www.europapress.es/economia/noticia-fabricante-chino-comac-cierra-pedidos-nacionales-210-aviones-c919-10-aeronaves-c909-20261208142618.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T13:26:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208142618_120.jpg"
   },
   {
    "titulo": "Las patronales Anetra y Fenadismer recurren la nueva licitación de Renfe para crear su propia empresa de buses",
@@ -81,6 +162,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/M4NVUPHXORJJPKSS3VYRZPJZAI.jpg?auth=1ff6d0e5561cc7716605a77286087dd51fccbeca8a2caa7fd80a0784ddcebe35"
+  },
+  {
+   "titulo": "La inversión extranjera mundial se hunde un 79% desde 2015, pese a que los compromisos se disparan un 85%",
+   "enlace": "https://www.europapress.es/economia/noticia-inversion-extranjera-mundial-hunde-79-2015-pese-compromisos-disparan-85-20261208130624.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-08T12:06:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208130624_120.jpg"
   },
   {
    "titulo": "Airbus entrega 88 aviones en noviembre y necesita un cierre de año récord para cumplir los objetivos",
@@ -416,15 +506,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/P2THBETVLNGW3NRNO7FETIKCG4.jpg?auth=205f3307dcfa90a1877c959f0aa029306b90a2e82470087fa33650cd2bd302ad"
   },
   {
-   "titulo": "La Eurocámara avala a Hernández de Cos para presidir el BCE",
-   "enlace": "https://www.europapress.es/economia/noticia-eurocamara-avala-hernandez-cos-presidir-bce-20261207193727.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-07T18:37:27+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207193727_120.jpg"
-  },
-  {
    "titulo": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
    "enlace": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
    "fuente": "Cinco Días",
@@ -459,87 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://imagenes.elpais.com/resizer/v2/4FADHMDXUFBKVIB6EIY6S2FZKE.jpg?auth=c6e1acb7cc8d3a3a64e9c6dba00a9345f0f74b72b679679190d4f92ea0c699a7"
-  },
-  {
-   "titulo": "Los trabajadores de Mercedes en Alemania tendrán que trabajar dos horas más sin salario adicional",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/07/trabajadores-mercedes-alemania-tendran-trabajar-dos-horas-salario-adicional.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T17:13:06+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966635754593.jpg"
-  },
-  {
-   "titulo": "Accenture despide al CEO de su división americana por mantener una relación secreta con una empleada",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/accenture-despide-al-ceo-de-su-division-americana-por-mantener-una-relacion-secreta-con-una-empleada.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T17:00:26+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DUQJYKHJTJORNH6AB73SVTJMEU.jpg?auth=d1563dae37f7d3abd6aedbdc4534e12af6d9c3356f6a26931a332a44c819c495"
-  },
-  {
-   "titulo": "Telefónica Alemania encarga a Ericsson la modernización de su red troncal 5G",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/telefonica-alemania-encarga-a-ericsson-la-modernizacion-de-su-red-troncal-5g.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T16:34:19+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FO6ERSI2TRHEJKLLNLF5FEUTZQ.png?auth=c6fca1e2e7439458fabb86e3a358cec1047f475fcd684c70494afdbd24acea7a"
-  },
-  {
-   "titulo": "El empresario francés Vincent Bolloré, agredido en su juicio por presunta corrupción en Togo",
-   "enlace": "https://www.expansion.com/empresas/2026/12/07/empresario-frances-vincent-bollore-agredido-juicio-presunta-corrupcion-togo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T16:20:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966604320755.jpg"
-  },
-  {
-   "titulo": "Air Europa amplía su pedido en firme a 40 aviones Airbus para competir con Iberia",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/07/air-europa-amplia-pedido-firme-40-aviones-airbus-competir-iberia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T16:16:13+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966601620425.jpg"
-  },
-  {
-   "titulo": "Blue Origin capta más de 10.000 millones de dólares en la primera ronda de financiación de su historia",
-   "enlace": "https://elpais.com/economia/2026-12-07/blue-origin-capta-mas-de-10000-millones-de-dolares-en-la-primera-ronda-de-financiacion-de-su-historia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T15:51:14+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6AOIZJPASFFSTF556I6IALYAMQ.jpeg?auth=a954c61e1f75c87c2f4387af8dbf0adeda09627f6b11da1a751103a57194509c"
-  },
-  {
-   "titulo": "The New York Times compra la red social de cine Letterboxd por 300 millones",
-   "enlace": "https://www.expansion.com/empresas/2026/12/07/the-new-york-times-compra-red-social-cine-letterboxd-300-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T15:40:35+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966580211190.png"
-  },
-  {
-   "titulo": "China exhibe cazas furtivos y robots humanoides en la feria aeronáutica de Zhuhai",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/china-exhibe-cazas-furtivos-robots-humanoides-feria-aeronautica-zhuhai.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T15:05:59+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966559515869.jpg"
-  },
-  {
-   "titulo": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
-   "enlace": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T14:54:28+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFL26SZD2FOWPCUQ77EKQUVGJE.jpg?auth=5fb0b84d9d542b225c10d33d5a3ac41fa71a114f3833ac0d4a94aa3dd546b69f"
   }
  ],
  "cambio": {
