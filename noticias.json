@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-08T09:19:51+00:00",
+ "actualizado": "2026-12-08T11:08:03+00:00",
  "noticias": [
+  {
+   "titulo": "Airbus entrega 88 aviones en noviembre y afronta un cierre de año récord",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/airbus-entrega-88-aviones-en-noviembre-y-afronta-un-cierre-de-ano-record.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T10:34:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6GQGLZHL6BNJVPUJVOZ2FVCPTA.jpg?auth=0f9c2010a2939def01ad9702f8bdc409a9fefdfa752f251df30d1591c60a15ea"
+  },
+  {
+   "titulo": "Las aerolíneas ganarán un 35% menos en 2027 por el encarecimiento del combustible",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/las-aerolineas-ganaran-un-35-menos-en-2027-por-el-encarecimiento-del-combustible.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T09:18:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PYOANRMKIJCFLJPFRGBQLXZG3M.jpg?auth=2b54f0692156c282cdc2287a414a0be23982f95ba6e45d3d3be4b16f40d139f0"
+  },
   {
    "titulo": "La española Abenójar Tungsten, en racha en Bolsa y con los analistas",
    "enlace": "https://www.expansion.com/mercados/2026/12/08/espanola-abenojar-tungsten-racha-bolsa-analistas.html",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WJVIJBOWWZLXXAY6DHGQPIZSQY.jpg?auth=6cffde1021e88a4833b3e7ea2ec8b4dd36291d974552401d32e39439a3683bcc"
-  },
-  {
-   "titulo": "PP y Vox impulsarán una comisión de investigación sobre las garantías del sistema electoral e impugarán los resultados de Melilla",
-   "enlace": "https://www.expansion.com/elecciones/elecciones-generales/2026/12/07/pp-vox-impulsaran-comision-investigacion-sobre-garantias-sistema-electoral-e-impugaran-resultados-melilla.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T09:50:17+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966370086857.jpg"
-  },
-  {
-   "titulo": "El bitcoin sale de mínimos al rebotar hasta un 10%",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/07/bitcoin-sale-minimos-rebotar-10.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T09:41:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966364639110.jpg"
   }
  ],
  "cambio": {
