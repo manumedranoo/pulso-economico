@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-08T21:06:47+00:00",
+ "actualizado": "2026-12-08T22:04:43+00:00",
  "noticias": [
+  {
+   "titulo": "La empresa de software Whi, respaldada por Bain y GIC, retira su OPI tras un ciberataque",
+   "enlace": "https://www.expansion.com/tecnologia/2026/12/08/empresa-software-whi-respaldada-bain-gic-retira-opi-ciberataque.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T21:09:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967641829602.jpg"
+  },
+  {
+   "titulo": "Paraguay avanza en la resolución de Ueno Bank, la entidad que dejó a la mitad del país sin acceso a sus ahorros",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/paraguay-avanza-en-la-resolucion-de-ueno-bank-la-entidad-que-dejo-a-la-mitad-del-pais-sin-acceso-a-sus-ahorros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T21:01:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GGJSZK52LBNUJDRAS3Z6G2XZ5A.jpg?auth=8660b91814201e178413cb78a4d1e00c78c0085b8709f0666151c41e9b73a9ee"
+  },
   {
    "titulo": "Las acciones de Manchester United suben un 16% ante el interés saudí por adquirir el club",
    "enlace": "https://www.expansion.com/mercados/2026/12/08/acciones-manchester-united-suben-16-interes-saudi-adquirir-club.html",
@@ -155,6 +173,15 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208172436_120.jpg"
   },
   {
+   "titulo": "La familia Escotet compra el Deportivo de A Coruña a Abanca",
+   "enlace": "https://elpais.com/deportes/futbol/2026-12-08/la-familia-escotet-compra-el-deportivo-de-a-coruna-a-abanca.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T16:03:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IT3KCCMVWFL7XD3JR75EXZ3RVI.jpg?auth=6683f81fb506855f2460dfc554340a2ff26de0649d9e4503d652b7bb836ba122"
+  },
+  {
    "titulo": "Hyatt incorpora tres resorts de Grupo Hotelero Santa Fe en México a su marca Unscripted by Hyatt",
    "enlace": "https://www.europapress.es/economia/noticia-hyatt-incorpora-tres-resorts-grupo-hotelero-santa-fe-mexico-marca-unscripted-by-hyatt-20261208164247.html",
    "fuente": "Europa Press",
@@ -288,6 +315,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967122450638.jpg"
+  },
+  {
+   "titulo": "La familia de la moderadora de contenido que se suicidó apunta a Meta. “Se volvió sombría”",
+   "enlace": "https://elpais.com/expres/2026-12-08/la-familia-de-la-moderadora-de-contenido-que-se-suicido-apunta-a-meta-se-volvio-sombria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T06:08:43+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SNCBK2FKXFECLHKHM3UJKMR2ZI.jpeg?auth=1a349e5e3b2809ef450c41addf143f4a934c065df3aac971f89c46d90fbb7b60"
   },
   {
    "titulo": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
@@ -504,42 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966887250638.jpg"
-  },
-  {
-   "titulo": "La banca aportará 190 millones al Fondo de Garantía de Depósitos este año, según RBC",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/08/banca-aportara-190-millones-fondo-garantia-depositos-ano-rbc.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T23:54:32+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966876561647.jpg"
-  },
-  {
-   "titulo": "Indra y GMV pujarán por el desarrollo de drones submarinos",
-   "enlace": "https://www.expansion.com/empresas/industria/2026/12/08/indra-gmv-pujaran-desarrollo-drones-submarinos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T23:31:55+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962056087560.jpg"
-  },
-  {
-   "titulo": "Accenture despide al CEO en América por una relación interna",
-   "enlace": "https://www.expansion.com/empresas/2026/12/08/accenture-despide-ceo-america-relacion-interna.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T23:26:46+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966859933633.png"
-  },
-  {
-   "titulo": "Swiss Life ficha a PJT Partners para sortear la crisis de Eliance",
-   "enlace": "https://www.expansion.com/empresas/2026/12/08/swiss-life-ficha-pjt-partners-sortear-crisis-eliance.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T23:23:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966857831490.jpg"
   }
  ],
  "cambio": {
