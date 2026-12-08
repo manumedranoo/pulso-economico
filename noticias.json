@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T01:27:04+00:00",
+ "actualizado": "2026-12-08T03:07:55+00:00",
  "noticias": [
   {
    "titulo": "Los motores de El Corte Inglés: tiendas para crecer e IA en las operaciones",
@@ -317,15 +317,6 @@
    "imagen": null
   },
   {
-   "titulo": "De Cos se compromete a actuar con contundencia para garantizar la estabilidad de precios al frente del BCE",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cos-compromete-actuar-contundencia-garantizar-estabilidad-precios-frente-bce-20261207152859.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-07T14:28:59+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207152859_120.jpg"
-  },
-  {
    "titulo": "China apunta a una política fiscal más flexible en 2027",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/china-apunta-politica-fiscal-flexible-2027.html",
    "fuente": "Expansión",
@@ -540,6 +531,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C6VZGEQUA5EK7E2PVLYJR64PRU.JPG?auth=80c1c9503ed1cb3ace7a089f82d7b230cbcfcae3decc31a9109a762082524131"
+  },
+  {
+   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-07T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   }
  ],
  "cambio": {
