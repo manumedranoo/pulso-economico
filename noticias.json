@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-08T07:30:13+00:00",
+ "actualizado": "2026-12-08T09:19:51+00:00",
  "noticias": [
+  {
+   "titulo": "La española Abenójar Tungsten, en racha en Bolsa y con los analistas",
+   "enlace": "https://www.expansion.com/mercados/2026/12/08/espanola-abenojar-tungsten-racha-bolsa-analistas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T08:13:19+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967175864435.jpg"
+  },
+  {
+   "titulo": "El Supremo decidirá si quienes pagaron la tasa de basuras en Madrid y no recurrieron, pueden pedir la devolución",
+   "enlace": "https://www.expansion.com/economia/2026/12/08/supremo-decidira-quienes-pagaron-tasa-basuras-madrid-recurrieron-pedir-devolucion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T08:09:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967173554593.jpg"
+  },
+  {
+   "titulo": "Philip R. Lane: Interview with Le Monde",
+   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-08T07:30:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
   {
    "titulo": "Los precedentes de la Fed que ponen en alerta a los mercados",
    "enlace": "https://www.expansion.com/mercados/2026/12/08/precedentes-fed-ponen-alerta-mercados.html",
@@ -513,33 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Divisas",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966364639110.jpg"
-  },
-  {
-   "titulo": "Trump advierte a Maria Corina Machado de que \"no ponga en riesgo\" los acuerdos petroleros de EEUU en Venezuela",
-   "enlace": "https://www.expansion.com/economia/2026/12/07/trump-advierte-maria-corina-machado-ponga-riesgo-acuerdos-petroleros-eeuu-venezuela.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T09:18:57+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966351278286.jpg"
-  },
-  {
-   "titulo": "Bruselas abre la mano con las fusiones para crear gigantes empresariales en la UE",
-   "enlace": "https://www.expansion.com/empresas/2026/12/07/bruselas-abre-mano-fusiones-crear-gigantes-empresariales-ue.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T09:15:38+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966349264435.jpg"
-  },
-  {
-   "titulo": "Mapa | Propiedades de Amancio Ortega 2026: torres en Chicago, complejo en Londres, el Zara de Lisboa y oficinas en París",
-   "enlace": "https://www.europapress.es/economia/noticia-mapa-propiedades-amancio-ortega-2026-torres-chicago-complejo-londres-zara-lisboa-oficinas-paris-20261207092954.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-07T08:29:54+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207092954_120.jpg"
   }
  ],
  "cambio": {
