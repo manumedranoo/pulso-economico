@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-08T05:23:18+00:00",
+ "actualizado": "2026-12-08T07:30:13+00:00",
  "noticias": [
+  {
+   "titulo": "Los precedentes de la Fed que ponen en alerta a los mercados",
+   "enlace": "https://www.expansion.com/mercados/2026/12/08/precedentes-fed-ponen-alerta-mercados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T06:44:13+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967122450638.jpg"
+  },
   {
    "titulo": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
    "enlace": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
@@ -531,15 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207092954_120.jpg"
-  },
-  {
-   "titulo": "Carlos Cuerpo planea retirarse a su casa tras dejar el Gobierno y \"por ahora\" no se afiliará al PSOE",
-   "enlace": "https://www.expansion.com/economia/2026/12/07/carlos-cuerpo-planea-retirarse-casa-dejar-gobierno-afiliara-psoe.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T07:40:05+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966291920425.jpg"
   }
  ],
  "cambio": {
