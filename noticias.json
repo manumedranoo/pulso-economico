@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-08T13:32:35+00:00",
+ "actualizado": "2026-12-08T15:16:05+00:00",
  "noticias": [
+  {
+   "titulo": "Macron confirma la construcción de ocho reactores nucleares para garantizar la soberanía energética de Francia",
+   "enlace": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T14:54:36+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/V2JMET6LRVOQJOFJ7WIB35NTNM.jpg?auth=1e301d0293c00a1b70fb34db3ccfb5137e963368042010f1d63440f61f8761ab"
+  },
+  {
+   "titulo": "La inversión extranjera mundial se hunde un 79% desde 2015",
+   "enlace": "https://www.expansion.com/economia/2026/12/08/inversion-extranjera-mundial-hunde-79-2015.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T13:50:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967377932346.jpg"
+  },
   {
    "titulo": "Las patronales Anetra y Fenadismer recurren la nueva licitación de Renfe para crear su propia empresa de buses",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-08/las-patronales-anetra-y-fenadismer-recurren-la-nueva-licitacion-de-renfe-para-crear-su-propia-empresa-de-buses.html",
@@ -503,7 +521,7 @@
    "fecha": "2026-12-07T12:23:36+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261207132336_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Ribera advierte de que las nuevas reglas de fusiones entre empresas “no son un cheque en blanco” para crear oligopolios",
@@ -522,53 +540,35 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/BDQVVU5NEXLTLQBTH6JLXQM6NM.jpg?auth=dc5d1748bd9624bf7a9d53dd0fadad086a1169645355e77f1d03c51d1b5ac690"
-  },
-  {
-   "titulo": "El titán defensivo del Ibex que más gusta para capear el temporal el próximo año",
-   "enlace": "https://www.expansion.com/inversion/2026/12/07/titan-defensivo-ibex-gusta-capear-temporal-proximo-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T11:11:56+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966419020425.jpg"
-  },
-  {
-   "titulo": "Técnicas Reunidas se adjudica la ingeniería conceptual para una planta de reciclaje químico en Alemania",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/tecnicas-reunidas-se-adjudica-la-ingenieria-conceptual-para-una-planta-de-reciclaje-quimico-en-alemania.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T10:35:59+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/B2XLDXU43NGRDEBCULQ2ZVZYJU.jpg?auth=b545f3df844459730749890b6c9859a8b138a8e7429e2e9505aa2d0145390554"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0865,
-    "variacion": 0.59
+    "valor": 1.0846,
+    "variacion": -0.17
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.8367,
-    "variacion": 0.31
+    "valor": 0.8349,
+    "variacion": -0.22
    },
    {
     "par": "EUR/JPY",
-    "valor": 174.31,
-    "variacion": 0.21
+    "valor": 174.25,
+    "variacion": -0.03
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9259,
-    "variacion": 0.39
+    "valor": 0.9278,
+    "variacion": 0.21
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2423,
-    "variacion": 0.52
+    "valor": 7.2381,
+    "variacion": -0.06
    }
   ]
  }
