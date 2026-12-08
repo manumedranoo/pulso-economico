@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-08T12:14:08+00:00",
+ "actualizado": "2026-12-08T13:32:35+00:00",
  "noticias": [
+  {
+   "titulo": "Las patronales Anetra y Fenadismer recurren la nueva licitación de Renfe para crear su propia empresa de buses",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/las-patronales-anetra-y-fenadismer-recurren-la-nueva-licitacion-de-renfe-para-crear-su-propia-empresa-de-buses.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T13:05:39+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UYZ2OYDN3DC4WBEOGYRP6WL524.jpg?auth=ba0e5fe0bd4638e66e30e199a303f3de8a874fbbfbe799b9c9c132c60fb7325c"
+  },
+  {
+   "titulo": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+   "enlace": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T12:19:20+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M4NVUPHXORJJPKSS3VYRZPJZAI.jpg?auth=1ff6d0e5561cc7716605a77286087dd51fccbeca8a2caa7fd80a0784ddcebe35"
+  },
   {
    "titulo": "Airbus entrega 88 aviones en noviembre y afronta un cierre de año récord",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-08/airbus-entrega-88-aviones-en-noviembre-y-afronta-un-cierre-de-ano-record.html",
@@ -522,24 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/B2XLDXU43NGRDEBCULQ2ZVZYJU.jpg?auth=b545f3df844459730749890b6c9859a8b138a8e7429e2e9505aa2d0145390554"
-  },
-  {
-   "titulo": "Los trabajadores extranjeros ganan peso en el mercado laboral español ante la falta de profesionales",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-trabajadores-extranjeros-ganan-peso-mercado-laboral-espanol-falta-profesionales-20261207111152.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-07T10:11:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Novo lanzará la píldora de Wegovy en Dinamarca justo antes de Navidad",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/novo-lanzara-la-pildora-de-wegovy-en-dinamarca-justo-antes-de-navidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T09:52:02+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WJVIJBOWWZLXXAY6DHGQPIZSQY.jpg?auth=6cffde1021e88a4833b3e7ea2ec8b4dd36291d974552401d32e39439a3683bcc"
   }
  ],
  "cambio": {
