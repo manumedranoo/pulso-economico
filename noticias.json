@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-08T22:04:43+00:00",
+ "actualizado": "2026-12-08T23:09:16+00:00",
  "noticias": [
+  {
+   "titulo": "Las criptos aceleran su defensa contra la amenaza de la IA",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/08/criptos-aceleran-defensa-amenaza-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T22:51:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967703051581.jpg"
+  },
   {
    "titulo": "La empresa de software Whi, respaldada por Bain y GIC, retira su OPI tras un ciberataque",
    "enlace": "https://www.expansion.com/tecnologia/2026/12/08/empresa-software-whi-respaldada-bain-gic-retira-opi-ciberataque.html",
@@ -531,15 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966888624794.jpg"
-  },
-  {
-   "titulo": "El tipo medio de los depósitos supera el 2,3% por primera vez en 25 meses",
-   "enlace": "https://www.expansion.com/ahorro/2026/12/08/tipo-medio-depositos-supera-2-3-primera-vez-25-meses.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T00:12:08+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966887250638.jpg"
   }
  ],
  "cambio": {
