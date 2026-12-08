@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-08T20:15:41+00:00",
+ "actualizado": "2026-12-08T21:06:47+00:00",
  "noticias": [
+  {
+   "titulo": "Las acciones de Manchester United suben un 16% ante el interés saudí por adquirir el club",
+   "enlace": "https://www.expansion.com/mercados/2026/12/08/acciones-manchester-united-suben-16-interes-saudi-adquirir-club.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T21:00:22+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967636170677.jpg"
+  },
+  {
+   "titulo": "Anthropic veta el uso de Claude para romper sistemas de cifrado",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/anthropic-veta-el-uso-de-claude-para-romper-sistemas-de-cifrado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T20:56:47+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/I4YR5WRK3BK6NJEAXMV5S66WUM.jpg?auth=79b9313f9e239150eae41a260a49bcbbac28660e94a243444c88a5e689baaa92"
+  },
+  {
+   "titulo": "Feijóo priorizará perfiles técnicos para las áreas económicas del futuro Gobierno",
+   "enlace": "https://www.expansion.com/economia/2026/12/08/feijoo-priorizara-perfiles-tecnicos-areas-economicas-futuro-gobierno.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T20:24:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967614424794.jpg"
+  },
   {
    "titulo": "El presidente de Wizz Air advierte de quiebras de aerolíneas europeas en los próximos meses",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-08/el-presidente-de-wizz-air-advierte-de-quiebras-de-aerolineas-europeas-en-los-proximos-meses.html",
@@ -513,33 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966857831490.jpg"
-  },
-  {
-   "titulo": "Los 93 requerimientos del PP al Gobierno en funciones antes del traspaso de poderes",
-   "enlace": "https://www.expansion.com/economia/2026/12/07/93-requerimientos-pp-gobierno-funciones-traspaso-poderes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T20:20:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966748125843.jpg"
-  },
-  {
-   "titulo": "Trump asegura que retirará tropas de Europa, la OTAN, Ucrania y Asia si hay cierre de Gobierno",
-   "enlace": "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T18:59:41+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966699778286.jpg"
-  },
-  {
-   "titulo": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
-   "enlace": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T18:41:39+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P2THBETVLNGW3NRNO7FETIKCG4.jpg?auth=205f3307dcfa90a1877c959f0aa029306b90a2e82470087fa33650cd2bd302ad"
   }
  ],
  "cambio": {
