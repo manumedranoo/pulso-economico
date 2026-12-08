@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-08T16:24:05+00:00",
+ "actualizado": "2026-12-08T18:01:37+00:00",
  "noticias": [
+  {
+   "titulo": "Muere el consejero del grupo IAG Bruno Matheu",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/muere-el-consejero-del-grupo-iag-bruno-matheu.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T17:38:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MQCBOYFORVC3VL236OLBYDABIA.jpg?auth=bcfe75a896131f1d4f29134a12c053d1809156d2dc9b3e0425eead22d0fbd284"
+  },
+  {
+   "titulo": "Renfe, Ouigo e Iryo retrasan la venta de billetes entre Andalucía y Madrid",
+   "enlace": "https://elpais.com/economia/2026-12-08/renfe-ouigo-e-iryo-retrasan-la-venta-de-billetes-entre-andalucia-y-madrid.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T17:34:40+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
+  },
+  {
+   "titulo": "Volkswagen reestructura su negocio de servicios financieros para ahorrar 240 millones",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/08/volkswagen-reestructura-negocio-servicios-financieros-ahorrar-240-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T17:33:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/29/17932893263787.jpg"
+  },
+  {
+   "titulo": "El Ibex se deja un 0,51% y pierde los 19.400 puntos",
+   "enlace": "https://www.expansion.com/mercados/cronica-bolsa/2026/12/08/ibex-deja-0-51-pierde-19-400-puntos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T17:10:56+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967498456556.jpg"
+  },
+  {
+   "titulo": "Los coches eléctricos superarán las 150.000 ventas en España en 2026",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/08/coches-electricos-superaran-150-000-ventas-espana-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-08T16:45:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967483211629.jpg"
+  },
   {
    "titulo": "Macron confirma la construcción de ocho reactores nucleares para garantizar la soberanía energética de Francia",
    "enlace": "https://elpais.com/economia/2026-12-08/macron-confirma-la-construccion-de-ocho-reactores-nucleares-para-garantizar-la-soberania-energetica-de-francia.html",
@@ -38,7 +83,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/M4NVUPHXORJJPKSS3VYRZPJZAI.jpg?auth=1ff6d0e5561cc7716605a77286087dd51fccbeca8a2caa7fd80a0784ddcebe35"
   },
   {
-   "titulo": "Airbus entrega 88 aviones en noviembre y afronta un cierre de año récord",
+   "titulo": "Airbus entrega 88 aviones en noviembre y necesita un cierre de año récord para cumplir los objetivos",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-08/airbus-entrega-88-aviones-en-noviembre-y-afronta-un-cierre-de-ano-record.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-08T10:34:31+00:00",
@@ -495,51 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/AFL26SZD2FOWPCUQ77EKQUVGJE.jpg?auth=5fb0b84d9d542b225c10d33d5a3ac41fa71a114f3833ac0d4a94aa3dd546b69f"
-  },
-  {
-   "titulo": "De Cos promete “actuar de forma decisiva” para defender la estabilidad al frente del BCE",
-   "enlace": "https://www.expansion.com/mercados/2026/12/07/cos-promete-actuar-forma-decisiva-defender-estabilidad-frente-bce.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T14:49:31+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "China apunta a una política fiscal más flexible en 2027",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/china-apunta-politica-fiscal-flexible-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T13:46:40+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966511818300.jpg"
-  },
-  {
-   "titulo": "Airbnb prohíbe exigir tareas de limpieza al huésped:adiós a fregar platos y quitar sábanas antes del check-out",
-   "enlace": "https://www.europapress.es/economia/noticia-airbnb-prohibe-exigir-tareas-limpieza-huespedadios-fregar-platos-quitar-sabanas-antes-check-out-20261207132336.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-07T12:23:36+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Ribera advierte de que las nuevas reglas de fusiones entre empresas “no son un cheque en blanco” para crear oligopolios",
-   "enlace": "https://elpais.com/economia/2026-12-07/ribera-advierte-de-que-las-nuevas-reglas-de-fusiones-entre-empresas-no-son-un-cheque-en-blanco-para-crear-oligopolios.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T11:48:21+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5OPQNSYDRBA5DGR344YKZAVMLE.jpg?auth=353f4cf48e8f453b04a254aa42cfc0c274dd29ded6f031e60784d06fdf3c78d2"
-  },
-  {
-   "titulo": "El IESE lidera el ranking europeo de escuelas de negocios del ‘Financial Times’ en 2026",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-iese-lidera-el-ranking-europeo-de-escuelas-de-negocios-del-financial-times-en-2026.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T11:44:46+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BDQVVU5NEXLTLQBTH6JLXQM6NM.jpg?auth=dc5d1748bd9624bf7a9d53dd0fadad086a1169645355e77f1d03c51d1b5ac690"
   }
  ],
  "cambio": {
