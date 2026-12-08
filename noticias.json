@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-08T03:07:55+00:00",
+ "actualizado": "2026-12-08T04:17:04+00:00",
  "noticias": [
+  {
+   "titulo": "Las tecnológicas reclaman que la transformación digital sea una política de Estado",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/las-tecnologicas-reclaman-que-la-transformacion-digital-sea-una-politica-de-estado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4"
+  },
+  {
+   "titulo": "Los tribunales ponen coto al “negocio de costas” que rodea las reclamaciones masivas contra la banca",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/los-tribunales-ponen-coto-al-negocio-de-costas-que-rodea-las-reclamaciones-masivas-contra-la-banca.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYNTPXQR2AOS3ILN2NUXEHEEIY.jpg?auth=895f2df27a8648f52141c82d884c935d96cd54407d34d9fe63ffa5059d417716"
+  },
+  {
+   "titulo": "La IA se consolida como prioridad para los consejeros delegados, pero supone un reto para los consejos de administración",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/la-ia-se-consolida-como-prioridad-para-los-consejeros-delegados-pero-supone-un-reto-para-los-consejos-de-administracion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CKBOVHXRHNL6NJPLEQVKBQ4XEI.jpg?auth=625fa840f1a7819bdf4c8c33c6e0dd4d04cbbf30be41122415db524fb159fc05"
+  },
+  {
+   "titulo": "Lanzan desde Andalucía una nueva navegación aérea autónoma que utiliza IA",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/lanzan-desde-andalucia-una-nueva-navegacion-aerea-autonoma-que-utiliza-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/U3PNH45UKVHL7GJQI5ZGRGLG7U.jpg?auth=43f9c107d8a1c3170026810d89164115d8b111a5c9a01fc8147477da49ba2c57"
+  },
+  {
+   "titulo": "EE UU amenaza con restricciones en respuesta al blindaje de la UE de sus satélites",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/ee-uu-amenaza-con-restricciones-en-respuesta-al-blindaje-de-la-ue-de-sus-satelites.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-08T04:15:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BAYEYJYUQBG3OJZQU5VB27JA2M.jpg?auth=bc83e20db9886eebcdc58f55e052e75270a6fdc6256e97b556c0b8b5841aed0a"
+  },
   {
    "titulo": "Los motores de El Corte Inglés: tiendas para crecer e IA en las operaciones",
    "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/08/motores-corte-ingles-tiendas-crecer-e-ia-operaciones.html",
@@ -495,51 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/RYZJWYO3IRDFFKTHGJA75BRX7E.jpg?auth=897c26dd7eee0a5a4a4a2895d79e3089e60368ca5c55357fa80685893e6539d5"
-  },
-  {
-   "titulo": "El cambio se abre paso en Redeia",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PR2YV6OIY5CZHIP4HUEXHYW5GY.jpg?auth=628fc57708134f6e6b7cbd129903fd9176fadc4e97b61c391a66e162d7010cbc"
-  },
-  {
-   "titulo": "La alerta cuántica lleva a la industria de la ciberseguridad a máximos históricos ante un nuevo ciclo inversor",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/la-alerta-cuantica-lleva-a-la-industria-de-la-ciberseguridad-a-maximos-historicos-ante-un-nuevo-ciclo-inversor.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TYQPLMECIRAN2WH26HXMZCHCM4.jpg?auth=126175e6b556168334ebdaa28acb4edafcc8397b40759a52761fd1e80adfb9e1"
-  },
-  {
-   "titulo": "El automóvil español se acerca a recuperar las ventas prepandemia, pero frena en seco la producción",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/S4WB73LILFPP7IKWLCOGWJRSKA.jpg?auth=9a3f8453723be70d4b640edb390771f2109a37fd195cf8cf3d951dfdebc5e51a"
-  },
-  {
-   "titulo": "Los empresarios canarios en África piden un “visado formativo”: “Yo no busco un inmigrante, busco a alguien que venga a formarse y vuelva”",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/los-empresarios-canarios-en-africa-piden-un-visado-formativo-yo-no-busco-un-inmigrante-busco-a-alguien-que-venga-a-formarse-y-vuelva.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C6VZGEQUA5EK7E2PVLYJR64PRU.JPG?auth=80c1c9503ed1cb3ace7a089f82d7b230cbcfcae3decc31a9109a762082524131"
-  },
-  {
-   "titulo": "El plan del PP para vender la participación pública en CaixaBank choca con el desinterés de la banca de inversión",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-07T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C33CG3LQEZAZXIJSBBUDVHQ5ZA.JPG?auth=6411fc548b8af828eb35db9f59bab92746e29129739f52a5d5e1c6d05645ff63"
   }
  ],
  "cambio": {
