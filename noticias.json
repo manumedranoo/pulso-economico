@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-09T13:49:31+00:00",
+ "actualizado": "2026-12-09T15:50:42+00:00",
  "noticias": [
+  {
+   "titulo": "Santander y los sindicatos concluyen sin avances la segunda reunión del ERE de las filiales tecnológicas",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/09/santander-sindicatos-concluyen-avances-segunda-reunion-ere-filiales-tecnologicas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T15:01:50+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968285025253.jpg"
+  },
+  {
+   "titulo": "Ford plantea un ERTE para 4.100 trabajadores en Almussafes",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/09/ford-plantea-erte-4-100-trabajadores-almussafes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T14:59:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968283333606.jpg"
+  },
+  {
+   "titulo": "El shock chino 2.0 está sacudiendo el comercio mundial",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/09/shock-chino-2-0-sacudiendo-comercio-mundial.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T14:38:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968270740857.jpg"
+  },
+  {
+   "titulo": "Unicaja crea una plataforma de 60 millones para crear alianzas con firmas tecnológicas, ‘start-ups’ y universidades",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/unicaja-crea-una-plataforma-de-60-millones-para-crear-alianzas-con-firmas-tecnologicas-start-ups-y-universidades.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T14:30:03+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HSOHKOJV2VPHJBENQW5HRZECEY.jpg?auth=f9eef98bf632e005d8c3010110f3b41859172d1a6672b179be7d0eae2fe6c1be"
+  },
+  {
+   "titulo": "Navarra juega al límite con la CNMV al comprar un 17% de Azkoyen en plena opa de Jainaga",
+   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/09/navarra-juega-limite-cnmv-comprar-17-azkoyen-plena-opa-jainaga.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T14:03:49+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968250196939.jpg"
+  },
+  {
+   "titulo": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
+   "enlace": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T13:59:48+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DDRC6DGKSJJDBKN6RUZYFXYELI.jpg?auth=71b00b46940a1a6dac1a011623ba50750df0a3c0042321246fdc1318fc2ccd13"
+  },
+  {
+   "titulo": "Bruselas presiona a la empresa europea con aranceles e incentivos para que diversifique proveedores",
+   "enlace": "https://www.expansion.com/economia/2026/12/09/bruselas-presiona-empresa-europea-aranceles-e-incentivos-diversifique-proveedores.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T13:51:21+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960676244340.jpg"
+  },
   {
    "titulo": "Tres inversores israelíes recurren a la Justicia de Estados Unidos para cobrar 49 millones de euros a España",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-09/tres-inversores-israelies-recurren-a-la-justicia-de-estados-unidos-para-cobrar-49-millones-de-euros-a-espana.html",
@@ -224,7 +287,7 @@
    "fecha": "2026-12-09T09:35:22+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LHNCYHDSO5MCPBF4DPBLPWQ44E.jpg?auth=3f01a4e0ef046c8f9ae4b9aa18d39d6b0f2076e78e2c02fd41dd68db3f93dbdc"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/R3DF3BZASBIWHF545RAVBF7AVU.jpg?auth=d776727144397c552d8f322d55d14f9ee5dcb467ae645e2daa22a325ea619724"
   },
   {
    "titulo": "El 11% de las viviendas en venta rebajó su precio en el tercer trimestre, con un descuento de 27.720 euros",
@@ -407,24 +470,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/3VUGCYKXR5DNBGMAN23NUTS4FA.png?auth=1241c165833680f0bea0232661e023d72775655bac5c581068a251d5307c1df0"
   },
   {
-   "titulo": "Invertir en el ladrillo desde 250 euros y con una rentabilidad media en torno al 11%: Civislend devuelve más de 175 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/invertir-en-el-ladrillo-desde-250-euros-y-con-una-rentabilidad-media-en-torno-al-11-civislend-devuelve-mas-de-175-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6OVISAMPD5FAPHDA4SIBDLGZCM.jpg?auth=ed84d67acf608b307175984b98aa11af9fe329b9ca547d058d1cc60cece847f5"
-  },
-  {
-   "titulo": "Los precios de la luz no dan tregua y suben un 186% interanual en noviembre",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SFVRMW7M4FGNRNIZAFQ56FNLZ4.jpg?auth=726d5c2bfc51f7735128ceadaa16c76fd0ba610ea77b21888cd072ebd261f2d8"
-  },
-  {
    "titulo": "Gregorio Jiménez y sus socios consiguen más de 1.440 millones para comprar Burger King España",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-09/gregorio-jimenez-y-sus-socios-consiguen-mas-de-1440-millones-para-comprar-burger-king-espana.html",
    "fuente": "Cinco Días",
@@ -452,6 +497,24 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LI726QNOWVGIXDGKGUP57M6PXI.jpg?auth=ce9a7e285588299f8c8506ab6d1010a867cede227e71ce6708d5f3a4d473099d"
   },
   {
+   "titulo": "Invertir en el ladrillo desde 250 euros y con una rentabilidad media en torno al 11%: Civislend devuelve más de 175 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/invertir-en-el-ladrillo-desde-250-euros-y-con-una-rentabilidad-media-en-torno-al-11-civislend-devuelve-mas-de-175-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6OVISAMPD5FAPHDA4SIBDLGZCM.jpg?auth=ed84d67acf608b307175984b98aa11af9fe329b9ca547d058d1cc60cece847f5"
+  },
+  {
+   "titulo": "Los precios de la luz no dan tregua y suben un 186% interanual en noviembre",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SFVRMW7M4FGNRNIZAFQ56FNLZ4.jpg?auth=726d5c2bfc51f7735128ceadaa16c76fd0ba610ea77b21888cd072ebd261f2d8"
+  },
+  {
    "titulo": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
    "fuente": "Cinco Días",
@@ -477,98 +540,35 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967738811243.jpg"
-  },
-  {
-   "titulo": "Así obsequia Inditex por Navidad a sus empleados",
-   "enlace": "https://www.expansion.com/galicia/album/2026/12/09/asi-obsequia-inditex-navidad-empleados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:46:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967735821969.jpg"
-  },
-  {
-   "titulo": "Losantos: “En 4 años no se acaba con el déficit de vivienda, pero se lanza la solución para arreglar el problema”",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/09/losantos-4-anos-acaba-deficit-vivienda-lanza-solucion-arreglar-problema.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:37:06+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967730126161.jpg"
-  },
-  {
-   "titulo": "Los cincos valores del Ibex que ningún analista aconseja vender",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/cincos-valores-ibex-analista-aconseja-vender.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:36:46+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967729992790.jpg"
-  },
-  {
-   "titulo": "El nuevo Gobierno del PP enfila 50 puestos de poder en empresas",
-   "enlace": "https://www.expansion.com/empresas/2026/12/09/nuevo-gobierno-pp-enfila-50-puestos-empresas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:36:35+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967729895494.jpg"
-  },
-  {
-   "titulo": "Grupo Ñam abrirá 15 locales en Madrid en cuatro años",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/09/grupo-nam-abrira-15-locales-madrid-cuatro-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:36:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967729644249.jpg"
-  },
-  {
-   "titulo": "Riesgo de 'shutdown': La Administración de EEUU, de nuevo al filo de la parálisis",
-   "enlace": "https://www.expansion.com/economia/2026/12/09/riesgo-shutdown-administracion-eeuu-nuevo-filo-paralisis.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:35:50+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967729426247.jpg"
-  },
-  {
-   "titulo": "Volkswagen y Stellantis hunden el beneficio del motor pese al tirón de Toyota",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/09/volkswagen-stellantis-hunden-beneficio-motor-pese-tiron-toyota.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:35:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967729246102.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0846,
-    "variacion": -0.17
+    "valor": 1.088,
+    "variacion": 0.31
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.8349,
-    "variacion": -0.22
+    "valor": 0.8339,
+    "variacion": -0.12
    },
    {
     "par": "EUR/JPY",
-    "valor": 174.25,
-    "variacion": -0.03
+    "valor": 175.38,
+    "variacion": 0.65
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9278,
-    "variacion": 0.21
+    "valor": 0.9303,
+    "variacion": 0.27
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2381,
-    "variacion": -0.06
+    "valor": 7.2617,
+    "variacion": 0.33
    }
   ]
  }
