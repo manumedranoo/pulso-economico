@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-09T17:40:52+00:00",
+ "actualizado": "2026-12-09T19:13:51+00:00",
  "noticias": [
+  {
+   "titulo": "La Fed opta por subir los tipos en 25 puntos en su segundo incremento del año",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-opta-subir-tipos-25-puntos-segundo-incremento-ano-20261209200317.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T19:03:17+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209200317_120.jpg"
+  },
+  {
+   "titulo": "La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25%",
+   "enlace": "https://www.expansion.com/mercados/2026/12/09/fed-planta-cara-presiones-trump-vuelve-elevar-tipos-4-25.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T19:01:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968120156556.jpg"
+  },
+  {
+   "titulo": "La Reserva Federal sube los tipos un cuarto de punto pese a las presiones de Trump para rebajarlos",
+   "enlace": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T19:00:19+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M3ECNS3A25I2DNBJGQQ5EA7ZEI.jpg?auth=f03a501b2bd94df1409774c0a6c9407498088f8610f03ab7fc18cdd6117f6021"
+  },
+  {
+   "titulo": "Renfe, Iryo y Ouigo reciben permiso para circular en pruebas en el corredor Madrid-Andalucía",
+   "enlace": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T18:38:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QRYQPRJCJNFEVMARHUYZYH7AUI.jpg?auth=deb20d78ff47263a42787dd771c726ddb564756347ab524f6046b071aec9eebd"
+  },
+  {
+   "titulo": "Cinven intenta una estrategia arriesgada para superar la sequía de liquidez que sufre el capital riesgo",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/09/cinven-intenta-estrategia-arriesgada-superar-sequia-liquidez-sufre-capital-riesgo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T18:35:23+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968413157703.jpg"
+  },
+  {
+   "titulo": "La Policía vincula las joyas de Zapatero con la joyería libanesa Tufenkjian",
+   "enlace": "https://www.expansion.com/economia/politica/2026/12/09/policia-vincula-joyas-zapatero-joyeria-libanesa-tufenkjian.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T18:03:52+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968394289098.jpg"
+  },
+  {
+   "titulo": "Catalonia compra un hotel en Ámsterdam por 33 millones",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/09/catalonia-compra-hotel-amsterdam-33-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T18:00:24+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968392124794.jpg"
+  },
+  {
+   "titulo": "Granier desembarca en India y planea abrir 75 panaderías",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/09/granier-desembarca-india-planea-abrir-75-panaderias.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T17:46:44+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968383932346.png"
+  },
   {
    "titulo": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
    "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
@@ -245,15 +317,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949998669439.png"
   },
   {
-   "titulo": "Trump pidió por escrito a los miembros de la Fed que bajen los tipos de interés este miércoles",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-trump-pidio-escrito-miembros-fed-bajen-tipos-interes-miercoles-20261209124354.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T11:43:54+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209124354_120.jpg"
-  },
-  {
    "titulo": "Orange se perfila en el negocio de las 'burbujas tácticas' 5G militares para la Armada",
    "enlace": "https://www.expansion.com/empresas/2026/12/09/orange-perfila-negocio-burbujas-tacticas-5g-militares-armada.html",
    "fuente": "Expansión",
@@ -333,15 +396,6 @@
    "seccion": "Mercados",
    "subseccion": "Divisas",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
-  },
-  {
-   "titulo": "Renfe, Iryo y Ouigo apuntan a reanudar los trenes Madrid-Sevilla el 17 de diciembre, pero Adif sigue sin concretar la fecha",
-   "enlace": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T10:00:18+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QRYQPRJCJNFEVMARHUYZYH7AUI.jpg?auth=deb20d78ff47263a42787dd771c726ddb564756347ab524f6046b071aec9eebd"
   },
   {
    "titulo": "Manrique ingresa 4,41 millones con la venta de más de un millón de acciones de Sacyr en noviembre",
@@ -425,6 +479,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968032863612.jpg"
   },
   {
+   "titulo": "Samsung pagará 13.349 millones por Modexus, especialista en refrigeración para centros de datos",
+   "enlace": "https://www.europapress.es/economia/noticia-samsung-pagara-13349-millones-modexus-especialista-refrigeracion-centros-datos-20261209090016.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T08:00:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209090016_120.jpg"
+  },
+  {
    "titulo": "SpaceX calienta motores: a por la directriz bajista",
    "enlace": "https://www.expansion.com/mercados/2026/12/09/spacex-calienta-motores-directriz-bajista.html",
    "fuente": "Expansión",
@@ -432,15 +495,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968025489098.jpg"
-  },
-  {
-   "titulo": "La Fed celebra este miércoles su última reunión del año, en la que se espera una subida de tipos de 25 puntos",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-celebra-miercoles-ultima-reunion-ano-espera-subida-tipos-25-puntos-20261209080152.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T07:01:52+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209080152_120.jpg"
   },
   {
    "titulo": "El cofundador de la matriz de TikTok dirigirá personalmente el desarrollo de modelos de IA",
@@ -486,60 +540,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7OQ3OL4GBJOLRLSRXQY3NJHHQI.jpg?auth=ac585da069e2f29a54616fd54f09489fee3f625a120d27a442eeba66bce2c52e"
-  },
-  {
-   "titulo": "Decathlon saca ventaja de su marca blanca en la carrera de los precios bajos",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-09/decathlon-saca-ventaja-de-su-marca-blanca-en-la-carrera-de-los-precios-bajos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GVW6ZGKZQZDVBJSHQETZIW77BQ.jpg?auth=3adeb7e8f87dbc104b36b58e28df5aaa03a7bca6da92aec00f933cb9cf4707db"
-  },
-  {
-   "titulo": "Soy casera de un piso. ¿Puedo seguir cobrando al inquilino la tasa de basuras?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-09/soy-casera-de-un-piso-puedo-seguir-cobrando-al-inquilino-la-tasa-de-basuras.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WRFH3DWNOREIDN3BKBOCJW6MP4.jpg?auth=e138e5b96dfe282f59348232eefeecffa78e9cdba7da5453c122080b15a3a909"
-  },
-  {
-   "titulo": "JB Capital tira de Amper con un fuerte aumento de la valoración con el negocio de defensa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/jb-capital-tira-de-amper-con-un-fuerte-aumento-de-la-valoracion-con-el-negocio-de-defensa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AYFEMBQ3PJH2BFHW5KOZBJYHSM.jpg?auth=a66167e597dea60ce5fee7dbbad2ba39bcbfa01800ddc99aaa56b51c32100ace"
-  },
-  {
-   "titulo": "Corporate Excellence impulsa un nuevo contrato social entre empresas y sociedad",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/corporate-excellence-impulsa-un-nuevo-contrato-social-entre-empresas-y-sociedad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/W6OHD3ATSFA5DGDPHIZTNRK5AY.jpeg?auth=1c845c603beaf4c5508ec19149a494b779c96716a5183f8560596c38c48bedf4"
-  },
-  {
-   "titulo": "Openchip cortocircuita por las reticencias del Gobierno y la falta de socios privados",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3VUGCYKXR5DNBGMAN23NUTS4FA.png?auth=1241c165833680f0bea0232661e023d72775655bac5c581068a251d5307c1df0"
-  },
-  {
-   "titulo": "Gregorio Jiménez y sus socios consiguen más de 1.440 millones para comprar Burger King España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/gregorio-jimenez-y-sus-socios-consiguen-mas-de-1440-millones-para-comprar-burger-king-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DPACM5BXKZIMBOR3ZKLMAWX3YI.jpg?auth=f80da15e92aebc7eca7a7a6bb89db12e6bd452f26ba6953de3b7fac636e29365"
   }
  ],
  "cambio": {
