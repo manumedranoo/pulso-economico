@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-09T20:34:05+00:00",
+ "actualizado": "2026-12-09T22:22:39+00:00",
  "noticias": [
+  {
+   "titulo": "El gobernador del Banco de España avisa sobre el envejecimiento: “Vamos a seguir necesitando trabajadores”",
+   "enlace": "https://elpais.com/economia/2026-12-09/el-gobernador-del-banco-de-espana-avisa-sobre-el-envejecimiento-vamos-a-seguir-necesitando-trabajadores.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T20:49:09+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C5QXUJUOG5NGFCJAG4GKR7TBKY.jpg?auth=b12a12a4f99301685762a626ebcd9020538583f2aafb838aec1e73b58ead358c"
+  },
   {
    "titulo": "Adif permite a Renfe, Iryo y Ouigo realizar viajes sin pasajeros en la vía Madrid-Andalucía",
    "enlace": "https://www.expansion.com/empresas/transporte/2026/12/09/adif-permite-renfe-iryo-ouigo-realizar-viajes-pasajeros-via-madrid-andalucia.html",
@@ -531,15 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968025489098.jpg"
-  },
-  {
-   "titulo": "El cofundador de la matriz de TikTok dirigirá personalmente el desarrollo de modelos de IA",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/el-cofundador-de-la-matriz-de-tiktok-dirigira-personalmente-el-desarrollo-de-modelos-de-ia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T06:58:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WBYW57MTH5DP7LBNNLBM7V7MX4.jpg?auth=33be41af7f9b0551f7a83eb7a998b841ad14739d36ee09c9916e5248c623e32b"
   }
  ],
  "cambio": {
