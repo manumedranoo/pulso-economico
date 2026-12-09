@@ -1,8 +1,53 @@
 {
- "actualizado": "2026-12-09T19:13:51+00:00",
+ "actualizado": "2026-12-09T20:34:05+00:00",
  "noticias": [
   {
-   "titulo": "La Fed opta por subir los tipos en 25 puntos en su segundo incremento del año",
+   "titulo": "Adif permite a Renfe, Iryo y Ouigo realizar viajes sin pasajeros en la vía Madrid-Andalucía",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/09/adif-permite-renfe-iryo-ouigo-realizar-viajes-pasajeros-via-madrid-andalucia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T20:25:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968479470677.jpg"
+  },
+  {
+   "titulo": "Baqueira Beret bate su récord de ingresos con 76 millones de euros",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/09/baqueira-beret-bate-record-ingresos-76-millones-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T20:12:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968471544249.png"
+  },
+  {
+   "titulo": "Gigas nombra a Arturo Medina nuevo consejero delegado",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/gigas-nombra-a-arturo-medina-nuevo-consejero-delegado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T20:07:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AE2LVPK3SFBVRMIEPYAXTLSMHY.jpg?auth=c43be9158cbda59d8a42a7564e10cc1bf57136275418ff9c6c33f01422561dbe"
+  },
+  {
+   "titulo": "La Cámara de Representantes evita el cierre del Gobierno de EEUU con un proyecto de financiación temporal",
+   "enlace": "https://www.expansion.com/economia/2026/12/09/camara-representantes-evita-cierre-gobierno-eeuu-proyecto-financiacion-temporal.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T19:45:03+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968454999111.jpg"
+  },
+  {
+   "titulo": "Escrivá (Banco de España) pide reforzar la actual senda de deuda y déficit público de España",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-escriva-banco-espana-pide-reforzar-actual-senda-deuda-deficit-publico-espana-20261209201845.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T19:18:45+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209201845_120.jpg"
+  },
+  {
+   "titulo": "La Fed opta por subir los tipos en 25 puntos básicos en su segundo incremento del año",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-opta-subir-tipos-25-puntos-segundo-incremento-ano-20261209200317.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-09T19:03:17+00:00",
@@ -20,7 +65,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968120156556.jpg"
   },
   {
-   "titulo": "La Reserva Federal sube los tipos un cuarto de punto pese a las presiones de Trump para rebajarlos",
+   "titulo": "La Reserva Federal sube los tipos pese a las presiones de Trump y augura más alzas en 2027",
    "enlace": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-09T19:00:19+00:00",
@@ -479,15 +524,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968032863612.jpg"
   },
   {
-   "titulo": "Samsung pagará 13.349 millones por Modexus, especialista en refrigeración para centros de datos",
-   "enlace": "https://www.europapress.es/economia/noticia-samsung-pagara-13349-millones-modexus-especialista-refrigeracion-centros-datos-20261209090016.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T08:00:16+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209090016_120.jpg"
-  },
-  {
    "titulo": "SpaceX calienta motores: a por la directriz bajista",
    "enlace": "https://www.expansion.com/mercados/2026/12/09/spacex-calienta-motores-directriz-bajista.html",
    "fuente": "Expansión",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WBYW57MTH5DP7LBNNLBM7V7MX4.jpg?auth=33be41af7f9b0551f7a83eb7a998b841ad14739d36ee09c9916e5248c623e32b"
-  },
-  {
-   "titulo": "¿Qué fondos brillan más en este final de año?",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/fondos-brillan-final-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T06:48:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967989332986.jpg"
-  },
-  {
-   "titulo": "Tambores de integración en las redes de 'telecos'",
-   "enlace": "https://www.expansion.com/empresas/2026/12/09/tambores-integracion-redes-telecos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T06:28:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
-   "enlace": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7BPVQPPIERA5NEV5WLEZJ4VJCQ.jpg?auth=471f0228403e87bba880c799e56f662de882bbc49b4b25adcd4fdb506868034d"
-  },
-  {
-   "titulo": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
-   "enlace": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:45:01+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7OQ3OL4GBJOLRLSRXQY3NJHHQI.jpg?auth=ac585da069e2f29a54616fd54f09489fee3f625a120d27a442eeba66bce2c52e"
   }
  ],
  "cambio": {
