@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-09T15:50:42+00:00",
+ "actualizado": "2026-12-09T17:40:52+00:00",
  "noticias": [
+  {
+   "titulo": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-09T17:30:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "La UE crea un arma comercial que permite restringe la inversión extranjera ante amenazas",
+   "enlace": "https://www.expansion.com/economia/2026/12/09/ue-crea-arma-comercial-permite-restringe-inversion-extranjera-amenazas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T17:18:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968366998578.jpg"
+  },
+  {
+   "titulo": "‘Más Bismarck y menos Hitler’: cómo planea la AfD gobernar Sajonia-Anhalt",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/09/bismarck-hitler-planea-afd-gobernar-sajonia-anhalt.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T17:09:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968361420755.png"
+  },
+  {
+   "titulo": "El Ibex 35 sube un 0,35%, hasta rozar los 19.470 puntos, a la espera de la Fed",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sube-035-rozar-19470-puntos-espera-fed-20261209180829.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T17:08:29+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209180829_120.jpg"
+  },
+  {
+   "titulo": "El giro político en España abre un ciclo electoral europeo de 2027 que amenaza los grandes pactos de la UE",
+   "enlace": "https://www.europapress.es/economia/noticia-giro-politico-espana-abre-ciclo-electoral-europeo-2027-amenaza-grandes-pactos-ue-20261209175833.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T16:58:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209175833_120.jpg"
+  },
+  {
+   "titulo": "Técnicas Reunidas completa la primera fase de su proyecto de tierras raras en España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/tecnicas-reunidas-completa-la-primera-fase-de-su-proyecto-de-tierras-raras-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T16:53:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DVQD2ARNXVMBDFDLHFMJRO4DHU.jpg?auth=8e55da4ae7564c64e4362d3b6ecfbf21b4f86517acee361e6ac4b7d1fa8cc8a4"
+  },
+  {
+   "titulo": "El Santander y los sindicatos mantienen las negociaciones sobre el ERE de las filiales tecnológicas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/el-santander-y-los-sindicatos-mantienen-las-negociaciones-sobre-el-ere-de-las-filiales-tecnologicas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T16:16:37+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3RPFZHSQEFLAZLOHTABR56J3BQ.jpg?auth=1d074ccefc1615ff1e98e241b1c5fa8a7e23c27d2702ec377dd8d9c54e6acfec"
+  },
+  {
+   "titulo": "Ecoener logra un crédito de 23 millones para construir cuatro plantas fotovoltaicas en Panamá",
+   "enlace": "https://www.expansion.com/empresas/2026/12/09/ecoener-logra-credito-23-millones-construir-cuatro-plantas-fotovoltaicas-panama.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T16:10:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968326489782.jpg"
+  },
+  {
+   "titulo": "El príncipe saudí Alwaleed bin Talal vende una parte de su participación en el hotel Four Seasons a Bill Gates",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/09/principe-saudi-alwaleed-bin-talal-vende-parte-participacion-hotel-four-seasons-bill-gates.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T15:53:22+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968315929602.png"
+  },
+  {
+   "titulo": "Bruselas presenta un nuevo arsenal para endurecer su defensa comercial frente a China",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bruselas-presenta-nuevo-arsenal-endurecer-defensa-comercial-frente-china-20261209165111.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T15:51:11+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209165111_120.jpg"
+  },
   {
    "titulo": "Santander y los sindicatos concluyen sin avances la segunda reunión del ERE de las filiales tecnológicas",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/09/santander-sindicatos-concluyen-avances-segunda-reunion-ere-filiales-tecnologicas.html",
@@ -128,15 +218,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209131411_120.jpg"
   },
   {
-   "titulo": "Maserati presenta su plan estratégico para reforzar su futuro en el mercado del lujo deportivo",
-   "enlace": "https://www.europapress.es/motor/sector-00644/noticia-maserati-presenta-plan-estrategico-reforzar-futuro-mercado-lujo-deportivo-20261209131031.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T12:10:31+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209131031_120.jpg"
-  },
-  {
    "titulo": "Red.es respalda con un millón la incorporación de IA conversacional en la plataforma de gestión de compras de Fullstep",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-09/redes-respalda-con-un-millon-la-incorporacion-de-ia-conversacional-en-la-plataforma-de-gestion-de-compras-de-fullstep.html",
    "fuente": "Cinco Días",
@@ -254,15 +335,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
   },
   {
-   "titulo": "La CNMV pide al nuevo Gobierno transponer con urgencia las directivas europeas de criptos y salidas a Bolsa",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-cnmv-pide-nuevo-gobierno-transponer-urgencia-directivas-europeas-criptos-salidas-bolsa-20261209110445.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T10:04:45+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209110445_120.jpg"
-  },
-  {
    "titulo": "Renfe, Iryo y Ouigo apuntan a reanudar los trenes Madrid-Sevilla el 17 de diciembre, pero Adif sigue sin concretar la fecha",
    "enlace": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
    "fuente": "Cinco Días",
@@ -270,6 +342,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/QRYQPRJCJNFEVMARHUYZYH7AUI.jpg?auth=deb20d78ff47263a42787dd771c726ddb564756347ab524f6046b071aec9eebd"
+  },
+  {
+   "titulo": "Manrique ingresa 4,41 millones con la venta de más de un millón de acciones de Sacyr en noviembre",
+   "enlace": "https://www.europapress.es/economia/noticia-manrique-ingresa-441-millones-venta-mas-millon-acciones-sacyr-noviembre-20261209105729.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T09:57:29+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209105729_120.jpg"
   },
   {
    "titulo": "ITP Aero entra en el capital de Dovetail para posicionarse en el segmento de aviones eléctricos",
@@ -335,15 +416,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/D4ACXURWZNK47LQWMYLIAPDJ24.jpg?auth=01c586786909491e0e07a1cce3351c7956d04cdd75542e6687cc46f361cec5e2"
   },
   {
-   "titulo": "El Ibex 35 abre con un alza del 0,3% y se acerca a los 19.500 puntos a la espera de la Fed",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-03-acerca-19500-puntos-espera-fed-20261209092256.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T08:22:56+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209092256_120.jpg"
-  },
-  {
    "titulo": "Inversores israelíes buscan cobrar un laudo renovable de 49 millones a España en EEUU",
    "enlace": "https://www.expansion.com/empresas/energia/2026/12/09/inversores-israelies-buscan-cobrar-laudo-renovable-49-millones-espana-eeuu.html",
    "fuente": "Expansión",
@@ -351,15 +423,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968032863612.jpg"
-  },
-  {
-   "titulo": "Samsung pagará 13.349 millones por Modexus, especialista en refrigeración para centros de datos",
-   "enlace": "https://www.europapress.es/economia/noticia-samsung-pagara-13349-millones-modexus-especialista-refrigeracion-centros-datos-20261209090016.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T08:00:16+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209090016_120.jpg"
   },
   {
    "titulo": "SpaceX calienta motores: a por la directriz bajista",
@@ -477,69 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/DPACM5BXKZIMBOR3ZKLMAWX3YI.jpg?auth=f80da15e92aebc7eca7a7a6bb89db12e6bd452f26ba6953de3b7fac636e29365"
-  },
-  {
-   "titulo": "Las eléctricas urgen la derogación del reglamento de centros de datos y convocar subastas de capacidad",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/las-electricas-urgen-la-derogacion-del-reglamento-de-centros-de-datos-y-convocar-subastas-de-capacidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WXOKPKYYSB5OECVRTFPGV3RSTI.jpg?auth=283a6e5db738282a3a6d6a12aa0755d90375687aa63fcad9eeac2b6512a9a1c9"
-  },
-  {
-   "titulo": "Los líderes más veteranos del Ibex se enfrentan al escrutinio de sus accionistas en la primavera de 2027",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-lideres-mas-veteranos-del-ibex-se-enfrentan-al-escrutinio-de-sus-accionistas-en-la-primavera-de-2027.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LI726QNOWVGIXDGKGUP57M6PXI.jpg?auth=ce9a7e285588299f8c8506ab6d1010a867cede227e71ce6708d5f3a4d473099d"
-  },
-  {
-   "titulo": "Invertir en el ladrillo desde 250 euros y con una rentabilidad media en torno al 11%: Civislend devuelve más de 175 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/invertir-en-el-ladrillo-desde-250-euros-y-con-una-rentabilidad-media-en-torno-al-11-civislend-devuelve-mas-de-175-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6OVISAMPD5FAPHDA4SIBDLGZCM.jpg?auth=ed84d67acf608b307175984b98aa11af9fe329b9ca547d058d1cc60cece847f5"
-  },
-  {
-   "titulo": "Los precios de la luz no dan tregua y suben un 186% interanual en noviembre",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SFVRMW7M4FGNRNIZAFQ56FNLZ4.jpg?auth=726d5c2bfc51f7735128ceadaa16c76fd0ba610ea77b21888cd072ebd261f2d8"
-  },
-  {
-   "titulo": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2PLW7U3DNRDCPP657FQM5IP2LE.png?auth=c4f5ee32b0b69e5f59bcbbe8b7f9a4a729d9cba58dc607e8d2f874118ff87f0c"
-  },
-  {
-   "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/philip-lane-bce-ayudara-francia-panico-injustificado-mercados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T00:27:29+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967760439110.jpg"
-  },
-  {
-   "titulo": "Orange y Vodafone negocian fusionar sus redes móviles",
-   "enlace": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/09/orange-vodafone-negocian-fusionar-redes-moviles.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T23:51:28+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967738811243.jpg"
   }
  ],
  "cambio": {
