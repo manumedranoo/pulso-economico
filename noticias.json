@@ -1,6 +1,123 @@
 {
- "actualizado": "2026-12-09T03:25:32+00:00",
+ "actualizado": "2026-12-09T05:45:02+00:00",
  "noticias": [
+  {
+   "titulo": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
+   "enlace": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7BPVQPPIERA5NEV5WLEZJ4VJCQ.jpg?auth=471f0228403e87bba880c799e56f662de882bbc49b4b25adcd4fdb506868034d"
+  },
+  {
+   "titulo": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+   "enlace": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:45:01+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7OQ3OL4GBJOLRLSRXQY3NJHHQI.jpg?auth=ac585da069e2f29a54616fd54f09489fee3f625a120d27a442eeba66bce2c52e"
+  },
+  {
+   "titulo": "Decathlon saca ventaja de su marca blanca en la carrera de los precios bajos",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-09/decathlon-saca-ventaja-de-su-marca-blanca-en-la-carrera-de-los-precios-bajos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GVW6ZGKZQZDVBJSHQETZIW77BQ.jpg?auth=3adeb7e8f87dbc104b36b58e28df5aaa03a7bca6da92aec00f933cb9cf4707db"
+  },
+  {
+   "titulo": "Soy casera de un piso. ¿Puedo seguir cobrando al inquilino la tasa de basuras?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-09/soy-casera-de-un-piso-puedo-seguir-cobrando-al-inquilino-la-tasa-de-basuras.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "JB Capital tira de Amper con un fuerte aumento de la valoración con el negocio de defensa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/jb-capital-tira-de-amper-con-un-fuerte-aumento-de-la-valoracion-con-el-negocio-de-defensa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AYFEMBQ3PJH2BFHW5KOZBJYHSM.jpg?auth=a66167e597dea60ce5fee7dbbad2ba39bcbfa01800ddc99aaa56b51c32100ace"
+  },
+  {
+   "titulo": "Corporate Excellence impulsa un nuevo contrato social entre empresas y sociedad",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/corporate-excellence-impulsa-un-nuevo-contrato-social-entre-empresas-y-sociedad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/W6OHD3ATSFA5DGDPHIZTNRK5AY.jpeg?auth=1c845c603beaf4c5508ec19149a494b779c96716a5183f8560596c38c48bedf4"
+  },
+  {
+   "titulo": "Openchip cortocircuita por las reticencias del Gobierno y la falta de socios privados",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/openchip-cortocircuita-por-las-reticencias-del-gobierno-y-la-falta-de-socios-privados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3VUGCYKXR5DNBGMAN23NUTS4FA.png?auth=1241c165833680f0bea0232661e023d72775655bac5c581068a251d5307c1df0"
+  },
+  {
+   "titulo": "Gregorio Jiménez y sus socios consiguen más de 1.440 millones para comprar Burger King España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/gregorio-jimenez-y-sus-socios-consiguen-mas-de-1440-millones-para-comprar-burger-king-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DPACM5BXKZIMBOR3ZKLMAWX3YI.jpg?auth=f80da15e92aebc7eca7a7a6bb89db12e6bd452f26ba6953de3b7fac636e29365"
+  },
+  {
+   "titulo": "Las eléctricas urgen la derogación del reglamento de centros de datos y convocar subastas de capacidad",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/las-electricas-urgen-la-derogacion-del-reglamento-de-centros-de-datos-y-convocar-subastas-de-capacidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WXOKPKYYSB5OECVRTFPGV3RSTI.jpg?auth=283a6e5db738282a3a6d6a12aa0755d90375687aa63fcad9eeac2b6512a9a1c9"
+  },
+  {
+   "titulo": "Los líderes más veteranos del Ibex se enfrentan al escrutinio de sus accionistas en la primavera de 2027",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-lideres-mas-veteranos-del-ibex-se-enfrentan-al-escrutinio-de-sus-accionistas-en-la-primavera-de-2027.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LI726QNOWVGIXDGKGUP57M6PXI.jpg?auth=ce9a7e285588299f8c8506ab6d1010a867cede227e71ce6708d5f3a4d473099d"
+  },
+  {
+   "titulo": "Invertir en el ladrillo desde 250 euros y con una rentabilidad media en torno al 11%: Civislend devuelve más de 175 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/invertir-en-el-ladrillo-desde-250-euros-y-con-una-rentabilidad-media-en-torno-al-11-civislend-devuelve-mas-de-175-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6OVISAMPD5FAPHDA4SIBDLGZCM.jpg?auth=ed84d67acf608b307175984b98aa11af9fe329b9ca547d058d1cc60cece847f5"
+  },
+  {
+   "titulo": "Los precios de la luz no dan tregua y suben un 186% interanual en noviembre",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SFVRMW7M4FGNRNIZAFQ56FNLZ4.jpg?auth=726d5c2bfc51f7735128ceadaa16c76fd0ba610ea77b21888cd072ebd261f2d8"
+  },
+  {
+   "titulo": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/renfe-adjudica-a-telefonica-por-cinco-anos-mas-el-wifi-de-los-trenes-pese-a-las-quejas-por-los-continuos-cortes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2PLW7U3DNRDCPP657FQM5IP2LE.png?auth=c4f5ee32b0b69e5f59bcbbe8b7f9a4a729d9cba58dc607e8d2f874118ff87f0c"
+  },
   {
    "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
    "enlace": "https://www.expansion.com/mercados/2026/12/09/philip-lane-bce-ayudara-francia-panico-injustificado-mercados.html",
@@ -423,123 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/PYOANRMKIJCFLJPFRGBQLXZG3M.jpg?auth=2b54f0692156c282cdc2287a414a0be23982f95ba6e45d3d3be4b16f40d139f0"
-  },
-  {
-   "titulo": "La española Abenójar Tungsten, en racha en Bolsa y con los analistas",
-   "enlace": "https://www.expansion.com/mercados/2026/12/08/espanola-abenojar-tungsten-racha-bolsa-analistas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T08:13:19+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967175864435.jpg"
-  },
-  {
-   "titulo": "El Supremo decidirá si quienes pagaron la tasa de basuras en Madrid y no recurrieron, pueden pedir la devolución",
-   "enlace": "https://www.expansion.com/economia/2026/12/08/supremo-decidira-quienes-pagaron-tasa-basuras-madrid-recurrieron-pedir-devolucion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T08:09:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967173554593.jpg"
-  },
-  {
-   "titulo": "Philip R. Lane: Interview with Le Monde",
-   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-08T07:30:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Los precedentes de la Fed que ponen en alerta a los mercados",
-   "enlace": "https://www.expansion.com/mercados/2026/12/08/precedentes-fed-ponen-alerta-mercados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-08T06:44:13+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967122450638.jpg"
-  },
-  {
-   "titulo": "La familia de la moderadora de contenido que se suicidó apunta a Meta. “Se volvió sombría”",
-   "enlace": "https://elpais.com/expres/2026-12-08/la-familia-de-la-moderadora-de-contenido-que-se-suicido-apunta-a-meta-se-volvio-sombria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T06:08:43+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SNCBK2FKXFECLHKHM3UJKMR2ZI.jpeg?auth=1a349e5e3b2809ef450c41addf143f4a934c065df3aac971f89c46d90fbb7b60"
-  },
-  {
-   "titulo": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
-   "enlace": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:45:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MORTHUUBJJEXLGRYYKKZ46SE2E.jpeg?auth=b9a9210a9a1250efff77db5ac9b36016124b9079611813718b2b0e076cd736d1"
-  },
-  {
-   "titulo": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-   "enlace": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XLZKIO27IFHOPKLE3A62LC645M.jpg?auth=e665a76fd5bc2d001f214fbf12c0e274e5bd7b35c0b5f0e26dab3ed722e2ea3a"
-  },
-  {
-   "titulo": "Hacienda exige a los no residentes acreditar sus impuestos en el extranjero para poder reducirse en España el de patrimonio",
-   "enlace": "https://elpais.com/economia/2026-12-08/hacienda-exige-a-los-no-residentes-acreditar-sus-impuestos-en-el-extranjero-para-poder-reducirse-en-espana-el-de-patrimonio.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VWQ3U3FFAJGWPJDLZ73ZS3J4D4.jpg?auth=01d79757e86975143ef68e6d16052b1639c809b3602e3dce0e42211e50668f17"
-  },
-  {
-   "titulo": "La justicia da la razón a una huérfana que perdió la pensión por haber cobrado el plan de jubilación de su madre fallecida",
-   "enlace": "https://elpais.com/economia/2026-12-08/la-justicia-da-la-razon-a-una-huerfana-que-perdio-la-pension-por-haber-cobrado-el-plan-de-jubilacion-de-su-madre-fallecida.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:30:01+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/B725CP5H5XMVP6ALKYCW2Z2DVU.jpg?auth=8f623caf154d73e3978806398efc3b7e1b46d385e8350153694cbcdab43b3e23"
-  },
-  {
-   "titulo": "Armando Albarrán, responsable en España del bufete Gibson, Dunn & Crutcher: “El salario medio en España es bajo comparado con la UE, hay que subirlo”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-08/armando-albarran-responsable-en-espana-del-bufete-gibson-dunn-crutcher-el-salario-medio-en-espana-es-bajo-comparado-con-la-ue-hay-que-subirlo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JEFXYGIEL5AO3HPWPWHOIOJHXY.jpg?auth=12ef927becc65ab3663d6b25f107d36b89a865870334e263582408d2d3fc3ab3"
-  },
-  {
-   "titulo": "Los vecinos del edificio donde tengo una plaza de garaje me exigen más derramas y cuotas por no tener piso. ¿Es legal?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-08/los-vecinos-del-edificio-donde-tengo-una-plaza-de-garaje-me-exigen-mas-derramas-y-cuotas-por-no-tener-piso-es-legal.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3M2PZYPMDNE23B2WPSI6W4PBUI.JPG?auth=ae7f7f8e604481af2cb0f0113fc6b3486fd561b882ebbfff3985d92f77b63c09"
-  },
-  {
-   "titulo": "Las tecnológicas reclaman que la transformación digital sea una política de Estado",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/las-tecnologicas-reclaman-que-la-transformacion-digital-sea-una-politica-de-estado.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4"
-  },
-  {
-   "titulo": "Los tribunales ponen coto al “negocio de costas” que rodea las reclamaciones masivas contra la banca",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/los-tribunales-ponen-coto-al-negocio-de-costas-que-rodea-las-reclamaciones-masivas-contra-la-banca.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYNTPXQR2AOS3ILN2NUXEHEEIY.jpg?auth=895f2df27a8648f52141c82d884c935d96cd54407d34d9fe63ffa5059d417716"
   }
  ],
  "cambio": {
