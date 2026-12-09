@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-09T05:45:02+00:00",
+ "actualizado": "2026-12-09T07:57:48+00:00",
  "noticias": [
+  {
+   "titulo": "SpaceX calienta motores: a por la directriz bajista",
+   "enlace": "https://www.expansion.com/mercados/2026/12/09/spacex-calienta-motores-directriz-bajista.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T07:49:10+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968025489098.jpg"
+  },
+  {
+   "titulo": "La Fed celebra este miércoles su última reunión del año, en la que se espera una subida de tipos de 25 puntos",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-celebra-miercoles-ultima-reunion-ano-espera-subida-tipos-25-puntos-20261209080152.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T07:01:52+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209080152_120.jpg"
+  },
+  {
+   "titulo": "El cofundador de la matriz de TikTok dirigirá personalmente el desarrollo de modelos de IA",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/el-cofundador-de-la-matriz-de-tiktok-dirigira-personalmente-el-desarrollo-de-modelos-de-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T06:58:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WBYW57MTH5DP7LBNNLBM7V7MX4.jpg?auth=33be41af7f9b0551f7a83eb7a998b841ad14739d36ee09c9916e5248c623e32b"
+  },
+  {
+   "titulo": "¿Qué fondos brillan más en este final de año?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/09/fondos-brillan-final-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T06:48:59+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967989332986.jpg"
+  },
+  {
+   "titulo": "Tambores de integración en las redes de 'telecos'",
+   "enlace": "https://www.expansion.com/empresas/2026/12/09/tambores-integracion-redes-telecos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T06:28:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": null
+  },
   {
    "titulo": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
    "enlace": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
@@ -35,7 +80,7 @@
    "fecha": "2026-12-09T04:30:00+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": null
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WRFH3DWNOREIDN3BKBOCJW6MP4.jpg?auth=e138e5b96dfe282f59348232eefeecffa78e9cdba7da5453c122080b15a3a909"
   },
   {
    "titulo": "JB Capital tira de Amper con un fuerte aumento de la valoración con el negocio de defensa",
@@ -65,6 +110,24 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/3VUGCYKXR5DNBGMAN23NUTS4FA.png?auth=1241c165833680f0bea0232661e023d72775655bac5c581068a251d5307c1df0"
   },
   {
+   "titulo": "Invertir en el ladrillo desde 250 euros y con una rentabilidad media en torno al 11%: Civislend devuelve más de 175 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/invertir-en-el-ladrillo-desde-250-euros-y-con-una-rentabilidad-media-en-torno-al-11-civislend-devuelve-mas-de-175-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6OVISAMPD5FAPHDA4SIBDLGZCM.jpg?auth=ed84d67acf608b307175984b98aa11af9fe329b9ca547d058d1cc60cece847f5"
+  },
+  {
+   "titulo": "Los precios de la luz no dan tregua y suben un 186% interanual en noviembre",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-09T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SFVRMW7M4FGNRNIZAFQ56FNLZ4.jpg?auth=726d5c2bfc51f7735128ceadaa16c76fd0ba610ea77b21888cd072ebd261f2d8"
+  },
+  {
    "titulo": "Gregorio Jiménez y sus socios consiguen más de 1.440 millones para comprar Burger King España",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-09/gregorio-jimenez-y-sus-socios-consiguen-mas-de-1440-millones-para-comprar-burger-king-espana.html",
    "fuente": "Cinco Días",
@@ -90,24 +153,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://imagenes.elpais.com/resizer/v2/LI726QNOWVGIXDGKGUP57M6PXI.jpg?auth=ce9a7e285588299f8c8506ab6d1010a867cede227e71ce6708d5f3a4d473099d"
-  },
-  {
-   "titulo": "Invertir en el ladrillo desde 250 euros y con una rentabilidad media en torno al 11%: Civislend devuelve más de 175 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/invertir-en-el-ladrillo-desde-250-euros-y-con-una-rentabilidad-media-en-torno-al-11-civislend-devuelve-mas-de-175-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6OVISAMPD5FAPHDA4SIBDLGZCM.jpg?auth=ed84d67acf608b307175984b98aa11af9fe329b9ca547d058d1cc60cece847f5"
-  },
-  {
-   "titulo": "Los precios de la luz no dan tregua y suben un 186% interanual en noviembre",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SFVRMW7M4FGNRNIZAFQ56FNLZ4.jpg?auth=726d5c2bfc51f7735128ceadaa16c76fd0ba610ea77b21888cd072ebd261f2d8"
   },
   {
    "titulo": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
@@ -488,15 +533,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967377932346.jpg"
   },
   {
-   "titulo": "El fabricante chino Comac cierra pedidos nacionales por 210 aviones C919 y 10 aeronaves C909",
-   "enlace": "https://www.europapress.es/economia/noticia-fabricante-chino-comac-cierra-pedidos-nacionales-210-aviones-c919-10-aeronaves-c909-20261208142618.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-08T13:26:18+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208142618_120.jpg"
-  },
-  {
    "titulo": "Las patronales Anetra y Fenadismer recurren la nueva licitación de Renfe para crear su propia empresa de buses",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-08/las-patronales-anetra-y-fenadismer-recurren-la-nueva-licitacion-de-renfe-para-crear-su-propia-empresa-de-buses.html",
    "fuente": "Cinco Días",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/UYZ2OYDN3DC4WBEOGYRP6WL524.jpg?auth=ba0e5fe0bd4638e66e30e199a303f3de8a874fbbfbe799b9c9c132c60fb7325c"
-  },
-  {
-   "titulo": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
-   "enlace": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T12:19:20+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/M4NVUPHXORJJPKSS3VYRZPJZAI.jpg?auth=1ff6d0e5561cc7716605a77286087dd51fccbeca8a2caa7fd80a0784ddcebe35"
-  },
-  {
-   "titulo": "La inversión extranjera mundial se hunde un 79% desde 2015, pese a que los compromisos se disparan un 85%",
-   "enlace": "https://www.europapress.es/economia/noticia-inversion-extranjera-mundial-hunde-79-2015-pese-compromisos-disparan-85-20261208130624.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-08T12:06:24+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261208130624_120.jpg"
-  },
-  {
-   "titulo": "Airbus entrega 88 aviones en noviembre y necesita un cierre de año récord para cumplir los objetivos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/airbus-entrega-88-aviones-en-noviembre-y-afronta-un-cierre-de-ano-record.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T10:34:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6GQGLZHL6BNJVPUJVOZ2FVCPTA.jpg?auth=0f9c2010a2939def01ad9702f8bdc409a9fefdfa752f251df30d1591c60a15ea"
-  },
-  {
-   "titulo": "Las aerolíneas ganarán un 35% menos en 2027 por el encarecimiento del combustible",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/las-aerolineas-ganaran-un-35-menos-en-2027-por-el-encarecimiento-del-combustible.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T09:18:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PYOANRMKIJCFLJPFRGBQLXZG3M.jpg?auth=2b54f0692156c282cdc2287a414a0be23982f95ba6e45d3d3be4b16f40d139f0"
   }
  ],
  "cambio": {
