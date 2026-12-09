@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-09T00:10:34+00:00",
+ "actualizado": "2026-12-09T01:29:42+00:00",
  "noticias": [
+  {
+   "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
+   "enlace": "https://www.expansion.com/mercados/2026/12/09/philip-lane-bce-ayudara-francia-panico-injustificado-mercados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T00:27:29+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967760439110.jpg"
+  },
   {
    "titulo": "Orange y Vodafone negocian fusionar sus redes móviles",
    "enlace": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/09/orange-vodafone-negocian-fusionar-redes-moviles.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZYNTPXQR2AOS3ILN2NUXEHEEIY.jpg?auth=895f2df27a8648f52141c82d884c935d96cd54407d34d9fe63ffa5059d417716"
-  },
-  {
-   "titulo": "La IA se consolida como prioridad para los consejeros delegados, pero supone un reto para los consejos de administración",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-08/la-ia-se-consolida-como-prioridad-para-los-consejeros-delegados-pero-supone-un-reto-para-los-consejos-de-administracion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-08T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/CKBOVHXRHNL6NJPLEQVKBQ4XEI.jpg?auth=625fa840f1a7819bdf4c8c33c6e0dd4d04cbbf30be41122415db524fb159fc05"
   }
  ],
  "cambio": {
