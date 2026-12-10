@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-09T22:22:39+00:00",
+ "actualizado": "2026-12-10T00:18:44+00:00",
  "noticias": [
+  {
+   "titulo": "Trampa en Guernica del independentismo a la izquierda nacional",
+   "enlace": "https://www.expansion.com/economia/2026/12/10/trampa-guernica-independentismo-izquierda-nacional.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T23:55:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968605377865.jpg"
+  },
+  {
+   "titulo": "Amazon, Alphabet y Oracle: los gigantes tecnológicos más sensibles a la Fed",
+   "enlace": "https://www.expansion.com/inversion/2026/12/10/amazon-alphabet-oracle-gigantes-tecnologicos-sensibles-fed.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T23:33:21+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968591929608.jpg"
+  },
+  {
+   "titulo": "¿Es el oro la apuesta contra la amenaza de los robots?",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/10/oro-apuesta-amenaza-robots.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T23:30:11+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968590095494.png"
+  },
+  {
+   "titulo": "Los movimientos del dólar golpean el ‘carry trade’",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/10/movimientos-dolar-golpean-carry-trade.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T23:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968580911629.jpg"
+  },
+  {
+   "titulo": "Nvidia reconoce \"debilidad\" en sus controles internos y rebaja a un dólar el sueldo de Huang",
+   "enlace": "https://www.expansion.com/empresas/2026/12/10/nvidia-reconoce-debilidad-controles-internos-rebaja-dolar-sueldo-huang.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T23:07:10+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957764448639.jpg"
+  },
+  {
+   "titulo": "TQ Eurocredit y Profitus financian la compra del Marbella Arena",
+   "enlace": "https://www.expansion.com/empresas/2026/12/10/tq-eurocredit-profitus-financian-compra-marbella-arena.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T23:04:26+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968574525843.jpg"
+  },
   {
    "titulo": "El gobernador del Banco de España avisa sobre el envejecimiento: “Vamos a seguir necesitando trabajadores”",
    "enlace": "https://elpais.com/economia/2026-12-09/el-gobernador-del-banco-de-espana-avisa-sobre-el-envejecimiento-vamos-a-seguir-necesitando-trabajadores.html",
@@ -486,60 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209103202_120.jpg"
-  },
-  {
-   "titulo": "El coste por hora trabajada sube un 2,8% en el tercer trimestre, su menor alza en un año",
-   "enlace": "https://www.expansion.com/economia/2026/12/09/coste-hora-trabajada-sube-2-8-tercer-trimestre-menor-alza-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T08:56:42+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968065852961.jpg"
-  },
-  {
-   "titulo": "Spotify recortará unos 400 empleos, el 5% de su plantilla",
-   "enlace": "https://www.europapress.es/economia/noticia-spotify-recortara-400-empleos-plantilla-20261209092818.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T08:28:18+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209092818_120.jpg"
-  },
-  {
-   "titulo": "Spotify acelera su reorganización y recorta un 5% de su plantilla, unos 400 empleos",
-   "enlace": "https://elpais.com/economia/2026-12-09/spotify-acelera-su-reorganizacion-y-recorta-un-5-de-su-plantilla-unos-400-empleos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T08:24:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UL32Y6GW7RAFLAZTTGQIRMLMPY.jpg?auth=91395b64195710d49e6399e6918b22189e7af3a428e2665a7f898d48720051b1"
-  },
-  {
-   "titulo": "TUI gana e ingresa un 3% menos por la crisis de Oriente Próximo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/tui-gana-e-ingresa-un-3-menos-por-la-crisis-de-oriente-proximo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T08:23:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/D4ACXURWZNK47LQWMYLIAPDJ24.jpg?auth=01c586786909491e0e07a1cce3351c7956d04cdd75542e6687cc46f361cec5e2"
-  },
-  {
-   "titulo": "Inversores israelíes buscan cobrar un laudo renovable de 49 millones a España en EEUU",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/09/inversores-israelies-buscan-cobrar-laudo-renovable-49-millones-espana-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T08:01:27+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968032863612.jpg"
-  },
-  {
-   "titulo": "SpaceX calienta motores: a por la directriz bajista",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/spacex-calienta-motores-directriz-bajista.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T07:49:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968025489098.jpg"
   }
  ],
  "cambio": {
