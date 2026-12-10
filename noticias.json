@@ -1,6 +1,141 @@
 {
- "actualizado": "2026-12-10T09:21:00+00:00",
+ "actualizado": "2026-12-10T11:54:16+00:00",
  "noticias": [
+  {
+   "titulo": "El Ibex 35 cede un 0,5% en la media sesión y pierde los 19.400 puntos, con el crudo en 90 dólares",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cede-05-media-sesion-pierde-19400-puntos-crudo-90-dolares-20261210121928.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-10T11:19:28+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210121928_120.jpg"
+  },
+  {
+   "titulo": "Renta 4 confía en que el Ibex alcance los 22.000 puntos en 2027",
+   "enlace": "https://www.expansion.com/inversion/2026/12/10/renta-4-confia-ibex-alcance-22-000-puntos-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T10:50:06+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968997926084.jpg"
+  },
+  {
+   "titulo": "Mercadona cierra el 8 de diciembre en toda España: horarios del puente de la Constitución y las comunidades donde cambia el lunes 7",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/06/mercadona-cierra-8-diciembre-toda-espana-horarios-puente-constitucion-comunidades-cambia-lunes-7.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T10:34:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968988596939.jpg"
+  },
+  {
+   "titulo": "Nvidia retrata su futuro: vincula su balance a la solvencia del ecosistema de la IA",
+   "enlace": "https://elpais.com/economia/2026-12-10/nvidia-retrata-su-futuro-vincula-su-balance-a-la-solvencia-del-ecosistema-de-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T10:17:05+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/J3LM7VJHBVO25CECE657A3QCFQ.jpg?auth=d5815a98db5c4fabd2151ce728f12664d9e333290ea076ef55d8771a3c5b5e1b"
+  },
+  {
+   "titulo": "Ryanair responde a la menor subida de tarifas de Aena con 39 nuevas rutas y 2,7 millones de plazas adicionales para el verano",
+   "enlace": "https://elpais.com/economia/2026-12-10/ryanair-responde-a-la-contencion-tarifaria-de-aena-con-39-rutas-y-27-millones-de-plazas-adicionales-para-el-verano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T10:10:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GH4BGT6A6ZDJVBIY36JKOZXDYQ.JPG?auth=edddf0ff624bd15032e73e0cc17d7c177c8bec51fb1957d67931506530ab695e"
+  },
+  {
+   "titulo": "Nvidia busca suelo en su soporte de largo plazo",
+   "enlace": "https://www.expansion.com/mercados/2026/12/10/nvidia-busca-suelo-soporte-plazo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T10:07:12+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968972226084.jpg"
+  },
+  {
+   "titulo": "La presión fiscal en España (37,6%) se distancia de la media de la OCDE (34,2%) tras crecer el triple en 2025",
+   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-presion-fiscal-espana-376-distancia-media-ocde-342-crecer-triple-2025-20261210110056.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-10T10:00:56+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210110056_120_v5.jpg"
+  },
+  {
+   "titulo": "El euro digital está más cerca que nunca: la UE acuerda la normativa que lo regula",
+   "enlace": "https://www.expansion.com/mercados/2026/12/10/euro-digital-cerca-nunca-ue-acuerda-normativa-regula.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T09:55:32+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968965279221.jpg"
+  },
+  {
+   "titulo": "El CEO de Carrefour advierte del cambio en los patrones de consumo: \"Se consume más prosecco que champán\"",
+   "enlace": "https://www.europapress.es/economia/noticia-ceo-carrefour-advierte-cambio-patrones-consumo-consume-mas-prosecco-champan-20261210105515.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-10T09:55:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210105515_120.jpg"
+  },
+  {
+   "titulo": "Grupo Monbus anticipa el futuro del transporte público con una ambiciosa estrategia de electrificación",
+   "enlace": "https://cincodias.elpais.com/extras/2026-12-10/grupo-monbus-anticipa-el-futuro-del-transporte-publico-con-una-ambiciosa-estrategia-de-electrificacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T09:54:04+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2KBYOKW3CFHTLACL2P2OYNFG7A.JPG?auth=4ac396a854ef828cc0e11b93f45c4afbb462d88e4f35a32094b7ec1a6b13c1a7"
+  },
+  {
+   "titulo": "Se pueden cobrar a la vez la pensión de jubilación y la de viudedad, pero con este límite según confirma la Seguridad Social",
+   "enlace": "https://www.expansion.com/economia/2026/12/10/cobrar-vez-pension-jubilacion-viudedad-limite-confirma-seguridad-social.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T09:51:58+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968963056556.jpg"
+  },
+  {
+   "titulo": "Gestha cree que el nuevo Gobierno prorrogará deducciones por vehículo eléctrico y por eficiencia energética",
+   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-gestha-cree-nuevo-gobierno-prorrogara-deducciones-vehiculo-electrico-eficiencia-energetica-20261210104311.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-10T09:43:11+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210104311_120.jpg"
+  },
+  {
+   "titulo": "El plan de la UE para reducir dependencias",
+   "enlace": "https://www.expansion.com/opinion/2026/12/10/plan-ue-reducir-dependencias.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T09:35:38+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968953228904.jpg"
+  },
+  {
+   "titulo": "Ryanair crecerá un 5% en España en 2027 y pide al PP que baje tasas en aeropuertos regionales",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/10/ryanair-crecera-5-espana-2027-pide-pp-baje-tasas-aeropuertos-regionales.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T09:30:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968950457703.jpg"
+  },
+  {
+   "titulo": "OHLA vende su negocio en Repúbica Checa por 295 millones para recortar la deuda",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/ohla-vende-su-negocio-en-repubica-checa-por-295-millones-para-recortar-la-deuda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T09:29:30+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UCXUDDYQJJIBVPAQTZZGUZIQXE.jpg?auth=930521b46e5c1aad709cc8ffed85a0492cdfd54047234f35ba1447eca2e0b7c1"
+  },
   {
    "titulo": "El precio del Bitcoin hoy, 10 de diciembre: el Bitcoin trata de remontar tras la caída",
    "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/10/precio-bitcoin-hoy-10-diciembre-bitcoin-trata-remontar-caida.html",
@@ -20,12 +155,12 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210100655_120_v2.jpg"
   },
   {
-   "titulo": "OHLA vende su negocio en la República Checa por 295 millones con plusvalías de 160 millones",
+   "titulo": "OHLA vende su negocio en la República Checa por 295 millones y se dispara más de un 14% en Bolsa",
    "enlace": "https://www.europapress.es/economia/noticia-ohla-vende-negocio-republica-checa-295-millones-plusvalias-160-millones-20261210100447.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-10T09:04:47+00:00",
-   "seccion": "España",
-   "subseccion": null,
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210100447_120.jpg"
   },
   {
@@ -45,15 +180,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210095534_120.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 cae levemente en la apertura, con el crudo a 90 dólares, tras la subida de tipos de la Fed",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-levemente-apertura-crudo-90-dolares-subida-tipos-fed-20261210092246.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T08:22:46+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210092246_120.jpg"
   },
   {
    "titulo": "Inditex se rearma en Nueva York con Zara, Massimo Dutti y Bershka",
@@ -83,22 +209,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZDHGVQEMGVC7ZH5NIVHU25UUOQ.jpg?auth=b5463a700d557c75bd5c3024e0053309f2343a829d9006939282e1be752ea9d7"
   },
   {
-   "titulo": "La Eurozona despeja los obstáculos legales para tener su divisa digital esta década",
+   "titulo": "La Eurozona despeja los obstáculos legales para tener su euro digital esta década",
    "enlace": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-10T07:17:47+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
+   "seccion": "Internacional",
+   "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/PMBAMTPNW5C2LIBFEM6WZCWKKY.jpg?auth=74a7253040d3a5e47ed924a3185b841417660f3a14000aa0b54dfe0d43d4f31d"
-  },
-  {
-   "titulo": "El Tesoro espera adjudicar este jueves hasta 4.250 millones de euros en bonos y obligaciones",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tesoro-espera-adjudicar-jueves-4250-millones-euros-bonos-obligaciones-20261210081031.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T07:10:31+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210081031_120.jpg"
   },
   {
    "titulo": "Piedrafita Systems construirá una nueva fábrica para Defensa en la Comunidad de Madrid",
@@ -126,15 +243,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968859070677.jpg"
-  },
-  {
-   "titulo": "La Cámara de Diputados de Brasil aprueba parte de un paquete fiscal con impuestos a las 'big techs'",
-   "enlace": "https://www.europapress.es/internacional/noticia-camara-diputados-brasil-aprueba-parte-paquete-fiscal-impuestos-big-techs-20261210073223.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T06:32:23+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210073223_120.jpg"
   },
   {
    "titulo": "Factorial adquiere Kenjo y Agyn para impulsar la IA en Alemania",
@@ -209,13 +317,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/72R6RXN6FNJY3OBXUIHAPJWOJQ.jpg?auth=b954f899c0c4cdf9f5efbd6363eb12c6a9e544ada8a61bfccd60bd63fcca0ee7"
   },
   {
-   "titulo": "Repsol refuerza su ciberseguridad con una alianza con Kyndryl",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/repsol-refuerza-su-ciberseguridad-con-una-alianza-con-kyndryl.html",
+   "titulo": "JP Morgan y BlackRock forzarán el vencimiento de 160 millones de deuda de Deoleo por su venta",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/jp-morgan-y-blackrock-forzaran-el-vencimiento-de-160-millones-de-deuda-de-deoleo-por-su-venta.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-10T04:15:00+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IAQKJCSWJBCBTDE45YSHXNSCRY.jpg?auth=2c5524c2b18006ecdb519504982ce7889b4e993459ec022b84d048946c62d351"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2LTBL7RJAVDKVJ3OVMHUH6FNOA.jpg?auth=62f4670657f40c16f9366ccefc9ced4878c7bcf75e34c7860e61e82085f0f0a8"
   },
   {
    "titulo": "La aportación fiscal de las farmacéuticas españolas supera los 10.100 millones al año",
@@ -245,13 +353,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/WXAH4PKCYNFNXIUD2IN7VOZ5TE.png?auth=bb17aed199550ffc8284703b3645f2fb29821c1da5591fc9c2011192e8f1b22b"
   },
   {
-   "titulo": "JP Morgan y BlackRock forzarán el vencimiento de 160 millones de deuda de Deoleo por su venta",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/jp-morgan-y-blackrock-forzaran-el-vencimiento-de-160-millones-de-deuda-de-deoleo-por-su-venta.html",
+   "titulo": "Repsol refuerza su ciberseguridad con una alianza con Kyndryl",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/repsol-refuerza-su-ciberseguridad-con-una-alianza-con-kyndryl.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-10T04:15:00+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2LTBL7RJAVDKVJ3OVMHUH6FNOA.jpg?auth=62f4670657f40c16f9366ccefc9ced4878c7bcf75e34c7860e61e82085f0f0a8"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IAQKJCSWJBCBTDE45YSHXNSCRY.jpg?auth=2c5524c2b18006ecdb519504982ce7889b4e993459ec022b84d048946c62d351"
   },
   {
    "titulo": "Sidenor teme que el incremento de la factura energética le obligue a parar la producción",
@@ -432,114 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968591929608.jpg"
-  },
-  {
-   "titulo": "¿Es el oro la apuesta contra la amenaza de los robots?",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/10/oro-apuesta-amenaza-robots.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T23:30:11+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968590095494.png"
-  },
-  {
-   "titulo": "Los movimientos del dólar golpean el ‘carry trade’",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/10/movimientos-dolar-golpean-carry-trade.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T23:15:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968580911629.jpg"
-  },
-  {
-   "titulo": "Nvidia reconoce \"debilidad\" en sus controles internos y rebaja a un dólar el sueldo de Huang",
-   "enlace": "https://www.expansion.com/empresas/2026/12/10/nvidia-reconoce-debilidad-controles-internos-rebaja-dolar-sueldo-huang.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T23:07:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957764448639.jpg"
-  },
-  {
-   "titulo": "TQ Eurocredit y Profitus financian la compra del Marbella Arena",
-   "enlace": "https://www.expansion.com/empresas/2026/12/10/tq-eurocredit-profitus-financian-compra-marbella-arena.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T23:04:26+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968574525843.jpg"
-  },
-  {
-   "titulo": "El gobernador del Banco de España avisa sobre el envejecimiento: “Vamos a seguir necesitando trabajadores”",
-   "enlace": "https://elpais.com/economia/2026-12-09/el-gobernador-del-banco-de-espana-avisa-sobre-el-envejecimiento-vamos-a-seguir-necesitando-trabajadores.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T20:49:09+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C5QXUJUOG5NGFCJAG4GKR7TBKY.jpg?auth=b12a12a4f99301685762a626ebcd9020538583f2aafb838aec1e73b58ead358c"
-  },
-  {
-   "titulo": "Adif permite a Renfe, Iryo y Ouigo realizar viajes sin pasajeros en la vía Madrid-Andalucía",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/09/adif-permite-renfe-iryo-ouigo-realizar-viajes-pasajeros-via-madrid-andalucia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T20:25:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968479470677.jpg"
-  },
-  {
-   "titulo": "Baqueira Beret bate su récord de ingresos con 76 millones de euros",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/09/baqueira-beret-bate-record-ingresos-76-millones-euros.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T20:12:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968471544249.png"
-  },
-  {
-   "titulo": "Gigas nombra a Arturo Medina nuevo consejero delegado",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/gigas-nombra-a-arturo-medina-nuevo-consejero-delegado.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T20:07:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AE2LVPK3SFBVRMIEPYAXTLSMHY.jpg?auth=c43be9158cbda59d8a42a7564e10cc1bf57136275418ff9c6c33f01422561dbe"
-  },
-  {
-   "titulo": "Un pacto bipartito en el Congreso aleja el riesgo de cierre del Gobierno en EEUU",
-   "enlace": "https://www.expansion.com/economia/2026/12/09/camara-representantes-evita-cierre-gobierno-eeuu-proyecto-financiacion-temporal.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T19:45:03+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968454999111.jpg"
-  },
-  {
-   "titulo": "Escrivá (Banco de España) pide reforzar la actual senda de deuda y déficit público de España",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-escriva-banco-espana-pide-reforzar-actual-senda-deuda-deficit-publico-espana-20261209201845.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T19:18:45+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209201845_120.jpg"
-  },
-  {
-   "titulo": "La Fed opta por subir los tipos en 25 puntos básicos en su segundo incremento del año",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-opta-subir-tipos-25-puntos-segundo-incremento-ano-20261209200317.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T19:03:17+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209200317_120.jpg"
-  },
-  {
-   "titulo": "La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25%",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/fed-planta-cara-presiones-trump-vuelve-elevar-tipos-4-25.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T19:01:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968120156556.jpg"
   }
  ],
  "cambio": {
