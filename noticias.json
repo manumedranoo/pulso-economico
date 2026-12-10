@@ -1,6 +1,105 @@
 {
- "actualizado": "2026-12-10T11:54:16+00:00",
+ "actualizado": "2026-12-10T13:57:46+00:00",
  "noticias": [
+  {
+   "titulo": "Últimos días para ahorrar IRPF con Hacienda: qué hacer antes del 31 de diciembre y qué deducciones aplicar en la Renta",
+   "enlace": "https://www.europapress.es/economia/noticia-ultimos-dias-ahorrar-irpf-hacienda-hacer-antes-31-diciembre-deducciones-aplicar-renta-20261210144226.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-10T13:42:26+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210144226_120.jpg"
+  },
+  {
+   "titulo": "Los precios en Estados Unidos dan una tregua en noviembre: se abaratan por el descenso de la gasolina y las rebajas del ‘Black Friday’",
+   "enlace": "https://elpais.com/economia/2026-12-10/los-precios-en-estados-unidos-dan-una-tregua-en-noviembre-se-abaratan-por-el-descenso-de-la-gasolina-y-las-rebajas-del-black-friday.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T13:33:24+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MMBSW4EPZRP5NEGDZLRI7MXUWQ.jpg?auth=58abc4d8c731d98f888cc01b7b50430529af205f05e2f727b74818fdd1e290a5"
+  },
+  {
+   "titulo": "Las ventas de coches subirán un 2% en 2027 y rozarán el nivel pre-Covid",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/10/ventas-coches-subiran-2-2027-rozaran-nivel-pre-covid.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T13:14:25+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969084520755.png"
+  },
+  {
+   "titulo": "El Consejo Europeo acuerda posponer a enero la cumbre clave para el presupuesto europeo para que acuda Feijóo",
+   "enlace": "https://www.expansion.com/economia/2026/12/10/consejo-europeo-acuerda-posponer-enero-cumbre-clave-presupuesto-europeo-acuda-feijoo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T12:58:44+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969075192790.jpg"
+  },
+  {
+   "titulo": "La presión fiscal en España crece tres veces más que la de la OCDE y se sitúa en el 37,6%",
+   "enlace": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T12:36:12+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YRWTRCD2V5NUXIYNKTBL66OUWQ.jpg?auth=18661997079ad873dffde4924f633c8a064504bf62e139b217263c59d65a5eab"
+  },
+  {
+   "titulo": "Conducir con 17 años en España: cuándo entrará en vigor y qué requisitos habrá",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/10/conducir-17-anos-espana-entrara-vigor-requisitos-habra.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T12:33:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969059989134.jpg"
+  },
+  {
+   "titulo": "Meloni considera \"inaceptable\" la actual propuesta para el próximo presupuesto de la UE",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-meloni-considera-inaceptable-actual-propuesta-proximo-presupuesto-ue-20261210131633.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-10T12:16:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210131633_120.jpg"
+  },
+  {
+   "titulo": "Euríbor hoy, 10 de diciembre: cae a su nivel más bajo en 30 días",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/10/euribor-hoy-10-diciembre-cae-nivel-30-dias.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T12:14:28+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945688086136.png"
+  },
+  {
+   "titulo": "Los Masaveu reducen peso en Azkoyen ante la ofensiva de Navarra",
+   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/10/masaveu-reducen-peso-azkoyen-ofensiva-navarra.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T12:13:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969047795494.jpg"
+  },
+  {
+   "titulo": "Indra duplica el tamaño de su planta para desarrollar drones aéreos en Sevilla",
+   "enlace": "https://www.expansion.com/empresas/2026/12/10/indra-duplica-tamano-planta-desarrollar-drones-aereos-sevilla.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T12:11:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969046544249.jpg"
+  },
+  {
+   "titulo": "Cuatro claves sobre los riesgos de la IA que han desplomado las criptos",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/10/cuatro-claves-sobre-riesgos-ia-han-desplomado-criptos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T11:51:51+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969035011629.jpg"
+  },
   {
    "titulo": "El Ibex 35 cede un 0,5% en la media sesión y pierde los 19.400 puntos, con el crudo en 90 dólares",
    "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cede-05-media-sesion-pierde-19400-puntos-crudo-90-dolares-20261210121928.html",
@@ -128,7 +227,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968950457703.jpg"
   },
   {
-   "titulo": "OHLA vende su negocio en Repúbica Checa por 295 millones para recortar la deuda",
+   "titulo": "OHLA vende su negocio en República Checa por 295 millones para recortar la deuda",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-10/ohla-vende-su-negocio-en-repubica-checa-por-295-millones-para-recortar-la-deuda.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-10T09:29:30+00:00",
@@ -153,15 +252,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210100655_120_v2.jpg"
-  },
-  {
-   "titulo": "OHLA vende su negocio en la República Checa por 295 millones y se dispara más de un 14% en Bolsa",
-   "enlace": "https://www.europapress.es/economia/noticia-ohla-vende-negocio-republica-checa-295-millones-plusvalias-160-millones-20261210100447.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T09:04:47+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210100447_120.jpg"
   },
   {
    "titulo": "El alza salarial en convenio se sitúa en el 3,08% hasta noviembre, 1 punto menos que la inflación",
@@ -215,7 +305,7 @@
    "fecha": "2026-12-10T07:17:47+00:00",
    "seccion": "Internacional",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PMBAMTPNW5C2LIBFEM6WZCWKKY.jpg?auth=74a7253040d3a5e47ed924a3185b841417660f3a14000aa0b54dfe0d43d4f31d"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6LUFZBTCXVDJBGK4MNVUB7D4SI.jpg?auth=1a2c695a954eeb40c52e9d6d16f91e86f911a9abcfde4e162a6ba5085afd11fd"
   },
   {
    "titulo": "Piedrafita Systems construirá una nueva fábrica para Defensa en la Comunidad de Madrid",
@@ -326,6 +416,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/2LTBL7RJAVDKVJ3OVMHUH6FNOA.jpg?auth=62f4670657f40c16f9366ccefc9ced4878c7bcf75e34c7860e61e82085f0f0a8"
   },
   {
+   "titulo": "Repsol refuerza su ciberseguridad con una alianza con Kyndryl",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/repsol-refuerza-su-ciberseguridad-con-una-alianza-con-kyndryl.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IAQKJCSWJBCBTDE45YSHXNSCRY.jpg?auth=2c5524c2b18006ecdb519504982ce7889b4e993459ec022b84d048946c62d351"
+  },
+  {
    "titulo": "La aportación fiscal de las farmacéuticas españolas supera los 10.100 millones al año",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-10/la-aportacion-fiscal-de-las-farmaceuticas-espanolas-supera-los-10100-millones-al-ano.html",
    "fuente": "Cinco Días",
@@ -344,24 +443,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/L4UHVJZBSBFCNL4ZTFWXQUTLNE.jpg?auth=068f2e87942d6ffbb56f0dc593e10a2c7a75f293f790d4fb4fbf47032875fbdd"
   },
   {
-   "titulo": "Las reformas del nuevo Gobierno con las ‘telecos’: desde evitar los apagones hasta el futuro de Telefónica y el veto a Huawei",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/las-reformas-del-nuevo-gobierno-con-las-telecos-desde-evitar-los-apagones-hasta-el-futuro-de-telefonica-y-el-veto-a-huawei.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WXAH4PKCYNFNXIUD2IN7VOZ5TE.png?auth=bb17aed199550ffc8284703b3645f2fb29821c1da5591fc9c2011192e8f1b22b"
-  },
-  {
-   "titulo": "Repsol refuerza su ciberseguridad con una alianza con Kyndryl",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/repsol-refuerza-su-ciberseguridad-con-una-alianza-con-kyndryl.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IAQKJCSWJBCBTDE45YSHXNSCRY.jpg?auth=2c5524c2b18006ecdb519504982ce7889b4e993459ec022b84d048946c62d351"
-  },
-  {
    "titulo": "Sidenor teme que el incremento de la factura energética le obligue a parar la producción",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-10/sidenor-teme-que-el-incremento-de-la-factura-energetica-le-obligue-a-parar-la-produccion.html",
    "fuente": "Cinco Días",
@@ -378,15 +459,6 @@
    "seccion": "Mercados",
    "subseccion": "Divisas",
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210033632_120.jpg"
-  },
-  {
-   "titulo": "La Cámara de Representantes de EEUU aprueba y envía al Senado una acotada propuesta para evitar el cierre del Gobierno",
-   "enlace": "https://www.europapress.es/internacional/noticia-camara-representantes-eeuu-aprueba-envia-senado-acotada-propuesta-evitar-cierre-gobierno-20261210022113.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T01:21:13+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210022113_120.jpg"
   },
   {
    "titulo": "Los bajistas elevan la presión sobre los valores del Ibex",
@@ -468,78 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637414018.png"
-  },
-  {
-   "titulo": "Qualitas apuesta 200 millones en eólica en Alemania pese al giro político",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/10/qualitas-apuesta-200-millones-eolica-alemania-pese-giro-politico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T00:49:07+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637332986.jpg"
-  },
-  {
-   "titulo": "ACS se sube al ‘boom’ de las centrales nucleares con una alianza con Hyundai",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/10/acs-sube-boom-centrales-nucleares-alianza-hyundai.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T00:49:02+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637325253.jpg"
-  },
-  {
-   "titulo": "Warsh supera la prueba de independencia, ahora afronta la de la pericia",
-   "enlace": "https://www.expansion.com/mercados/2026/12/10/warsh-supera-prueba-independencia-afronta-pericia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T00:48:50+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637270677.jpg"
-  },
-  {
-   "titulo": "Iberdrola llega a 8.500 puntos de carga con Mercadona y Lidl",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/10/iberdrola-llega-8-500-puntos-carga-mercadona-lidl.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T00:47:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968636646102.jpg"
-  },
-  {
-   "titulo": "Los inversores se refugian en la deuda de EEUU y el dólar se debilita frente al euro",
-   "enlace": "https://www.expansion.com/mercados/2026/12/10/inversores-refugian-deuda-eeuu-dolar-debilita-frente-euro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T00:47:44+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968636525253.jpg"
-  },
-  {
-   "titulo": "TF1 acuerda negociar la compra de M6 para crear un gigante audiovisual en Francia",
-   "enlace": "https://www.expansion.com/empresas/2026/12/10/tf1-acuerda-negociar-compra-m6-crear-gigante-audiovisual-francia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T00:47:31+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968636477865.png"
-  },
-  {
-   "titulo": "Trampa en Guernica del independentismo a la izquierda nacional",
-   "enlace": "https://www.expansion.com/economia/2026/12/10/trampa-guernica-independentismo-izquierda-nacional.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T23:55:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968605377865.jpg"
-  },
-  {
-   "titulo": "Amazon, Alphabet y Oracle: los gigantes tecnológicos más sensibles a la Fed",
-   "enlace": "https://www.expansion.com/inversion/2026/12/10/amazon-alphabet-oracle-gigantes-tecnologicos-sensibles-fed.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T23:33:21+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968591929608.jpg"
   }
  ],
  "cambio": {
