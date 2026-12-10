@@ -1,6 +1,123 @@
 {
- "actualizado": "2026-12-10T03:01:59+00:00",
+ "actualizado": "2026-12-10T04:57:17+00:00",
  "noticias": [
+  {
+   "titulo": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+   "enlace": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
+  },
+  {
+   "titulo": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+   "enlace": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TYTEBHKTCVERPAV7ZDLVM22UVE.jpg?auth=bebeaadc71862c54302af0816c4fd91bf73ec7b8b52a7b70dedcfb0368479336"
+  },
+  {
+   "titulo": "El guardián de las oficinas reta al teletrabajo",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-10/el-guardian-de-las-oficinas-reta-al-teletrabajo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5EMIHKGVVBGB5FCVTYR5BB2ZIY.jpg?auth=0b81ab2017ba8b2c5b800d062107af1fb81d1b1cf25f62f53d65994a0d65dbd7"
+  },
+  {
+   "titulo": "Mi hija ha vuelto de EE UU y necesito el piso que tengo arrendado para ella. ¿Puedo recuperarlo?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-10/mi-hija-ha-vuelto-de-ee-uu-y-necesito-el-piso-que-tengo-arrendado-para-ella-puedo-recuperarlo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:30:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NJ772MK4WBFFPHPJTY6YNJYQ2A.JPG?auth=3acad94380aebbaf4db1c8c4c0fdad702679a372aefe35c7b71134273fb32dba"
+  },
+  {
+   "titulo": "La liquidación del holding de los antiguos dueños de Abengoa deja 1,2 millones para los accionistas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/la-liquidacion-del-holding-de-los-antiguos-duenos-de-abengoa-deja-12-millones-para-los-accionistas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P6KSCYCVKFIB7DGMKX4ZWRFD2M.jpg?auth=6f351a92a76c1e06bf9eedb996e7aac2d685d827a3d42f06e13895d7c8a322d9"
+  },
+  {
+   "titulo": "El ICO invierte en su primera socimi, destinada a vivienda protegida de alquiler",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/el-ico-invierte-en-su-primera-socimi-destinada-a-vivienda-protegida-de-alquiler.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/B3D7KDHJCFA3ZIBXYZ7QK4QKTE.jpg?auth=c5ee660f82ee0526febbd15a2ded76042f9510bcff7032a964cb17787772181d"
+  },
+  {
+   "titulo": "Los bajistas vuelven a atacar a Grifols ante la incertidumbre sobre el cambio de CEO",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/los-bajistas-vuelven-a-atacar-a-grifols-ante-la-incertidumbre-sobre-el-cambio-de-ceo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/72R6RXN6FNJY3OBXUIHAPJWOJQ.jpg?auth=b954f899c0c4cdf9f5efbd6363eb12c6a9e544ada8a61bfccd60bd63fcca0ee7"
+  },
+  {
+   "titulo": "La aportación fiscal de las farmacéuticas españolas supera los 10.100 millones al año",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/la-aportacion-fiscal-de-las-farmaceuticas-espanolas-supera-los-10100-millones-al-ano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PGJ5UEWSABI53IY77ZDHSCSBOM.jpg?auth=7b3b1b7dcb3f205f1518943c20a38eb9b884766a78d249be614d532dc3955a83"
+  },
+  {
+   "titulo": "Un exdirectivo de Viajes El Corte Inglés levanta un fondo de 50 millones para invertir en empresas turísticas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/un-exdirectivo-de-viajes-el-corte-ingles-levanta-un-fondo-de-50-millones-para-invertir-en-empresas-turisticas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/L4UHVJZBSBFCNL4ZTFWXQUTLNE.jpg?auth=068f2e87942d6ffbb56f0dc593e10a2c7a75f293f790d4fb4fbf47032875fbdd"
+  },
+  {
+   "titulo": "Las reformas del nuevo Gobierno con las ‘telecos’: desde evitar los apagones hasta el futuro de Telefónica y el veto a Huawei",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/las-reformas-del-nuevo-gobierno-con-las-telecos-desde-evitar-los-apagones-hasta-el-futuro-de-telefonica-y-el-veto-a-huawei.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WXAH4PKCYNFNXIUD2IN7VOZ5TE.png?auth=bb17aed199550ffc8284703b3645f2fb29821c1da5591fc9c2011192e8f1b22b"
+  },
+  {
+   "titulo": "JP Morgan y BlackRock forzarán el vencimiento de 160 millones de deuda de Deoleo por su venta",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/jp-morgan-y-blackrock-forzaran-el-vencimiento-de-160-millones-de-deuda-de-deoleo-por-su-venta.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2LTBL7RJAVDKVJ3OVMHUH6FNOA.jpg?auth=62f4670657f40c16f9366ccefc9ced4878c7bcf75e34c7860e61e82085f0f0a8"
+  },
+  {
+   "titulo": "Repsol refuerza su ciberseguridad con una alianza con Kyndryl",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/repsol-refuerza-su-ciberseguridad-con-una-alianza-con-kyndryl.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IAQKJCSWJBCBTDE45YSHXNSCRY.jpg?auth=2c5524c2b18006ecdb519504982ce7889b4e993459ec022b84d048946c62d351"
+  },
+  {
+   "titulo": "Sidenor teme que el incremento de la factura energética le obligue a parar la producción",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/sidenor-teme-que-el-incremento-de-la-factura-energetica-le-obligue-a-parar-la-produccion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OFTKH3XAUCQFOFTENMSYIJ3W74.jpg?auth=132da7a0fcaf427891d7af4c075b984c460ac33aae6b2803ebcbca2d8c7eea1a"
+  },
   {
    "titulo": "Los bajistas elevan la presión sobre los valores del Ibex",
    "enlace": "https://www.expansion.com/mercados/2026/12/10/bajistas-elevan-presion-sobre-valores-ibex.html",
@@ -423,123 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968283333606.jpg"
-  },
-  {
-   "titulo": "El shock chino 2.0 está sacudiendo el comercio mundial",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/09/shock-chino-2-0-sacudiendo-comercio-mundial.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T14:38:09+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968270740857.jpg"
-  },
-  {
-   "titulo": "Unicaja crea una plataforma de 60 millones para crear alianzas con firmas tecnológicas, ‘start-ups’ y universidades",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/unicaja-crea-una-plataforma-de-60-millones-para-crear-alianzas-con-firmas-tecnologicas-start-ups-y-universidades.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T14:30:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HSOHKOJV2VPHJBENQW5HRZECEY.jpg?auth=f9eef98bf632e005d8c3010110f3b41859172d1a6672b179be7d0eae2fe6c1be"
-  },
-  {
-   "titulo": "Navarra juega al límite con la CNMV al comprar un 17% de Azkoyen en plena opa de Jainaga",
-   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/09/navarra-juega-limite-cnmv-comprar-17-azkoyen-plena-opa-jainaga.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T14:03:49+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968250196939.jpg"
-  },
-  {
-   "titulo": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
-   "enlace": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T13:59:48+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DDRC6DGKSJJDBKN6RUZYFXYELI.jpg?auth=71b00b46940a1a6dac1a011623ba50750df0a3c0042321246fdc1318fc2ccd13"
-  },
-  {
-   "titulo": "Bruselas presiona a la empresa europea con aranceles e incentivos para que diversifique proveedores",
-   "enlace": "https://www.expansion.com/economia/2026/12/09/bruselas-presiona-empresa-europea-aranceles-e-incentivos-diversifique-proveedores.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T13:51:21+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960676244340.jpg"
-  },
-  {
-   "titulo": "Tres inversores israelíes recurren a la Justicia de Estados Unidos para cobrar 49 millones de euros a España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/tres-inversores-israelies-recurren-a-la-justicia-de-estados-unidos-para-cobrar-49-millones-de-euros-a-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T13:34:52+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SAW5YO6ULFCXHI753V2MNUZYKA.jpg?auth=b401732bd0a5ba57d94f8f0a4e47425041bc1b49a6e48af38e0d75e8dd6ca72b"
-  },
-  {
-   "titulo": "Cobre San Rafael, en la recta final tras lograr la DIA, trabaja con 70 empresas locales",
-   "enlace": "https://www.expansion.com/galicia/2026/12/09/cobre-san-rafael-recta-final-lograr-dia-trabaja-70-empresas-locales.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T13:28:06+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968228754368.jpg"
-  },
-  {
-   "titulo": "El PIF ultima un acuerdo para fusionar Electronic Arts y Savvy Games",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/09/pif-ultima-acuerdo-fusionar-electronic-arts-savvy-games.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T13:13:15+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968219833606.jpg"
-  },
-  {
-   "titulo": "Trump escribió a los miembros de la Reserva Federal para exigir que bajen tipos en la reunión de hoy",
-   "enlace": "https://elpais.com/economia/2026-12-09/trump-escribio-a-los-miembros-de-la-reserva-federal-para-exigir-que-bajen-tipos-en-la-reunion-de-hoy.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T12:46:46+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IBDITIWBXVNVZL3VTTWOBW33PM.jpg?auth=631512f283f9ede59fadab9c99016251fd1a4a0487a58304616b00450e3e4a18"
-  },
-  {
-   "titulo": "La consejera independiente de Prisa María José 'Pepita' Marín dimite por motivos profesionales y para evitar conflictos de interés",
-   "enlace": "https://www.expansion.com/empresas/2026/12/09/consejera-independiente-prisa-maria-jose-pepita-marin-dimite-motivos-profesionales-evitar-conflictos-interes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T12:31:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968195036015.jpg"
-  },
-  {
-   "titulo": "Cuatro oportunidades para invertir en 2027 y tres riesgos",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/cuatro-oportunidades-invertir-2027-tres-riesgos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T12:19:04+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968187358833.jpg"
-  },
-  {
-   "titulo": "Renfe, Iryo y Ouigo retrasan hasta el 17 de diciembre la venta de billetes de tren entre Madrid y Andalucía",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-iryo-ouigo-retrasan-17-diciembre-venta-billetes-tren-madrid-andalucia-20261209131411.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T12:14:11+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209131411_120.jpg"
-  },
-  {
-   "titulo": "Red.es respalda con un millón la incorporación de IA conversacional en la plataforma de gestión de compras de Fullstep",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/redes-respalda-con-un-millon-la-incorporacion-de-ia-conversacional-en-la-plataforma-de-gestion-de-compras-de-fullstep.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T12:02:59+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RJMSQ3QNUBBMNN3OWL3ZSZCAZ4.jpg?auth=ebbb1ec8b5ec9c4455686bd85d24e43ef9056ddcb64a9b800e6d5ed591202b58"
   }
  ],
  "cambio": {
