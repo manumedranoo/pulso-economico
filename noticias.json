@@ -1,6 +1,141 @@
 {
- "actualizado": "2026-12-10T00:18:44+00:00",
+ "actualizado": "2026-12-10T03:01:59+00:00",
  "noticias": [
+  {
+   "titulo": "Los bajistas elevan la presión sobre los valores del Ibex",
+   "enlace": "https://www.expansion.com/mercados/2026/12/10/bajistas-elevan-presion-sobre-valores-ibex.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T01:00:26+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968644131595.jpg"
+  },
+  {
+   "titulo": "El tesoro oculto en la Bolsa en horas bajas que puede ganar más del 95%",
+   "enlace": "https://www.expansion.com/inversion/2026/12/10/tesoro-oculto-bolsa-horas-bajas-ganar-95.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:57:08+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968642211243.jpg"
+  },
+  {
+   "titulo": "Así es la nueva estrategia de Cathie Wood en Bolsa para afrontar 2027",
+   "enlace": "https://www.expansion.com/inversion/2026/12/10/asi-nueva-estrategia-cathie-wood-bolsa-afrontar-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:56:56+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968642079221.jpg"
+  },
+  {
+   "titulo": "La jubilación anticipada en 2027 puede costarle hasta casi 400 euros al mes en su pensión",
+   "enlace": "https://www.expansion.com/economia/2026/12/10/jubilacion-anticipada-2027-costarle-400-euros-mes-pension.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:56:48+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968642091243.jpg"
+  },
+  {
+   "titulo": "Últimos días para cobrar los dividendos de dos empresas españolas con gancho",
+   "enlace": "https://www.expansion.com/inversion/2026/12/10/ultimos-dias-cobrar-dividendos-dos-empresas-espanolas-gancho.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:50:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637963612.png"
+  },
+  {
+   "titulo": "Cómo reaccionará Wall Street tras la mayor caída del PER de su historia",
+   "enlace": "https://www.expansion.com/mercados/2026/12/10/reaccionara-wall-street-mayor-caida-per-historia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:49:49+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960504664609.jpg"
+  },
+  {
+   "titulo": "Clikalia prepara un nuevo fondo de residencias de mayores",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/10/clikalia-prepara-nuevo-fondo-residencias-mayores.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:49:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637729608.jpg"
+  },
+  {
+   "titulo": "Nzyme, el fondo de Kibo y Oliver Wyman, crea un gigante de lavandería industrial en España",
+   "enlace": "https://www.expansion.com/empresas/2026/12/10/nzyme-fondo-kibo-oliver-wyman-crea-gigante-lavanderia-industrial-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:49:22+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637599111.png"
+  },
+  {
+   "titulo": "Navantia, excluida de uno de los mayores proyectos eólicos marinos del mundo",
+   "enlace": "https://www.expansion.com/empresas/2026/12/10/navantia-excluida-mayores-proyectos-eolicos-marinos-mundo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:49:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637414018.png"
+  },
+  {
+   "titulo": "Qualitas apuesta 200 millones en eólica en Alemania pese al giro político",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/10/qualitas-apuesta-200-millones-eolica-alemania-pese-giro-politico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:49:07+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637332986.jpg"
+  },
+  {
+   "titulo": "ACS se sube al ‘boom’ de las centrales nucleares con una alianza con Hyundai",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/10/acs-sube-boom-centrales-nucleares-alianza-hyundai.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:49:02+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637325253.jpg"
+  },
+  {
+   "titulo": "Warsh supera la prueba de independencia, ahora afronta la de la pericia",
+   "enlace": "https://www.expansion.com/mercados/2026/12/10/warsh-supera-prueba-independencia-afronta-pericia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:48:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637270677.jpg"
+  },
+  {
+   "titulo": "Iberdrola llega a 8.500 puntos de carga con Mercadona y Lidl",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/10/iberdrola-llega-8-500-puntos-carga-mercadona-lidl.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:47:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968636646102.jpg"
+  },
+  {
+   "titulo": "Los inversores se refugian en la deuda de EEUU y el dólar se debilita frente al euro",
+   "enlace": "https://www.expansion.com/mercados/2026/12/10/inversores-refugian-deuda-eeuu-dolar-debilita-frente-euro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:47:44+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968636525253.jpg"
+  },
+  {
+   "titulo": "TF1 acuerda negociar la compra de M6 para crear un gigante audiovisual en Francia",
+   "enlace": "https://www.expansion.com/empresas/2026/12/10/tf1-acuerda-negociar-compra-m6-crear-gigante-audiovisual-francia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:47:31+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968636477865.png"
+  },
   {
    "titulo": "Trampa en Guernica del independentismo a la izquierda nacional",
    "enlace": "https://www.expansion.com/economia/2026/12/10/trampa-guernica-independentismo-izquierda-nacional.html",
@@ -405,141 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/RJMSQ3QNUBBMNN3OWL3ZSZCAZ4.jpg?auth=ebbb1ec8b5ec9c4455686bd85d24e43ef9056ddcb64a9b800e6d5ed591202b58"
-  },
-  {
-   "titulo": "CAF iniciará la producción de autobuses eléctricos en EE UU con una flota de 26 unidades para Los Ángeles",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/caf-iniciara-la-produccion-de-autobuses-electricos-en-ee-uu-con-una-flota-de-26-unidades-para-los-angeles.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T12:01:08+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/U7D4HSXH2NFLLM5TOQQGE4JVSQ.png?auth=4aa37dc50e7ca80980bdbc9b7146519346335712d2eea5848cae070375cdf2c8"
-  },
-  {
-   "titulo": "Euríbor hoy, 9 de diciembre: El Euríbor se cae del 3,3% y alivia parcialmente a los hipotecados",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/09/euribor-hoy-9-diciembre-euribor-cae-3-3-alivia-parcialmente-hipotecados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T11:52:03+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949998669439.png"
-  },
-  {
-   "titulo": "Orange se perfila en el negocio de las 'burbujas tácticas' 5G militares para la Armada",
-   "enlace": "https://www.expansion.com/empresas/2026/12/09/orange-perfila-negocio-burbujas-tacticas-5g-militares-armada.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T11:34:52+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968160814018.jpg"
-  },
-  {
-   "titulo": "Boeing se prepara para emitir 2.500 avisos de despido en medio de los problemas de producción del avión 737",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/boeing-se-prepara-para-emitir-2500-avisos-de-despido-en-medio-de-los-problemas-de-produccion-del-avion-737.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T11:34:26+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/L3BNN64G4NI6HL64OIH74XC6PA.jpg?auth=98a9391bd4ee504256eba9dfc0ef873fe5edabe59921672ec7d584fe665eaa43"
-  },
-  {
-   "titulo": "Ecoener firma un crédito de 23 millones de euros para impulsar la construcción de cuatro plantas fotovoltaicas en Panamá",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/ecoener-firma-un-credito-de-23-millones-de-euros-para-impulsar-la-construccion-de-cuatro-plantas-fotovoltaicas-en-panama.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T11:32:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFQDJ64MURHEHDE2CYNRTIG7L4.jpeg?auth=7352e978ec02bd65295d7a2ff22c1fb3dfa8a1088a88784fb76f26216210c134"
-  },
-  {
-   "titulo": "Mago Equity compra Caliqua, el climatizador español de hospitales",
-   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/09/mago-equity-compra-caliqua-climatizador-espanol-hospitales.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T11:28:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968157115869.jpg"
-  },
-  {
-   "titulo": "Bank of America mejora un 45% a Enagás, \"una máquina de generar efectivo\"",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/bank-of-america-mejora-45-enagas-maquina-generar-efectivo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T11:25:37+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968155263612.jpg"
-  },
-  {
-   "titulo": "BME y el Banco Europeo de Inversiones se alían para incentivar las salidas a Bolsa",
-   "enlace": "https://www.expansion.com/mercados/2026/12/09/bme-banco-europeo-inversiones-alian-incentivar-salidas-bolsa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T11:13:39+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968148150638.jpg"
-  },
-  {
-   "titulo": "Spotify recortará el 5% de su plantilla ante los cambios en la industria musical",
-   "enlace": "https://www.expansion.com/tecnologia/2026/12/09/spotify-recortara-5-plantilla-cambios-industria-musical.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T11:13:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968147711333.jpg"
-  },
-  {
-   "titulo": "Lagarde defiende que el BCE está bien posicionado con una respuesta mesurada a la crisis energética",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-lagarde-defiende-bce-bien-posicionado-respuesta-mesurada-crisis-energetica-20261209113615.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T10:36:15+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209113615_120.jpg"
-  },
-  {
-   "titulo": "El precio del Bitcoin hoy, 9 de diciembre: el Bitcoin se recupera de la caída y asciende de los 48.000 dólares",
-   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/09/precio-bitcoin-hoy-9-diciembre-bitcoin-recupera-caida-asciende-48-000-dolares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-09T10:20:50+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
-  },
-  {
-   "titulo": "Manrique ingresa 4,41 millones con la venta de más de un millón de acciones de Sacyr en noviembre",
-   "enlace": "https://www.europapress.es/economia/noticia-manrique-ingresa-441-millones-venta-mas-millon-acciones-sacyr-noviembre-20261209105729.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T09:57:29+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209105729_120.jpg"
-  },
-  {
-   "titulo": "ITP Aero entra en el capital de Dovetail para posicionarse en el segmento de aviones eléctricos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/itp-aero-entra-en-el-capital-de-dovetail-para-posicionarse-en-el-segmento-de-aviones-electricos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T09:53:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QC3PSO2XZREKRGJSLGCXG52IVE.png?auth=eac1fbd70f4039ec6944a4a024ff5c557f9dee9e4f60a825c789471d887a4b34"
-  },
-  {
-   "titulo": "Samsung compra Modexus por 14.500 millones en la mayor adquisición de su historia",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-09/samsung-compra-modexus-por-14500-millones-en-la-mayor-adquisicion-de-su-historia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-09T09:35:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/R3DF3BZASBIWHF545RAVBF7AVU.jpg?auth=d776727144397c552d8f322d55d14f9ee5dcb467ae645e2daa22a325ea619724"
-  },
-  {
-   "titulo": "El 11% de las viviendas en venta rebajó su precio en el tercer trimestre, con un descuento de 27.720 euros",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-11-viviendas-venta-rebajo-precio-tercer-trimestre-descuento-27720-euros-20261209103202.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T09:32:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261209103202_120.jpg"
   }
  ],
  "cambio": {
