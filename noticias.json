@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-10T19:37:21+00:00",
+ "actualizado": "2026-12-10T21:28:23+00:00",
  "noticias": [
+  {
+   "titulo": "Cellnex dispara la remuneración a los accionistas con un nuevo dividendo de 268 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/cellnex-dispara-la-remuneracion-a-los-accionistas-con-un-nuevo-dividendo-de-268-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-10T20:26:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/77FEXH34SDP2EFJDYLJMYOCOUQ.jpg?auth=0670602e7cb9adce9c66a1886baaff8d88dfdc2b139b169eae639e9d76d85b8c"
+  },
+  {
+   "titulo": "Nvidia planea alquilar sus chips a los clientes extranjeros para evitar el contrabando",
+   "enlace": "https://www.expansion.com/empresas/2026/12/10/nvidia-planea-alquilar-chips-clientes-extranjeros-evitar-contrabando.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T20:09:51+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969333740857.jpg"
+  },
+  {
+   "titulo": "Las astutas prácticas de las aseguradoras ponen en alerta a los organismos de supervisión estadounidenses",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/10/astutas-practicas-aseguradoras-ponen-alerta-organismos-supervision-estadounidenses.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T19:42:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969317636015.jpg"
+  },
   {
    "titulo": "El aeropuerto de Gatwick invertirá 8.000 millones para llegar a 80 millones de pasajeros",
    "enlace": "https://www.expansion.com/empresas/transporte/2026/12/10/aeropuerto-gatwick-invertira-8-000-millones-llegar-80-millones-pasajeros.html",
@@ -513,33 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/19/17950452844704.jpg"
-  },
-  {
-   "titulo": "El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina",
-   "enlace": "https://elpais.com/economia/2026-12-10/el-gasoleo-encadena-su-decima-semana-de-bajada-de-precio-pero-sigue-por-encima-de-la-gasolina.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T07:58:51+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/63LFC5K6XVDW3LOKS4V2MSVN6A.jpg?auth=3af136efbec557f06f3a14d73df3802428e4e7a4fbf4449ba82b9196bf196d97"
-  },
-  {
-   "titulo": "¿Me pueden subir el precio del seguro por sorpresa? No, primero deben avisarte, aclara un tribunal",
-   "enlace": "https://elpais.com/economia/mis-derechos/2026-12-10/me-pueden-subir-el-precio-del-seguro-por-sorpresa-no-primero-deben-avisarte-aclara-un-tribunal.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T07:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZDHGVQEMGVC7ZH5NIVHU25UUOQ.jpg?auth=b5463a700d557c75bd5c3024e0053309f2343a829d9006939282e1be752ea9d7"
-  },
-  {
-   "titulo": "La eurozona despeja los obstáculos legales para tener su euro digital esta década",
-   "enlace": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T07:17:47+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LFCDB45APBMRHPUD3XYBO4E7PI.jpg?auth=f4fa89f12b02296416949036819a05ff77ca331361a19718c20b1db69f2e35cc"
   }
  ],
  "cambio": {
