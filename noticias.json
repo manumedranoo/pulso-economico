@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-10T04:57:17+00:00",
+ "actualizado": "2026-12-10T06:56:21+00:00",
  "noticias": [
+  {
+   "titulo": "Factorial adquiere Kenjo y Agyn para impulsar la IA en Alemania",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/10/factorial-adquiere-kenjo-agyn-impulsar-ia-alemania.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T05:05:23+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968791161325.jpg"
+  },
   {
    "titulo": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
    "enlace": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
@@ -74,13 +83,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/PGJ5UEWSABI53IY77ZDHSCSBOM.jpg?auth=7b3b1b7dcb3f205f1518943c20a38eb9b884766a78d249be614d532dc3955a83"
   },
   {
-   "titulo": "Un exdirectivo de Viajes El Corte Inglés levanta un fondo de 50 millones para invertir en empresas turísticas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/un-exdirectivo-de-viajes-el-corte-ingles-levanta-un-fondo-de-50-millones-para-invertir-en-empresas-turisticas.html",
+   "titulo": "Repsol refuerza su ciberseguridad con una alianza con Kyndryl",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/repsol-refuerza-su-ciberseguridad-con-una-alianza-con-kyndryl.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-10T04:15:00+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/L4UHVJZBSBFCNL4ZTFWXQUTLNE.jpg?auth=068f2e87942d6ffbb56f0dc593e10a2c7a75f293f790d4fb4fbf47032875fbdd"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IAQKJCSWJBCBTDE45YSHXNSCRY.jpg?auth=2c5524c2b18006ecdb519504982ce7889b4e993459ec022b84d048946c62d351"
   },
   {
    "titulo": "Las reformas del nuevo Gobierno con las ‘telecos’: desde evitar los apagones hasta el futuro de Telefónica y el veto a Huawei",
@@ -99,15 +108,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/2LTBL7RJAVDKVJ3OVMHUH6FNOA.jpg?auth=62f4670657f40c16f9366ccefc9ced4878c7bcf75e34c7860e61e82085f0f0a8"
-  },
-  {
-   "titulo": "Repsol refuerza su ciberseguridad con una alianza con Kyndryl",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/repsol-refuerza-su-ciberseguridad-con-una-alianza-con-kyndryl.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IAQKJCSWJBCBTDE45YSHXNSCRY.jpg?auth=2c5524c2b18006ecdb519504982ce7889b4e993459ec022b84d048946c62d351"
   },
   {
    "titulo": "Sidenor teme que el incremento de la factura energética le obligue a parar la producción",
