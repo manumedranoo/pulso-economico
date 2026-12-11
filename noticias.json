@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-11T03:49:07+00:00",
+ "actualizado": "2026-12-11T05:51:27+00:00",
  "noticias": [
+  {
+   "titulo": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
+   "enlace": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FA5A76GRRBCYHLAUV5UPTII63I.jpg?auth=119458be02aa584472d50d6a8c20fb02b6ca7bffa763a16a2f6449827fca103e"
+  },
+  {
+   "titulo": "Del ahorro a la inversión: cómo construir patrimonio a largo plazo, a debate",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/del-ahorro-a-la-inversion-como-construir-patrimonio-a-largo-plazo-a-debate.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:30:01+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/H7FDQF2G5NGYRNLIAUJYEOTH3E.jpeg?auth=03d575d867b2ac891f554ebd6ae64ec3ed0a1783e3a2c8b417a3b0e17706d9ab"
+  },
+  {
+   "titulo": "El arte de venderse a uno mismo: aciertos y errores del próximo presidente del BCE",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-11/el-arte-de-venderse-a-uno-mismo-aciertos-y-errores-del-proximo-presidente-del-bce.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:30:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3FMVZIB6ZNB6ZE2C3TPLCFOAXY.JPG?auth=d646c6c3145e0a00b8e3c9fc404af0efd9de67950cf9bf445ba11bd32df15f37"
+  },
+  {
+   "titulo": "¿Podemos los vecinos cobrar el ascensor a los nuevos propietarios del bajo y el primero si los anteriores quedaron exentos?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-11/podemos-los-vecinos-cobrar-el-ascensor-a-los-nuevos-propietarios-del-bajo-y-el-primero-si-los-anteriores-quedaron-exentos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BBMHRJ67KVHTDFHP6EBDJ23GVA.jpg?auth=fd88e26fa6ae5612be12b33f7c427d89311868fb31ac835e002da1b706049242"
+  },
+  {
+   "titulo": "Essendi sacará a la venta en 2027 su negocio en España con 32 hoteles de Ibis y Novotel",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/essendi-sacara-a-la-venta-en-2027-su-negocio-en-espana-con-32-hoteles-de-ibis-y-novotel.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VSOODYV5FBCOHG4ENW7XINBF6Q.jpg?auth=aa3de09e0c6a5184156efb986c796f8f0cd21a82898f380fc75af81e90440d69"
+  },
+  {
+   "titulo": "Endesa disparará la inversión en redes a más de 7.000 millones en España en los próximos tres años",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/endesa-disparara-la-inversion-en-redes-a-mas-de-7000-millones-en-espana-en-los-proximos-tres-anos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BJPARMRGI5FFLI2S7DRWIMHUDY.jpg?auth=215046b43e929fb68a99eb8be8d010e0dc79f516ee99450440977a4e9561e91b"
+  },
+  {
+   "titulo": "ING deja la puerta abierta a seguir creciendo en España con compras en plena puja por Cetelem",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/ing-deja-la-puerta-abierta-a-seguir-creciendo-en-espana-con-compras-en-plena-puja-por-cetelem.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/D5YF5BE4MZD6DAXQCCOFURIS34.jpg?auth=4eaa674aefcd41bbb82f0f0155acb69424c17db8e66432e88e53b27cb9c5d1ed"
+  },
+  {
+   "titulo": "España realiza el penúltimo pago a Europa para devolver el rescate financiero de 2012",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/espana-realiza-el-penultimo-pago-a-europa-para-devolver-el-rescate-financiero-de-2012.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TRY7I3S5PFLXDJZ7P24YFWCKXE.jpg?auth=01705724ed04b21facf7d2f2cdad2d8ce4b0751a5dd279478a09c85c64c442e3"
+  },
   {
    "titulo": "La subida de los tipos amenaza un nuevo récord del M&A europeo en 2027",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/subida-tipos-amenaza-nuevo-record-m-europeo-2027.html",
@@ -468,78 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/KHKD7REM4NDXTHKH77CEGITZCE.jpeg?auth=f2df685f929bb31b9b53c928389882d31c9436f803c0c24fbc7b9183e6ccbac9"
-  },
-  {
-   "titulo": "Hyatt y Etihad se unen para que sus 87 millones de clientes puedan cambiar puntos por estancias o vuelos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/hyatt-y-etihad-se-unen-para-que-sus-87-millones-de-clientes-puedan-cambiar-puntos-por-estancias-o-vuelos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T15:03:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JLK4F7K445BCZDVJZ7REM62LO4.jpg?auth=fe6f8c839b6dcf4c780564593bba6e07333d1b800a2c90999c481bb083972030"
-  },
-  {
-   "titulo": "Greg Brockman se perfila como futuro líder de OpenAI",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/10/greg-brockman-perfila-futuro-lider-openai.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T14:43:59+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969138233606.jpg"
-  },
-  {
-   "titulo": "El PP busca ministro de economía para dar la cara en Bruselas",
-   "enlace": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T14:27:59+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GQYQHIDJYRF3VDTQT5JYNLQA34.jpeg?auth=554472afd3b3db76535a47bc26fcd665e2077145faf58850a85be458f7264c78"
-  },
-  {
-   "titulo": "La empresa de Vigo que lanzó las balizas de emergencia V16 presenta un plan para evitar el concurso",
-   "enlace": "https://elpais.com/economia/2026-12-10/la-empresa-de-vigo-que-lanzo-las-balizas-de-emergencia-v16-presenta-un-plan-para-evitar-el-concurso.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T14:27:33+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AZLE2EL435CKHPS6ZRQYKCQQZA.png?auth=4f84b08f0a6b9c9167a089db0bfc93a3d9085acfd81b86bad1e2d2d86bb58718"
-  },
-  {
-   "titulo": "La inflación de EEUU se sitúa en el 3,7% en noviembre",
-   "enlace": "https://www.expansion.com/economia/2026/12/10/inflacion-eeuu-situa-3-7-noviembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T14:22:52+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969125691243.jpg"
-  },
-  {
-   "titulo": "La construcción afronta un frenazo por el fin de los fondos NextGeneration y el calendario electoral",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/la-construccion-afronta-un-frenazo-por-el-fin-de-los-fondos-nextgeneration-y-el-calendario-electoral.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T13:57:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SDEMUQBLAJDRRBBBVYH23H7M3Q.jpeg?auth=a2cbdd945e4a5c38b72b39c229653bba44216fa568951dda37ec79ace2598319"
-  },
-  {
-   "titulo": "El IPC de EEUU se sitúa en el 3,7% en noviembre, con una caída mensual del 0,1%",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-eeuu-situa-37-noviembre-caida-mensual-01-20261210145333.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T13:53:33+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210145333_120_v2.jpg"
-  },
-  {
-   "titulo": "Últimos días para ahorrar IRPF con Hacienda: qué hacer antes del 31 de diciembre y qué deducciones aplicar en la Renta",
-   "enlace": "https://www.europapress.es/economia/noticia-ultimos-dias-ahorrar-irpf-hacienda-hacer-antes-31-diciembre-deducciones-aplicar-renta-20261210144226.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T13:42:26+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210144226_120.jpg"
   }
  ],
  "cambio": {
