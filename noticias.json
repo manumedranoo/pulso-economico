@@ -1,6 +1,123 @@
 {
- "actualizado": "2026-12-10T23:33:40+00:00",
+ "actualizado": "2026-12-11T01:49:40+00:00",
  "noticias": [
+  {
+   "titulo": "La subida de los tipos amenaza un nuevo récord del M&A europeo en 2027",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/subida-tipos-amenaza-nuevo-record-m-europeo-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:46:38+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499826161.jpg"
+  },
+  {
+   "titulo": "La cuesta de enero en cifras: los recibos y precios que más subirán en 2027",
+   "enlace": "https://www.expansion.com/economia/2026/12/11/cuesta-enero-cifras-recibos-precios-subiran-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:46:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499661325.jpg"
+  },
+  {
+   "titulo": "La vivienda se encarece de media un 10,5% en las capitales: así están los precios",
+   "enlace": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/12/11/vivienda-encarece-media-10-5-capitales-asi-estan-precios.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:46:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499658126.jpg"
+  },
+  {
+   "titulo": "Green Arrow Capital, la firma del sur de Europa que opera en todos los mercados privados",
+   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/11/green-arrow-capital-firma-sur-europa-opera-todos-mercados-privados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:45:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499428904.jpg"
+  },
+  {
+   "titulo": "ING se abre a compras en España en consumo, seguros y pagos",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/ing-abre-compras-espana-consumo-seguros-pagos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:45:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499244249.jpg"
+  },
+  {
+   "titulo": "¿Va a salvar David Lisnard a los mercados europeos?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/11/salvar-david-lisnard-mercados-europeos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:45:29+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499156556.jpg"
+  },
+  {
+   "titulo": "Vox le hace la cobra al PP",
+   "enlace": "https://www.expansion.com/economia/politica/2026/12/11/vox-le-cobra-pp.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:44:52+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498821969.jpg"
+  },
+  {
+   "titulo": "La derecha se reorganiza",
+   "enlace": "https://www.expansion.com/opinion/2026/12/11/derecha-reorganiza.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:44:47+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498789782.jpg"
+  },
+  {
+   "titulo": "Telefónica pone a la venta su filial alemana de tecnología BE-terna",
+   "enlace": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/11/telefonica-pone-venta-filial-alemana-tecnologia-be-terna.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:44:47+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498796939.jpg"
+  },
+  {
+   "titulo": "Trump endurece las reglas salariales para las empresas que contraten trabajadores con visas H-1B",
+   "enlace": "https://www.expansion.com/economia/2026/12/11/trump-endurece-reglas-salariales-empresas-contraten-trabajadores-visas-h-1b.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:33:51+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969492276588.jpg"
+  },
+  {
+   "titulo": "Los retos del seguro para el vehículo autónomo: así se regula en Reino Unido, la UE y EEUU",
+   "enlace": "https://www.expansion.com/empresas/seguros/2026/12/11/retos-seguro-vehiculo-autonomo-asi-regula-reino-unido-ue-eeuu.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T00:03:02+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969473740857.jpg"
+  },
+  {
+   "titulo": "Espina&Delfin cierra su plan a 2026 creciendo un 90% y con el foco en más diversificación",
+   "enlace": "https://www.expansion.com/galicia/2026/12/11/espina-delfin-cierra-plan-2026-creciendo-90-foco-diversificacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T23:59:23+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969471589782.jpg"
+  },
+  {
+   "titulo": "Blackstone y EQT impulsan Urbaser con la compra de Egeo",
+   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/11/blackstone-eqt-impulsan-urbaser-compra-egeo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T23:34:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969456858126.jpg"
+  },
   {
    "titulo": "La 'era Sánchez' deja en herencia una presión fiscal récord del 37,6%",
    "enlace": "https://www.expansion.com/economia/2026/12/11/sanchez-deja-herencia-presion-fiscal-record-37-6.html",
@@ -423,123 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210144226_120.jpg"
-  },
-  {
-   "titulo": "Los precios en Estados Unidos dan una tregua en noviembre: se abaratan por el descenso de la gasolina y las rebajas del ‘Black Friday’",
-   "enlace": "https://elpais.com/economia/2026-12-10/los-precios-en-estados-unidos-dan-una-tregua-en-noviembre-se-abaratan-por-el-descenso-de-la-gasolina-y-las-rebajas-del-black-friday.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T13:33:24+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MMBSW4EPZRP5NEGDZLRI7MXUWQ.jpg?auth=58abc4d8c731d98f888cc01b7b50430529af205f05e2f727b74818fdd1e290a5"
-  },
-  {
-   "titulo": "Las ventas de coches subirán un 2% en 2027 y rozarán el nivel pre-Covid",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/10/ventas-coches-subiran-2-2027-rozaran-nivel-pre-covid.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T13:14:25+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969084520755.png"
-  },
-  {
-   "titulo": "El Consejo Europeo acuerda posponer a enero la cumbre clave para el presupuesto europeo para que acuda Feijóo",
-   "enlace": "https://www.expansion.com/economia/2026/12/10/consejo-europeo-acuerda-posponer-enero-cumbre-clave-presupuesto-europeo-acuda-feijoo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T12:58:44+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969075192790.jpg"
-  },
-  {
-   "titulo": "La presión fiscal en España crece tres veces más que la de la OCDE y se sitúa en el 37,6%",
-   "enlace": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T12:36:12+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YRWTRCD2V5NUXIYNKTBL66OUWQ.jpg?auth=18661997079ad873dffde4924f633c8a064504bf62e139b217263c59d65a5eab"
-  },
-  {
-   "titulo": "Conducir con 17 años en España: cuándo entrará en vigor y qué requisitos habrá",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/10/conducir-17-anos-espana-entrara-vigor-requisitos-habra.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T12:33:27+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969059989134.jpg"
-  },
-  {
-   "titulo": "Meloni considera \"inaceptable\" la actual propuesta para el próximo presupuesto de la UE",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-meloni-considera-inaceptable-actual-propuesta-proximo-presupuesto-ue-20261210131633.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T12:16:33+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210131633_120.jpg"
-  },
-  {
-   "titulo": "Euríbor hoy, 10 de diciembre: cae a su nivel más bajo en 30 días",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/10/euribor-hoy-10-diciembre-cae-nivel-30-dias.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T12:14:28+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945688086136.png"
-  },
-  {
-   "titulo": "Los Masaveu reducen peso en Azkoyen ante la ofensiva de Navarra",
-   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/10/masaveu-reducen-peso-azkoyen-ofensiva-navarra.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T12:13:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969047795494.jpg"
-  },
-  {
-   "titulo": "Indra duplica el tamaño de su planta para desarrollar drones aéreos en Sevilla",
-   "enlace": "https://www.expansion.com/empresas/2026/12/10/indra-duplica-tamano-planta-desarrollar-drones-aereos-sevilla.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T12:11:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969046544249.jpg"
-  },
-  {
-   "titulo": "Cuatro claves sobre los riesgos de la IA que han desplomado las criptos",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/10/cuatro-claves-sobre-riesgos-ia-han-desplomado-criptos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T11:51:51+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969035011629.jpg"
-  },
-  {
-   "titulo": "Renta 4 confía en que el Ibex alcance los 22.000 puntos en 2027",
-   "enlace": "https://www.expansion.com/inversion/2026/12/10/renta-4-confia-ibex-alcance-22-000-puntos-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T10:50:06+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968997926084.jpg"
-  },
-  {
-   "titulo": "Mercadona cierra el 8 de diciembre en toda España: horarios del puente de la Constitución y las comunidades donde cambia el lunes 7",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/06/mercadona-cierra-8-diciembre-toda-espana-horarios-puente-constitucion-comunidades-cambia-lunes-7.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T10:34:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968988596939.jpg"
-  },
-  {
-   "titulo": "Nvidia retrata su futuro: vincula su balance a la solvencia del ecosistema de la IA",
-   "enlace": "https://elpais.com/economia/2026-12-10/nvidia-retrata-su-futuro-vincula-su-balance-a-la-solvencia-del-ecosistema-de-la-ia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T10:17:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/J3LM7VJHBVO25CECE657A3QCFQ.jpg?auth=d5815a98db5c4fabd2151ce728f12664d9e333290ea076ef55d8771a3c5b5e1b"
   }
  ],
  "cambio": {
