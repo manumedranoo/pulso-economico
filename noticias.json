@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-11T05:51:27+00:00",
+ "actualizado": "2026-12-11T07:57:58+00:00",
  "noticias": [
+  {
+   "titulo": "¿Con qué valores puedo dar la campanada el próximo año?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/11/valores-dar-campanada-proximo-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T07:06:08+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969727646102.jpg"
+  },
   {
    "titulo": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
    "enlace": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969180963612.jpg"
-  },
-  {
-   "titulo": "Las ciudades con fuerte presencia de la automoción piden aranceles a China y garantizar la deslocalización",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/las-ciudades-con-fuerte-presencia-de-la-automocion-piden-aranceles-a-china-y-garantizar-la-deslocalizacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T15:13:06+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KHKD7REM4NDXTHKH77CEGITZCE.jpeg?auth=f2df685f929bb31b9b53c928389882d31c9436f803c0c24fbc7b9183e6ccbac9"
   }
  ],
  "cambio": {
