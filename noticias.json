@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-11T15:46:22+00:00",
+ "actualizado": "2026-12-11T17:42:17+00:00",
  "noticias": [
+  {
+   "titulo": "La UE sube los impuestos mínimos al tabaco y obliga a gravar los derivados de la nicotina",
+   "enlace": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T17:32:46+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MKBFNTKGLFBK3MWATN643P4S6M.JPG?auth=5a2f812fcb7af35b2c8dc52c61154003fd197ce226da07ea66ca48265c05da74"
+  },
+  {
+   "titulo": "Los sindicatos piden al Santander reducir la cifra de afectados por el ERE en sus filiales digitales",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/los-sindicatos-piden-al-santander-reducir-la-cifra-de-afectados-por-el-ere-en-sus-filiales-digitales.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T17:30:06+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VEZWGNAD6BFJHZGHP4QALMKP2Q.jpg?auth=aff59127f87ee138cbb4d7654c0ce0b5d41aa2a12f854b0394af6405cfdaa0a8"
+  },
+  {
+   "titulo": "El Ibex 35 cierra la semana con una caída del 2,18%, pero logra salvar los 19.000 puntos",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-semana-caida-218-logra-salvar-19000-puntos-20261211175930.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T16:59:30+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211175930_120.jpg"
+  },
+  {
+   "titulo": "Los principales consejos de inversión de los lectores de 'Financial Times' para 2027",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/11/principales-consejos-inversion-lectores-financial-times-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T16:47:39+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970076443561.jpg"
+  },
+  {
+   "titulo": "Nvidia borra el 'rally' por el retorno de Jensen Huang y llega a tocar mínimos de más de año y medio",
+   "enlace": "https://www.europapress.es/economia/noticia-nvidia-borra-rally-retorno-jensen-huang-llega-tocar-minimos-mas-ano-medio-20261211171603.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T16:16:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211171603_120.jpg"
+  },
+  {
+   "titulo": "Cuatro de cada diez empresas creen que la regularización de extranjeros ha sido positiva",
+   "enlace": "https://elpais.com/economia/2026-12-11/cuatro-de-cada-diez-empresas-creen-que-la-regularizacion-de-extranjeros-ha-sido-positiva.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T15:58:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/C4BRK4XOX5FD3CKADRSRVLUG5E.JPG?auth=2326eb6864737d0f515be3ef0d0263142dec802fad761bf3a3c15c72bf575c05"
+  },
   {
    "titulo": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas",
    "enlace": "https://elpais.com/economia/2026-12-11/nvidia-sorprende-con-un-giro-de-su-modelo-de-negocio-hacia-el-alquiler-de-chips-que-impacta-en-sus-cuentas.html",
@@ -72,6 +126,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969955133606.jpg"
+  },
+  {
+   "titulo": "Eurocámara advierte de que no dará su aval al presupuesto de la UE \"precipitadamente\" tras aplazarse el debate",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-eurocamara-advierte-no-dara-aval-presupuesto-ue-precipitadamente-aplazarse-debate-20261211142219.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T13:22:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211142219_120.jpg"
   },
   {
    "titulo": "Aena subirá las tarifas un 0,45% en 2027 y el tráfico llegará a 345 millones de viajeros",
@@ -182,15 +245,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/QMGZBJMYJFGJ3JHVFC7ATX4SI4.JPG?auth=883b5a5caec09ea3ec10439e9a054693a829e4d3c931b5baa2deb0be3f455549"
   },
   {
-   "titulo": "El Ibex 35 lucha por retomar los 19.000 puntos en la media sesión (-1,3%) ante las dudas sobre la IA",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-lucha-retomar-19000-puntos-media-sesion-13-dudas-ia-20261211121736.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T11:17:36+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211121736_120.jpg"
-  },
-  {
    "titulo": "Fira de Barcelona acelera el crecimiento y cierra 2026 con un récord de ingresos de 380 millones",
    "enlace": "https://www.expansion.com/catalunya/2026/12/11/fira-barcelona-acelera-crecimiento-cierra-2026-record-ingresos-380-millones.html",
    "fuente": "Expansión",
@@ -288,15 +342,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/H5G6T2EEYFBEPLMP3I4CKLIEL4.jpg?auth=fce03c969d9ea5c839825e438f692f1752f3472304c50767acb9216a2e5e78c1"
-  },
-  {
-   "titulo": "Telefónica Tech saca a la venta su filial alemana de nube BE-terna",
-   "enlace": "https://www.europapress.es/economia/noticia-telefonica-tech-saca-venta-filial-alemana-nube-be-terna-20261211104709.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T09:47:09+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211104709_120.jpg"
   },
   {
    "titulo": "El SEPE confirma: quien cobra el subsidio para mayores de 52 años sigue cotizando para su jubilación, y por encima de la base mínima",
@@ -398,15 +443,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969766889782.jpg"
   },
   {
-   "titulo": "El crecimiento del PIB de Reino Unido se estancó en octubre",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-crecimiento-pib-reino-unido-estanco-octubre-20261211084211.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T07:42:11+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211084211_120.jpg"
-  },
-  {
    "titulo": "¿Con qué valores puedo dar la campanada el próximo año?",
    "enlace": "https://www.expansion.com/mercados/2026/12/11/valores-dar-campanada-proximo-ano.html",
    "fuente": "Expansión",
@@ -504,42 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499661325.jpg"
-  },
-  {
-   "titulo": "La vivienda se encarece de media un 10,5% en las capitales: así están los precios",
-   "enlace": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/12/11/vivienda-encarece-media-10-5-capitales-asi-estan-precios.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:46:13+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499658126.jpg"
-  },
-  {
-   "titulo": "Green Arrow Capital, la firma del sur de Europa que opera en todos los mercados privados",
-   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/11/green-arrow-capital-firma-sur-europa-opera-todos-mercados-privados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:45:50+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499428904.jpg"
-  },
-  {
-   "titulo": "ING se abre a compras en España en consumo, seguros y pagos",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/ing-abre-compras-espana-consumo-seguros-pagos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:45:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499244249.jpg"
-  },
-  {
-   "titulo": "¿Va a salvar David Lisnard a los mercados europeos?",
-   "enlace": "https://www.expansion.com/mercados/2026/12/11/salvar-david-lisnard-mercados-europeos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:45:29+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499156556.jpg"
   }
  ],
  "cambio": {
