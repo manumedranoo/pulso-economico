@@ -1,6 +1,159 @@
 {
- "actualizado": "2026-12-11T07:57:58+00:00",
+ "actualizado": "2026-12-11T09:57:16+00:00",
  "noticias": [
+  {
+   "titulo": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas",
+   "enlace": "https://elpais.com/economia/2026-12-11/nvidia-sorprende-con-un-giro-de-su-modelo-de-negocio-hacia-el-alquiler-de-chips-que-impacta-en-sus-cuentas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T09:53:56+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XWIQ2IPP6JLHDJL77UXL4IH6MM.jpg?auth=ad73ba885eaf920d694ef2dffc51b0ea47bec0148385d2d4d33b04cc7b952ecd"
+  },
+  {
+   "titulo": "Telefónica Tech saca a la venta su filial alemana de nube BE-terna",
+   "enlace": "https://www.europapress.es/economia/noticia-telefonica-tech-saca-venta-filial-alemana-nube-be-terna-20261211104709.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T09:47:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211104709_120.jpg"
+  },
+  {
+   "titulo": "El SEPE confirma: quien cobra el subsidio para mayores de 52 años sigue cotizando para su jubilación, y por encima de la base mínima",
+   "enlace": "https://www.expansion.com/economia/2026/12/11/sepe-confirma-cobra-subsidio-mayores-52-anos-sigue-cotizando-jubilacion-encima-base-minima.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T09:36:14+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969817647226.jpg"
+  },
+  {
+   "titulo": "Una empresa respaldada por Bill Gates fabricará el hidrógeno de la gran planta de combustible verde de León",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/una-empresa-respaldada-por-bill-gates-fabricara-el-hidrogeno-de-la-gran-planta-de-combustible-verde-de-leon.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T09:30:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RLYDXGPIXNGPNIVAJ47TUVOHJA.jpeg?auth=f7a140cd0c43aa20a81656ab308354b657ca8445eaa17b1fae7439cb570be4bb"
+  },
+  {
+   "titulo": "Adif informa de posibles retrasos en la línea de alta velocidad Madrid-Barcelona por un fallo en señalización",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-adif-informa-posibles-retrasos-linea-alta-velocidad-madrid-barcelona-fallo-senalizacion-20261211102353.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T09:23:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211102353_120.jpg"
+  },
+  {
+   "titulo": "CC OO convoca una huelga de repartidores de comida en Navidad y Año nuevo y llama a los clientes a no consumir",
+   "enlace": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T09:22:34+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4MDS2MZNNZDILCN4G4K6AGOYDY.jpg?auth=46e936b367f9c5939bcdc5367b1e5845f77762ccba6e066ff3c7d68690570c71"
+  },
+  {
+   "titulo": "La asfixiante presión fiscal que deja Sánchez",
+   "enlace": "https://www.expansion.com/opinion/2026/12/11/asfixiante-presion-fiscal-deja-sanchez.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T09:01:43+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962531348017.jpg"
+  },
+  {
+   "titulo": "Las tarifas aeroportuarias de Aena subirán un 0,45% en 2027, hasta los 11,05 euros por pasajero",
+   "enlace": "https://www.europapress.es/economia/noticia-tarifas-aeroportuarias-aena-subiran-045-2027-1105-euros-pasajero-20261211095609.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T08:56:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211095609_120.jpg"
+  },
+  {
+   "titulo": "Feijóo negociará el Presupuesto de la UE",
+   "enlace": "https://www.expansion.com/opinion/2026/12/11/feijoo-negociara-presupuesto-ue.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T08:52:39+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969791489782.jpg"
+  },
+  {
+   "titulo": "Aena abre el tercer ciclo regulado con una subida tarifaria del 0,45% en 2027",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/aena-abre-el-tercer-ciclo-regulado-con-una-subida-tarifaria-del-045-en-2027.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T08:51:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/D5HHGOSFPVJNLFIJGLAO5LRWN4.jpg?auth=e6f06ddbed712b56da863a464db73a1024a8f75d6d06b552ec23056ebc478b0b"
+  },
+  {
+   "titulo": "Las acciones caen y el dólar se dispara después de la subida de tipos de la Reserva Federal",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/11/acciones-caen-dolar-dispara-despues-subida-tipos-reserva-federal.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T08:45:09+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969786992790.jpg"
+  },
+  {
+   "titulo": "Transporte ferroviario: caída del 8,6% en viajeros de tren en octubre, con media distancia a la cabeza",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-transporte-ferroviario-caida-86-viajeros-tren-octubre-media-distancia-cabeza-20261211093916.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T08:39:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211093916_120.jpg"
+  },
+  {
+   "titulo": "CaixaBank ejecuta cerca del 90% de su programa de recompra de acciones de 500 millones de euros",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-caixabank-ejecuta-cerca-90-programa-recompra-acciones-500-millones-euros-20261211092806.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T08:28:06+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211092806_120.jpg"
+  },
+  {
+   "titulo": "La creación de empresas se desploma un 7% en octubre y encadena dos meses de descensos",
+   "enlace": "https://www.europapress.es/economia/noticia-creacion-empresas-desploma-octubre-encadena-dos-meses-descensos-20261211091952.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T08:19:52+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211091952_120_v2.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 cae un 1,6% en la apertura y pierde los 19.000 puntos, con el petróleo bajando más de un 4%",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-16-apertura-pierde-19000-puntos-petroleo-bajando-mas-20261211091220.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T08:12:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211091220_120.jpg"
+  },
+  {
+   "titulo": "Repsol y Toyota ponen a prueba los combustibles renovables en el \"laboratorio más extremo del mundo\"",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/11/repsol-toyota-ponen-prueba-combustibles-renovables-laboratorio-extremo-mundo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T08:11:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969766889782.jpg"
+  },
+  {
+   "titulo": "El crecimiento del PIB de Reino Unido se estancó en octubre",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-crecimiento-pib-reino-unido-estanco-octubre-20261211084211.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T07:42:11+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211084211_120.jpg"
+  },
   {
    "titulo": "¿Con qué valores puedo dar la campanada el próximo año?",
    "enlace": "https://www.expansion.com/mercados/2026/12/11/valores-dar-campanada-proximo-ano.html",
@@ -9,6 +162,15 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969727646102.jpg"
+  },
+  {
+   "titulo": "Dia refinancia su deuda hasta 2031 y recupera la capacidad para repartir dividendos",
+   "enlace": "https://www.europapress.es/economia/noticia-dia-refinancia-deuda-2031-recupera-capacidad-repartir-dividendos-20261211080116.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T07:01:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211080116_120.jpg"
   },
   {
    "titulo": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
@@ -378,168 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/PNR5M5VNKFP2NIVOLDS65R4ZLY.jpg?auth=c5e96fb23d5b55463b57f47633975dfe87a620641ed04ba2d535da3d6afe4a27"
-  },
-  {
-   "titulo": "El comercio moderará su crecimiento hasta el 1,6%, tras los \"shocks\" de los últimos años",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/10/comercio-moderara-crecimiento-1-6-shocks-ultimos-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T18:11:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969263052961.jpg"
-  },
-  {
-   "titulo": "Los vestidos más caros jamás subastados antes del récord de Diana de Gales",
-   "enlace": "https://www.expansion.com/sociedad/album/2026/12/10/vestidos-caros-jamas-subastados-record-diana-gales.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T18:04:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969258388934.jpg"
-  },
-  {
-   "titulo": "Fallece Ramon Ollé i Ribalta, expresidente de Epson Europa",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/10/fallece-ramon-olle-i-ribalta-expresidente-epson-europa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T17:54:25+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969252513870.jpg"
-  },
-  {
-   "titulo": "Técnicas Reunidas sustituirá a Acciona Energía en el Ibex",
-   "enlace": "https://www.expansion.com/inversion/2026/12/10/tecnicas-reunidas-sustituira-acciona-energia-ibex.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T17:41:47+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969244989782.jpg"
-  },
-  {
-   "titulo": "Técnicas Reunidas sube a su cartera los primeros 1.000 millones de las centrales a gas encargadas por RWE en Alemania",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/tecnicas-reunidas-sube-a-su-cartera-los-primeros-1000-millones-de-las-centrales-a-gas-encargadas-por-rwe-en-alemania.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T17:22:15+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NGR5MDYYI5LQ7AB74H4DKSXH6Q.jpg?auth=b0922f10ed1a873d4b84daabf09a325fcf8552000d8963aba5024f4f700526e2"
-  },
-  {
-   "titulo": "Criteria entra en 50 ‘start up’ y pymes españolas a través de 18 fondos",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/10/criteria-entra-50-start-up-pymes-espanolas-traves-18-fondos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T17:11:55+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969227095494.jpg"
-  },
-  {
-   "titulo": "KPMG mantiene su crecimiento global y alcanza unos ingresos de 38.000 millones en 2026",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/kpmg-mantiene-su-crecimiento-global-y-alcanza-unos-ingresos-de-38000-millones-en-2026.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T17:10:47+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/L4GSJ4FW2RHM7D74RYW7NGX6SQ.jpg?auth=e42cf82375ad0c2456395beb5a8054d8b61c458aa935b5a491600767171487ec"
-  },
-  {
-   "titulo": "Abertis eleva a 2.600 millones su contribución al PIB de España",
-   "enlace": "https://www.expansion.com/empresas/2026/12/10/abertis-eleva-2-600-millones-contribucion-pib-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T17:09:24+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969225579213.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 ahonda su caída al cierre (-1,15%), hasta los 19.240 puntos, tras la inflación de EEUU",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-ahonda-caida-cierre-115-19240-puntos-inflacion-eeuu-20261210180813.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T17:08:13+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210180813_120.jpg"
-  },
-  {
-   "titulo": "El Comité del Ibex 35 incorpora a Técnicas Reunidas al índice en sustitución de Acciona Energía",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-comite-ibex-35-incorpora-tecnicas-reunidas-indice-sustitucion-acciona-energia-20261210175512.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T16:55:12+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210175512_120.jpg"
-  },
-  {
-   "titulo": "CriteriaCaixa invierte en 50 pymes y destina 2.800 millones a empresas no cotizadas hasta 2030",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/criteriacaixa-invierte-en-50-pymes-y-destina-2800-millones-a-empresas-no-cotizadas-hasta-2030.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T16:51:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PBQFP3WPWFKJXPEQ4N4U3SZA2Q.jpg?auth=e9000c2709d2b346d40009a8fca75cd087a6af3b072c3f0faa1d14f0d9cb0af1"
-  },
-  {
-   "titulo": "OHLA vende su negocio en República Checa por 295 millones para recortar la deuda",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/ohla-vende-su-negocio-en-repubica-checa-por-295-millones-para-recortar-la-deuda.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T16:46:04+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UCXUDDYQJJIBVPAQTZZGUZIQXE.jpg?auth=930521b46e5c1aad709cc8ffed85a0492cdfd54047234f35ba1447eca2e0b7c1"
-  },
-  {
-   "titulo": "Tendam compra la firma de sastrería española Silbon, su primera adquisición bajo propiedad emiratí",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/tendam-compra-la-firma-de-sastreria-espanola-silbon-su-primera-adquisicion-bajo-propiedad-emirati.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T16:29:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5LIFCBT6MRA4XLXZBHIHJE2NTM.jpeg?auth=b7ee55433ee745e0d0f6f5b192dfd533dfd40545ab1f0ce61bdd73761b0219c9"
-  },
-  {
-   "titulo": "La gran distribución factura 54.000 millones en 2025 y alcanza su máximo histórico de empleos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-10/la-gran-distribucion-factura-54000-millones-en-el-ano-y-alcanza-su-maximo-historico-de-empleos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-10T16:27:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QXXRBRLNTKQ464FGQLXDGSW2VQ.jpg?auth=603c0bf1424311c935745977e61089a32dfe0f511a194a8c5558af509e5b43cb"
-  },
-  {
-   "titulo": "Tendam (Cortefiel y Women'secret) acuerda la adquisición del 65% de la firma de moda andaluza Silbon",
-   "enlace": "https://www.europapress.es/economia/noticia-tendam-cortefiel-womensecret-acuerda-adquisicion-65-firma-moda-andaluza-silbon-20261210171251.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T16:12:51+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210171251_120.jpg"
-  },
-  {
-   "titulo": "Tendam compra el 65% de la empresa de moda Silbon",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/10/tendam-compra-65-empresa-moda-silbon.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T16:06:07+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969187593572.jpg"
-  },
-  {
-   "titulo": "Cuerpo asegura que aún no hay fecha para la reapertura de la línea de alta velocidad entre Madrid y Sevilla",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-cuerpo-asegura-aun-no-hay-fecha-reapertura-linea-alta-velocidad-madrid-sevilla-20261210170502.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-10T16:05:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261210170502_120.jpg"
-  },
-  {
-   "titulo": "Maserati anuncia una alianza con tres socios chinos para reducir la inversión y los costes de producción",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/10/maserati-anuncia-alianza-tres-socios-chinos-reducir-inversion-costes-produccion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T15:55:02+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969180963612.jpg"
   }
  ],
  "cambio": {
