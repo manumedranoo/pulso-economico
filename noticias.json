@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-11T11:43:43+00:00",
+ "actualizado": "2026-12-11T13:50:46+00:00",
  "noticias": [
+  {
+   "titulo": "Así funciona el euro digital al que la UE ha dado luz verde y que podría estar disponible en 2029",
+   "enlace": "https://www.expansion.com/economia/2026/12/11/asi-funciona-euro-digital-ue-dado-luz-verde-podria-disponible-2029.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T13:25:30+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969955133606.jpg"
+  },
+  {
+   "titulo": "Aena subirá las tarifas un 0,45% en 2027 y el tráfico llegará a 345 millones de viajeros",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/11/aena-subira-tarifas-0-45-2027-trafico-llegara-345-millones-viajeros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T13:17:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969950379233.jpg"
+  },
+  {
+   "titulo": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario su entorno laboral",
+   "enlace": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T12:49:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/I4KT64GSCZI4FGAAF6YJ6XKLCY.jpg?auth=26bba7bfa3850495e117885b20adfbd909221a2c900d240cf5a496eb73ab1e32"
+  },
+  {
+   "titulo": "El bitcoin cae de nuevo con las \"ventas de liquidez\"",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/11/bitcoin-cae-nuevo-ventas-liquidez.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T12:30:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969922162301.jpg"
+  },
+  {
+   "titulo": "Dario Amodei, CEO de Anthropic, elegido persona del año 2026 por la revista 'TIME'",
+   "enlace": "https://www.europapress.es/economia/noticia-dario-amodei-ceo-anthropic-elegido-persona-ano-2026-revista-time-20261211132322.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T12:23:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211132322_120.jpg"
+  },
+  {
+   "titulo": "Comienzan las pruebas de trenes sin pasajeros en la línea Madrid-Andalucía tras las obras por Urda",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-iryo-ouigo-realizan-pruebas-trenes-pasajeros-linea-madrid-andalucia-obras-urda-20261211131306.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T12:13:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211131306_120.jpg"
+  },
+  {
+   "titulo": "Noucor pacta 170 millones para la compra de Helm Pharmaceuticals y refinanciar deuda",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/11/noucor-pacta-170-millones-compra-helm-pharmaceuticals-refinanciar-deuda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T12:11:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969910958833.jpg"
+  },
+  {
+   "titulo": "Botín se reúne con Warsh mientras Santander busca ganar influencia en EEUU",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/botin-reune-warsh-santander-busca-ganar-influencia-eeuu.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T12:08:24+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969908999111.jpg"
+  },
+  {
+   "titulo": "Euríbor hoy, 11 de diciembre: rompe la racha bajista y se acerca de nuevo al 3,3%",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/11/euribor-hoy-11-de-diciembre-rompe-la-racha-bajista-y-se-acerca-de-nuevo-al-3-3.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T11:58:51+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
+  },
   {
    "titulo": "Tecnología para unas redes eléctricas tensionadas",
    "enlace": "https://www.expansion.com/economia/2026/12/11/tecnologia-redes-electricas-tensionadas.html",
@@ -20,22 +101,22 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969890721969.jpg"
   },
   {
+   "titulo": "Mercosur aprueba 148 normas y avanza en la aplicación del acuerdo con la UE para impulsar la integración económica",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-mercosur-aprueba-148-normas-avanza-aplicacion-acuerdo-ue-impulsar-integracion-economica-20261211123335.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-11T11:33:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211123335_120.jpg"
+  },
+  {
    "titulo": "Baleària prevé superar los 1.000 millones de euros de facturación, un 25% más que en 2025",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-11/balearia-preve-superar-los-1000-millones-de-euros-de-facturacion-un-25-mas-que-en-2025.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-11T11:24:13+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LGV5RFS7YFABBOFR344ATPBLEM.jpg?auth=5551206abb438fb289ef2a4aab8a10944a26e6352542f474a7fb0853026a3398"
-  },
-  {
-   "titulo": "Pangea aprueba una ampliación de capital de 10 millones con la vista puesta en su salida a Bolsa",
-   "enlace": "https://www.europapress.es/economia/noticia-pangea-aprueba-ampliacion-capital-10-millones-vista-puesta-salida-bolsa-20261211122119.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T11:21:19+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211122119_120.jpg"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QMGZBJMYJFGJ3JHVFC7ATX4SI4.JPG?auth=883b5a5caec09ea3ec10439e9a054693a829e4d3c931b5baa2deb0be3f455549"
   },
   {
    "titulo": "El Ibex 35 lucha por retomar los 19.000 puntos en la media sesión (-1,3%) ante las dudas sobre la IA",
@@ -92,7 +173,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/XWIQ2IPP6JLHDJL77UXL4IH6MM.jpg?auth=ad73ba885eaf920d694ef2dffc51b0ea47bec0148385d2d4d33b04cc7b952ecd"
   },
   {
-   "titulo": "Josep Oughourlian, elegido personalidad francesa del año por la Cámara de Comercio de España en Francia",
+   "titulo": "Joseph Oughourlian, elegido personalidad francesa del año por la Cámara de Comercio de España en Francia",
    "enlace": "https://elpais.com/economia/2026-12-11/josep-oughourlian-elegido-personalidad-francesa-del-ano-por-la-camara-de-comercio-de-espana-en-francia.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-11T10:38:05+00:00",
@@ -146,7 +227,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969838656556.jpg"
   },
   {
-   "titulo": "Bankinter Investment se hace con el 45,4% de la socimi hotelera Atom",
+   "titulo": "Un fondo de Bankinter Investment se hace con el 45,4% de la socimi hotelera Atom",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-11/bankinter-investment-se-hace-con-el-454-de-la-socimi-hotelera-atom.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-11T09:57:03+00:00",
@@ -182,16 +263,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/RLYDXGPIXNGPNIVAJ47TUVOHJA.jpeg?auth=f7a140cd0c43aa20a81656ab308354b657ca8445eaa17b1fae7439cb570be4bb"
   },
   {
-   "titulo": "Adif informa de posibles retrasos en la línea de alta velocidad Madrid-Barcelona por un fallo en señalización",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-adif-informa-posibles-retrasos-linea-alta-velocidad-madrid-barcelona-fallo-senalizacion-20261211102353.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T09:23:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211102353_120.jpg"
-  },
-  {
-   "titulo": "CC OO convoca una huelga de repartidores de comida en Navidad y Año nuevo y llama a los clientes a no consumir",
+   "titulo": "CC OO convoca una huelga de repartidores de comida en Navidad y Año Nuevo y llama a los clientes a no consumir",
    "enlace": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-11T09:22:34+00:00",
@@ -252,15 +324,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969786992790.jpg"
-  },
-  {
-   "titulo": "Transporte ferroviario: caída del 8,6% en viajeros de tren en octubre, con media distancia a la cabeza",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-transporte-ferroviario-caida-86-viajeros-tren-octubre-media-distancia-cabeza-20261211093916.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T08:39:16+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211093916_120.jpg"
   },
   {
    "titulo": "La creación de empresas se desploma un 7% en octubre y encadena dos meses de descensos",
@@ -477,69 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969471589782.jpg"
-  },
-  {
-   "titulo": "Blackstone y EQT impulsan Urbaser con la compra de Egeo",
-   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/11/blackstone-eqt-impulsan-urbaser-compra-egeo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:34:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969456858126.jpg"
-  },
-  {
-   "titulo": "La 'era Sánchez' deja en herencia una presión fiscal récord del 37,6%",
-   "enlace": "https://www.expansion.com/economia/2026/12/11/sanchez-deja-herencia-presion-fiscal-record-37-6.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:24:46+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969450789782.jpg"
-  },
-  {
-   "titulo": "PKF Attest supera los 100 millones de facturación tras crecer un 13%",
-   "enlace": "https://www.expansion.com/empresas/2026/12/11/pkf-attest-supera-100-millones-facturacion-crecer-13.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:15:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969445477865.jpg"
-  },
-  {
-   "titulo": "Creand prevé un impulso para la renta variable europea en 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/11/creand-preve-impulso-renta-variable-europea-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:14:02+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969444344249.png"
-  },
-  {
-   "titulo": "Santander rechaza la oferta de Erste en Polonia",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/santander-rechaza-oferta-erste-polonia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:12:25+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969443389882.jpg"
-  },
-  {
-   "titulo": "'Tasa Netflix' o un nuevo recargo: la BBC busca salvar su futuro ante la sangría de ingresos",
-   "enlace": "https://www.expansion.com/sociedad/2026/12/11/tasa-netflix-nuevo-recargo-bbc-busca-salvar-futuro-sangria-ingresos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:11:26+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969442792790.jpg"
-  },
-  {
-   "titulo": "Los bancos de inversión ponen a Zegona en la lista de la compra",
-   "enlace": "https://www.expansion.com/inversion/2026/12/11/bancos-inversion-ponen-zegona-lista-compra.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:09:37+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969441667804.jpg"
   }
  ],
  "cambio": {
