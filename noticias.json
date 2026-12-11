@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-11T21:19:53+00:00",
+ "actualizado": "2026-12-11T23:19:18+00:00",
  "noticias": [
+  {
+   "titulo": "Las espadas siguen en alto",
+   "enlace": "https://www.expansion.com/mercados/2026/12/12/espadas-siguen-alto.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:15:19+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970309132367.jpg"
+  },
+  {
+   "titulo": "Grandes empresas de EEUU se oponen a la tokenización de sus acciones",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/12/grandes-empresas-eeuu-oponen-tokenizacion-acciones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:14:23+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970308526161.jpg"
+  },
+  {
+   "titulo": "La tokenización, un mercado con un potencial billonario",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/12/tokenizacion-mercado-potencial-billonario.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:13:21+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970307930732.jpg"
+  },
+  {
+   "titulo": "Guía de todos los impuestos que llegan en 2027",
+   "enlace": "https://www.expansion.com/fiscal/2026/12/12/guia-todos-impuestos-llegan-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:06:27+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970303756556.jpg"
+  },
   {
    "titulo": "El sector porcino se prepara para un segundo año consecutivo de pérdidas",
    "enlace": "https://www.expansion.com/catalunya/2026/12/11/sector-porcino-prepara-segundo-ano-consecutivo-perdidas.html",
@@ -504,42 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969786992790.jpg"
-  },
-  {
-   "titulo": "La creación de empresas se desploma un 7% en octubre y encadena dos meses de descensos",
-   "enlace": "https://www.europapress.es/economia/noticia-creacion-empresas-desploma-octubre-encadena-dos-meses-descensos-20261211091952.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T08:19:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211091952_120_v2.jpg"
-  },
-  {
-   "titulo": "Repsol y Toyota ponen a prueba los combustibles renovables en el \"laboratorio más extremo del mundo\"",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/11/repsol-toyota-ponen-prueba-combustibles-renovables-laboratorio-extremo-mundo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T08:11:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969766889782.jpg"
-  },
-  {
-   "titulo": "¿Con qué valores puedo dar la campanada el próximo año?",
-   "enlace": "https://www.expansion.com/mercados/2026/12/11/valores-dar-campanada-proximo-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T07:06:08+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969727646102.jpg"
-  },
-  {
-   "titulo": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
-   "enlace": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FA5A76GRRBCYHLAUV5UPTII63I.jpg?auth=119458be02aa584472d50d6a8c20fb02b6ca7bffa763a16a2f6449827fca103e"
   }
  ],
  "cambio": {
