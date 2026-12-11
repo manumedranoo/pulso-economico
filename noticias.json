@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-11T13:50:46+00:00",
+ "actualizado": "2026-12-11T15:46:22+00:00",
  "noticias": [
+  {
+   "titulo": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas",
+   "enlace": "https://elpais.com/economia/2026-12-11/nvidia-sorprende-con-un-giro-de-su-modelo-de-negocio-hacia-el-alquiler-de-chips-que-impacta-en-sus-cuentas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T15:26:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XWIQ2IPP6JLHDJL77UXL4IH6MM.jpg?auth=ad73ba885eaf920d694ef2dffc51b0ea47bec0148385d2d4d33b04cc7b952ecd"
+  },
+  {
+   "titulo": "La CNMC pide incluir la recarga privada y eliminar las restricciones horarias al sistema de e-credits para impulsar el coche eléctrico",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/11/cnmc-pide-incluir-recarga-privada-eliminar-restricciones-horarias-sistema-e-credits-impulsar-coche-electrico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T15:09:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970017656000.jpg"
+  },
+  {
+   "titulo": "Segismundo García dimite como administrador de Sargadelos, pero sigue siendo el dueño",
+   "enlace": "https://www.expansion.com/galicia/2026/12/11/segismundo-garcia-dimite-administrador-sargadelos-sigue-siendo-dueno.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T15:09:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970017526161.jpg"
+  },
+  {
+   "titulo": "Transportes estudia conectar Teruel con la línea de Alta Velocidad Madrid-Barcelona",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/11/transportes-estudia-conectar-teruel-linea-alta-velocidad-madrid-barcelona.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T14:46:56+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970004013870.jpg"
+  },
+  {
+   "titulo": "La próxima prueba para Gadi Eisenkot: ‘recomponer’ Israel",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/11/proxima-prueba-gadi-eisenkot-recomponer-israel.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T14:32:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969995370404.jpg"
+  },
+  {
+   "titulo": "El dueño de Sargadelos, Segismundo García, presenta su dimisión como administrador único de la empresa",
+   "enlace": "https://elpais.com/economia/2026-12-11/el-dueno-de-sargadelos-segismundo-garcia-presenta-su-dimision-como-administrador-unico-de-la-empresa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-11T14:08:47+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KEABDUXZQBN5BLJFZKSGUWC4NE.jpg?auth=e9d587d8e9116a170f23826c50ff8d79c37556bda3913aa5004920e4f67f7956"
+  },
+  {
+   "titulo": "Santander y los sindicatos se emplazan al día 15 para negociar el ERE de las filiales tecnológicas",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/santander-sindicatos-emplazan-dia-15-negociar-ere-filiales-tecnologicas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T13:47:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969968299786.jpg"
+  },
   {
    "titulo": "Así funciona el euro digital al que la UE ha dado luz verde y que podría estar disponible en 2029",
    "enlace": "https://www.expansion.com/economia/2026/12/11/asi-funciona-euro-digital-ue-dado-luz-verde-podria-disponible-2029.html",
@@ -20,7 +83,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969950379233.jpg"
   },
   {
-   "titulo": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario su entorno laboral",
+   "titulo": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario en su entorno laboral",
    "enlace": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-11T12:49:07+00:00",
@@ -101,13 +164,13 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969890721969.jpg"
   },
   {
-   "titulo": "Mercosur aprueba 148 normas y avanza en la aplicación del acuerdo con la UE para impulsar la integración económica",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-mercosur-aprueba-148-normas-avanza-aplicacion-acuerdo-ue-impulsar-integracion-economica-20261211123335.html",
+   "titulo": "Los 27 acuerdan subir los impuestos al tabaco y gravar nuevas formas de consumo como los vapeadores",
+   "enlace": "https://www.europapress.es/economia/noticia-veintisiete-acuerdan-subir-impuestos-tabaco-gravar-nuevas-formas-consumo-vapeadores-20261211122807.html",
    "fuente": "Europa Press",
-   "fecha": "2026-12-11T11:33:35+00:00",
+   "fecha": "2026-12-11T11:28:07+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211123335_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211122807_120.jpg"
   },
   {
    "titulo": "Baleària prevé superar los 1.000 millones de euros de facturación, un 25% más que en 2025",
@@ -162,15 +225,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965980241664.jpg"
-  },
-  {
-   "titulo": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas",
-   "enlace": "https://elpais.com/economia/2026-12-11/nvidia-sorprende-con-un-giro-de-su-modelo-de-negocio-hacia-el-alquiler-de-chips-que-impacta-en-sus-cuentas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T10:42:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XWIQ2IPP6JLHDJL77UXL4IH6MM.jpg?auth=ad73ba885eaf920d694ef2dffc51b0ea47bec0148385d2d4d33b04cc7b952ecd"
   },
   {
    "titulo": "Joseph Oughourlian, elegido personalidad francesa del año por la Cámara de Comercio de España en Francia",
@@ -486,89 +540,35 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499156556.jpg"
-  },
-  {
-   "titulo": "Vox le hace la cobra al PP",
-   "enlace": "https://www.expansion.com/economia/politica/2026/12/11/vox-le-cobra-pp.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:44:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498821969.jpg"
-  },
-  {
-   "titulo": "La derecha se reorganiza",
-   "enlace": "https://www.expansion.com/opinion/2026/12/11/derecha-reorganiza.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:44:47+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498789782.jpg"
-  },
-  {
-   "titulo": "Telefónica pone a la venta su filial alemana de tecnología BE-terna",
-   "enlace": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/11/telefonica-pone-venta-filial-alemana-tecnologia-be-terna.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:44:47+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498796939.jpg"
-  },
-  {
-   "titulo": "Trump endurece las reglas salariales para las empresas que contraten trabajadores con visas H-1B",
-   "enlace": "https://www.expansion.com/economia/2026/12/11/trump-endurece-reglas-salariales-empresas-contraten-trabajadores-visas-h-1b.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:33:51+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969492276588.jpg"
-  },
-  {
-   "titulo": "Los retos del seguro para el vehículo autónomo: así se regula en Reino Unido, la UE y EEUU",
-   "enlace": "https://www.expansion.com/empresas/seguros/2026/12/11/retos-seguro-vehiculo-autonomo-asi-regula-reino-unido-ue-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T00:03:02+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969473740857.jpg"
-  },
-  {
-   "titulo": "Espina&Delfin cierra su plan a 2026 creciendo un 90% y con el foco en más diversificación",
-   "enlace": "https://www.expansion.com/galicia/2026/12/11/espina-delfin-cierra-plan-2026-creciendo-90-foco-diversificacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-10T23:59:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969471589782.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0855,
-    "variacion": -0.23
+    "valor": 1.082,
+    "variacion": -0.32
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83418,
-    "variacion": 0.03
+    "valor": 0.83505,
+    "variacion": 0.1
    },
    {
     "par": "EUR/JPY",
-    "valor": 174.98,
-    "variacion": -0.23
+    "valor": 174.42,
+    "variacion": -0.32
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9324,
-    "variacion": 0.23
+    "valor": 0.9297,
+    "variacion": -0.29
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2427,
-    "variacion": -0.26
+    "valor": 7.2284,
+    "variacion": -0.2
    }
   ]
  }
