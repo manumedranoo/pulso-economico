@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-12T16:18:56+00:00",
+ "actualizado": "2026-12-12T18:10:11+00:00",
  "noticias": [
+  {
+   "titulo": "Los mejores móviles del año en la gama 'ultra alta'",
+   "enlace": "https://www.expansion.com/tecnologia/2026/12/12/mejores-moviles-ano-gama-ultra-alta.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-12T18:05:28+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970987144249.png"
+  },
+  {
+   "titulo": "Wizz Air y Jet2 se suman a Ryanair y alertan de una filtración de datos de pasajeros",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-12/wizz-air-y-jet2-se-suman-a-ryanair-y-alertan-de-una-filtracion-de-datos-de-pasajeros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T16:52:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BVSG6VTDVFEWZMNEAXUAL3SKUM.jpg?auth=d7b2d663ec0e8467d17456d464c56b6f85fbdc3a7589b953a7e8a32c31cad241"
+  },
+  {
+   "titulo": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T16:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4BWK7F3ANNHMPG5YTPN7VSJUZ4.jpg?auth=e19055330ccff37b81fe04e26a70934b5eb5950ae2c7d515dc8670eed2d392cd"
+  },
   {
    "titulo": "HM Hospitales alerta del robo de datos de sus pacientes",
    "enlace": "https://www.expansion.com/empresas/2026/12/12/hm-hospitales-alerta-robo-datos-pacientes.html",
@@ -513,33 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969910958833.jpg"
-  },
-  {
-   "titulo": "Botín se reúne con Warsh mientras Santander busca ganar influencia en EEUU",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/11/botin-reune-warsh-santander-busca-ganar-influencia-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T12:08:24+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969908999111.jpg"
-  },
-  {
-   "titulo": "Euríbor hoy, 11 de diciembre: rompe la racha bajista y se acerca de nuevo al 3,3%",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/11/euribor-hoy-11-de-diciembre-rompe-la-racha-bajista-y-se-acerca-de-nuevo-al-3-3.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T11:58:51+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
-  },
-  {
-   "titulo": "Tecnología para unas redes eléctricas tensionadas",
-   "enlace": "https://www.expansion.com/economia/2026/12/11/tecnologia-redes-electricas-tensionadas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T11:39:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969891832367.jpg"
   }
  ],
  "cambio": {
