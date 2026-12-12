@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-12T18:10:11+00:00",
+ "actualizado": "2026-12-12T19:22:20+00:00",
  "noticias": [
+  {
+   "titulo": "Cómo afectan unos tipos de interés más altos al inversor minorista",
+   "enlace": "https://www.expansion.com/mercados/2026/12/12/afectan-tipos-interes-altos-inversor-minorista.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-12T18:16:22+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970993756000.jpg"
+  },
+  {
+   "titulo": "Las pequeñas capitales lideran ya el crecimiento del precio del alquiler",
+   "enlace": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-12T18:15:27+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970993158833.jpg"
+  },
   {
    "titulo": "Los mejores móviles del año en la gama 'ultra alta'",
    "enlace": "https://www.expansion.com/tecnologia/2026/12/12/mejores-moviles-ano-gama-ultra-alta.html",
@@ -386,7 +404,7 @@
    "fecha": "2026-12-11T16:59:30+00:00",
    "seccion": "Mercados",
    "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211175930_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Los principales consejos de inversión de los lectores de 'Financial Times' para 2027",
@@ -522,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "Comienzan las pruebas de trenes sin pasajeros en la línea Madrid-Andalucía tras las obras por Urda",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-iryo-ouigo-realizan-pruebas-trenes-pasajeros-linea-madrid-andalucia-obras-urda-20261211131306.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T12:13:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Noucor pacta 170 millones para la compra de Helm Pharmaceuticals y refinanciar deuda",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/11/noucor-pacta-170-millones-compra-helm-pharmaceuticals-refinanciar-deuda.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T12:11:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969910958833.jpg"
   }
  ],
  "cambio": {
