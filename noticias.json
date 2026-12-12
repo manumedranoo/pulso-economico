@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-11T23:19:18+00:00",
+ "actualizado": "2026-12-12T01:47:00+00:00",
  "noticias": [
+  {
+   "titulo": "Subida de sueldo a los funcionarios: 1.800 euros más de media en 2027",
+   "enlace": "https://www.expansion.com/economia/2026/12/12/subida-sueldo-funcionarios-1-800-euros-media-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:57:48+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970334679233.jpg"
+  },
+  {
+   "titulo": "La rentabilidad de los bonos que gobierna el mundo",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/12/rentabilidad-bonos-gobierna-mundo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:50:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970330413489.jpg"
+  },
+  {
+   "titulo": "Valores para ganar con la subida de tipos",
+   "enlace": "https://www.expansion.com/inversion/2026/12/12/valores-ganar-subida-tipos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:28:12+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970316889882.jpg"
+  },
+  {
+   "titulo": "Así invierten los grandes fondos en la Bolsa española",
+   "enlace": "https://www.expansion.com/mercados/2026/12/12/asi-invierten-grandes-fondos-bolsa-espanola.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:23:02+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970313788934.jpg"
+  },
+  {
+   "titulo": "FlixBus rompe el cerco español del autobús con una línea a Ámsterdam",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/12/flixbus-rompe-cerco-espanol-autobus-linea-amsterdam.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:20:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970312228904.jpg"
+  },
+  {
+   "titulo": "Una odisea espacial europea para salir de la órbita de Musk",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/12/odisea-espacial-europea-salir-orbita-musk.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:20:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970312256000.jpg"
+  },
+  {
+   "titulo": "Brett Adcock, el profeta de la robótica",
+   "enlace": "https://www.expansion.com/tecnologia/2026/12/12/brett-adcock-profeta-robotica.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:20:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970312181967.jpg"
+  },
+  {
+   "titulo": "Aena dispara el superávit de tarifa a un récord de 500 millones de euros",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/12/aena-dispara-superavit-tarifa-record-500-millones-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:19:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970311576588.jpg"
+  },
+  {
+   "titulo": "El family office de Daniel Entrecanales y Catella lanzarán un proyecto de ‘flex living’",
+   "enlace": "https://www.expansion.com/empresas/2026/12/12/family-office-daniel-entrecanales-catella-lanzaran-proyecto-flex-living.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:19:22+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970311589882.png"
+  },
+  {
+   "titulo": "Nestlé gana la primera batalla judicial contra los imitadores de Nespresso",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/12/nestle-gana-primera-batalla-judicial-imitadores-nespresso.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11T23:18:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970310958833.jpg"
+  },
   {
    "titulo": "Las espadas siguen en alto",
    "enlace": "https://www.expansion.com/mercados/2026/12/12/espadas-siguen-alto.html",
@@ -450,96 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969838656556.jpg"
-  },
-  {
-   "titulo": "Un fondo de Bankinter Investment se hace con el 45,4% de la socimi hotelera Atom",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/bankinter-investment-se-hace-con-el-454-de-la-socimi-hotelera-atom.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T09:57:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/H5G6T2EEYFBEPLMP3I4CKLIEL4.jpg?auth=fce03c969d9ea5c839825e438f692f1752f3472304c50767acb9216a2e5e78c1"
-  },
-  {
-   "titulo": "El SEPE confirma: quien cobra el subsidio para mayores de 52 años sigue cotizando para su jubilación, y por encima de la base mínima",
-   "enlace": "https://www.expansion.com/economia/2026/12/11/sepe-confirma-cobra-subsidio-mayores-52-anos-sigue-cotizando-jubilacion-encima-base-minima.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T09:36:14+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969817647226.jpg"
-  },
-  {
-   "titulo": "Una empresa respaldada por Bill Gates fabricará el hidrógeno de la gran planta de combustible verde de León",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/una-empresa-respaldada-por-bill-gates-fabricara-el-hidrogeno-de-la-gran-planta-de-combustible-verde-de-leon.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T09:30:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RLYDXGPIXNGPNIVAJ47TUVOHJA.jpeg?auth=f7a140cd0c43aa20a81656ab308354b657ca8445eaa17b1fae7439cb570be4bb"
-  },
-  {
-   "titulo": "CC OO convoca una huelga de repartidores de comida en Navidad y Año Nuevo y llama a los clientes a no consumir",
-   "enlace": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T09:22:34+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4MDS2MZNNZDILCN4G4K6AGOYDY.jpg?auth=46e936b367f9c5939bcdc5367b1e5845f77762ccba6e066ff3c7d68690570c71"
-  },
-  {
-   "titulo": "La asfixiante presión fiscal que deja Sánchez",
-   "enlace": "https://www.expansion.com/opinion/2026/12/11/asfixiante-presion-fiscal-deja-sanchez.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T09:01:43+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962531348017.jpg"
-  },
-  {
-   "titulo": "Las tarifas aeroportuarias de Aena subirán un 0,45% en 2027, hasta los 11,05 euros por pasajero",
-   "enlace": "https://www.europapress.es/economia/noticia-tarifas-aeroportuarias-aena-subiran-045-2027-1105-euros-pasajero-20261211095609.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T08:56:09+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211095609_120.jpg"
-  },
-  {
-   "titulo": "Feijóo negociará el Presupuesto de la UE",
-   "enlace": "https://www.expansion.com/opinion/2026/12/11/feijoo-negociara-presupuesto-ue.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T08:52:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969791489782.jpg"
-  },
-  {
-   "titulo": "Aena abre el tercer ciclo regulado con una subida tarifaria del 0,45% en 2027",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/aena-abre-el-tercer-ciclo-regulado-con-una-subida-tarifaria-del-045-en-2027.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T08:51:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/D5HHGOSFPVJNLFIJGLAO5LRWN4.jpg?auth=e6f06ddbed712b56da863a464db73a1024a8f75d6d06b552ec23056ebc478b0b"
-  },
-  {
-   "titulo": "El petróleo se desploma y toca mínimos desde agosto ante la esperanza de desescalada en Oriente Próximo",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-petroleo-desploma-toca-minimos-agosto-esperanza-desescalada-oriente-proximo-20261211094816.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T08:48:16+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211094816_120_v2.jpg"
-  },
-  {
-   "titulo": "Las acciones caen y el dólar se dispara después de la subida de tipos de la Reserva Federal",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/11/acciones-caen-dolar-dispara-despues-subida-tipos-reserva-federal.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T08:45:09+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969786992790.jpg"
   }
  ],
  "cambio": {
