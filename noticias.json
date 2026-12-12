@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-12T07:44:12+00:00",
+ "actualizado": "2026-12-12T09:33:17+00:00",
  "noticias": [
+  {
+   "titulo": "FlixBus desafía el ‘statu quo’ del autobús",
+   "enlace": "https://www.expansion.com/opinion/2026/12/12/flixbus-desafia-statu-quo-autobus.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-12T09:11:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970666677186.jpg"
+  },
+  {
+   "titulo": "Secuoya rastrea Europa para invertir en productoras",
+   "enlace": "https://www.expansion.com/empresas/2026/12/12/secuoya-rastrea-europa-invertir-productoras.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-12T08:58:11+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970658847226.jpg"
+  },
   {
    "titulo": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
    "enlace": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/QMGZBJMYJFGJ3JHVFC7ATX4SI4.JPG?auth=883b5a5caec09ea3ec10439e9a054693a829e4d3c931b5baa2deb0be3f455549"
-  },
-  {
-   "titulo": "Fira de Barcelona acelera el crecimiento y cierra 2026 con un récord de ingresos de 380 millones",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/11/fira-barcelona-acelera-crecimiento-cierra-2026-record-ingresos-380-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T11:11:51+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969875070404.jpg"
-  },
-  {
-   "titulo": "Eroski gana un 17% más al tercer trimestre con descuentos en precios por 309 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/eroski-gana-un-17-mas-al-tercer-trimestre-con-descuentos-en-precios-por-309-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T11:10:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OLPC6KAPJNA25ODRIJ26RNF7GI.jpeg?auth=ba94ff1a2eebe971aeeacf70b588f0bf52539bd03f5b302e9c28a312a41f36dc"
   }
  ],
  "cambio": {
