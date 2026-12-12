@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-12T14:34:18+00:00",
+ "actualizado": "2026-12-12T16:18:56+00:00",
  "noticias": [
+  {
+   "titulo": "HM Hospitales alerta del robo de datos de sus pacientes",
+   "enlace": "https://www.expansion.com/empresas/2026/12/12/hm-hospitales-alerta-robo-datos-pacientes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-12T14:52:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970871647226.jpg"
+  },
   {
    "titulo": "A qué temperatura debe estar el termostato en invierno para no disparar la factura de la calefacción",
    "enlace": "https://www.expansion.com/ahorro/2026/12/12/temperatura-debe-termostato-invierno-disparar-factura-calefaccion.html",
@@ -449,7 +458,7 @@
    "fecha": "2026-12-11T13:22:19+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211142219_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Aena subirá las tarifas un 0,45% en 2027 y el tráfico llegará a 345 millones de viajeros",
@@ -485,7 +494,7 @@
    "fecha": "2026-12-11T12:23:22+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211132322_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Comienzan las pruebas de trenes sin pasajeros en la línea Madrid-Andalucía tras las obras por Urda",
@@ -494,7 +503,7 @@
    "fecha": "2026-12-11T12:13:06+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211131306_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Noucor pacta 170 millones para la compra de Helm Pharmaceuticals y refinanciar deuda",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969891832367.jpg"
-  },
-  {
-   "titulo": "Aprobar primero, corregir después",
-   "enlace": "https://www.expansion.com/opinion/2026/12/11/aprobar-primero-corregir-despues.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T11:38:11+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969890721969.jpg"
   }
  ],
  "cambio": {
