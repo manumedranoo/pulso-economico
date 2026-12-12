@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-12T09:33:17+00:00",
+ "actualizado": "2026-12-12T11:16:12+00:00",
  "noticias": [
+  {
+   "titulo": "A qué temperatura debe estar el termostato en invierno para no disparar la factura de la calefacción",
+   "enlace": "https://www.expansion.com/ahorro/2026/12/12/temperatura-debe-termostato-invierno-disparar-factura-calefaccion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-12T10:20:23+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970708144249.jpg"
+  },
+  {
+   "titulo": "Menú de Navidad de Mercadona y El Corte Inglés 2026: platos preparados, precios y fechas para hacer los encargos",
+   "enlace": "https://www.europapress.es/economia/noticia-menu-navidad-mercadona-corte-ingles-2026-platos-preparados-precios-fechas-hacer-encargos-20261212105952.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-12T09:59:52+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261212105952_120.jpg"
+  },
+  {
+   "titulo": "Cuerpo viaja este domingo a Miami para representar al presidente del Gobierno en la Cumbre de Líderes del G20",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuerpo-viaja-domingo-miami-representar-presidente-gobierno-cumbre-lideres-g20-20261212105350.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-12T09:53:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261212105350_120.jpg"
+  },
   {
    "titulo": "FlixBus desafía el ‘statu quo’ del autobús",
    "enlace": "https://www.expansion.com/opinion/2026/12/12/flixbus-desafia-statu-quo-autobus.html",
@@ -335,15 +362,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970076443561.jpg"
   },
   {
-   "titulo": "Nvidia borra el 'rally' por el retorno de Jensen Huang y llega a tocar mínimos de más de año y medio",
-   "enlace": "https://www.europapress.es/economia/noticia-nvidia-borra-rally-retorno-jensen-huang-llega-tocar-minimos-mas-ano-medio-20261211171603.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T16:16:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211171603_120.jpg"
-  },
-  {
    "titulo": "Cuatro de cada diez empresas creen que la regularización de extranjeros ha sido positiva",
    "enlace": "https://elpais.com/economia/2026-12-11/cuatro-de-cada-diez-empresas-creen-que-la-regularizacion-de-extranjeros-ha-sido-positiva.html",
    "fuente": "Cinco Días",
@@ -522,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969890721969.jpg"
-  },
-  {
-   "titulo": "Los 27 acuerdan subir los impuestos al tabaco y gravar nuevas formas de consumo como los vapeadores",
-   "enlace": "https://www.europapress.es/economia/noticia-veintisiete-acuerdan-subir-impuestos-tabaco-gravar-nuevas-formas-consumo-vapeadores-20261211122807.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T11:28:07+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211122807_120.jpg"
-  },
-  {
-   "titulo": "Baleària prevé superar los 1.000 millones de euros de facturación, un 25% más que en 2025",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/balearia-preve-superar-los-1000-millones-de-euros-de-facturacion-un-25-mas-que-en-2025.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T11:24:13+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QMGZBJMYJFGJ3JHVFC7ATX4SI4.JPG?auth=883b5a5caec09ea3ec10439e9a054693a829e4d3c931b5baa2deb0be3f455549"
   }
  ],
  "cambio": {
