@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-12T03:36:49+00:00",
+ "actualizado": "2026-12-12T05:40:38+00:00",
  "noticias": [
+  {
+   "titulo": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
+   "enlace": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T04:45:00+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PCTS3VXUWRONTF6PDWM7N7HVDU.jpg?auth=307816f02b6157b9ca4a621ce43ba805043452f548bd53b5bd29e2aa2ec9ab13"
+  },
+  {
+   "titulo": "El negocio de decorar las viviendas de los ricos para acelerar su venta",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-12/el-negocio-de-decorar-las-viviendas-de-los-ricos-para-acelerar-su-venta.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T04:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DOPEUIUITRFQXLBOI7VESFHLLE.jpg?auth=040f062651643d7bdcd109807101050846b6d12938a8e6a830f8514ec823bba9"
+  },
+  {
+   "titulo": "Los próximos pasos del BCE",
+   "enlace": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T04:45:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Y7KVNLCXHVHHPJSEIBVALO63UI.jpg?auth=c6e99c5d5bdb2842ee641d4fe2f777399533d99953ce0d4e9c78a7260b7eaae9"
+  },
+  {
+   "titulo": "Del ferri al hipermercado: los precios mueven el nuevo turismo entre Turquía y Grecia",
+   "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-12/turismo-de-hipermercado-en-lesbos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T04:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RIFN5MBWXVDHRNBIASTEKA35CQ.jpg?auth=cd26a05ef9597c0f112551f821ff914fa52cef22e3d2a9dbc358d69657587e3c"
+  },
+  {
+   "titulo": "Los nuevos dueños de Wallapop ven un filón en la venta de coches usados",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-12/los-nuevos-duenos-de-wallapop-ven-un-filon-en-la-venta-de-coches-usados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T04:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DY65H7Z5KNDOFC2API2NDXOGA4.jpg?auth=0c09165d4c815d40c0c15d39ce8936f3850337487ba383f62522d9ad35e93796"
+  },
+  {
+   "titulo": "Netflix, Amazon y YouTube pelean por ganar la nueva ola del entretenimiento con más ‘influencers’ y deportes",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-12/netflix-amazon-y-youtube-pelean-por-ganar-la-nueva-ola-del-entretenimiento-con-mas-influencers-y-deportes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T04:45:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JVF3G3LCPNJQJDE7VIZOCVVSIY.jpg?auth=0017842fb32b43e273de61c5e251a6e6814a863fe6deb85532912fa1c1a3a8ef"
+  },
+  {
+   "titulo": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-12T04:45:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5QXRMXBVLRFNPGPGLYIM3U2V4M.jpg?auth=a757bd45b458b0a318340cec30d96d7dd2a83d11c5f8e7f020be0199f8b63e5d"
+  },
   {
    "titulo": "El Senado evita ‘in extremis’ el cierre del Gobierno en EEUU",
    "enlace": "https://www.expansion.com/economia/2026/12/12/senado-evita-in-extremis-cierre-gobierno-eeuu.html",
@@ -477,69 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/OLPC6KAPJNA25ODRIJ26RNF7GI.jpeg?auth=ba94ff1a2eebe971aeeacf70b588f0bf52539bd03f5b302e9c28a312a41f36dc"
-  },
-  {
-   "titulo": "Volkswagen aplaza su decisión sobre una nueva planta de Audi en Estados Unidos",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/11/volkswagen-aplaza-decision-sobre-nueva-planta-audi-estados-unidos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T11:06:14+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969871614018.jpg"
-  },
-  {
-   "titulo": "La UE acuerda una subida de los impuestos mínimos al tabaco",
-   "enlace": "https://www.expansion.com/fiscal/2026/12/11/ue-acuerda-subida-impuestos-minimos-tabaco.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T10:58:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965980241664.jpg"
-  },
-  {
-   "titulo": "Joseph Oughourlian, elegido personalidad francesa del año por la Cámara de Comercio de España en Francia",
-   "enlace": "https://elpais.com/economia/2026-12-11/josep-oughourlian-elegido-personalidad-francesa-del-ano-por-la-camara-de-comercio-de-espana-en-francia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T10:38:05+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5R2WDJ5PQNGF5JXZH7XF5WZW5A.JPG?auth=7d0fe6bbc850987e54beb9410a634c73dfd97f8cb76f00bebb168a9724f68bad"
-  },
-  {
-   "titulo": "Transportes licita por 846.661 euros el estudio para conectar Teruel con la alta velocidad",
-   "enlace": "https://www.europapress.es/economia/noticia-transportes-licita-846661-euros-estudio-conectar-teruel-alta-velocidad-20261211113122.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T10:31:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261211113122_120.jpg"
-  },
-  {
-   "titulo": "BNP Paribas descarta vender Cetelem tras recibir ofertas de ING y CaixaBank",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/bnp-paribas-descarta-vender-cetelem-tras-recibir-ofertas-de-ing-y-caixabank.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T10:27:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YP7Y7HOLHBLP5LCPFSU2S35A24.jpg?auth=da95430b10facb4ab2e39c5dcd717ac03f77affa50ebfa9b9650cc78c5da5c55"
-  },
-  {
-   "titulo": "El precio del Bitcoin hoy, 11 de diciembre: el Bitcoin se recupera y asciende de los 47.000 dólares",
-   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/11/precio-bitcoin-hoy-11-diciembre-bitcoin-recupera-asciende-47-000-dolares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T10:23:13+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966892479213.jpg"
-  },
-  {
-   "titulo": "Transportes analiza conectar Teruel con la línea de alta velocidad Madrid-Barcelona",
-   "enlace": "https://elpais.com/economia/2026-12-11/transportes-analiza-conectar-teruel-con-la-linea-de-alta-velocidad-madrid-barcelona.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T10:13:51+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/W5NAKNRELNA3BKIEEIHLBNTRJM.jpg?auth=b5c39f79c26f7ce953203e094e1fd02f36e70e2a4cb79e6468577e1bc0b966c3"
   }
  ],
  "cambio": {
