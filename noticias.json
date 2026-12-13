@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-13T09:53:59+00:00",
+ "actualizado": "2026-12-13T11:30:39+00:00",
  "noticias": [
+  {
+   "titulo": "Banco de España alerta del riesgo de concentración en titulizaciones al caer a 29 los bancos emisores en 2025",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-alerta-riesgo-concentracion-titulizaciones-caer-29-bancos-emisores-2025-20261213121148.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-13T11:11:48+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213121148_120.jpg"
+  },
+  {
+   "titulo": "Los convenios firmados este año recogen una subida salarial media del 3,60%, por debajo del IPC",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-convenios-firmados-ano-recogen-subida-salarial-media-360-debajo-ipc-20261213115849.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-13T10:58:49+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213115849_120.jpg"
+  },
   {
    "titulo": "El caso Gowex llega al banquillo doce años después del escándalo",
    "enlace": "https://www.expansion.com/empresas/2026/12/13/caso-gowex-llega-banquillo-doce-anos-despues-escandalo.html",
@@ -29,15 +47,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LKHJ4ALJXRG6DIHKASON5LD44M.jpg?auth=1bc9fcb46b3f1656f7a9a72bd324d604a59907ecfdef915d982bf42540c145b5"
   },
   {
-   "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
-   "enlace": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HMJJJO3HS5A6FJKOCBBBXB62VE.jpg?auth=84b416abed455aa2a3a59f92b07cad900286375c99519ca8feb716b72c4532aa"
-  },
-  {
    "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
    "enlace": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
    "fuente": "Cinco Días",
@@ -56,15 +65,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae"
   },
   {
-   "titulo": "No matarán a la gallina de los huevos de oro",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
-  },
-  {
    "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
    "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
    "fuente": "Cinco Días",
@@ -72,6 +72,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
+  },
+  {
+   "titulo": "No matarán a la gallina de los huevos de oro",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
   },
   {
    "titulo": "El modelo exportador español y el reto China 2.0",
@@ -179,7 +188,7 @@
    "fecha": "2026-12-12T09:59:52+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261212105952_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Cuerpo viaja este domingo a Miami para representar al presidente del Gobierno en la Cumbre de Líderes del G20",
@@ -188,7 +197,7 @@
    "fecha": "2026-12-12T09:53:50+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261212105350_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "FlixBus desafía el ‘statu quo’ del autobús",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/C4BRK4XOX5FD3CKADRSRVLUG5E.JPG?auth=2326eb6864737d0f515be3ef0d0263142dec802fad761bf3a3c15c72bf575c05"
-  },
-  {
-   "titulo": "Nvidia sorprende con un giro de su modelo de negocio hacia el alquiler de chips que impacta en sus cuentas",
-   "enlace": "https://elpais.com/economia/2026-12-11/nvidia-sorprende-con-un-giro-de-su-modelo-de-negocio-hacia-el-alquiler-de-chips-que-impacta-en-sus-cuentas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T15:26:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XWIQ2IPP6JLHDJL77UXL4IH6MM.jpg?auth=ad73ba885eaf920d694ef2dffc51b0ea47bec0148385d2d4d33b04cc7b952ecd"
   }
  ],
  "cambio": {
