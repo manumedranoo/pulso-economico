@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-13T11:30:39+00:00",
+ "actualizado": "2026-12-13T13:34:01+00:00",
  "noticias": [
+  {
+   "titulo": "Israel anuncia el regreso de su embajadora a España",
+   "enlace": "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-13T13:07:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969995370404.jpg"
+  },
+  {
+   "titulo": "Casi 5.000 empleos suprimidos con el nuevo ajuste en los presupuestos franceses",
+   "enlace": "https://www.expansion.com/economia/2026/12/13/5-000-empleos-suprimidos-nuevo-ajuste-presupuestos-franceses.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-13T12:04:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967728789782.jpg"
+  },
+  {
+   "titulo": "Banco de España propone cuatro indicadores para medir mejor la liquidez bancaria",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-propone-cuatro-indicadores-medir-mejor-liquidez-bancaria-20261213125955.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-13T11:59:55+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213125955_120.jpg"
+  },
+  {
+   "titulo": "El 67% de los empresarios apuesta por incentivar que se trabaje más allá de la edad legal de jubilación",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-67-empresarios-apuesta-incentivar-trabaje-mas-alla-edad-legal-jubilacion-20261213123451.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-13T11:34:51+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213123451_120.jpg"
+  },
   {
    "titulo": "Banco de España alerta del riesgo de concentración en titulizaciones al caer a 29 los bancos emisores en 2025",
    "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-alerta-riesgo-concentracion-titulizaciones-caer-29-bancos-emisores-2025-20261213121148.html",
@@ -56,6 +92,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61"
   },
   {
+   "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
+   "enlace": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HMJJJO3HS5A6FJKOCBBBXB62VE.jpg?auth=84b416abed455aa2a3a59f92b07cad900286375c99519ca8feb716b72c4532aa"
+  },
+  {
    "titulo": "España y Europa: cuarenta años de integración, crecimiento y competitividad",
    "enlace": "https://elpais.com/economia/negocios/2026-12-13/espana-y-europa-cuarenta-anos-de-integracion-crecimiento-y-competitividad.html",
    "fuente": "Cinco Días",
@@ -65,15 +110,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae"
   },
   {
-   "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
-  },
-  {
    "titulo": "No matarán a la gallina de los huevos de oro",
    "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
    "fuente": "Cinco Días",
@@ -81,6 +117,15 @@
    "seccion": "Mercados",
    "subseccion": "Materias primas",
    "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
+  },
+  {
+   "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
   },
   {
    "titulo": "El modelo exportador español y el reto China 2.0",
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970111129608.jpg"
-  },
-  {
-   "titulo": "La UE sube los impuestos mínimos al tabaco y obliga a gravar los derivados de la nicotina",
-   "enlace": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T17:32:46+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MKBFNTKGLFBK3MWATN643P4S6M.JPG?auth=5a2f812fcb7af35b2c8dc52c61154003fd197ce226da07ea66ca48265c05da74"
-  },
-  {
-   "titulo": "Los sindicatos piden al Santander reducir la cifra de afectados por el ERE en sus filiales digitales",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-11/los-sindicatos-piden-al-santander-reducir-la-cifra-de-afectados-por-el-ere-en-sus-filiales-digitales.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T17:30:06+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VEZWGNAD6BFJHZGHP4QALMKP2Q.jpg?auth=aff59127f87ee138cbb4d7654c0ce0b5d41aa2a12f854b0394af6405cfdaa0a8"
-  },
-  {
-   "titulo": "El Ibex 35 cierra la semana con una caída del 2,18%, pero logra salvar los 19.000 puntos",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-semana-caida-218-logra-salvar-19000-puntos-20261211175930.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T16:59:30+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": null
-  },
-  {
-   "titulo": "Los principales consejos de inversión de los lectores de 'Financial Times' para 2027",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/11/principales-consejos-inversion-lectores-financial-times-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T16:47:39+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970076443561.jpg"
-  },
-  {
-   "titulo": "Cuatro de cada diez empresas creen que la regularización de extranjeros ha sido positiva",
-   "enlace": "https://elpais.com/economia/2026-12-11/cuatro-de-cada-diez-empresas-creen-que-la-regularizacion-de-extranjeros-ha-sido-positiva.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-11T15:58:05+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/C4BRK4XOX5FD3CKADRSRVLUG5E.JPG?auth=2326eb6864737d0f515be3ef0d0263142dec802fad761bf3a3c15c72bf575c05"
   }
  ],
  "cambio": {
