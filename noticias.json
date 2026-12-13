@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-13T19:21:25+00:00",
+ "actualizado": "2026-12-13T21:08:51+00:00",
  "noticias": [
+  {
+   "titulo": "Tavil pone rumbo a los 200 millones de facturación tras crecer un 27%",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/13/tavil-pone-rumbo-200-millones-facturacion-crecer-27.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-13T19:48:39+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971913023605.jpg"
+  },
   {
    "titulo": "La Carrera de las Empresas congrega a 30.000 corredores en Madrid",
    "enlace": "https://www.expansion.com/deporte-negocio/2026/12/13/carrera-empresas-congrega-30-000-corredores-madrid.html",
@@ -110,15 +119,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae"
   },
   {
-   "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
-  },
-  {
    "titulo": "No matarán a la gallina de los huevos de oro",
    "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
    "fuente": "Cinco Días",
@@ -126,6 +126,15 @@
    "seccion": "Mercados",
    "subseccion": "Materias primas",
    "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
+  },
+  {
+   "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
   },
   {
    "titulo": "El modelo exportador español y el reto China 2.0",
@@ -459,24 +468,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970303756556.jpg"
-  },
-  {
-   "titulo": "El sector porcino se prepara para un segundo año consecutivo de pérdidas",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/11/sector-porcino-prepara-segundo-ano-consecutivo-perdidas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T20:54:04+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970224389134.jpg"
-  },
-  {
-   "titulo": "La lituana Biomapas adquiere la consultora científica Asphalion",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/11/lituana-biomapas-adquiere-consultora-cientifica-asphalion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11T19:32:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970175236015.jpg"
   }
  ],
  "cambio": {
