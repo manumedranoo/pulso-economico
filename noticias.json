@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-14T15:04:21+00:00",
+ "actualizado": "2026-12-14T16:48:26+00:00",
  "noticias": [
+  {
+   "titulo": "ECB selects design for new euro banknotes",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-14T16:40:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
+   "enlace": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T16:17:32+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HPBGIBDZXZFARJ37MLN6OKD65E.jpg?auth=cf9f669b7d8d89c0dd8d6c46a82cd337280ee983fa7f43e318caf4352ab21a71"
+  },
+  {
+   "titulo": "El Parlamento gallego aprueba los Presupuestos de 2027, los terceros de la legislatura",
+   "enlace": "https://www.expansion.com/galicia/2026/12/14/parlamento-gallego-aprueba-presupuestos-2027-terceros-legislatura.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T16:01:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972640511526.jpg"
+  },
+  {
+   "titulo": "El BCE respalda el nombramiento de Pablo Hernández de Cos como presidente de la institución",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-respalda-nombramiento-pablo-hernandez-cos-presidente-institucion-20261214164758.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T15:47:58+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214164758_120.jpg"
+  },
+  {
+   "titulo": "La UE empieza la agónica negociación de las cuotas de pesca en el Atlántico y el Mediterráneo para 2027",
+   "enlace": "https://elpais.com/economia/2026-12-14/la-ue-empieza-la-agonica-negociacion-de-las-cuotas-de-pesca-en-el-atlantico-y-el-mediterraneo-para-2027.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T15:09:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/S2BDB2KWLBIMXC66DCBVWJ43AQ.jpg?auth=58ebae4f1b173704318ecd0335c768778454aa1ffbc3d10f7c65d9b1c94c1cba"
+  },
   {
    "titulo": "ECB adopts opinions on appointment of its future President and two Executive Board members",
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
@@ -92,15 +137,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972533768863.jpg"
   },
   {
-   "titulo": "CCOO pide al nuevo Gobierno mantener los compromisos con Airbus y reclama más actividad de la firma en España",
-   "enlace": "https://www.europapress.es/economia/noticia-ccoo-pide-nuevo-gobierno-mantener-compromisos-airbus-reclama-mas-actividad-firma-espana-20261214134429.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T12:44:29+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214134429_120.jpg"
-  },
-  {
    "titulo": "El juicio de Gowex se cierra con un pacto con la Fiscalía 12 años después del escándalo",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-14/el-juicio-de-gowex-se-cierra-con-un-pacto-con-la-fiscalia-12-anos-despues-del-escandalo.html",
    "fuente": "Cinco Días",
@@ -144,6 +180,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972491223605.jpg"
+  },
+  {
+   "titulo": "Anthropic avisa de que el riesgo de que la IA se mejore a sí misma ya no es \"bajo\", pasa a \"incierto\"",
+   "enlace": "https://www.europapress.es/portaltic/sector/noticia-anthropic-avisa-riesgo-ia-mejore-si-misma-ya-no-pasa-incierto-20261214125208.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T11:52:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214125208_120.jpg"
   },
   {
    "titulo": "El precio del Bitcoin hoy, 14 de diciembre: el Bitcoin asciende hasta los 47.295,05 dólares",
@@ -315,15 +360,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972405242247.jpg"
-  },
-  {
-   "titulo": "Los desahucios caen un 34,4% en el tercer trimestre, hasta los 3.172, según el CGPJ",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-desahucios-caen-344-tercer-trimestre-3172-cgpj-20261214102613.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T09:26:13+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214102613_120_v2.jpg"
   },
   {
    "titulo": "Los inversores suben su apuesta por la Bolsa pese a las caídas",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "Desde el Toyota Corolla hasta el Renault Clio: el escudo europeo frente al coche híbrido no solo golpea a China",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/desde-el-toyota-corolla-hasta-el-renault-clio-el-escudo-europeo-frente-al-coche-hibrido-no-solo-golpea-a-china.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/R5S2CKBDOZPBFET6YDI3LFG24Q.jpg?auth=042ff35bd1997464d7dcf1c214bbaba6449f07d11469fcd36577f30710b58836"
-  },
-  {
-   "titulo": "La Audiencia exige a Hacienda devolver 570 millones a las grandes empresas por la reforma fiscal de Aznar",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-audiencia-exige-a-hacienda-devolver-570-millones-a-las-grandes-empresas-por-la-reforma-fiscal-de-aznar.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/INJF7WEPC5L2ZAD5GG4E4TNVKY.jpg?auth=991aa11fd6ccc99da8dbd6d5878bb8e3b3088e8ac74eec62b629ec7c274a9ec1"
-  },
-  {
-   "titulo": "España falla en llevar el conocimiento al mercado y tiene la mitad de empresas innovadoras que la UE",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/espana-falla-en-llevar-el-conocimiento-al-mercado-y-tiene-la-mitad-de-empresas-innovadoras-que-la-ue.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/O4TWVTLW5VESLHGJ3CRBQLXBNY.jpg?auth=40b0897aa5e49a70b1932a02e7f3873506ee0b253eb1c4901d736ead969a0e70"
-  },
-  {
-   "titulo": "La editorial italiana Zanichelli aterriza en España con la compra de una firma que forma tecnólogos en pequeñas ciudades",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-editorial-italiana-zanichelli-aterriza-en-espana-con-la-compra-de-una-firma-que-forma-tecnologos-en-pequenas-ciudades.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DEFWJKTHYRGTLE7FTKUQHIZAIY.jpg?auth=ef85e25427ee5b13ce91b64e66c5c903aff25e01b25e9c9cbe7a53e02bc8708f"
   }
  ],
  "cambio": {
