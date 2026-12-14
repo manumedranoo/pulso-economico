@@ -1,6 +1,150 @@
 {
- "actualizado": "2026-12-14T08:31:49+00:00",
+ "actualizado": "2026-12-14T11:00:41+00:00",
  "noticias": [
+  {
+   "titulo": "Puma se desploma en Bolsa tras empeorar sus previsiones para el año",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/puma-desploma-bolsa-empeorar-previsiones-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T10:49:38+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972453642247.jpg"
+  },
+  {
+   "titulo": "Deutsche Bank ve potencial de hasta el 16% en los principales índices mundiales",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/deutsche-bank-ve-potencial-16-principales-indices-mundiales.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T10:40:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972448062491.jpg"
+  },
+  {
+   "titulo": "Tubos Reunidos ve “positivo” el encuentro con Bruselas sobre la deuda de 150 millones de SEPI",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/tubos-reunidos-ve-positivo-el-encuentro-con-bruselas-sobre-la-deuda-de-150-millones-de-sepi.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T10:27:18+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2OFJOZIKOZFX5ODOJZ557CQRFI.jpg?auth=3fb78ce7f3174abc31c20796e615cb13a0c1c907b306656ed6beb2d4d1e554ae"
+  },
+  {
+   "titulo": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
+   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T10:23:21+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
+  },
+  {
+   "titulo": "Los supermercados se encarecen en bolsa: por qué Costco y Walmart atraen a los inversores y qué riesgo esconden",
+   "enlace": "https://www.europapress.es/economia/noticia-supermercados-encarecen-bolsa-costco-walmart-atraen-inversores-riesgo-esconden-20261214110827.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T10:08:27+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214110827_120.jpg"
+  },
+  {
+   "titulo": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T10:02:54+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214110254_120.jpg"
+  },
+  {
+   "titulo": "Jefferies se desconecta del rally de Iberdrola y Endesa",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/jefferies-desconecta-rally-iberdrola-endesa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T09:55:09+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972421099786.jpg"
+  },
+  {
+   "titulo": "El Gobierno en funciones aprueba mañana la subida de las pensiones para 2027",
+   "enlace": "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T09:38:39+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972411187756.jpg"
+  },
+  {
+   "titulo": "Las mejores carteras esquivan las turbulencias",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/mejores-carteras-esquivan-turbulencias.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T09:28:59+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972405242247.jpg"
+  },
+  {
+   "titulo": "Los desahucios caen un 34,4% en el tercer trimestre, hasta los 3.172, según el CGPJ",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-desahucios-caen-344-tercer-trimestre-3172-cgpj-20261214102613.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T09:26:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214102613_120_v2.jpg"
+  },
+  {
+   "titulo": "Los inversores suben su apuesta por la Bolsa pese a las caídas",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/inversores-suben-apuesta-bolsa-pese-caidas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T09:17:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972398119776.jpg"
+  },
+  {
+   "titulo": "Logista compra el negocio de transporte aéreo y marítimo de Sesé",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/logista-compra-el-negocio-de-transporte-aereo-y-maritimo-de-sese.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T09:10:06+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UU6ZVVXO5VBVHHCMWHKDUJQU6Y.jpg?auth=4923a675c70e3a15d8ac248d4a53c1ace6fb55c33dec97ddc9e17e2628d4942e"
+  },
+  {
+   "titulo": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
+   "enlace": "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T08:57:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972386162491.jpg"
+  },
+  {
+   "titulo": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+   "enlace": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T08:52:32+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5QTKDG7XRRCOXL7OAP5WMYDAA4.jpg?auth=8857cda1d1adf349542455bea555dd4fedcc0ec3f6706a5085755ffd5ae7c6f2"
+  },
+  {
+   "titulo": "BP vende su negocio en el mar del Norte a Serica Energy por hasta 3.338 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/bp-vende-su-negocio-en-el-mar-del-norte-a-serica-energy-por-hasta-3338-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T08:34:47+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PONJVCCOXRHDDH5ZHTHJCJU27E.jpg?auth=ae4caed4b0dd8e96a085536c9bb64cc97f738a6951be921329da08c9676ee18e"
+  },
+  {
+   "titulo": "El Ibex sube un 0,2% en la apertura y se sitúa en los 19.083 puntos, con el crudo al alza",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-sube-02-apertura-situa-19083-puntos-crudo-alza-20261214092834.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T08:28:34+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214092834_120.jpg"
+  },
   {
    "titulo": "Último día para cobrar el dividendo de Unicaja",
    "enlace": "https://www.expansion.com/mercados/2026/12/14/ultimo-dia-cobrar-dividendo-unicaja.html",
@@ -20,6 +164,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/XXTFAEPMQ5AP3KTZCZYJCDIGFE.png?auth=f562422265f60263996cb0735b570dbed83261d30b0c296a54da9993d07a337d"
   },
   {
+   "titulo": "El precio del petróleo Brent rebota tras llegar a bajar de 83 dólares por primera vez desde agosto",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-precio-petroleo-brent-rebota-llegar-bajar-83-dolares-primera-vez-agosto-20261214090744.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T08:07:44+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214090744_120.jpg"
+  },
+  {
    "titulo": "Logista compra a Sesé su negocio de transporte aéreo y marítimo",
    "enlace": "https://www.expansion.com/empresas/transporte/2026/12/14/logista-compra-sese-negocio-transporte-aereo-maritimo.html",
    "fuente": "Expansión",
@@ -29,6 +182,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972353343440.jpg"
   },
   {
+   "titulo": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
+   "enlace": "https://www.europapress.es/economia/noticia-telefonica-socios-evaluan-apelar-veto-reino-unido-compra-netomnia-2395-millones-20261214085935.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T07:59:35+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214085935_120.jpg"
+  },
+  {
    "titulo": "Los bajistas elevan la presión sobre las Socimis del Ibex",
    "enlace": "https://www.expansion.com/mercados/2026/12/14/bajistas-elevan-presion-sobre-socimis-ibex.html",
    "fuente": "Expansión",
@@ -36,6 +198,15 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972343951751.jpg"
+  },
+  {
+   "titulo": "Muface habilita la expedición electrónica de partes médicos a través del repositorio 'eParteIT'",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-muface-habilita-expedicion-electronica-partes-medicos-traves-repositorio-eparteit-20261214084153.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T07:41:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214084153_120.jpg"
   },
   {
    "titulo": "El regulador británico confirma la prohibición de que Telefónica adquiera Netomnia",
@@ -99,6 +270,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WWXZDJQ2YZCTDDI65IQP4JXLB4.jpg?auth=e8d0d0ef26c45160a87c05ab2d4dcb394e02470ab62eb9bb2db2456fc1aad88c"
+  },
+  {
+   "titulo": "Caída oficial de los mitos bancarios",
+   "enlace": "https://elpais.com/economia/2026-12-14/caida-oficial-de-los-mitos-bancarios.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/73LZUSQSRBB67DGWRKCSTPJRHI.jpg?auth=81baa46c68f30f06af46fc05c00b47254e5d7b0b16a94ca620b2f9815179deeb"
   },
   {
    "titulo": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
@@ -353,33 +533,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967728789782.jpg"
   },
   {
-   "titulo": "Banco de España propone cuatro indicadores para medir mejor la liquidez bancaria",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-propone-cuatro-indicadores-medir-mejor-liquidez-bancaria-20261213125955.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T11:59:55+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213125955_120.jpg"
-  },
-  {
-   "titulo": "El 67% de los empresarios apuesta por incentivar que se trabaje más allá de la edad legal de jubilación",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-67-empresarios-apuesta-incentivar-trabaje-mas-alla-edad-legal-jubilacion-20261213123451.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T11:34:51+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213123451_120.jpg"
-  },
-  {
-   "titulo": "Banco de España alerta del riesgo de concentración en titulizaciones al caer a 29 los bancos emisores en 2025",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-alerta-riesgo-concentracion-titulizaciones-caer-29-bancos-emisores-2025-20261213121148.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T11:11:48+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213121148_120.jpg"
-  },
-  {
    "titulo": "Los convenios firmados este año recogen una subida salarial media del 3,60%, por debajo del IPC",
    "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-convenios-firmados-ano-recogen-subida-salarial-media-360-debajo-ipc-20261213115849.html",
    "fuente": "Europa Press",
@@ -387,159 +540,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261213115849_120.jpg"
-  },
-  {
-   "titulo": "El caso Gowex llega al banquillo doce años después del escándalo",
-   "enlace": "https://www.expansion.com/empresas/2026/12/13/caso-gowex-llega-banquillo-doce-anos-despues-escandalo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T09:30:50+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971542469034.jpg"
-  },
-  {
-   "titulo": "La Seguridad Social lo confirma: los años trabajados en otro país de la Unión Europea cuentan para la pensión de jubilación en España",
-   "enlace": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T08:04:35+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971490629608.jpg"
-  },
-  {
-   "titulo": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
-   "enlace": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LKHJ4ALJXRG6DIHKASON5LD44M.jpg?auth=1bc9fcb46b3f1656f7a9a72bd324d604a59907ecfdef915d982bf42540c145b5"
-  },
-  {
-   "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-   "enlace": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61"
-  },
-  {
-   "titulo": "España y Europa: cuarenta años de integración, crecimiento y competitividad",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/espana-y-europa-cuarenta-anos-de-integracion-crecimiento-y-competitividad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae"
-  },
-  {
-   "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
-  },
-  {
-   "titulo": "No matarán a la gallina de los huevos de oro",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
-  },
-  {
-   "titulo": "El modelo exportador español y el reto China 2.0",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-modelo-exportador-espanol-y-el-reto-china-20.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6RL5EHOAVFK6RKOVIKGS6SNWFE.jpg?auth=7f14909bc7a89527d30e412202bf6accb501d1b469713ed67a735f5c793439ee"
-  },
-  {
-   "titulo": "Regalos para todos",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/regalos-para-todos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/I7BEHCJMMREWVMNPTVJFOQJMZM.jpg?auth=2033f31b1401541007fd17a1aebbdcb6f15572b9c2762e73748839e69a3e055b"
-  },
-  {
-   "titulo": "Oriente Próximo, la Fed y El Niño moldean la economía de Latinoamérica",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/oriente-proximo-la-fed-y-el-nino-moldean-la-economia-de-latinoamerica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6UOB6ICC4NP3THMB24CBEBUWYI.jpg?auth=bb1ac5ef0f0c832282c7f691a40dbab509dccf8b0c3bacc69025a1a4d8c621b1"
-  },
-  {
-   "titulo": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QG2K7ABGIZADTA22GPYA3HWS6U.jpg?auth=fc2fcdddac6acd6ee604a8205d9d6693a5f713454cff3f86c6fa1c26375c6ca8"
-  },
-  {
-   "titulo": "Cómo afectan unos tipos de interés más altos al inversor minorista",
-   "enlace": "https://www.expansion.com/mercados/2026/12/12/afectan-tipos-interes-altos-inversor-minorista.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-12T18:16:22+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970993756000.jpg"
-  },
-  {
-   "titulo": "Las pequeñas capitales lideran ya el crecimiento del precio del alquiler",
-   "enlace": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-12T18:15:27+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970993158833.jpg"
-  },
-  {
-   "titulo": "Los mejores móviles del año en la gama 'ultra alta'",
-   "enlace": "https://www.expansion.com/tecnologia/2026/12/12/mejores-moviles-ano-gama-ultra-alta.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-12T18:05:28+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970987144249.png"
-  },
-  {
-   "titulo": "Wizz Air y Jet2 se suman a Ryanair y alertan de una filtración de datos de pasajeros",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-12/wizz-air-y-jet2-se-suman-a-ryanair-y-alertan-de-una-filtracion-de-datos-de-pasajeros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T16:52:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BVSG6VTDVFEWZMNEAXUAL3SKUM.jpg?auth=d7b2d663ec0e8467d17456d464c56b6f85fbdc3a7589b953a7e8a32c31cad241"
-  },
-  {
-   "titulo": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T16:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4BWK7F3ANNHMPG5YTPN7VSJUZ4.jpg?auth=e19055330ccff37b81fe04e26a70934b5eb5950ae2c7d515dc8670eed2d392cd"
-  },
-  {
-   "titulo": "HM Hospitales alerta del robo de datos de sus pacientes",
-   "enlace": "https://www.expansion.com/empresas/2026/12/12/hm-hospitales-alerta-robo-datos-pacientes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-12T14:52:55+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970871647226.jpg"
   }
  ],
  "cambio": {
