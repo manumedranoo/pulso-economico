@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-14T18:31:08+00:00",
+ "actualizado": "2026-12-14T20:31:43+00:00",
  "noticias": [
+  {
+   "titulo": "TGT entró en pérdidas en su último ejercicio como empresa familiar",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/14/tgt-entro-perdidas-ultimo-ejercicio-empresa-familiar.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T20:17:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972794161009.jpg"
+  },
+  {
+   "titulo": "Buffett incluye en el testamento a varios empleados",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/buffett-incluye-testamento-empleados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T20:05:44+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963135175086.jpg"
+  },
+  {
+   "titulo": "McDonald’s, Burger King y Alsea subirán salarios un 16%",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/14/mcdonald-s-burger-king-alsea-subiran-salarios-16.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T19:54:03+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972780386277.jpg"
+  },
+  {
+   "titulo": "Anthropic se dispara a máximos históricos en Bolsa tras recibir unas previsiones de sus bancos de más de 900.000 millones en ingresos",
+   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T19:27:01+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
+  },
+  {
+   "titulo": "José María López de Letona presidirá del Círculo de Empresarios hasta 2030",
+   "enlace": "https://www.expansion.com/economia/2026/12/14/jose-maria-lopez-letona-presidira-circulo-empresarios-2030.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T19:25:46+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972763387756.jpg"
+  },
+  {
+   "titulo": "Badebles compra dos edificios de oficinas en el área de Barcelona",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/14/badebles-compra-dos-edificios-oficinas-area-barcelona.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T19:08:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972752745100.png"
+  },
+  {
+   "titulo": "Santander ficha en HSBC al nuevo responsable de banca minorista en Reino Unido",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/14/santander-ficha-hsbc-nuevo-responsable-banca-minorista-reino-unido.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T19:00:30+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972748257776.jpg"
+  },
+  {
+   "titulo": "Telefónica se adjudica los derechos de emisión de la Segunda División de fútbol hasta 2032 por 175 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/telefonica-se-adjudica-los-derechos-de-emision-de-la-segunda-division-de-futbol-hasta-2032-por-175-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T18:28:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AODDOYH4IJP7VBZAYN47B2J7GQ.jpg?auth=f3d41283967a016074ce889fc7ed39d0684e904ef3d53559a40f40d1c871ea21"
+  },
   {
    "titulo": "La IA y las redes de nueva generación catapultan a HPE, que factura 46.700 millones de dólares en 2026",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-ia-y-las-redes-de-nueva-generacion-catapultan-a-hpe-que-factura-46700-millones-de-dolares-en-2026.html",
@@ -27,6 +99,15 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/30/17933168361320.jpg"
+  },
+  {
+   "titulo": "Cuerpo defiende en el G20 que España va camino de ser, por tercer año, la gran economía avanzada que más crece",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuerpo-defiende-g20-espana-va-camino-ser-tercer-ano-gran-economia-avanzada-mas-crece-20261214190003.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T18:00:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214190003_120.jpg"
   },
   {
    "titulo": "Así será el nuevo diseño de los billetes de euro",
@@ -101,13 +182,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TIPXRZ246JFBBFABWR3JWYSI2E.jpg?auth=04695d5c0943f48db303f573c5b4d960bbc4435b184517d5a3ae5896081b9eb8"
   },
   {
-   "titulo": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
-   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T17:02:36+00:00",
-   "seccion": "Internacional",
+   "titulo": "Xi Jinping defiende en el G20 que la forma correcta de abordar los desequilibrios no es imponer restricciones",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-xi-jinping-defiende-g20-forma-correcta-abordar-desequilibrios-no-imponer-restricciones-20261214180247.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T17:02:47+00:00",
+   "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214180247_120.jpg"
   },
   {
    "titulo": "Nuevos billetes de euro confirmados por el BCE: así es el diseño final que llegará a tu cartera",
@@ -326,15 +407,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972491223605.jpg"
   },
   {
-   "titulo": "Anthropic avisa de que el riesgo de que la IA se mejore a sí misma ya no es \"bajo\", pasa a \"incierto\"",
-   "enlace": "https://www.europapress.es/portaltic/sector/noticia-anthropic-avisa-riesgo-ia-mejore-si-misma-ya-no-pasa-incierto-20261214125208.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T11:52:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214125208_120.jpg"
-  },
-  {
    "titulo": "El precio del Bitcoin hoy, 14 de diciembre: el Bitcoin asciende hasta los 47.295,05 dólares",
    "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/14/precio-bitcoin-hoy-14-diciembre-bitcoin-asciende-47-295-05-dolares.html",
    "fuente": "Expansión",
@@ -468,78 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972421099786.jpg"
-  },
-  {
-   "titulo": "El Gobierno en funciones aprueba mañana la subida de las pensiones para 2027",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T09:38:39+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972411187756.jpg"
-  },
-  {
-   "titulo": "Las mejores carteras esquivan las turbulencias",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/mejores-carteras-esquivan-turbulencias.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T09:28:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972405242247.jpg"
-  },
-  {
-   "titulo": "Los inversores suben su apuesta por la Bolsa pese a las caídas",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/inversores-suben-apuesta-bolsa-pese-caidas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T09:17:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972398119776.jpg"
-  },
-  {
-   "titulo": "Logista compra el negocio de transporte aéreo y marítimo de Sesé",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/logista-compra-el-negocio-de-transporte-aereo-y-maritimo-de-sese.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T09:10:06+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UU6ZVVXO5VBVHHCMWHKDUJQU6Y.jpg?auth=4923a675c70e3a15d8ac248d4a53c1ace6fb55c33dec97ddc9e17e2628d4942e"
-  },
-  {
-   "titulo": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T08:57:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972386162491.jpg"
-  },
-  {
-   "titulo": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-   "enlace": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T08:52:32+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5QTKDG7XRRCOXL7OAP5WMYDAA4.jpg?auth=8857cda1d1adf349542455bea555dd4fedcc0ec3f6706a5085755ffd5ae7c6f2"
-  },
-  {
-   "titulo": "BP vende su negocio en el mar del Norte a Serica Energy por hasta 3.338 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/bp-vende-su-negocio-en-el-mar-del-norte-a-serica-energy-por-hasta-3338-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T08:34:47+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PONJVCCOXRHDDH5ZHTHJCJU27E.jpg?auth=ae4caed4b0dd8e96a085536c9bb64cc97f738a6951be921329da08c9676ee18e"
-  },
-  {
-   "titulo": "Último día para cobrar el dividendo de Unicaja",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/ultimo-dia-cobrar-dividendo-unicaja.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T08:22:24+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972365370895.jpg"
   }
  ],
  "cambio": {
