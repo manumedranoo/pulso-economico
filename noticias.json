@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-14T20:31:43+00:00",
+ "actualizado": "2026-12-14T22:18:49+00:00",
  "noticias": [
+  {
+   "titulo": "Redsys detecta un ciberataque en 'Black Friday' que se salda con el robo de datos de 500.000 tarjetas",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-redsys-detecta-ciberataque-black-friday-salda-robo-datos-500000-tarjeta-20261214224053.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T21:40:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214224053_120.jpg"
+  },
+  {
+   "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
+   "enlace": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T20:38:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YVZ5Z22YIVFGZAHKHUO7RP26YY.png?auth=8a580f925fb0405839166ce13b955edf8d266d7dc98e06edc96545595efac3aa"
+  },
   {
    "titulo": "TGT entró en pérdidas en su último ejercicio como empresa familiar",
    "enlace": "https://www.expansion.com/catalunya/2026/12/14/tgt-entro-perdidas-ultimo-ejercicio-empresa-familiar.html",
@@ -479,15 +497,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214122307_120.jpg"
   },
   {
-   "titulo": "Revolut abrirá oficina en Madrid en el primer semestre de 2027",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-revolut-abrira-oficina-madrid-primer-semestre-2027-20261214121706.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T11:17:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214121706_120.jpg"
-  },
-  {
    "titulo": "Los desahucios por alquiler caen un 41%, pero siguen representando dos de cada tres lanzamientos",
    "enlace": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html",
    "fuente": "Cinco Días",
@@ -524,22 +533,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/2OFJOZIKOZFX5ODOJZ557CQRFI.jpg?auth=3fb78ce7f3174abc31c20796e615cb13a0c1c907b306656ed6beb2d4d1e554ae"
   },
   {
-   "titulo": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
+   "titulo": "El Gobierno aprobará este martes la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
    "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-14T10:02:54+00:00",
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214110254_120.jpg"
-  },
-  {
-   "titulo": "Jefferies se desconecta del rally de Iberdrola y Endesa",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/jefferies-desconecta-rally-iberdrola-endesa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T09:55:09+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972421099786.jpg"
   }
  ],
  "cambio": {
