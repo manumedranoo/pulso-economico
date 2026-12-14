@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-14T05:59:38+00:00",
+ "actualizado": "2026-12-14T08:31:49+00:00",
  "noticias": [
+  {
+   "titulo": "Último día para cobrar el dividendo de Unicaja",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/ultimo-dia-cobrar-dividendo-unicaja.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T08:22:24+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972365370895.jpg"
+  },
+  {
+   "titulo": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T08:10:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XXTFAEPMQ5AP3KTZCZYJCDIGFE.png?auth=f562422265f60263996cb0735b570dbed83261d30b0c296a54da9993d07a337d"
+  },
+  {
+   "titulo": "Logista compra a Sesé su negocio de transporte aéreo y marítimo",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/14/logista-compra-sese-negocio-transporte-aereo-maritimo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T08:02:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972353343440.jpg"
+  },
+  {
+   "titulo": "Los bajistas elevan la presión sobre las Socimis del Ibex",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/bajistas-elevan-presion-sobre-socimis-ibex.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T07:46:38+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972343951751.jpg"
+  },
+  {
+   "titulo": "El regulador británico confirma la prohibición de que Telefónica adquiera Netomnia",
+   "enlace": "https://www.expansion.com/empresas/2026/12/14/regulador-britanico-confirma-prohibicion-telefonica-adquiera-netomnia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T07:33:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972336354893.jpg"
+  },
+  {
+   "titulo": "Whatsapp, Instagram y Facebook (Meta) sufren caídas durante horas que afectan a miles de usuarios",
+   "enlace": "https://www.europapress.es/economia/noticia-whatsapp-instagram-facebook-meta-sufren-caidas-horas-afectan-miles-usuarios-20261214083315.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T07:33:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214083315_120_v2.jpg"
+  },
+  {
+   "titulo": "La cesta de la compra de Navidad, en máximos: qué alimentos han subido más este año y cuáles dan un respiro",
+   "enlace": "https://www.expansion.com/economia/2026/12/14/cesta-compra-navidad-maximos-alimentos-han-subido-ano-dan-respiro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T07:10:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972322293392.jpg"
+  },
+  {
+   "titulo": "¿En qué valores invierto en la recta final del año?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/valores-invierto-recta-final-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T06:45:43+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972307261009.jpg"
+  },
   {
    "titulo": "La explosión de la burbuja de los chips destruye más de siete billones de valor de mercado",
    "enlace": "https://elpais.com/economia/2026-12-14/la-explosion-de-la-burbuja-de-los-chips-destruye-mas-de-siete-billones-de-valor-de-mercado.html",
@@ -20,13 +92,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d"
   },
   {
-   "titulo": "Caída oficial de los mitos bancarios",
-   "enlace": "https://elpais.com/economia/2026-12-14/caida-oficial-de-los-mitos-bancarios.html",
+   "titulo": "Alemania se prepara para sentenciar el ‘caso Wirecard’, el mayor juicio financiero de su historia",
+   "enlace": "https://elpais.com/economia/2026-12-14/alemania-se-prepara-para-sentenciar-el-caso-wirecard-el-mayor-juicio-financiero-de-su-historia.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-14T04:30:01+00:00",
-   "seccion": "España",
+   "seccion": "Internacional",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/73LZUSQSRBB67DGWRKCSTPJRHI.jpg?auth=81baa46c68f30f06af46fc05c00b47254e5d7b0b16a94ca620b2f9815179deeb"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WWXZDJQ2YZCTDDI65IQP4JXLB4.jpg?auth=e8d0d0ef26c45160a87c05ab2d4dcb394e02470ab62eb9bb2db2456fc1aad88c"
   },
   {
    "titulo": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
@@ -344,13 +416,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LKHJ4ALJXRG6DIHKASON5LD44M.jpg?auth=1bc9fcb46b3f1656f7a9a72bd324d604a59907ecfdef915d982bf42540c145b5"
   },
   {
-   "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
-   "enlace": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
+   "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+   "enlace": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-13T04:30:01+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HMJJJO3HS5A6FJKOCBBBXB62VE.jpg?auth=84b416abed455aa2a3a59f92b07cad900286375c99519ca8feb716b72c4532aa"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61"
   },
   {
    "titulo": "España y Europa: cuarenta años de integración, crecimiento y competitividad",
@@ -362,15 +434,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae"
   },
   {
-   "titulo": "No matarán a la gallina de los huevos de oro",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
-  },
-  {
    "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
    "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
    "fuente": "Cinco Días",
@@ -378,6 +441,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
+  },
+  {
+   "titulo": "No matarán a la gallina de los huevos de oro",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
   },
   {
    "titulo": "El modelo exportador español y el reto China 2.0",
@@ -468,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970871647226.jpg"
-  },
-  {
-   "titulo": "A qué temperatura debe estar el termostato en invierno para no disparar la factura de la calefacción",
-   "enlace": "https://www.expansion.com/ahorro/2026/12/12/temperatura-debe-termostato-invierno-disparar-factura-calefaccion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-12T10:20:23+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970708144249.jpg"
-  },
-  {
-   "titulo": "Menú de Navidad de Mercadona y El Corte Inglés 2026: platos preparados, precios y fechas para hacer los encargos",
-   "enlace": "https://www.europapress.es/economia/noticia-menu-navidad-mercadona-corte-ingles-2026-platos-preparados-precios-fechas-hacer-encargos-20261212105952.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-12T09:59:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Cuerpo viaja este domingo a Miami para representar al presidente del Gobierno en la Cumbre de Líderes del G20",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuerpo-viaja-domingo-miami-representar-presidente-gobierno-cumbre-lideres-g20-20261212105350.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-12T09:53:50+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "FlixBus desafía el ‘statu quo’ del autobús",
-   "enlace": "https://www.expansion.com/opinion/2026/12/12/flixbus-desafia-statu-quo-autobus.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-12T09:11:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970666677186.jpg"
-  },
-  {
-   "titulo": "Secuoya rastrea Europa para invertir en productoras",
-   "enlace": "https://www.expansion.com/empresas/2026/12/12/secuoya-rastrea-europa-invertir-productoras.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-12T08:58:11+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970658847226.jpg"
   }
  ],
  "cambio": {
