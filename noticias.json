@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-14T00:08:36+00:00",
+ "actualizado": "2026-12-14T01:51:10+00:00",
  "noticias": [
+  {
+   "titulo": "Antolin ultima con los bonistas el pacto para sellar su reestructuración",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/14/antolin-ultima-bonistas-pacto-sellar-reestructuracion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T00:44:12+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972090443460.jpg"
+  },
+  {
+   "titulo": "Dimas Gimeno lanza una ronda de 30 millones de euros para hacer crecer Wow",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/14/dimas-gimeno-lanza-ronda-30-millones-euros-crecer-wow.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T00:31:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972082919776.jpg"
+  },
+  {
+   "titulo": "Suiza emerge también como refugio en Bolsa frente a la IA",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/suiza-emerge-tambien-refugio-bolsa-frente-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T00:25:35+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972079266898.jpg"
+  },
+  {
+   "titulo": "Trump acoge el G20 aspirando a impulsar la IA y la energía barata",
+   "enlace": "https://www.expansion.com/economia/2026/12/14/trump-acoge-g20-aspirando-impulsar-ia-energia-barata.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T00:23:35+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972078094529.jpg"
+  },
+  {
+   "titulo": "Anthropic espera hoy una avalancha de recomendaciones de la banca de inversión",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/anthropic-espera-hoy-avalancha-recomendaciones-banca-inversion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T00:21:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/27/17931240736893.jpg"
+  },
+  {
+   "titulo": "La banca reactiva los depósitos exprés antes de la reunión del BCE",
+   "enlace": "https://www.expansion.com/inversion/2026/12/14/banca-reactiva-depositos-expres-reunion-bce.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T00:14:18+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/06/17939710229957.jpg"
+  },
+  {
+   "titulo": "Los cinco estrellas disparan la inversión hotelera a 5.000 millones",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/14/cinco-estrellas-disparan-inversion-hotelera-5-000-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T00:13:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972072121940.jpg"
+  },
   {
    "titulo": "Tesla, Puig, Indra, Moeve y Rio Tinto hacen de 2026 el año de las fusiones frustradas",
    "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/14/tesla-puig-indra-moeve-rio-tinto-2026-ano-fusiones-frustradas.html",
@@ -182,15 +245,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LKHJ4ALJXRG6DIHKASON5LD44M.jpg?auth=1bc9fcb46b3f1656f7a9a72bd324d604a59907ecfdef915d982bf42540c145b5"
   },
   {
-   "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-   "enlace": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61"
-  },
-  {
    "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
    "enlace": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
    "fuente": "Cinco Días",
@@ -198,6 +252,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/HMJJJO3HS5A6FJKOCBBBXB62VE.jpg?auth=84b416abed455aa2a3a59f92b07cad900286375c99519ca8feb716b72c4532aa"
+  },
+  {
+   "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+   "enlace": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61"
   },
   {
    "titulo": "España y Europa: cuarenta años de integración, crecimiento y competitividad",
@@ -209,15 +272,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae"
   },
   {
-   "titulo": "No matarán a la gallina de los huevos de oro",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
-  },
-  {
    "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
    "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
    "fuente": "Cinco Días",
@@ -225,6 +279,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
+  },
+  {
+   "titulo": "No matarán a la gallina de los huevos de oro",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
   },
   {
    "titulo": "El modelo exportador español y el reto China 2.0",
