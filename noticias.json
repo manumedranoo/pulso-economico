@@ -1,6 +1,105 @@
 {
- "actualizado": "2026-12-14T12:52:47+00:00",
+ "actualizado": "2026-12-14T15:04:21+00:00",
  "noticias": [
+  {
+   "titulo": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-14T15:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
+   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T14:59:53+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
+  },
+  {
+   "titulo": "Las gestoras Bridgepoint y Partners venden al grupo británico JT Crop el negocio de herbicidas de Rovensa por 300 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/las-gestoras-bridgepoint-y-partners-venden-al-grupo-britanico-jt-crop-el-negocio-de-herbicidas-de-rovensa-por-300-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T14:47:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LSXXAT5M6VDB5N6MNOLMEAJJAI.webp?auth=f2c9cfb6e7309556245d66e1413d59892cbffef090596dcee3d6e5ccf6cc3b49"
+  },
+  {
+   "titulo": "El presidente de Mango mantiene que Jonathan Andic estaba de acuerdo con crear la fundación",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/14/presidente-mango-mantiene-jonathan-andic-acuerdo-crear-fundacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T14:43:17+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972593823605.jpg"
+  },
+  {
+   "titulo": "Los acusados por la estafa de Gowex acuerdan con la Fiscalía una reducción de las penas",
+   "enlace": "https://www.expansion.com/empresas/2026/12/14/acusados-estafa-gowex-acuerdan-fiscalia-reduccion-penas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T14:15:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972577421713.jpg"
+  },
+  {
+   "titulo": "David Lisnard, el defensor radical del libre mercado que se enfrenta a marine Le Pen en Francia",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/14/david-lisnard-defensor-radical-libre-mercado-enfrenta-marine-le-pen-francia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T14:02:28+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972569345100.jpg"
+  },
+  {
+   "titulo": "Aena capta viajeros del tren tras el siniestro de Urda en un arranque frío de la temporada de invierno",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/aena-capta-viajeros-del-tren-tras-el-siniestro-de-urda-en-un-arranque-frio-de-la-temporada-de-invierno.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T13:25:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NITPLRZDQVKCVBW5WPH7SYZ6QY.jpg?auth=e04d996473d24d82f09705ebb9e8761a07246b4e0b6c7cdb0712473c6159b3a3"
+  },
+  {
+   "titulo": "La Seguridad Social lo confirma: si tienes meses sin cotizar, los rellena con la base mínima al calcular tu pensión de jubilación",
+   "enlace": "https://www.expansion.com/economia/2026/12/14/seguridad-social-confirma-tienes-meses-cotizar-rellena-base-minima-calcular-pension-jubilacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T13:07:34+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972536477186.jpg"
+  },
+  {
+   "titulo": "Bridgepoint y Partners venden el negocio de fertilizantes de Rovensa por 300 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/14/bridgepoint-partners-venden-negocio-fertilizantes-rovensa-300-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T13:04:24+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972534427292.png"
+  },
+  {
+   "titulo": "SanJose se adjudica la primera fase del centro de datos de Alto Infrastructure de Granada",
+   "enlace": "https://www.expansion.com/galicia/2026/12/14/sanjose-adjudica-primera-fase-centro-datos-alto-infrastructure-granada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T13:03:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972533768863.jpg"
+  },
+  {
+   "titulo": "CCOO pide al nuevo Gobierno mantener los compromisos con Airbus y reclama más actividad de la firma en España",
+   "enlace": "https://www.europapress.es/economia/noticia-ccoo-pide-nuevo-gobierno-mantener-compromisos-airbus-reclama-mas-actividad-firma-espana-20261214134429.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T12:44:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214134429_120.jpg"
+  },
   {
    "titulo": "El juicio de Gowex se cierra con un pacto con la Fiscalía 12 años después del escándalo",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-14/el-juicio-de-gowex-se-cierra-con-un-pacto-con-la-fiscalia-12-anos-despues-del-escandalo.html",
@@ -173,15 +272,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/2OFJOZIKOZFX5ODOJZ557CQRFI.jpg?auth=3fb78ce7f3174abc31c20796e615cb13a0c1c907b306656ed6beb2d4d1e554ae"
   },
   {
-   "titulo": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
-   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T10:23:21+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
-  },
-  {
    "titulo": "Los supermercados se encarecen en bolsa: por qué Costco y Walmart atraen a los inversores y qué riesgo esconden",
    "enlace": "https://www.europapress.es/economia/noticia-supermercados-encarecen-bolsa-costco-walmart-atraen-inversores-riesgo-esconden-20261214110827.html",
    "fuente": "Europa Press",
@@ -317,15 +407,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972343951751.jpg"
   },
   {
-   "titulo": "Muface habilita la expedición electrónica de partes médicos a través del repositorio 'eParteIT'",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-muface-habilita-expedicion-electronica-partes-medicos-traves-repositorio-eparteit-20261214084153.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T07:41:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214084153_120.jpg"
-  },
-  {
    "titulo": "El regulador británico confirma la prohibición de que Telefónica adquiera Netomnia",
    "enlace": "https://www.expansion.com/empresas/2026/12/14/regulador-britanico-confirma-prohibicion-telefonica-adquiera-netomnia.html",
    "fuente": "Expansión",
@@ -380,15 +461,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d"
   },
   {
-   "titulo": "Alemania se prepara para sentenciar el ‘caso Wirecard’, el mayor juicio financiero de su historia",
-   "enlace": "https://elpais.com/economia/2026-12-14/alemania-se-prepara-para-sentenciar-el-caso-wirecard-el-mayor-juicio-financiero-de-su-historia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:30:01+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WWXZDJQ2YZCTDDI65IQP4JXLB4.jpg?auth=e8d0d0ef26c45160a87c05ab2d4dcb394e02470ab62eb9bb2db2456fc1aad88c"
-  },
-  {
    "titulo": "Caída oficial de los mitos bancarios",
    "enlace": "https://elpais.com/economia/2026-12-14/caida-oficial-de-los-mitos-bancarios.html",
    "fuente": "Cinco Días",
@@ -396,6 +468,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/73LZUSQSRBB67DGWRKCSTPJRHI.jpg?auth=81baa46c68f30f06af46fc05c00b47254e5d7b0b16a94ca620b2f9815179deeb"
+  },
+  {
+   "titulo": "Alemania se prepara para sentenciar el ‘caso Wirecard’, el mayor juicio financiero de su historia",
+   "enlace": "https://elpais.com/economia/2026-12-14/alemania-se-prepara-para-sentenciar-el-caso-wirecard-el-mayor-juicio-financiero-de-su-historia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:30:01+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WWXZDJQ2YZCTDDI65IQP4JXLB4.jpg?auth=e8d0d0ef26c45160a87c05ab2d4dcb394e02470ab62eb9bb2db2456fc1aad88c"
   },
   {
    "titulo": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
@@ -459,116 +540,35 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/DEFWJKTHYRGTLE7FTKUQHIZAIY.jpg?auth=ef85e25427ee5b13ce91b64e66c5c903aff25e01b25e9c9cbe7a53e02bc8708f"
-  },
-  {
-   "titulo": "Árima, la socimi española de la familia multimillonaria Safra, prevé desembarcar en Londres y Barcelona",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/arima-la-socimi-espanola-de-la-familia-multimillonaria-safra-preve-desembarcar-en-londres-y-barcelona.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6DMQBORA5ZHWDDIUHFXFIRMLEM.jpg?auth=ad14018693601e2ecd20d9308f702062a0000f896c73690210c929939b62cff2"
-  },
-  {
-   "titulo": "Antolin ultima con los bonistas el pacto para sellar su reestructuración",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/14/antolin-ultima-bonistas-pacto-sellar-reestructuracion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:44:12+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972090443460.jpg"
-  },
-  {
-   "titulo": "Dimas Gimeno lanza una ronda de 30 millones de euros para hacer crecer Wow",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/14/dimas-gimeno-lanza-ronda-30-millones-euros-crecer-wow.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:31:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972082919776.jpg"
-  },
-  {
-   "titulo": "Suiza emerge también como refugio en Bolsa frente a la IA",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/suiza-emerge-tambien-refugio-bolsa-frente-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:25:35+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972079266898.jpg"
-  },
-  {
-   "titulo": "Trump acoge el G20 aspirando a impulsar la IA y la energía barata",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/trump-acoge-g20-aspirando-impulsar-ia-energia-barata.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:23:35+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972078094529.jpg"
-  },
-  {
-   "titulo": "Anthropic espera hoy una avalancha de recomendaciones de la banca de inversión",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/anthropic-espera-hoy-avalancha-recomendaciones-banca-inversion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:21:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/27/17931240736893.jpg"
-  },
-  {
-   "titulo": "La banca reactiva los depósitos exprés antes de la reunión del BCE",
-   "enlace": "https://www.expansion.com/inversion/2026/12/14/banca-reactiva-depositos-expres-reunion-bce.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:14:18+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/06/17939710229957.jpg"
-  },
-  {
-   "titulo": "Los cinco estrellas disparan la inversión hotelera a 5.000 millones",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/14/cinco-estrellas-disparan-inversion-hotelera-5-000-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:13:42+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972072121940.jpg"
-  },
-  {
-   "titulo": "Tesla, Puig, Indra, Moeve y Rio Tinto hacen de 2026 el año de las fusiones frustradas",
-   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/14/tesla-puig-indra-moeve-rio-tinto-2026-ano-fusiones-frustradas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T23:19:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/29/17932343652689.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-14",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.082,
-    "variacion": -0.32
+    "valor": 1.0754,
+    "variacion": -0.61
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83505,
-    "variacion": 0.1
+    "valor": 0.83538,
+    "variacion": 0.04
    },
    {
     "par": "EUR/JPY",
-    "valor": 174.42,
-    "variacion": -0.32
+    "valor": 174.07,
+    "variacion": -0.2
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9297,
-    "variacion": -0.29
+    "valor": 0.9306,
+    "variacion": 0.1
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.2284,
-    "variacion": -0.2
+    "valor": 7.1966,
+    "variacion": -0.44
    }
   ]
  }
