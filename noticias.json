@@ -1,6 +1,159 @@
 {
- "actualizado": "2026-12-14T16:48:26+00:00",
+ "actualizado": "2026-12-14T18:31:08+00:00",
  "noticias": [
+  {
+   "titulo": "La IA y las redes de nueva generación catapultan a HPE, que factura 46.700 millones de dólares en 2026",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-ia-y-las-redes-de-nueva-generacion-catapultan-a-hpe-que-factura-46700-millones-de-dolares-en-2026.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T18:25:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QNKXL575KFB6FIMVPXY6ORKNLQ.JPG?auth=ffa85646b41f485b349980a31e634bae8dea6e8f1ae19641f8c313f3ced16149"
+  },
+  {
+   "titulo": "El petróleo del mar del Norte está ahora en manos del segundo equipo",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/14/petroleo-mar-norte-manos-segundo-equipo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T18:12:41+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972719543440.jpg"
+  },
+  {
+   "titulo": "Ferrovial entra en el índice Russell 1.000 de Wall Street",
+   "enlace": "https://www.expansion.com/mercados/2026/12/14/ferrovial-entra-indice-russell-1-000-wall-street.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T18:10:14+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/30/17933168361320.jpg"
+  },
+  {
+   "titulo": "Así será el nuevo diseño de los billetes de euro",
+   "enlace": "https://elpais.com/economia/2026-12-14/asi-sera-el-nuevo-diseno-de-los-billetes-de-euro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T17:52:36+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VNGRWPIDOFED7GDPRBPBQKOQCA.jpg?auth=ce4cadfd62c34ca77d04df5eb228e0ea31375ede2df4481c73a8770ecf91d28c"
+  },
+  {
+   "titulo": "El Gobierno navarro elige a Federico Conchillo como vocal en Azkoyen en plena opa de Jainaga",
+   "enlace": "https://www.expansion.com/empresas/2026/12/14/gobierno-navarro-elige-federico-conchillo-vocal-azkoyen-plena-opa-jainaga.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T17:51:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972706956289.png"
+  },
+  {
+   "titulo": "El Gobierno de Navarra logra un consejero en Azkoyen antes del desenlace de la opa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/el-gobierno-de-navarra-logra-un-consejero-en-azkoyen-antes-del-desenlace-de-la-opa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T17:36:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XNUHN444IVDQ3BGSSLSUOJCEDU.jpg?auth=bf4ee9c1c0479d6add74f0a2beafeb76a2c00a9780b1c26dc4437b6c9c5d39b0"
+  },
+  {
+   "titulo": "Sungrow hará una fotovoltaica en Lousame si lleva adelante su planta de almacenamiento",
+   "enlace": "https://www.expansion.com/galicia/2026/12/14/sungrow-hara-fotovoltaica-lousame-lleva-adelante-planta-almacenamiento.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T17:35:58+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972697442247.png"
+  },
+  {
+   "titulo": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-14/jose-antonio-zarzana-ximenez-spinola-soy-partidario-de-mas-platon-y-menos-prozac.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T17:31:37+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/REES2TCIIJD43JAWIYM6ZVWSPY.jpg?auth=840c8fca2bdde42c5cbbd18031725e51deaec7332a348da2c7c9be80ba43b59c"
+  },
+  {
+   "titulo": "Pulso comercial en el G20: Trump reivindica sus aranceles y Xi carga contra el “proteccionismo”",
+   "enlace": "https://www.expansion.com/economia/2026/12/14/pulso-comercial-g20-trump-reivindica-aranceles-xi-carga-proteccionismo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T17:30:07+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972693968131.jpg"
+  },
+  {
+   "titulo": "Los mercados aún no están lo suficientemente asustados",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/14/mercados-aun-estan-suficientemente-asustados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-14T17:25:28+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972691142247.jpg"
+  },
+  {
+   "titulo": "El BCE avala el nombramiento de Hernández de Cos para presidirlo",
+   "enlace": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T17:06:54+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TIPXRZ246JFBBFABWR3JWYSI2E.jpg?auth=04695d5c0943f48db303f573c5b4d960bbc4435b184517d5a3ae5896081b9eb8"
+  },
+  {
+   "titulo": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
+   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T17:02:36+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
+  },
+  {
+   "titulo": "Nuevos billetes de euro confirmados por el BCE: así es el diseño final que llegará a tu cartera",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-nuevos-billetes-euro-confirmados-bce-asi-diseno-final-llegara-cartera-20261214180221.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T17:02:21+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214180221_120.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 sostiene los 19.000 puntos pese a ceder un 0,13%",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sostiene-19000-puntos-pese-ceder-013-20261214180200.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T17:02:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214180200_120.jpg"
+  },
+  {
+   "titulo": "Hotusa dispara un 20% su beneficio hasta los 312 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/hotusa-dispara-un-20-su-beneficio-hasta-los-312-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T16:59:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WMA3QFXU65HBFKHDWNDSLSEWBQ.jpg?auth=4b283f511e996ed77fbdddf59d209b20f25c1e0cab21062d448851e5eb46fd8b"
+  },
+  {
+   "titulo": "El centro de estudios de la CEOE insiste en que el mercado laboral necesita extranjeros para sostener la economía",
+   "enlace": "https://elpais.com/economia/2026-12-14/el-centro-de-estudios-de-la-ceoe-insiste-en-que-el-mercado-laboral-necesita-extranjeros-para-sostener-la-economia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T16:57:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WVFHY5US3BCRLP35NLLSO2EWRI.jpg?auth=ebe50a3b6fe1753532e3892b45a34227fa837aea96b8889307e2edfb1471011a"
+  },
+  {
+   "titulo": "Los nuevos billetes de euro tendrán motivos de 'Aves y Ríos' y su circulación comenzará a partir de 2030",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-nuevos-billetes-euro-tendra-motivos-aves-rios-circulacion-comenzara-partir-2030-20261214175600.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T16:56:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214175600_120_v2.jpg"
+  },
   {
    "titulo": "ECB selects design for new euro banknotes",
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -54,15 +207,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "Anthropic reclama el liderazgo de la IA para EE UU y respalda la iniciativa de limitar ventas a China",
-   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T14:59:53+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
   },
   {
    "titulo": "Las gestoras Bridgepoint y Partners venden al grupo británico JT Crop el negocio de herbicidas de Rovensa por 300 millones",
@@ -281,15 +425,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/WSFYNGKYOJEALNBD53HBL6QCZA.jpg?auth=a2f6f0f06e95dfa50e57f307e70b19ff4674901a4e6f452413a5683ed3c78e1c"
   },
   {
-   "titulo": "El Ibex 35 se mantiene sin cambios en la media sesión y defiende los 19.000 puntos",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-mantiene-cambios-media-sesion-defiende-19000-puntos-20261214121321.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T11:13:21+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214121321_120.jpg"
-  },
-  {
    "titulo": "Puma se desploma en Bolsa tras empeorar sus previsiones para el año",
    "enlace": "https://www.expansion.com/mercados/2026/12/14/puma-desploma-bolsa-empeorar-previsiones-ano.html",
    "fuente": "Expansión",
@@ -315,15 +450,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/2OFJOZIKOZFX5ODOJZ557CQRFI.jpg?auth=3fb78ce7f3174abc31c20796e615cb13a0c1c907b306656ed6beb2d4d1e554ae"
-  },
-  {
-   "titulo": "Los supermercados se encarecen en bolsa: por qué Costco y Walmart atraen a los inversores y qué riesgo esconden",
-   "enlace": "https://www.europapress.es/economia/noticia-supermercados-encarecen-bolsa-costco-walmart-atraen-inversores-riesgo-esconden-20261214110827.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T10:08:27+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214110827_120.jpg"
   },
   {
    "titulo": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
@@ -414,132 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972365370895.jpg"
-  },
-  {
-   "titulo": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T08:10:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XXTFAEPMQ5AP3KTZCZYJCDIGFE.png?auth=f562422265f60263996cb0735b570dbed83261d30b0c296a54da9993d07a337d"
-  },
-  {
-   "titulo": "Logista compra a Sesé su negocio de transporte aéreo y marítimo",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/14/logista-compra-sese-negocio-transporte-aereo-maritimo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T08:02:27+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972353343440.jpg"
-  },
-  {
-   "titulo": "Los bajistas elevan la presión sobre las Socimis del Ibex",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/bajistas-elevan-presion-sobre-socimis-ibex.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T07:46:38+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972343951751.jpg"
-  },
-  {
-   "titulo": "El regulador británico confirma la prohibición de que Telefónica adquiera Netomnia",
-   "enlace": "https://www.expansion.com/empresas/2026/12/14/regulador-britanico-confirma-prohibicion-telefonica-adquiera-netomnia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T07:33:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972336354893.jpg"
-  },
-  {
-   "titulo": "Whatsapp, Instagram y Facebook (Meta) sufren caídas durante horas que afectan a miles de usuarios",
-   "enlace": "https://www.europapress.es/economia/noticia-whatsapp-instagram-facebook-meta-sufren-caidas-horas-afectan-miles-usuarios-20261214083315.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T07:33:15+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214083315_120_v2.jpg"
-  },
-  {
-   "titulo": "La cesta de la compra de Navidad, en máximos: qué alimentos han subido más este año y cuáles dan un respiro",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/cesta-compra-navidad-maximos-alimentos-han-subido-ano-dan-respiro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T07:10:35+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972322293392.jpg"
-  },
-  {
-   "titulo": "¿En qué valores invierto en la recta final del año?",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/valores-invierto-recta-final-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T06:45:43+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972307261009.jpg"
-  },
-  {
-   "titulo": "La explosión de la burbuja de los chips destruye más de siete billones de valor de mercado",
-   "enlace": "https://elpais.com/economia/2026-12-14/la-explosion-de-la-burbuja-de-los-chips-destruye-mas-de-siete-billones-de-valor-de-mercado.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:45:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TEGACMVFO5PA3FXSZJZAGRG3CQ.jpg?auth=ef0ed06477063c474ea993531dc0c4bd1d6b3c779d1f0e3a355ba6b622a652de"
-  },
-  {
-   "titulo": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
-   "enlace": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d"
-  },
-  {
-   "titulo": "Caída oficial de los mitos bancarios",
-   "enlace": "https://elpais.com/economia/2026-12-14/caida-oficial-de-los-mitos-bancarios.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/73LZUSQSRBB67DGWRKCSTPJRHI.jpg?auth=81baa46c68f30f06af46fc05c00b47254e5d7b0b16a94ca620b2f9815179deeb"
-  },
-  {
-   "titulo": "Alemania se prepara para sentenciar el ‘caso Wirecard’, el mayor juicio financiero de su historia",
-   "enlace": "https://elpais.com/economia/2026-12-14/alemania-se-prepara-para-sentenciar-el-caso-wirecard-el-mayor-juicio-financiero-de-su-historia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:30:01+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WWXZDJQ2YZCTDDI65IQP4JXLB4.jpg?auth=e8d0d0ef26c45160a87c05ab2d4dcb394e02470ab62eb9bb2db2456fc1aad88c"
-  },
-  {
-   "titulo": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-14/jose-antonio-zarzana-ximenez-spinola-soy-partidario-de-mas-platon-y-menos-prozac.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/REES2TCIIJD43JAWIYM6ZVWSPY.jpg?auth=840c8fca2bdde42c5cbbd18031725e51deaec7332a348da2c7c9be80ba43b59c"
-  },
-  {
-   "titulo": "Las empresas hacen caja con el espacio: la industria aeroespacial moverá más de 1,5 billones de euros en 2035",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-14/las-empresas-hacen-caja-con-el-espacio-la-industria-aeroespacial-movera-mas-de-15-billones-de-euros-en-2035.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UCI6F7CX7VCDVLSETG2RDU2CG4.jpg?auth=6d576b723cef8423039e46838757544d9b00b3e3aa96f5d7c041e20f093a4aa4"
-  },
-  {
-   "titulo": "Lantania refuerza su perfil crediticio tras la alianza con NMDC",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/lantania-refuerza-su-perfil-crediticio-tras-la-alianza-con-nmdc.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T04:30:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
