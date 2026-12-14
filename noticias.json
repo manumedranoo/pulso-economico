@@ -1,6 +1,105 @@
 {
- "actualizado": "2026-12-14T03:47:42+00:00",
+ "actualizado": "2026-12-14T05:59:38+00:00",
  "noticias": [
+  {
+   "titulo": "La explosión de la burbuja de los chips destruye más de siete billones de valor de mercado",
+   "enlace": "https://elpais.com/economia/2026-12-14/la-explosion-de-la-burbuja-de-los-chips-destruye-mas-de-siete-billones-de-valor-de-mercado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:45:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TEGACMVFO5PA3FXSZJZAGRG3CQ.jpg?auth=ef0ed06477063c474ea993531dc0c4bd1d6b3c779d1f0e3a355ba6b622a652de"
+  },
+  {
+   "titulo": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
+   "enlace": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d"
+  },
+  {
+   "titulo": "Caída oficial de los mitos bancarios",
+   "enlace": "https://elpais.com/economia/2026-12-14/caida-oficial-de-los-mitos-bancarios.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/73LZUSQSRBB67DGWRKCSTPJRHI.jpg?auth=81baa46c68f30f06af46fc05c00b47254e5d7b0b16a94ca620b2f9815179deeb"
+  },
+  {
+   "titulo": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-14/jose-antonio-zarzana-ximenez-spinola-soy-partidario-de-mas-platon-y-menos-prozac.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/REES2TCIIJD43JAWIYM6ZVWSPY.jpg?auth=840c8fca2bdde42c5cbbd18031725e51deaec7332a348da2c7c9be80ba43b59c"
+  },
+  {
+   "titulo": "Las empresas hacen caja con el espacio: la industria aeroespacial moverá más de 1,5 billones de euros en 2035",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-14/las-empresas-hacen-caja-con-el-espacio-la-industria-aeroespacial-movera-mas-de-15-billones-de-euros-en-2035.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UCI6F7CX7VCDVLSETG2RDU2CG4.jpg?auth=6d576b723cef8423039e46838757544d9b00b3e3aa96f5d7c041e20f093a4aa4"
+  },
+  {
+   "titulo": "Lantania refuerza su perfil crediticio tras la alianza con NMDC",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/lantania-refuerza-su-perfil-crediticio-tras-la-alianza-con-nmdc.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:30:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Desde el Toyota Corolla hasta el Renault Clio: el escudo europeo frente al coche híbrido no solo golpea a China",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/desde-el-toyota-corolla-hasta-el-renault-clio-el-escudo-europeo-frente-al-coche-hibrido-no-solo-golpea-a-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:15:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/R5S2CKBDOZPBFET6YDI3LFG24Q.jpg?auth=042ff35bd1997464d7dcf1c214bbaba6449f07d11469fcd36577f30710b58836"
+  },
+  {
+   "titulo": "La Audiencia exige a Hacienda devolver 570 millones a las grandes empresas por la reforma fiscal de Aznar",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-audiencia-exige-a-hacienda-devolver-570-millones-a-las-grandes-empresas-por-la-reforma-fiscal-de-aznar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/INJF7WEPC5L2ZAD5GG4E4TNVKY.jpg?auth=991aa11fd6ccc99da8dbd6d5878bb8e3b3088e8ac74eec62b629ec7c274a9ec1"
+  },
+  {
+   "titulo": "España falla en llevar el conocimiento al mercado y tiene la mitad de empresas innovadoras que la UE",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/espana-falla-en-llevar-el-conocimiento-al-mercado-y-tiene-la-mitad-de-empresas-innovadoras-que-la-ue.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O4TWVTLW5VESLHGJ3CRBQLXBNY.jpg?auth=40b0897aa5e49a70b1932a02e7f3873506ee0b253eb1c4901d736ead969a0e70"
+  },
+  {
+   "titulo": "La editorial italiana Zanichelli aterriza en España con la compra de una firma que forma tecnólogos en pequeñas ciudades",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-editorial-italiana-zanichelli-aterriza-en-espana-con-la-compra-de-una-firma-que-forma-tecnologos-en-pequenas-ciudades.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DEFWJKTHYRGTLE7FTKUQHIZAIY.jpg?auth=ef85e25427ee5b13ce91b64e66c5c903aff25e01b25e9c9cbe7a53e02bc8708f"
+  },
+  {
+   "titulo": "Árima, la socimi española de la familia multimillonaria Safra, prevé desembarcar en Londres y Barcelona",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/arima-la-socimi-espanola-de-la-familia-multimillonaria-safra-preve-desembarcar-en-londres-y-barcelona.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-14T04:15:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6DMQBORA5ZHWDDIUHFXFIRMLEM.jpg?auth=ad14018693601e2ecd20d9308f702062a0000f896c73690210c929939b62cff2"
+  },
   {
    "titulo": "Antolin ultima con los bonistas el pacto para sellar su reestructuración",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/14/antolin-ultima-bonistas-pacto-sellar-reestructuracion.html",
@@ -245,13 +344,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LKHJ4ALJXRG6DIHKASON5LD44M.jpg?auth=1bc9fcb46b3f1656f7a9a72bd324d604a59907ecfdef915d982bf42540c145b5"
   },
   {
-   "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-   "enlace": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+   "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
+   "enlace": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-13T04:30:01+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HMJJJO3HS5A6FJKOCBBBXB62VE.jpg?auth=84b416abed455aa2a3a59f92b07cad900286375c99519ca8feb716b72c4532aa"
   },
   {
    "titulo": "España y Europa: cuarenta años de integración, crecimiento y competitividad",
@@ -263,15 +362,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae"
   },
   {
-   "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-13T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
-  },
-  {
    "titulo": "No matarán a la gallina de los huevos de oro",
    "enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
    "fuente": "Cinco Días",
@@ -279,6 +369,15 @@
    "seccion": "Mercados",
    "subseccion": "Materias primas",
    "imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060"
+  },
+  {
+   "titulo": "El trilema de descarbonizar, competir e innovar en Europa",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-13T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23"
   },
   {
    "titulo": "El modelo exportador español y el reto China 2.0",
@@ -414,69 +513,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970658847226.jpg"
-  },
-  {
-   "titulo": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
-   "enlace": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T04:45:00+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PCTS3VXUWRONTF6PDWM7N7HVDU.jpg?auth=307816f02b6157b9ca4a621ce43ba805043452f548bd53b5bd29e2aa2ec9ab13"
-  },
-  {
-   "titulo": "El negocio de decorar las viviendas de los ricos para acelerar su venta",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-12/el-negocio-de-decorar-las-viviendas-de-los-ricos-para-acelerar-su-venta.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T04:45:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DOPEUIUITRFQXLBOI7VESFHLLE.jpg?auth=040f062651643d7bdcd109807101050846b6d12938a8e6a830f8514ec823bba9"
-  },
-  {
-   "titulo": "Los próximos pasos del BCE",
-   "enlace": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T04:45:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/Y7KVNLCXHVHHPJSEIBVALO63UI.jpg?auth=c6e99c5d5bdb2842ee641d4fe2f777399533d99953ce0d4e9c78a7260b7eaae9"
-  },
-  {
-   "titulo": "Del ferri al hipermercado: los precios mueven el nuevo turismo entre Turquía y Grecia",
-   "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-12/turismo-de-hipermercado-en-lesbos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T04:45:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RIFN5MBWXVDHRNBIASTEKA35CQ.jpg?auth=cd26a05ef9597c0f112551f821ff914fa52cef22e3d2a9dbc358d69657587e3c"
-  },
-  {
-   "titulo": "Los nuevos dueños de Wallapop ven un filón en la venta de coches usados",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-12/los-nuevos-duenos-de-wallapop-ven-un-filon-en-la-venta-de-coches-usados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T04:45:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DY65H7Z5KNDOFC2API2NDXOGA4.jpg?auth=0c09165d4c815d40c0c15d39ce8936f3850337487ba383f62522d9ad35e93796"
-  },
-  {
-   "titulo": "Netflix, Amazon y YouTube pelean por ganar la nueva ola del entretenimiento con más ‘influencers’ y deportes",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-12/netflix-amazon-y-youtube-pelean-por-ganar-la-nueva-ola-del-entretenimiento-con-mas-influencers-y-deportes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T04:45:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JVF3G3LCPNJQJDE7VIZOCVVSIY.jpg?auth=0017842fb32b43e273de61c5e251a6e6814a863fe6deb85532912fa1c1a3a8ef"
-  },
-  {
-   "titulo": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-12T04:45:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5QXRMXBVLRFNPGPGLYIM3U2V4M.jpg?auth=a757bd45b458b0a318340cec30d96d7dd2a83d11c5f8e7f020be0199f8b63e5d"
   }
  ],
  "cambio": {
