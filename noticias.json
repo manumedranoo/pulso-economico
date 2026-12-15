@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-15T02:52:42+00:00",
+ "actualizado": "2026-12-15T04:46:33+00:00",
  "noticias": [
+  {
+   "titulo": "Los millonarios de la generación Z: entre el arte, los relojes, los bolsos y el vino",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-15/los-millonarios-de-la-generacion-z-entre-mas-arte-o-comprarse-una-casa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GVY66UPBNNCOTMQKB7HI6TP47M.jpg?auth=4399ebf56341dbc88989fb4caa7c620f78412756bf2c182f671d3ecef5f59d81"
+  },
+  {
+   "titulo": "Polarbox, la empresa de Lepe que hizo de una nevera ‘vintage’ un éxito mundial",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-15/polarbox-la-empresa-de-lepe-que-hizo-de-una-nevera-vintage-un-exito-mundial.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UVN7PUYY2BDAVM33T6SOOTXTKY.jpg?auth=c4f0de9bfcfc29ba5b9b8c23940e29643c24c6757777cebe2971ce15def6a1a2"
+  },
+  {
+   "titulo": "Alquilo un piso y una plaza de garaje por un precio global. ¿Puedo actualizar la renta de cada inmueble por separado?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-15/alquilo-un-piso-y-una-plaza-de-garaje-por-un-precio-global-puedo-actualizar-la-renta-de-cada-inmueble-por-separado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AEULBYLZMVACVA7G4IPPXQNQPE.JPG?auth=6fae3ee04523f23742e7c8057c2c06f596fa0b66ca948819f102122e61a1ff73"
+  },
+  {
+   "titulo": "Indra prepara la batalla del espacio europeo frente a Elon Musk para dar telefonía por satélite",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/indra-prepara-la-batalla-del-espacio-europeo-frente-a-elon-musk-para-dar-telefonia-por-satelite.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ARBYGQNSNNDOHBVXCK24XL6WO4.jpg?auth=c21f63b6ba6eb9af32a8f1b918ca68d092c1932c45395f2e9888f9795f3e4e53"
+  },
+  {
+   "titulo": "Visa Foundation destina 1,7 millones a impulsar el emprendimiento en España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/visa-foundation-destina-17-millones-a-impulsar-el-emprendimiento-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OTYKED2WTVCB7KMW62G4BGTC7I.jpg?auth=07727ec110af578e09ec048d828ecb6ceb2f21d857b5a3b8db3bf88ae5d304d1"
+  },
+  {
+   "titulo": "Pepa y Morenés se anticipan al mercado al poner a la venta su negocio de logística en exteriores",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/pepa-y-morenes-se-anticipan-al-mercado-al-poner-a-la-venta-su-negocio-de-logistica-en-exteriores.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3S2YOUCMPJF3DGOK5UMSSJED4A.png?auth=c6f3ab26e04e41a59b819f3d32f2a7bb77c6b943a487ee2d76bcb2c2cacb8afe"
+  },
+  {
+   "titulo": "BBVA Spark inyecta 3,5 millones en Busup para impulsar la expansión en EE UU de su tecnología de movilidad",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/bbva-spark-inyecta-35-millones-en-busup-para-impulsar-la-expansion-en-ee-uu-de-su-tecnologia-de-movilidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:15:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/73J37HXYBFEE3IPCBKSVQYV6SQ.jpg?auth=831283d9aa82e011c7a25cd0933bfff23e345864f262f711555ea52f5da3e126"
+  },
+  {
+   "titulo": "Las constructoras españolas ven difícil acceder al plan nuclear francés mientras se colocan en Polonia y Reino Unido",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/las-constructoras-espanolas-ven-dificil-acceder-al-plan-nuclear-frances-mientras-se-colocan-en-polonia-y-reino-unido.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:15:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RFZRLQ4LXVLMXL3XXMNJW46KEY.jpg?auth=0fb33f4ab9a4f01a27a792840785b7f94a31af6299776925155ed17c71651d52"
+  },
+  {
+   "titulo": "Wallbox ficha a un ex CaixaBank como director financiero tras su nuevo desplome bursátil",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/wallbox-ficha-a-un-ex-caixabank-como-director-financiero-tras-su-nuevo-desplome-bursatil.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/43HQ4FP72FPA7CIKMTIVSTT3FE.jpg?auth=0c7f4132787132b19da6c45a4d105fca9dcc181509074ba4f831591540e26281"
+  },
   {
    "titulo": "JPMorgan alaba a BBVA, CaixaBank y Bankinter y descarta a Sabadell",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/jpmorgan-alaba-bbva-caixabank-bankinter-descarta-sabadell.html",
@@ -459,87 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972569345100.jpg"
-  },
-  {
-   "titulo": "Aena capta viajeros del tren tras el siniestro de Urda en un arranque frío de la temporada de invierno",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/aena-capta-viajeros-del-tren-tras-el-siniestro-de-urda-en-un-arranque-frio-de-la-temporada-de-invierno.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T13:25:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NITPLRZDQVKCVBW5WPH7SYZ6QY.jpg?auth=e04d996473d24d82f09705ebb9e8761a07246b4e0b6c7cdb0712473c6159b3a3"
-  },
-  {
-   "titulo": "La Seguridad Social lo confirma: si tienes meses sin cotizar, los rellena con la base mínima al calcular tu pensión de jubilación",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/seguridad-social-confirma-tienes-meses-cotizar-rellena-base-minima-calcular-pension-jubilacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T13:07:34+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972536477186.jpg"
-  },
-  {
-   "titulo": "Bridgepoint y Partners venden el negocio de fertilizantes de Rovensa por 300 millones",
-   "enlace": "https://www.expansion.com/empresas/2026/12/14/bridgepoint-partners-venden-negocio-fertilizantes-rovensa-300-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T13:04:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972534427292.png"
-  },
-  {
-   "titulo": "SanJose se adjudica la primera fase del centro de datos de Alto Infrastructure de Granada",
-   "enlace": "https://www.expansion.com/galicia/2026/12/14/sanjose-adjudica-primera-fase-centro-datos-alto-infrastructure-granada.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T13:03:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972533768863.jpg"
-  },
-  {
-   "titulo": "El juicio de Gowex se cierra con un pacto con la Fiscalía 12 años después del escándalo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/el-juicio-de-gowex-se-cierra-con-un-pacto-con-la-fiscalia-12-anos-despues-del-escandalo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T12:37:27+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/77PVHIG2GROKJJOPCLN3DLLGN4.jpg?auth=8f4c6b053bc94cb2ece45a5fb88d46ed5d9ccf4a7bedb8fd067b861d19c6693e"
-  },
-  {
-   "titulo": "Los vuelos extra por el accidente de Urda suman 300.000 pasajeros a la red de Aena en noviembre",
-   "enlace": "https://www.expansion.com/empresas/2026/12/14/vuelos-extra-accidente-urda-suman-300-000-pasajeros-red-aena-noviembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T12:29:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963905132298.jpg"
-  },
-  {
-   "titulo": "Opinión | Resiliencia híbrida",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/14/opinion-resiliencia-hibrida.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T12:19:07+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972507362491.jpg"
-  },
-  {
-   "titulo": "Más de 3 millones de empleados públicos, expuestos a demoras en la subida salarial de 2027",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/3-millones-empleados-publicos-expuestos-demoras-subida-salarial-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T12:14:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972504877186.jpg"
-  },
-  {
-   "titulo": "Revolut abrirá sus primeras oficinas en Madrid en el primer semestre del próximo año",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/14/revolut-abrira-primeras-oficinas-madrid-primer-semestre-proximo-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T11:52:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972491223605.jpg"
   }
  ],
  "cambio": {
