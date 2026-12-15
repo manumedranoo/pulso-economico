@@ -1,6 +1,105 @@
 {
- "actualizado": "2026-12-15T12:40:30+00:00",
+ "actualizado": "2026-12-15T14:58:19+00:00",
  "noticias": [
+  {
+   "titulo": "Los bancos vigilan y bloquean miles de tarjetas por el ciberataque a Redsys",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/bancos-vigilan-bloquean-miles-tarjetas-ciberataque-redsys.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T14:21:14+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972779842247.jpg"
+  },
+  {
+   "titulo": "El Santander espera superar este año los 15.000 millones en beneficio ordinario por primera vez en su historia",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-espera-superar-este-ano-los-15000-millones-en-beneficio-ordinario-por-primera-vez-en-su-historia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T14:16:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ALEXRINIYNEFDFEKA3XOLTKP2Y.jpg?auth=c2543a9fc2c4dd9accb015f28b59835ca4b3b47ff05956a5dc533f555989066e"
+  },
+  {
+   "titulo": "Santander superará sus objetivos para 2026 y ganará más de 15.000 millones",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/santander-superara-objetivos-2026-ganara-15-000-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T14:15:59+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/19/17950439541264.jpg"
+  },
+  {
+   "titulo": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T13:26:44+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MZHWIJKVRJMS5EFANGFY5RRKSM.jpg?auth=c540d733768e897aca000bd51835f026fbf084a86c0ddf44bdae54044796da69"
+  },
+  {
+   "titulo": "La deuda pública baja al 100,3% del PIB en el tercer trimestre, casi tres puntos menos que hace un año",
+   "enlace": "https://elpais.com/economia/2026-12-15/la-deuda-publica-baja-al-1003-del-pib-en-el-tercer-trimestre-casi-tres-puntos-menos-que-hace-un-ano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T13:26:33+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QMTYBPIZRZGKZPAHYIGZHEIIOU.JPG?auth=d054617f4057bc06af5c29774f1b8f993667f96d4c911c3e49330831e1ac47c5"
+  },
+  {
+   "titulo": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T13:15:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973404985468.jpg"
+  },
+  {
+   "titulo": "Eiffage activará un área concesional y hará compras en agua y ferrocarril para crecer en España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/eiffage-activara-un-area-concesional-y-hara-compras-en-agua-y-ferrocarril-para-crecer-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T13:13:11+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G5YOISESDZFARABQYVO3CZN5T4.jpg?auth=52312486a8b8d6d0410ee32dc357287e0229c906a4946a04e1855bc6977b2c6e"
+  },
+  {
+   "titulo": "El Parlamento Europeo da luz verde a una nueva normativa para dar protección extra ante el fraude bancario",
+   "enlace": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-da-luz-verde-a-una-nueva-normativa-para-dar-proteccion-extra-ante-el-fraude-bancario.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T12:51:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KPQ2ZCTCEVJCLPZ3E4GH4J6JH4.jpg?auth=edc4b5640582cca51d6b25b7b8821d144eb951fd7bab77a9745519800fe0c0ce"
+  },
+  {
+   "titulo": "La Eurocámara da su visto bueno a la elección de De Cos como relevo de Lagarde al frente del BCE",
+   "enlace": "https://www.europapress.es/economia/noticia-eurocamara-da-visto-bueno-eleccion-cos-relevo-lagarde-frente-bce-20261215134023.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:40:23+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215134023_120.jpg"
+  },
+  {
+   "titulo": "Cómo cobrar el próximo dividendo de Iberdrola",
+   "enlace": "https://www.expansion.com/inversion/2026/12/15/cobrar-proximo-dividendo-iberdrola.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T12:37:42+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973382511526.jpg"
+  },
+  {
+   "titulo": "El Gobierno en funciones congela las cuotas de autónomos en 2027 por segundo año consecutivo",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-funciones-congela-cuotas-autonomos-2027-segundo-ano-consecutivo-20261215133503.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:35:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215133503_120.jpg"
+  },
   {
    "titulo": "Lepas amplía su gama en España con el L6 y apunta a 10.000 ventas en 2027",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/15/lepas-amplia-gama-espana-l6-apunta-10-000-ventas-2027.html",
@@ -134,7 +233,7 @@
    "fecha": "2026-12-15T11:22:11+00:00",
    "seccion": "Tus finanzas",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215122211_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215122211_120_v4.jpg"
   },
   {
    "titulo": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
@@ -254,13 +353,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/UUO7OCKUYVM4NEFHQ35CGKE2QY.jpg?auth=9815e04f5a0d18940551423a019b315ec489d4444968c06fe0596990f3b523d8"
   },
   {
-   "titulo": "Nvidia borra el rally por el retorno de Jensen Huang al cerrar en mínimos desde mayo de 2025",
-   "enlace": "https://www.europapress.es/economia/noticia-nvidia-borra-rally-retorno-jensen-huang-cerrar-minimos-mayo-2025-20261215104202.html",
+   "titulo": "Renfe, Ouigo e Iryo reanudan el 17 de diciembre sus servicios de alta velocidad entre Madrid y Andalucía",
+   "enlace": "https://www.europapress.es/economia/noticia-renfe-ouigo-iryo-reanudan-17-diciembre-servicios-alta-velocidad-madrid-andalucia-20261215104323.html",
    "fuente": "Europa Press",
-   "fecha": "2026-12-15T09:42:02+00:00",
+   "fecha": "2026-12-15T09:43:23+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215104202_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215104323_120.jpg"
   },
   {
    "titulo": "Los fondos de capital riesgo portugués arrancan a cotizar en España",
@@ -270,15 +369,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973270063446.jpg"
-  },
-  {
-   "titulo": "La deuda se modera al 100,3% del PIB en el tercer trimestre, pero con importe récord de 1,767 billones",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deuda-modera-1003-pib-tercer-trimestre-importe-record-1767-billones-20261215102501.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T09:25:01+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215102501_120_v2.jpg"
   },
   {
    "titulo": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 con un 60% de las circulaciones",
@@ -324,15 +414,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973220677186.jpg"
-  },
-  {
-   "titulo": "Puig aprobará en su junta del 21 de enero la compra del 100% del grupo Artessence, matriz de Marly e Initio",
-   "enlace": "https://www.europapress.es/economia/noticia-puig-aprobara-junta-21-enero-compra-100-grupo-artessence-matriz-marly-initio-20261215090306.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T08:03:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215090306_120.jpg"
   },
   {
    "titulo": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
@@ -459,116 +540,35 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973675086.jpg"
-  },
-  {
-   "titulo": "Los seis únicos valores del Ibex con más consejos de venta que de compra",
-   "enlace": "https://www.expansion.com/mercados/2026/12/15/seis-unicos-valores-ibex-consejos-venta-compra.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:53:09+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972959764215.jpg"
-  },
-  {
-   "titulo": "Santander: sale el jefe global de Tecnología del área de Consumo",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/santander-sale-jefe-global-tecnologia-area-consumo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:52:51+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972959693392.jpg"
-  },
-  {
-   "titulo": "Cuáles son los 9 valores refugio de Wall Street ante el caos de la IA",
-   "enlace": "https://www.expansion.com/mercados/2026/12/15/son-9-valores-refugio-wall-street-caos-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:52:43+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/06/17939466972664.jpg"
-  },
-  {
-   "titulo": "El Gobierno aprueba hoy la subida de las pensiones de 2027, que costará 10.000 millones",
-   "enlace": "https://www.expansion.com/economia/2026/12/15/gobierno-aprueba-hoy-subida-pensiones-2027-costara-10-000-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:52:36+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972959477186.jpg"
-  },
-  {
-   "titulo": "Grifols y Acerinox fichan 6 gigantes de Wall Street para salir a Bolsa en EEUU",
-   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/15/grifols-acerinox-fichan-6-gigantes-wall-street-salir-bolsa-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:52:31+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972959485468.jpg"
-  },
-  {
-   "titulo": "Franklin Templeton apuesta por los bonos españoles",
-   "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/15/franklin-templeton-apuesta-bonos-espanoles.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:52:13+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972959289882.jpg"
-  },
-  {
-   "titulo": "Aena tropieza en su nuevo intento de ser resarcida por el Covid",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/15/aena-tropieza-nuevo-intento-resarcida-covid.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:13:51+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972936258416.jpg"
-  },
-  {
-   "titulo": "El Corte Inglés se alía a Warner para abrir tiendas de Harry Potter",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/15/corte-ingles-alia-warner-abrir-tiendas-harry-potter.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:12:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972935445088.jpg"
-  },
-  {
-   "titulo": "El encuentro Sánchez-Feijóo: ¿Es el final de los desencuentros?",
-   "enlace": "https://www.expansion.com/opinion/2026/12/15/encuentro-sanchez-feijoo-final-desencuentros.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T23:29:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972909547464.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0754,
-    "variacion": -0.61
-   },
-   {
-    "par": "EUR/GBP",
-    "valor": 0.83538,
-    "variacion": 0.04
-   },
-   {
-    "par": "EUR/JPY",
-    "valor": 174.07,
+    "valor": 1.0733,
     "variacion": -0.2
    },
    {
+    "par": "EUR/GBP",
+    "valor": 0.83685,
+    "variacion": 0.18
+   },
+   {
+    "par": "EUR/JPY",
+    "valor": 173.92,
+    "variacion": -0.09
+   },
+   {
     "par": "EUR/CHF",
-    "valor": 0.9306,
-    "variacion": 0.1
+    "valor": 0.9321,
+    "variacion": 0.16
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1966,
-    "variacion": -0.44
+    "valor": 7.1896,
+    "variacion": -0.1
    }
   ]
  }
