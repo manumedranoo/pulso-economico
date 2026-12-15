@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-15T18:28:23+00:00",
+ "actualizado": "2026-12-15T20:29:12+00:00",
  "noticias": [
+  {
+   "titulo": "La familia Ferrer completa la reorganización de su hólding de vinos y cavas",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/15/familia-ferrer-completa-reorganizacion-holding-vinos-cavas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T20:00:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973648413489.jpg"
+  },
+  {
+   "titulo": "Si el auge de la IA va a derrumbarse, este sería un buen momento",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/auge-ia-derrumbarse-seria-buen-momento.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T19:32:49+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/06/17939765397903.jpg"
+  },
+  {
+   "titulo": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T19:24:57+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963865178286.jpg"
+  },
+  {
+   "titulo": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035",
+   "enlace": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T18:53:34+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/L22OWLDQLRPGFPINHARKJHXKTA.jpg?auth=df68f62d833d05effacaf8fb33b85948346cc8fad3087ceae317a13d10fb6cc2"
+  },
+  {
+   "titulo": "Bruselas aprueba la nueva regulación contra las estafas en pagos",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/bruselas-aprueba-nueva-regulacion-estafas-pagos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T18:51:47+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973607034506.jpg"
+  },
+  {
+   "titulo": "Imperial Brands rechaza la opa de Altria y Japan Tobacco",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/15/imperial-brands-rechaza-opa-altria-japan-tobacco.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T18:38:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960620641988.jpg"
+  },
   {
    "titulo": "Elon Musk celebra una nueva victoria de Tesla en Europa: Bruselas autoriza la conducción autónoma asistida",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/15/elon-musk-celebra-nueva-victoria-tesla-europa-bruselas-autoriza-conduccion-autonoma-asistida.html",
@@ -74,6 +128,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973545645649.jpg"
   },
   {
+   "titulo": "El Ibex 35 cae un 0,74% y pierde los 19.000 puntos, lastrado por la banca, con el crudo en 82 dólares",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-074-pierde-19000-puntos-lastrado-banca-crudo-82-dolares-20261215180933.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T17:09:33+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215180933_120.jpg"
+  },
+  {
    "titulo": "Facua denuncia al centro comercial que hizo pasar a concursantes 52 horas con la mano en un coche sin moverse",
    "enlace": "https://www.expansion.com/galicia/2026/12/15/facua-denuncia-centro-comercial-hizo-pasar-concursantes-52-horas-mano-coche-moverse.html",
    "fuente": "Expansión",
@@ -83,13 +146,31 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973536789882.jpg"
   },
   {
-   "titulo": "IG Metall amenaza con huelgas a partir de enero si no hay acuerdo en las negociaciones con VW",
+   "titulo": "El grupo Volkswagen se acerca a la huelga de sus trabajadores en Alemania ante la falta de acuerdo sindical por los recortes",
    "enlace": "https://elpais.com/economia/2026-12-15/ig-metall-amenaza-con-huelgas-a-partir-de-enero-si-no-hay-acuerdo-en-las-negociaciones-con-vw.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-15T16:52:51+00:00",
-   "seccion": "España",
+   "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/2FAQZKHVUZPMBI5PXX5JVL33XQ.jpg?auth=39da7f0094b689b4627c4890dceca8f5791617dd64d02536cf7bfac4acc681df"
+  },
+  {
+   "titulo": "Cuánto pagarán los autónomos en 2027: así quedan las cotizaciones tras la aprobación de la subida de pensiones",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-cuanto-pagaran-autonomos-2027-asi-quedan-cotizaciones-aprobacion-subida-pensiones-20261215174042.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T16:40:42+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215174042_120.jpg"
+  },
+  {
+   "titulo": "Santander rebaja en 356 personas, un 15%, su ERE tecnológico hasta los 1.952 afectados y presenta condiciones",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-rebaja-356-personas-15-ere-tecnologico-1952-afectados-presenta-condiciones-20261215173721.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T16:37:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215173721_120.jpg"
   },
   {
    "titulo": "Cuerpo presenta alegaciones a la última amenaza arancelaria de Trump y confía en sortearla",
@@ -99,6 +180,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973509670404.jpg"
+  },
+  {
+   "titulo": "Santander recalca que ganará 15.000 millones este año y 20.000 millones en 2028",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-recalca-ganara-15000-millones-ano-20000-millones-2028-20261215165847.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T15:58:47+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215165847_120.jpg"
   },
   {
    "titulo": "La Eurocámara confirma su apoyo a Hernández de Cos como nuevo presidente del BCE",
@@ -182,6 +272,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/19/17950439541264.jpg"
   },
   {
+   "titulo": "La banca bloquea tarjetas tras el incidente de Redsys, con todas ellas \"hipervigiladas\"",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banca-comienza-bloquear-tarjetas-incidente-redsys-asegura-todas-estan-hipervigiladas-20261215150324.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T14:03:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215150324_120.jpg"
+  },
+  {
    "titulo": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
    "fuente": "Cinco Días",
@@ -216,6 +315,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/G5YOISESDZFARABQYVO3CZN5T4.jpg?auth=52312486a8b8d6d0410ee32dc357287e0229c906a4946a04e1855bc6977b2c6e"
+  },
+  {
+   "titulo": "La Eurocámara da su visto bueno a la elección de De Cos como relevo de Lagarde al frente del BCE",
+   "enlace": "https://www.europapress.es/economia/noticia-eurocamara-da-visto-bueno-eleccion-cos-relevo-lagarde-frente-bce-20261215134023.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:40:23+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215134023_120.jpg"
   },
   {
    "titulo": "Cómo cobrar el próximo dividendo de Iberdrola",
@@ -281,6 +389,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973365531595.jpg"
   },
   {
+   "titulo": "Ciberataque a Redsys: cómo saber si tu tarjeta está afectada, qué compras están en riesgo y qué debes hacer",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ciberataque-redsys-saber-si-tarjeta-afectada-compras-estan-riesgo-debes-hacer-20261215130616.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:06:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215130616_120.jpg"
+  },
+  {
    "titulo": "AstraZeneca compra Rhythm por hasta 10.400 millones para crecer en obesidad",
    "enlace": "https://www.expansion.com/empresas/2026/12/15/astrazeneca-compra-rhythm-10-400-millones-crecer-obesidad.html",
    "fuente": "Expansión",
@@ -333,6 +450,15 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c"
+  },
+  {
+   "titulo": "El Gobierno aprueba subir un 3,5% las pensiones contributivas para 2027 y hasta un 14,2% las mínimas",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprueba-subir-35-pensiones-contributivas-2027-eleva-142-minimas-20261215122211.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T11:22:11+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215122211_120_v4.jpg"
   },
   {
    "titulo": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
@@ -414,132 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Divisas",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973291024917.jpg"
-  },
-  {
-   "titulo": "Kfund entra en la ‘fintech’ italiana Sibill, que cierra una ronda de 25,6 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/kfund-entra-en-la-fintech-italiana-sibill-que-cierra-una-ronda-de-256-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T09:52:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VF6PE742HZE37GKKLCJS4WTR2A.jpg?auth=f24091051e612163cc672a0c0581d13b8f21d27f86109e1c344a46cd2b575e7b"
-  },
-  {
-   "titulo": "La española Zinco levanta 23 millones para su IA de servicios profesionales para pymes",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/la-espanola-zinco-levanta-23-millones-para-su-ia-de-servicios-profesionales-para-pymes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T09:51:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XY6AS2723NCVJPNW6QIGY5V3VU.jpg?auth=3f593be130df6180753960f5d93db14436795348088ed30ec2a2edd220289712"
-  },
-  {
-   "titulo": "El testamento de Warren Buffett: millones de dólares a familiares, empleados de Berkshire Hathaway y casi toda la fortuna para causas benéficas",
-   "enlace": "https://elpais.com/economia/2026-12-15/el-testamento-de-warren-buffett-millones-de-dolares-a-familiares-empleados-de-berkshire-hathaway-y-casi-toda-la-fortuna-para-causas-beneficas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T09:48:15+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UUO7OCKUYVM4NEFHQ35CGKE2QY.jpg?auth=9815e04f5a0d18940551423a019b315ec489d4444968c06fe0596990f3b523d8"
-  },
-  {
-   "titulo": "Los fondos de capital riesgo portugués arrancan a cotizar en España",
-   "enlace": "https://www.expansion.com/inversion/2026/12/15/fondos-capital-riesgo-portugues-arrancan-cotizar-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T09:30:12+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973270063446.jpg"
-  },
-  {
-   "titulo": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 con un 60% de las circulaciones",
-   "enlace": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T09:20:20+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
-  },
-  {
-   "titulo": "Qué hacer con las tarjetas bancarias ante un ciberataque como el sufrido por Redsys",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/tarjetas-bancarias-ciberataque-sufrido-redsys.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T08:12:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973223569221.jpg"
-  },
-  {
-   "titulo": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
-   "enlace": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T08:07:57+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973220677186.jpg"
-  },
-  {
-   "titulo": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
-   "enlace": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T08:01:10+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973216568863.jpg"
-  },
-  {
-   "titulo": "Los tres escenarios más probables en Bolsa para 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/15/tres-escenarios-probables-bolsa-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T07:58:06+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973214731595.jpg"
-  },
-  {
-   "titulo": "Telefónica cierra la venta a Ontime del 100% de su filial Zeleris tras obtener luz verde de la CNMC",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/telefonica-cierra-la-venta-a-ontime-del-100-de-su-filial-zeleris-tras-obtener-luz-verde-de-la-cnmc.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T07:57:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/T4LJDYR4M5GM7ETGVQKMHSNMBE.png?auth=4935f267a7136f77e56616069d9ebb3695c2fd5ac283617caf4410c68e97c61d"
-  },
-  {
-   "titulo": "El sindicato de Vox reúne solo el 0,09% de la representación sindical seis años después de su fundación",
-   "enlace": "https://elpais.com/economia/2026-12-15/el-sindicato-de-vox-reune-solo-el-009-de-la-representacion-sindical-seis-anos-despues-de-su-fundacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/W7TVONXMERC2JNAJUKHDN6ZNRA.jpeg?auth=c8cc1b8d7a51aac3339c43bd4bda76df5b7ddbc970245dd4d775fe027cc8a976"
-  },
-  {
-   "titulo": "Los millonarios de la generación Z: entre el arte, los relojes, los bolsos y el vino",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-15/los-millonarios-de-la-generacion-z-entre-mas-arte-o-comprarse-una-casa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GVY66UPBNNCOTMQKB7HI6TP47M.jpg?auth=4399ebf56341dbc88989fb4caa7c620f78412756bf2c182f671d3ecef5f59d81"
-  },
-  {
-   "titulo": "Polarbox, la empresa de Lepe que hizo de una nevera ‘vintage’ un éxito mundial",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-15/polarbox-la-empresa-de-lepe-que-hizo-de-una-nevera-vintage-un-exito-mundial.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UVN7PUYY2BDAVM33T6SOOTXTKY.jpg?auth=c4f0de9bfcfc29ba5b9b8c23940e29643c24c6757777cebe2971ce15def6a1a2"
-  },
-  {
-   "titulo": "Alquilo un piso y una plaza de garaje por un precio global. ¿Puedo actualizar la renta de cada inmueble por separado?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-15/alquilo-un-piso-y-una-plaza-de-garaje-por-un-precio-global-puedo-actualizar-la-renta-de-cada-inmueble-por-separado.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AEULBYLZMVACVA7G4IPPXQNQPE.JPG?auth=6fae3ee04523f23742e7c8057c2c06f596fa0b66ca948819f102122e61a1ff73"
   }
  ],
  "cambio": {
