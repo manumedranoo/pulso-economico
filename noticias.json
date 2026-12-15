@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-15T14:58:19+00:00",
+ "actualizado": "2026-12-15T16:47:26+00:00",
  "noticias": [
+  {
+   "titulo": "Cuánto pagarán los autónomos en 2027: así quedan las cotizaciones tras la aprobación de la subida de pensiones",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-cuanto-pagaran-autonomos-2027-asi-quedan-cotizaciones-aprobacion-subida-pensiones-20261215174042.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T16:40:42+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215174042_120.jpg"
+  },
+  {
+   "titulo": "Cuerpo presenta alegaciones a la última amenaza arancelaria de Trump y confía en sortearla",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/cuerpo-presenta-alegaciones-ultima-amenaza-arancelaria-trump-confia-sortearla.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T16:09:34+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973509670404.jpg"
+  },
+  {
+   "titulo": "Santander recalca que ganará 15.000 millones este año y 20.000 millones en 2028",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-recalca-ganara-15000-millones-ano-20000-millones-2028-20261215165847.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T15:58:47+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215165847_120.jpg"
+  },
+  {
+   "titulo": "La Eurocámara confirma su apoyo a Hernández de Cos como nuevo presidente del BCE",
+   "enlace": "https://www.expansion.com/mercados/2026/12/15/eurocamara-confirma-apoyo-hernandez-cos-nuevo-presidente-bce.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T15:45:08+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957365248254.jpg"
+  },
+  {
+   "titulo": "El Santander reduce el ERE en sus filiales tecnológicas a 1.952 empleados, un 15% menos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-reduce-el-ere-en-sus-filiales-tecnologicas-a-1952-empleados-un-15-menos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T15:39:17+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3RPFZHSQEFLAZLOHTABR56J3BQ.jpg?auth=1d074ccefc1615ff1e98e241b1c5fa8a7e23c27d2702ec377dd8d9c54e6acfec"
+  },
+  {
+   "titulo": "El Parlamento Europeo da luz verde a una nueva normativa para dar protección extra ante el fraude bancario",
+   "enlace": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-da-luz-verde-a-una-nueva-normativa-para-dar-proteccion-extra-ante-el-fraude-bancario.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T15:24:57+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KPQ2ZCTCEVJCLPZ3E4GH4J6JH4.jpg?auth=edc4b5640582cca51d6b25b7b8821d144eb951fd7bab77a9745519800fe0c0ce"
+  },
+  {
+   "titulo": "La centenaria Suris pasa a manos del grupo francés Eiffage",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/15/centenaria-suris-pasa-manos-grupo-frances-eiffage.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T15:17:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973478668131.jpg"
+  },
+  {
+   "titulo": "Santander rebaja el ERE en las filiales tecnológicas de 2.308 a 1.952 empleos",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/santander-rebaja-ere-filiales-tecnologicas-2-308-1-952-empleos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T15:13:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961367252172.jpg"
+  },
+  {
+   "titulo": "Cómo puede Eisenkot pasar página a la era Netanyahu en Israel",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/eisenkot-pasar-pagina-netanyahu-israel.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T15:10:40+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969995370404.jpg"
+  },
   {
    "titulo": "Los bancos vigilan y bloquean miles de tarjetas por el ciberataque a Redsys",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/bancos-vigilan-bloquean-miles-tarjetas-ciberataque-redsys.html",
@@ -27,6 +108,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/19/17950439541264.jpg"
+  },
+  {
+   "titulo": "La banca comienza a bloquear tarjetas tras el incidente de Redsys, con todas ellas \"hipervigiladas\"",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banca-comienza-bloquear-tarjetas-incidente-redsys-asegura-todas-estan-hipervigiladas-20261215150324.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T14:03:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215150324_120.jpg"
   },
   {
    "titulo": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
@@ -65,15 +155,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/G5YOISESDZFARABQYVO3CZN5T4.jpg?auth=52312486a8b8d6d0410ee32dc357287e0229c906a4946a04e1855bc6977b2c6e"
   },
   {
-   "titulo": "El Parlamento Europeo da luz verde a una nueva normativa para dar protección extra ante el fraude bancario",
-   "enlace": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-da-luz-verde-a-una-nueva-normativa-para-dar-proteccion-extra-ante-el-fraude-bancario.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T12:51:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KPQ2ZCTCEVJCLPZ3E4GH4J6JH4.jpg?auth=edc4b5640582cca51d6b25b7b8821d144eb951fd7bab77a9745519800fe0c0ce"
-  },
-  {
    "titulo": "La Eurocámara da su visto bueno a la elección de De Cos como relevo de Lagarde al frente del BCE",
    "enlace": "https://www.europapress.es/economia/noticia-eurocamara-da-visto-bueno-eleccion-cos-relevo-lagarde-frente-bce-20261215134023.html",
    "fuente": "Europa Press",
@@ -90,15 +171,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973382511526.jpg"
-  },
-  {
-   "titulo": "El Gobierno en funciones congela las cuotas de autónomos en 2027 por segundo año consecutivo",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-funciones-congela-cuotas-autonomos-2027-segundo-ano-consecutivo-20261215133503.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T12:35:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215133503_120.jpg"
   },
   {
    "titulo": "Lepas amplía su gama en España con el L6 y apunta a 10.000 ventas en 2027",
@@ -171,15 +243,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973360562301.jpg"
-  },
-  {
-   "titulo": "El Corte Inglés se alía con Warner para abrir en Madrid la mayor tienda de Harry Potter en España",
-   "enlace": "https://www.europapress.es/economia/noticia-corte-ingles-alia-warner-abrir-madrid-mayor-tienda-harry-potter-espana-20261215130102.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T12:01:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215130102_120.jpg"
   },
   {
    "titulo": "Siete de cada 10 empresas italianas establecidas en España esperan aumentar su inversión y facturación en 2026",
@@ -353,15 +416,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/UUO7OCKUYVM4NEFHQ35CGKE2QY.jpg?auth=9815e04f5a0d18940551423a019b315ec489d4444968c06fe0596990f3b523d8"
   },
   {
-   "titulo": "Renfe, Ouigo e Iryo reanudan el 17 de diciembre sus servicios de alta velocidad entre Madrid y Andalucía",
-   "enlace": "https://www.europapress.es/economia/noticia-renfe-ouigo-iryo-reanudan-17-diciembre-servicios-alta-velocidad-madrid-andalucia-20261215104323.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T09:43:23+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215104323_120.jpg"
-  },
-  {
    "titulo": "Los fondos de capital riesgo portugués arrancan a cotizar en España",
    "enlace": "https://www.expansion.com/inversion/2026/12/15/fondos-capital-riesgo-portugues-arrancan-cotizar-espana.html",
    "fuente": "Expansión",
@@ -486,60 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ARBYGQNSNNDOHBVXCK24XL6WO4.jpg?auth=c21f63b6ba6eb9af32a8f1b918ca68d092c1932c45395f2e9888f9795f3e4e53"
-  },
-  {
-   "titulo": "Visa Foundation destina 1,7 millones a impulsar el emprendimiento en España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/visa-foundation-destina-17-millones-a-impulsar-el-emprendimiento-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OTYKED2WTVCB7KMW62G4BGTC7I.jpg?auth=07727ec110af578e09ec048d828ecb6ceb2f21d857b5a3b8db3bf88ae5d304d1"
-  },
-  {
-   "titulo": "Pepa y Morenés se anticipan al mercado al poner a la venta su negocio de logística en exteriores",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/pepa-y-morenes-se-anticipan-al-mercado-al-poner-a-la-venta-su-negocio-de-logistica-en-exteriores.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/X7XE4JEVQZHBFOKI2E23XJBBRQ.jpeg?auth=14dff834ab828d4be85651971e4ebd806021f7433761241a1664a51d157d1ead"
-  },
-  {
-   "titulo": "BBVA Spark inyecta 3,5 millones en Busup para impulsar la expansión en EE UU de su tecnología de movilidad",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/bbva-spark-inyecta-35-millones-en-busup-para-impulsar-la-expansion-en-ee-uu-de-su-tecnologia-de-movilidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/73J37HXYBFEE3IPCBKSVQYV6SQ.jpg?auth=831283d9aa82e011c7a25cd0933bfff23e345864f262f711555ea52f5da3e126"
-  },
-  {
-   "titulo": "Las constructoras españolas ven difícil acceder al plan nuclear francés mientras se colocan en Polonia y Reino Unido",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/las-constructoras-espanolas-ven-dificil-acceder-al-plan-nuclear-frances-mientras-se-colocan-en-polonia-y-reino-unido.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RFZRLQ4LXVLMXL3XXMNJW46KEY.jpg?auth=0fb33f4ab9a4f01a27a792840785b7f94a31af6299776925155ed17c71651d52"
-  },
-  {
-   "titulo": "Wallbox ficha a un ex CaixaBank como director financiero tras su nuevo desplome bursátil",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/wallbox-ficha-a-un-ex-caixabank-como-director-financiero-tras-su-nuevo-desplome-bursatil.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/43HQ4FP72FPA7CIKMTIVSTT3FE.jpg?auth=0c7f4132787132b19da6c45a4d105fca9dcc181509074ba4f831591540e26281"
-  },
-  {
-   "titulo": "JPMorgan alaba a BBVA, CaixaBank y Bankinter y descarta a Sabadell",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/jpmorgan-alaba-bbva-caixabank-bankinter-descarta-sabadell.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T00:53:26+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959973675086.jpg"
   }
  ],
  "cambio": {
