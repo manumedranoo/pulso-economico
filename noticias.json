@@ -1,6 +1,168 @@
 {
- "actualizado": "2026-12-15T10:53:57+00:00",
+ "actualizado": "2026-12-15T12:40:30+00:00",
  "noticias": [
+  {
+   "titulo": "Lepas amplía su gama en España con el L6 y apunta a 10.000 ventas en 2027",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/15/lepas-amplia-gama-espana-l6-apunta-10-000-ventas-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T12:25:19+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973375158416.jpg"
+  },
+  {
+   "titulo": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández de Cos para la presidencia del BCE",
+   "enlace": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T12:22:59+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RJIYGBP2CNGSZARC4CHHFG3MO4.jpg?auth=33a2cb38c17343424e47c4c4b3830160d80c8308538e822ed396ae5bcde4bc44"
+  },
+  {
+   "titulo": "BusUp logra financiación de BBVA Spark para crecer en EEUU",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/15/busup-logra-financiacion-bbva-spark-crecer-eeuu.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T12:20:37+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973372223374.jpg"
+  },
+  {
+   "titulo": "Euríbor hoy vuelve a las andadas y supera el 3,3%; así queda la hipoteca variable con esta subida",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/15/euribor-hoy-vuelve-andadas-supera-3-3-asi-queda-hipoteca-variable-subida.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T12:17:14+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
+  },
+  {
+   "titulo": "Tesla consigue la autorización de la UE para desplegar la conducción asistida en toda Europa",
+   "enlace": "https://elpais.com/economia/2026-12-15/tesla-consigue-la-autorizacion-previa-de-la-ue-para-desplegar-la-conduccion-asistida-en-toda-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T12:11:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MX5MJMDQ2BGDZHLIHP3R5OZK6E.jpg?auth=a4b86500943998b806299cfe3f157d7f0370f0e56bdf9ed20da007c9236fa7e3"
+  },
+  {
+   "titulo": "Nueva caída del precio del Bitcoin hoy: el Bitcoin desciende hasta los 44.093,78 dólares",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/15/nueva-caida-precio-bitcoin-hoy-bitcoin-desciende-44-093-78-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T12:09:21+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973365531595.jpg"
+  },
+  {
+   "titulo": "Ciberataque a Redsys: cómo saber si tu tarjeta está afectada, qué compras están en riesgo y qué debes hacer",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ciberataque-redsys-saber-si-tarjeta-afectada-compras-estan-riesgo-debes-hacer-20261215130616.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:06:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215130616_120.jpg"
+  },
+  {
+   "titulo": "AstraZeneca compra Rhythm por hasta 10.400 millones para crecer en obesidad",
+   "enlace": "https://www.expansion.com/empresas/2026/12/15/astrazeneca-compra-rhythm-10-400-millones-crecer-obesidad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T12:01:05+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973360562301.jpg"
+  },
+  {
+   "titulo": "El Corte Inglés se alía con Warner para abrir en Madrid la mayor tienda de Harry Potter en España",
+   "enlace": "https://www.europapress.es/economia/noticia-corte-ingles-alia-warner-abrir-madrid-mayor-tienda-harry-potter-espana-20261215130102.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:01:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215130102_120.jpg"
+  },
+  {
+   "titulo": "Siete de cada 10 empresas italianas establecidas en España esperan aumentar su inversión y facturación en 2026",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/siete-de-cada-10-empresas-italianas-establecidas-en-espana-esperan-aumentar-su-inversion-y-facturacion-en-2026.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T11:50:13+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/524XOZQGUBJ25LF4Y4ICQLSML4.jpg?auth=9120aa1e6893bd02534c16f605a9401cf56193fd2e3c6eaf8e17b542094468da"
+  },
+  {
+   "titulo": "Ecoforest se anticipa y desarrolla una bomba de calor sin gases fluorados para climatización",
+   "enlace": "https://www.expansion.com/galicia/2026/12/15/ecoforest-anticipa-desarrolla-bomba-calor-gases-fluorados-climatizacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T11:50:02+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973353966898.jpg"
+  },
+  {
+   "titulo": "La división de medios de pago de Indra sufre un ciberataque",
+   "enlace": "https://www.expansion.com/empresas/2026/12/15/division-medios-pago-indra-sufre-ciberataque.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T11:44:05+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973350357776.jpg"
+  },
+  {
+   "titulo": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+   "enlace": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T11:32:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5SBZ7T36DVHUZE6I3T2P52HFEY.jpg?auth=a4d0e23453ff75414d4f876ce18c5b4155989a901732778b70846fdc70a1e31e"
+  },
+  {
+   "titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+   "enlace": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T11:30:54+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c"
+  },
+  {
+   "titulo": "El Gobierno aprueba subir un 3,5% las pensiones contributivas para 2027 y hasta un 14,2% las mínimas",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprueba-subir-35-pensiones-contributivas-2027-eleva-142-minimas-20261215122211.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T11:22:11+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215122211_120.jpg"
+  },
+  {
+   "titulo": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T11:19:44+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/S7CZXCXM6REUHHZU2MMEWAP3CU.JPG?auth=e5913f85dcd9b1a6ddd19fc1c82db1311e18e596f4d0fd33ae365b5330acd9fd"
+  },
+  {
+   "titulo": "Choque Trump-Xi en el G20 por los aranceles",
+   "enlace": "https://www.expansion.com/opinion/2026/12/15/choque-trump-xi-g20-aranceles.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T11:14:24+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973332562491.jpg"
+  },
+  {
+   "titulo": "Margen para mejorar la eficiencia del gasto",
+   "enlace": "https://www.expansion.com/opinion/2026/12/15/margen-mejorar-eficiencia-gasto.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T11:05:11+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973326923374.jpg"
+  },
   {
    "titulo": "NGL cierra una ronda de 2,6 millones con BeAble Capital y CDTI para llevar su biomaterial a la industria del lujo",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-15/ngl-cierra-una-ronda-de-26-millones-con-beable-capital-y-cdti-para-llevar-su-biomaterial-a-la-industria-del-lujo.html",
@@ -11,15 +173,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/VRV7ZP55PZEBLMH4ASE4MUUGUE.jpg?auth=51aebdf7304df3b80aaf03d8033e9c0e65e9b3d1ca96e909307ced38f1b5d0d5"
   },
   {
-   "titulo": "Garamendi cifra en 20.000 millones el déficit de inversión y mantenimiento ferroviario tras los accidentes",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-garamendi-cifra-20000-millones-deficit-inversion-mantenimiento-ferroviario-accidentes-20261215114142.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T10:41:42+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215114142_120.jpg"
-  },
-  {
    "titulo": "Telefónica cierra la venta del 100% de su filial logística Zeleris a Ontime tras el 'ok' de la CNMC",
    "enlace": "https://www.expansion.com/empresas/2026/12/15/telefonica-cierra-venta-100-filial-logistica-zeleris-ontime-ok-cnmc.html",
    "fuente": "Expansión",
@@ -27,6 +180,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960865163837.jpg"
+  },
+  {
+   "titulo": "Nuek (Minsait) sufre un ciberataque en su plataforma de pagos que afecta a \"varios\" de sus clientes",
+   "enlace": "https://www.europapress.es/economia/noticia-nuek-minsait-sufre-ciberataque-plataforma-pagos-afecta-varios-clientes-20261215112654.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T10:26:54+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215112654_120.jpg"
   },
   {
    "titulo": "El líder de la CEOE insiste con la defensa de la inmigración: “No hay que confundir trabajadores con delincuentes”",
@@ -119,7 +281,7 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215102501_120_v2.jpg"
   },
   {
-   "titulo": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 de diciembre",
+   "titulo": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 con un 60% de las circulaciones",
    "enlace": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-15T09:20:20+00:00",
@@ -135,15 +297,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215100106_120.jpg"
-  },
-  {
-   "titulo": "El índice de referencia del INE para la actualización del alquiler se modera al 2,32% en noviembre",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-indice-referencia-ine-actualizacion-alquiler-modera-232-noviembre-20261215094207.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T08:42:07+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215094207_120.jpg"
   },
   {
    "titulo": "El Ibex 35 abre con una bajada del 0,1% pero mantiene los 19.000 puntos, con el crudo al alza",
@@ -189,24 +342,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973216568863.jpg"
-  },
-  {
-   "titulo": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T08:00:27+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215090027_120.jpg"
-  },
-  {
-   "titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-   "enlace": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T08:00:04+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c"
   },
   {
    "titulo": "Los tres escenarios más probables en Bolsa para 2027",
@@ -405,141 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972909547464.jpg"
-  },
-  {
-   "titulo": "Aldi dispara su beneficio en España tras crecer un 16,3%",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/15/aldi-dispara-beneficio-espana-crecer-16-3.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T23:10:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972898469221.jpg"
-  },
-  {
-   "titulo": "Powerdot capta 458 millones de Santander, BNP, Société Générale e ING",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/15/powerdot-capta-458-millones-santander-bnp-societe-generale-e-ing.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T23:07:59+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972896667326.jpg"
-  },
-  {
-   "titulo": "Las constructoras dan el ‘sorpasso’ en Bolsa a la banca, que se va a la cola",
-   "enlace": "https://www.expansion.com/mercados/2026/12/15/constructoras-dan-sorpasso-bolsa-banca-cola.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T23:06:35+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972895827292.jpg"
-  },
-  {
-   "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
-   "enlace": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T20:38:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YVZ5Z22YIVFGZAHKHUO7RP26YY.png?auth=8a580f925fb0405839166ce13b955edf8d266d7dc98e06edc96545595efac3aa"
-  },
-  {
-   "titulo": "TGT entró en pérdidas en su último ejercicio como empresa familiar",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/14/tgt-entro-perdidas-ultimo-ejercicio-empresa-familiar.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T20:17:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972794161009.jpg"
-  },
-  {
-   "titulo": "Buffett incluye en el testamento a varios empleados",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/buffett-incluye-testamento-empleados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T20:05:44+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963135175086.jpg"
-  },
-  {
-   "titulo": "McDonald’s, Burger King y Alsea subirán salarios un 16%",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/14/mcdonald-s-burger-king-alsea-subiran-salarios-16.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T19:54:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972780386277.jpg"
-  },
-  {
-   "titulo": "Anthropic se dispara a máximos históricos en Bolsa tras recibir unas previsiones de sus bancos de más de 900.000 millones en ingresos",
-   "enlace": "https://elpais.com/economia/2026-12-14/anthropic-reclama-el-liderazgo-de-la-ia-para-ee-uu-y-respalda-la-iniciativa-de-limitar-a-china.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T19:27:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
-  },
-  {
-   "titulo": "José María López de Letona presidirá del Círculo de Empresarios hasta 2030",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/jose-maria-lopez-letona-presidira-circulo-empresarios-2030.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T19:25:46+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972763387756.jpg"
-  },
-  {
-   "titulo": "Badebles compra dos edificios de oficinas en el área de Barcelona",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/14/badebles-compra-dos-edificios-oficinas-area-barcelona.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T19:08:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972752745100.png"
-  },
-  {
-   "titulo": "Santander ficha en HSBC al nuevo responsable de banca minorista en Reino Unido",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/14/santander-ficha-hsbc-nuevo-responsable-banca-minorista-reino-unido.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T19:00:30+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972748257776.jpg"
-  },
-  {
-   "titulo": "Telefónica se adjudica los derechos de emisión de la Segunda División de fútbol hasta 2032 por 175 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/telefonica-se-adjudica-los-derechos-de-emision-de-la-segunda-division-de-futbol-hasta-2032-por-175-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T18:28:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AODDOYH4IJP7VBZAYN47B2J7GQ.jpg?auth=f3d41283967a016074ce889fc7ed39d0684e904ef3d53559a40f40d1c871ea21"
-  },
-  {
-   "titulo": "La IA y las redes de nueva generación catapultan a HPE, que factura 46.700 millones de dólares en 2026",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-ia-y-las-redes-de-nueva-generacion-catapultan-a-hpe-que-factura-46700-millones-de-dolares-en-2026.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T18:25:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QNKXL575KFB6FIMVPXY6ORKNLQ.JPG?auth=ffa85646b41f485b349980a31e634bae8dea6e8f1ae19641f8c313f3ced16149"
-  },
-  {
-   "titulo": "El petróleo del mar del Norte está ahora en manos del segundo equipo",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/14/petroleo-mar-norte-manos-segundo-equipo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T18:12:41+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972719543440.jpg"
-  },
-  {
-   "titulo": "Ferrovial entra en el índice Russell 1.000 de Wall Street",
-   "enlace": "https://www.expansion.com/mercados/2026/12/14/ferrovial-entra-indice-russell-1-000-wall-street.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T18:10:14+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/30/17933168361320.jpg"
   }
  ],
  "cambio": {
