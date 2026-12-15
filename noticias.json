@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-15T04:46:33+00:00",
+ "actualizado": "2026-12-15T06:48:08+00:00",
  "noticias": [
+  {
+   "titulo": "El sindicato de Vox reúne solo el 0,09% de la representación sindical seis años después de su fundación",
+   "enlace": "https://elpais.com/economia/2026-12-15/el-sindicato-de-vox-reune-solo-el-009-de-la-representacion-sindical-seis-anos-despues-de-su-fundacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/W7TVONXMERC2JNAJUKHDN6ZNRA.jpeg?auth=c8cc1b8d7a51aac3339c43bd4bda76df5b7ddbc970245dd4d775fe027cc8a976"
+  },
   {
    "titulo": "Los millonarios de la generación Z: entre el arte, los relojes, los bolsos y el vino",
    "enlace": "https://elpais.com/economia/negocios/2026-12-15/los-millonarios-de-la-generacion-z-entre-mas-arte-o-comprarse-una-casa.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972577421713.jpg"
-  },
-  {
-   "titulo": "David Lisnard, el defensor radical del libre mercado que se enfrenta a marine Le Pen en Francia",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/14/david-lisnard-defensor-radical-libre-mercado-enfrenta-marine-le-pen-francia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T14:02:28+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972569345100.jpg"
   }
  ],
  "cambio": {
