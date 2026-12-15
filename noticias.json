@@ -1,17 +1,134 @@
 {
- "actualizado": "2026-12-15T09:10:42+00:00",
+ "actualizado": "2026-12-15T10:53:57+00:00",
  "noticias": [
+  {
+   "titulo": "NGL cierra una ronda de 2,6 millones con BeAble Capital y CDTI para llevar su biomaterial a la industria del lujo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/ngl-cierra-una-ronda-de-26-millones-con-beable-capital-y-cdti-para-llevar-su-biomaterial-a-la-industria-del-lujo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T10:44:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VRV7ZP55PZEBLMH4ASE4MUUGUE.jpg?auth=51aebdf7304df3b80aaf03d8033e9c0e65e9b3d1ca96e909307ced38f1b5d0d5"
+  },
+  {
+   "titulo": "Garamendi cifra en 20.000 millones el déficit de inversión y mantenimiento ferroviario tras los accidentes",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-garamendi-cifra-20000-millones-deficit-inversion-mantenimiento-ferroviario-accidentes-20261215114142.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T10:41:42+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215114142_120.jpg"
+  },
+  {
+   "titulo": "Telefónica cierra la venta del 100% de su filial logística Zeleris a Ontime tras el 'ok' de la CNMC",
+   "enlace": "https://www.expansion.com/empresas/2026/12/15/telefonica-cierra-venta-100-filial-logistica-zeleris-ontime-ok-cnmc.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T10:27:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960865163837.jpg"
+  },
+  {
+   "titulo": "El líder de la CEOE insiste con la defensa de la inmigración: “No hay que confundir trabajadores con delincuentes”",
+   "enlace": "https://elpais.com/economia/2026-12-15/el-lider-de-la-ceoe-insiste-con-la-defensa-de-la-inmigracion-no-hay-que-confundir-trabajadores-con-delincuentes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T10:18:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FVH6DIWCSZL67JRVDZCW66GHGI.jpg?auth=3b2882069d7da1def1df898f019d48407679b06f94c82da55d2a5ebb395e36b5"
+  },
+  {
+   "titulo": "Murtra acusa al regulador británico de \"regular un mundo que ya no existe\"",
+   "enlace": "https://www.expansion.com/empresas/2026/12/15/murtra-acusa-regulador-britanico-regular-mundo-existe.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T10:12:21+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498796939.jpg"
+  },
+  {
+   "titulo": "Wall Street prevé alzas de dos dígitos en la bolsa de EEUU para 2027 pese a las dudas sobre la IA",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/wall-street-preve-alzas-dos-digitos-bolsa-eeuu-2027-pese-dudas-sobre-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T10:10:12+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973294094529.jpg"
+  },
+  {
+   "titulo": "El bitcoin vuelve a desinflarse con nuevas alertas de seguridad",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/15/bitcoin-vuelve-desinflarse-nuevas-alertas-seguridad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T10:05:19+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973291024917.jpg"
+  },
+  {
+   "titulo": "Kfund entra en la ‘fintech’ italiana Sibill, que cierra una ronda de 25,6 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/kfund-entra-en-la-fintech-italiana-sibill-que-cierra-una-ronda-de-256-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T09:52:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VF6PE742HZE37GKKLCJS4WTR2A.jpg?auth=f24091051e612163cc672a0c0581d13b8f21d27f86109e1c344a46cd2b575e7b"
+  },
+  {
+   "titulo": "La española Zinco levanta 23 millones para su IA de servicios profesionales para pymes",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/la-espanola-zinco-levanta-23-millones-para-su-ia-de-servicios-profesionales-para-pymes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T09:51:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XY6AS2723NCVJPNW6QIGY5V3VU.jpg?auth=3f593be130df6180753960f5d93db14436795348088ed30ec2a2edd220289712"
+  },
+  {
+   "titulo": "El testamento de Warren Buffett: millones de dólares a familiares, empleados de Berkshire Hathaway y casi toda la fortuna para causas benéficas",
+   "enlace": "https://elpais.com/economia/2026-12-15/el-testamento-de-warren-buffett-millones-de-dolares-a-familiares-empleados-de-berkshire-hathaway-y-casi-toda-la-fortuna-para-causas-beneficas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T09:48:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UUO7OCKUYVM4NEFHQ35CGKE2QY.jpg?auth=9815e04f5a0d18940551423a019b315ec489d4444968c06fe0596990f3b523d8"
+  },
+  {
+   "titulo": "Nvidia borra el rally por el retorno de Jensen Huang al cerrar en mínimos desde mayo de 2025",
+   "enlace": "https://www.europapress.es/economia/noticia-nvidia-borra-rally-retorno-jensen-huang-cerrar-minimos-mayo-2025-20261215104202.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T09:42:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215104202_120.jpg"
+  },
+  {
+   "titulo": "Los fondos de capital riesgo portugués arrancan a cotizar en España",
+   "enlace": "https://www.expansion.com/inversion/2026/12/15/fondos-capital-riesgo-portugues-arrancan-cotizar-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T09:30:12+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973270063446.jpg"
+  },
+  {
+   "titulo": "La deuda se modera al 100,3% del PIB en el tercer trimestre, pero con importe récord de 1,767 billones",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deuda-modera-1003-pib-tercer-trimestre-importe-record-1767-billones-20261215102501.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T09:25:01+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215102501_120_v2.jpg"
+  },
   {
    "titulo": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 de diciembre",
    "enlace": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-15T09:03:28+00:00",
+   "fecha": "2026-12-15T09:20:20+00:00",
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
   },
   {
-   "titulo": "Adif restablecerá a partir de este jueves 17 de diciembre la circulación en la línea de alta velocidad Madrid-Sevilla",
+   "titulo": "Adif recuperará este jueves la línea de alta velocidad entre Madrid y Sevilla con un 60 % de las circulaciones",
    "enlace": "https://www.europapress.es/andalucia/noticia-adif-restablecera-partir-jueves-17-diciembre-circulacion-linea-alta-velocidad-madrid-sevilla-20261215100106.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-15T09:01:06+00:00",
@@ -27,15 +144,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215094207_120.jpg"
-  },
-  {
-   "titulo": "El testamento de Warren Buffett: millones de dólares a familiares, empleados de Berkshire Hathaway y casi toda la fortuna para causas benéficas",
-   "enlace": "https://elpais.com/economia/2026-12-15/el-testamento-de-warren-buffett-millones-de-dolares-a-familiares-empleados-de-berkshire-hathaway-y-casi-toda-la-fortuna-para-causas-beneficas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T08:21:23+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UUO7OCKUYVM4NEFHQ35CGKE2QY.jpg?auth=9815e04f5a0d18940551423a019b315ec489d4444968c06fe0596990f3b523d8"
   },
   {
    "titulo": "El Ibex 35 abre con una bajada del 0,1% pero mantiene los 19.000 puntos, con el crudo al alza",
@@ -72,15 +180,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215090306_120.jpg"
-  },
-  {
-   "titulo": "China muestra signos de debilidad en noviembre con una fuerte caída de la inversión",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-china-muestra-signos-debilidad-noviembre-fuerte-caida-inversion-20261215090115.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T08:01:15+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215090115_120.jpg"
   },
   {
    "titulo": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
@@ -335,15 +434,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972895827292.jpg"
   },
   {
-   "titulo": "Redsys detecta un ciberataque en 'Black Friday' que se salda con el robo de datos de 500.000 tarjetas",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-redsys-detecta-ciberataque-black-friday-salda-robo-datos-500000-tarjeta-20261214224053.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T21:40:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214224053_120.jpg"
-  },
-  {
    "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
    "enlace": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
    "fuente": "Cinco Días",
@@ -450,96 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/30/17933168361320.jpg"
-  },
-  {
-   "titulo": "Así será el nuevo diseño de los billetes de euro",
-   "enlace": "https://elpais.com/economia/2026-12-14/asi-sera-el-nuevo-diseno-de-los-billetes-de-euro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T17:52:36+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VNGRWPIDOFED7GDPRBPBQKOQCA.jpg?auth=ce4cadfd62c34ca77d04df5eb228e0ea31375ede2df4481c73a8770ecf91d28c"
-  },
-  {
-   "titulo": "El Gobierno navarro elige a Federico Conchillo como vocal en Azkoyen en plena opa de Jainaga",
-   "enlace": "https://www.expansion.com/empresas/2026/12/14/gobierno-navarro-elige-federico-conchillo-vocal-azkoyen-plena-opa-jainaga.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T17:51:42+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972706956289.png"
-  },
-  {
-   "titulo": "El Gobierno de Navarra logra un consejero en Azkoyen antes del desenlace de la opa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/el-gobierno-de-navarra-logra-un-consejero-en-azkoyen-antes-del-desenlace-de-la-opa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T17:36:32+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XNUHN444IVDQ3BGSSLSUOJCEDU.jpg?auth=bf4ee9c1c0479d6add74f0a2beafeb76a2c00a9780b1c26dc4437b6c9c5d39b0"
-  },
-  {
-   "titulo": "Sungrow hará una fotovoltaica en Lousame si lleva adelante su planta de almacenamiento",
-   "enlace": "https://www.expansion.com/galicia/2026/12/14/sungrow-hara-fotovoltaica-lousame-lleva-adelante-planta-almacenamiento.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T17:35:58+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972697442247.png"
-  },
-  {
-   "titulo": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-14/jose-antonio-zarzana-ximenez-spinola-soy-partidario-de-mas-platon-y-menos-prozac.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T17:31:37+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/REES2TCIIJD43JAWIYM6ZVWSPY.jpg?auth=840c8fca2bdde42c5cbbd18031725e51deaec7332a348da2c7c9be80ba43b59c"
-  },
-  {
-   "titulo": "Pulso comercial en el G20: Trump reivindica sus aranceles y Xi carga contra el “proteccionismo”",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/pulso-comercial-g20-trump-reivindica-aranceles-xi-carga-proteccionismo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T17:30:07+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972693968131.jpg"
-  },
-  {
-   "titulo": "Los mercados aún no están lo suficientemente asustados",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/14/mercados-aun-estan-suficientemente-asustados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T17:25:28+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972691142247.jpg"
-  },
-  {
-   "titulo": "El BCE avala el nombramiento de Hernández de Cos para presidirlo",
-   "enlace": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T17:06:54+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TIPXRZ246JFBBFABWR3JWYSI2E.jpg?auth=04695d5c0943f48db303f573c5b4d960bbc4435b184517d5a3ae5896081b9eb8"
-  },
-  {
-   "titulo": "Nuevos billetes de euro confirmados por el BCE: así es el diseño final que llegará a tu cartera",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-nuevos-billetes-euro-confirmados-bce-asi-diseno-final-llegara-cartera-20261214180221.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T17:02:21+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214180221_120.jpg"
-  },
-  {
-   "titulo": "Hotusa dispara un 20% su beneficio hasta los 312 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/hotusa-dispara-un-20-su-beneficio-hasta-los-312-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T16:59:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WMA3QFXU65HBFKHDWNDSLSEWBQ.jpg?auth=4b283f511e996ed77fbdddf59d209b20f25c1e0cab21062d448851e5eb46fd8b"
   }
  ],
  "cambio": {
