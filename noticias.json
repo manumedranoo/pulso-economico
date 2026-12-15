@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-15T20:29:12+00:00",
+ "actualizado": "2026-12-15T22:25:26+00:00",
  "noticias": [
+  {
+   "titulo": "Iberdrola supera a NextEra y se corona como la eléctrica de mayor valor en Bolsa del mundo",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/15/iberdrola-supera-nextera-corona-electrica-mayor-valor-bolsa-mundo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T21:17:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/08/17941335233823.jpg"
+  },
+  {
+   "titulo": "El G20 pacta responder a los riesgos laborales y de ciberseguridad de la IA",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/g20-pacta-responder-riesgos-laborales-ciberseguridad-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T20:30:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973666030732.jpg"
+  },
   {
    "titulo": "La familia Ferrer completa la reorganización de su hólding de vinos y cavas",
    "enlace": "https://www.expansion.com/catalunya/2026/12/15/familia-ferrer-completa-reorganizacion-holding-vinos-cavas.html",
@@ -171,6 +189,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215173721_120.jpg"
+  },
+  {
+   "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
+   "enlace": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T16:20:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WE25WZGFCNB73PZW2BK3DKAA3M.jpg?auth=7f9eb54c0a63e103865f2fda2ab4c9101c356fff398be8137bdc982f3340f1ff"
   },
   {
    "titulo": "Cuerpo presenta alegaciones a la última amenaza arancelaria de Trump y confía en sortearla",
@@ -513,33 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/FVH6DIWCSZL67JRVDZCW66GHGI.jpg?auth=3b2882069d7da1def1df898f019d48407679b06f94c82da55d2a5ebb395e36b5"
-  },
-  {
-   "titulo": "Murtra acusa al regulador británico de \"regular un mundo que ya no existe\"",
-   "enlace": "https://www.expansion.com/empresas/2026/12/15/murtra-acusa-regulador-britanico-regular-mundo-existe.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T10:12:21+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969498796939.jpg"
-  },
-  {
-   "titulo": "Wall Street prevé alzas de dos dígitos en la bolsa de EEUU para 2027 pese a las dudas sobre la IA",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/wall-street-preve-alzas-dos-digitos-bolsa-eeuu-2027-pese-dudas-sobre-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T10:10:12+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973294094529.jpg"
-  },
-  {
-   "titulo": "El bitcoin vuelve a desinflarse con nuevas alertas de seguridad",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/15/bitcoin-vuelve-desinflarse-nuevas-alertas-seguridad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T10:05:19+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973291024917.jpg"
   }
  ],
  "cambio": {
