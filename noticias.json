@@ -1,6 +1,132 @@
 {
- "actualizado": "2026-12-15T06:48:08+00:00",
+ "actualizado": "2026-12-15T09:10:42+00:00",
  "noticias": [
+  {
+   "titulo": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 de diciembre",
+   "enlace": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T09:03:28+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f"
+  },
+  {
+   "titulo": "Adif restablecerá a partir de este jueves 17 de diciembre la circulación en la línea de alta velocidad Madrid-Sevilla",
+   "enlace": "https://www.europapress.es/andalucia/noticia-adif-restablecera-partir-jueves-17-diciembre-circulacion-linea-alta-velocidad-madrid-sevilla-20261215100106.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T09:01:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215100106_120.jpg"
+  },
+  {
+   "titulo": "El índice de referencia del INE para la actualización del alquiler se modera al 2,32% en noviembre",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-indice-referencia-ine-actualizacion-alquiler-modera-232-noviembre-20261215094207.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T08:42:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215094207_120.jpg"
+  },
+  {
+   "titulo": "El testamento de Warren Buffett: millones de dólares a familiares, empleados de Berkshire Hathaway y casi toda la fortuna para causas benéficas",
+   "enlace": "https://elpais.com/economia/2026-12-15/el-testamento-de-warren-buffett-millones-de-dolares-a-familiares-empleados-de-berkshire-hathaway-y-casi-toda-la-fortuna-para-causas-beneficas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T08:21:23+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UUO7OCKUYVM4NEFHQ35CGKE2QY.jpg?auth=9815e04f5a0d18940551423a019b315ec489d4444968c06fe0596990f3b523d8"
+  },
+  {
+   "titulo": "El Ibex 35 abre con una bajada del 0,1% pero mantiene los 19.000 puntos, con el crudo al alza",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-bajada-01-mantiene-19000-puntos-crudo-alza-20261215092118.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T08:21:18+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215092118_120.jpg"
+  },
+  {
+   "titulo": "Qué hacer con las tarjetas bancarias ante un ciberataque como el sufrido por Redsys",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/tarjetas-bancarias-ciberataque-sufrido-redsys.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T08:12:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973223569221.jpg"
+  },
+  {
+   "titulo": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T08:07:57+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973220677186.jpg"
+  },
+  {
+   "titulo": "Puig aprobará en su junta del 21 de enero la compra del 100% del grupo Artessence, matriz de Marly e Initio",
+   "enlace": "https://www.europapress.es/economia/noticia-puig-aprobara-junta-21-enero-compra-100-grupo-artessence-matriz-marly-initio-20261215090306.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T08:03:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215090306_120.jpg"
+  },
+  {
+   "titulo": "China muestra signos de debilidad en noviembre con una fuerte caída de la inversión",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-china-muestra-signos-debilidad-noviembre-fuerte-caida-inversion-20261215090115.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T08:01:15+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215090115_120.jpg"
+  },
+  {
+   "titulo": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T08:01:10+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973216568863.jpg"
+  },
+  {
+   "titulo": "Confirmado: las pensiones contributivas subirán un 3,5% en 2027 y las mínimas entre un 8,8% y un 14,2%",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-confirmado-pensiones-contributivas-subiran-35-2027-minimas-88-142-20261215090027.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T08:00:27+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215090027_120.jpg"
+  },
+  {
+   "titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+   "enlace": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T08:00:04+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c"
+  },
+  {
+   "titulo": "Los tres escenarios más probables en Bolsa para 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/15/tres-escenarios-probables-bolsa-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T07:58:06+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973214731595.jpg"
+  },
+  {
+   "titulo": "Telefónica cierra la venta a Ontime del 100% de su filial Zeleris tras obtener luz verde de la CNMC",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/telefonica-cierra-la-venta-a-ontime-del-100-de-su-filial-zeleris-tras-obtener-luz-verde-de-la-cnmc.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-15T07:57:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/T4LJDYR4M5GM7ETGVQKMHSNMBE.png?auth=4935f267a7136f77e56616069d9ebb3695c2fd5ac283617caf4410c68e97c61d"
+  },
   {
    "titulo": "El sindicato de Vox reúne solo el 0,09% de la representación sindical seis años después de su fundación",
    "enlace": "https://elpais.com/economia/2026-12-15/el-sindicato-de-vox-reune-solo-el-009-de-la-representacion-sindical-seis-anos-despues-de-su-fundacion.html",
@@ -62,7 +188,7 @@
    "fecha": "2026-12-15T04:15:00+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3S2YOUCMPJF3DGOK5UMSSJED4A.png?auth=c6f3ab26e04e41a59b819f3d32f2a7bb77c6b943a487ee2d76bcb2c2cacb8afe"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/X7XE4JEVQZHBFOKI2E23XJBBRQ.jpeg?auth=14dff834ab828d4be85651971e4ebd806021f7433761241a1664a51d157d1ead"
   },
   {
    "titulo": "BBVA Spark inyecta 3,5 millones en Busup para impulsar la expansión en EE UU de su tecnología de movilidad",
@@ -326,15 +452,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/30/17933168361320.jpg"
   },
   {
-   "titulo": "Cuerpo defiende en el G20 que España va camino de ser, por tercer año, la gran economía avanzada que más crece",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuerpo-defiende-g20-espana-va-camino-ser-tercer-ano-gran-economia-avanzada-mas-crece-20261214190003.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T18:00:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214190003_120.jpg"
-  },
-  {
    "titulo": "Así será el nuevo diseño de los billetes de euro",
    "enlace": "https://elpais.com/economia/2026-12-14/asi-sera-el-nuevo-diseno-de-los-billetes-de-euro.html",
    "fuente": "Cinco Días",
@@ -407,15 +524,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TIPXRZ246JFBBFABWR3JWYSI2E.jpg?auth=04695d5c0943f48db303f573c5b4d960bbc4435b184517d5a3ae5896081b9eb8"
   },
   {
-   "titulo": "Xi Jinping defiende en el G20 que la forma correcta de abordar los desequilibrios no es imponer restricciones",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-xi-jinping-defiende-g20-forma-correcta-abordar-desequilibrios-no-imponer-restricciones-20261214180247.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T17:02:47+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214180247_120.jpg"
-  },
-  {
    "titulo": "Nuevos billetes de euro confirmados por el BCE: así es el diseño final que llegará a tu cartera",
    "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-nuevos-billetes-euro-confirmados-bce-asi-diseno-final-llegara-cartera-20261214180221.html",
    "fuente": "Europa Press",
@@ -425,15 +533,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214180221_120.jpg"
   },
   {
-   "titulo": "El Ibex 35 sostiene los 19.000 puntos pese a ceder un 0,13%",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sostiene-19000-puntos-pese-ceder-013-20261214180200.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T17:02:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214180200_120.jpg"
-  },
-  {
    "titulo": "Hotusa dispara un 20% su beneficio hasta los 312 millones",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-14/hotusa-dispara-un-20-su-beneficio-hasta-los-312-millones.html",
    "fuente": "Cinco Días",
@@ -441,105 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WMA3QFXU65HBFKHDWNDSLSEWBQ.jpg?auth=4b283f511e996ed77fbdddf59d209b20f25c1e0cab21062d448851e5eb46fd8b"
-  },
-  {
-   "titulo": "El centro de estudios de la CEOE insiste en que el mercado laboral necesita extranjeros para sostener la economía",
-   "enlace": "https://elpais.com/economia/2026-12-14/el-centro-de-estudios-de-la-ceoe-insiste-en-que-el-mercado-laboral-necesita-extranjeros-para-sostener-la-economia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T16:57:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WVFHY5US3BCRLP35NLLSO2EWRI.jpg?auth=ebe50a3b6fe1753532e3892b45a34227fa837aea96b8889307e2edfb1471011a"
-  },
-  {
-   "titulo": "Los nuevos billetes de euro tendrán motivos de 'Aves y Ríos' y su circulación comenzará a partir de 2030",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-nuevos-billetes-euro-tendra-motivos-aves-rios-circulacion-comenzara-partir-2030-20261214175600.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T16:56:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214175600_120_v2.jpg"
-  },
-  {
-   "titulo": "ECB selects design for new euro banknotes",
-   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-14T16:40:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
-   "enlace": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T16:17:32+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HPBGIBDZXZFARJ37MLN6OKD65E.jpg?auth=cf9f669b7d8d89c0dd8d6c46a82cd337280ee983fa7f43e318caf4352ab21a71"
-  },
-  {
-   "titulo": "El Parlamento gallego aprueba los Presupuestos de 2027, los terceros de la legislatura",
-   "enlace": "https://www.expansion.com/galicia/2026/12/14/parlamento-gallego-aprueba-presupuestos-2027-terceros-legislatura.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T16:01:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972640511526.jpg"
-  },
-  {
-   "titulo": "El BCE respalda el nombramiento de Pablo Hernández de Cos como presidente de la institución",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-respalda-nombramiento-pablo-hernandez-cos-presidente-institucion-20261214164758.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T15:47:58+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261214164758_120.jpg"
-  },
-  {
-   "titulo": "La UE empieza la agónica negociación de las cuotas de pesca en el Atlántico y el Mediterráneo para 2027",
-   "enlace": "https://elpais.com/economia/2026-12-14/la-ue-empieza-la-agonica-negociacion-de-las-cuotas-de-pesca-en-el-atlantico-y-el-mediterraneo-para-2027.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T15:09:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/S2BDB2KWLBIMXC66DCBVWJ43AQ.jpg?auth=58ebae4f1b173704318ecd0335c768778454aa1ffbc3d10f7c65d9b1c94c1cba"
-  },
-  {
-   "titulo": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-14T15:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Las gestoras Bridgepoint y Partners venden al grupo británico JT Crop el negocio de herbicidas de Rovensa por 300 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-14/las-gestoras-bridgepoint-y-partners-venden-al-grupo-britanico-jt-crop-el-negocio-de-herbicidas-de-rovensa-por-300-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-14T14:47:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LSXXAT5M6VDB5N6MNOLMEAJJAI.webp?auth=f2c9cfb6e7309556245d66e1413d59892cbffef090596dcee3d6e5ccf6cc3b49"
-  },
-  {
-   "titulo": "El presidente de Mango mantiene que Jonathan Andic estaba de acuerdo con crear la fundación",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/14/presidente-mango-mantiene-jonathan-andic-acuerdo-crear-fundacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T14:43:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972593823605.jpg"
-  },
-  {
-   "titulo": "Los acusados por la estafa de Gowex acuerdan con la Fiscalía una reducción de las penas",
-   "enlace": "https://www.expansion.com/empresas/2026/12/14/acusados-estafa-gowex-acuerdan-fiscalia-reduccion-penas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T14:15:52+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972577421713.jpg"
   }
  ],
  "cambio": {
