@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-16T08:03:54+00:00",
+ "actualizado": "2026-12-16T09:03:34+00:00",
  "noticias": [
+  {
+   "titulo": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
+   "enlace": "https://elpais.com/economia/2026-12-16/andy-burnham-advierte-de-que-un-ciberataque-asistido-por-ia-podria-bloquear-las-retiradas-de-efectivo-de-los-cajeros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T08:37:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UUSJSCXWERJITLMZFHVVNGBKXM.jpg?auth=9763c597275c2b12778cd733aa6b39e5d3bd486a53422266ef00086cd2c1ef37"
+  },
+  {
+   "titulo": "La afiliación de extranjeros marca un nuevo máximo en noviembre tras subir en 17.288 cotizantes",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-afiliacion-extranjeros-marca-nuevo-maximo-noviembre-subir-17288-cotizantes-20261216093728.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T08:37:28+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216093728_120_v2.jpg"
+  },
+  {
+   "titulo": "Europa da oxígeno al motor de combustión y abre la puerta a los coches VEEF",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/16/europa-da-oxigeno-motor-combustion-abre-puerta-coches-veef.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T08:32:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974099662301.jpg"
+  },
+  {
+   "titulo": "La compraventa de viviendas registra en octubre su mayor caída en tres años (-22,4%)",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventa-viviendas-registra-octubre-mayor-caida-tres-anos-224-20261216092517.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T08:25:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216092517_120_v3.jpg"
+  },
+  {
+   "titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T08:22:34+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZBWIPOHQRJDQLLSV5IMHERE4DA.jpg?auth=27dacf00871fb8aa7af5f587ec3338c1f43fb347bc64cf71b2597282d5b965c0"
+  },
+  {
+   "titulo": "El Ibex 35 abre con una caída del 0,4% pero mantiene los 18.800 puntos, con el crudo al alza",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-caida-04-mantiene-18800-puntos-crudo-alza-20261216091356.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T08:13:56+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216091356_120.jpg"
+  },
+  {
+   "titulo": "El BEI y BBVA movilizarán 300 millones para apoyar a pymes y midcaps de defensa",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/16/bei-bbva-movilizaran-300-millones-apoyar-pymes-midcaps-defensa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T08:00:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974080469221.jpg"
+  },
   {
    "titulo": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
    "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
@@ -452,15 +515,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973545645649.jpg"
   },
   {
-   "titulo": "El Ibex 35 cae un 0,74% y pierde los 19.000 puntos, lastrado por la banca, con el crudo en 82 dólares",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-074-pierde-19000-puntos-lastrado-banca-crudo-82-dolares-20261215180933.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T17:09:33+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215180933_120.jpg"
-  },
-  {
    "titulo": "Facua denuncia al centro comercial que hizo pasar a concursantes 52 horas con la mano en un coche sin moverse",
    "enlace": "https://www.expansion.com/galicia/2026/12/15/facua-denuncia-centro-comercial-hizo-pasar-concursantes-52-horas-mano-coche-moverse.html",
    "fuente": "Expansión",
@@ -486,60 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215174042_120.jpg"
-  },
-  {
-   "titulo": "Santander rebaja en 356 personas, un 15%, su ERE tecnológico hasta los 1.952 afectados y presenta condiciones",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-rebaja-356-personas-15-ere-tecnologico-1952-afectados-presenta-condiciones-20261215173721.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T16:37:21+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215173721_120.jpg"
-  },
-  {
-   "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
-   "enlace": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T16:20:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WE25WZGFCNB73PZW2BK3DKAA3M.jpg?auth=7f9eb54c0a63e103865f2fda2ab4c9101c356fff398be8137bdc982f3340f1ff"
-  },
-  {
-   "titulo": "Cuerpo presenta alegaciones a la última amenaza arancelaria de Trump y confía en sortearla",
-   "enlace": "https://www.expansion.com/economia/2026/12/15/cuerpo-presenta-alegaciones-ultima-amenaza-arancelaria-trump-confia-sortearla.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T16:09:34+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973509670404.jpg"
-  },
-  {
-   "titulo": "Santander recalca que ganará 15.000 millones este año y 20.000 millones en 2028",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-recalca-ganara-15000-millones-ano-20000-millones-2028-20261215165847.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T15:58:47+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215165847_120.jpg"
-  },
-  {
-   "titulo": "La Eurocámara confirma su apoyo a Hernández de Cos como nuevo presidente del BCE",
-   "enlace": "https://www.expansion.com/mercados/2026/12/15/eurocamara-confirma-apoyo-hernandez-cos-nuevo-presidente-bce.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T15:45:08+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957365248254.jpg"
-  },
-  {
-   "titulo": "El Santander reduce el ERE en sus filiales tecnológicas a 1.952 empleados, un 15% menos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-reduce-el-ere-en-sus-filiales-tecnologicas-a-1952-empleados-un-15-menos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T15:39:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3RPFZHSQEFLAZLOHTABR56J3BQ.jpg?auth=1d074ccefc1615ff1e98e241b1c5fa8a7e23c27d2702ec377dd8d9c54e6acfec"
   }
  ],
  "cambio": {
