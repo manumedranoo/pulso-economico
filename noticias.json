@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-16T11:53:29+00:00",
+ "actualizado": "2026-12-16T13:01:54+00:00",
  "noticias": [
+  {
+   "titulo": "Santalucía lanza un vehículo de inversión en ‘start-ups’ con una inyección de 30 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/santalucia-lanza-un-vehiculo-de-inversion-en-start-ups-con-una-inyeccion-de-30-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T12:50:45+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GQTSE3Y3ATJ5B73PN3FZWUYZYE.jpg?auth=dadbe210f5a755fe96ab1e9467e1c56ca392b885541bda070fbf9ff562d35feb"
+  },
+  {
+   "titulo": "Bruselas pide al TJUE multar a España por incumplir reglas sobre información fiscal de plataformas",
+   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-bruselas-pide-tjue-multar-espana-incumplir-reglas-informacion-fiscal-plataformas-20261216133706.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T12:37:06+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216133706_120.jpg"
+  },
+  {
+   "titulo": "El fabricante de Yosoy cambia su cúpula y ficha a una exdirectiva de Nestlé",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/16/fabricante-yosoy-cambia-cupula-ficha-exdirectiva-nestle.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T12:22:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974237281876.jpg"
+  },
+  {
+   "titulo": "Competencia autoriza a Clun y Leche Celta la creación del nuevo grupo lácteo CoRural",
+   "enlace": "https://www.expansion.com/galicia/2026/12/16/competencia-autoriza-clun-leche-celta-creacion-nuevo-grupo-lacteo-corural.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T12:08:04+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974228751751.jpg"
+  },
+  {
+   "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+   "enlace": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T12:03:11+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LI33YERTXVHI5LI43RNI3HSEG4.jpg?auth=1b49a7e42df55ac1e588547ad2b603a12d987f09820a84a50c1531db9ff9f174"
+  },
+  {
+   "titulo": "OHLA obtiene el visto bueno para la obra de 760 millones de ampliación del puerto de Miami",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/ohla-obtiene-el-visto-bueno-para-la-obra-de-760-millones-de-ampliacion-del-puerto-de-miami.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T12:02:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TYDGFKVFSRKOHIZL3SR24PTDSM.jpg?auth=cf8310c17b8c9fc8b33a3cd364b597019fd468f7d82010cbd7be0ae0d60c1057"
+  },
+  {
+   "titulo": "Inditex supera a la matriz de Louis Vuitton en Bolsa y se erige como líder mundial de la moda",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-inditex-supera-matriz-louis-vuitton-bolsa-erige-lider-mundial-moda-20261216125904.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T11:59:04+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216125904_120.jpg"
+  },
   {
    "titulo": "OHLA recibe el visto bueno para modernizar el muelle norte del Puerto de Miami (EEUU) por hasta 760 millones",
    "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-ohla-recibe-visto-bueno-modernizar-muelle-norte-puerto-miami-eeuu-760-millones-20261216124526.html",
@@ -9,15 +72,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216124526_120.jpg"
-  },
-  {
-   "titulo": "Bruselas lleva a España ante el TJUE por irregularidades en la prórroga de las concesiones de la AP-9 y AP-66",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-bruselas-lleva-espana-tjue-irregularidades-prorroga-concesiones-ap-ap-66-20261216123913.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T11:39:13+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216123913_120.jpg"
   },
   {
    "titulo": "Euríbor hoy, 16 de diciembre: El euríbor enfila a máximos",
@@ -389,15 +443,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/VTC3VF65E5ITXOMNGTMWXE2MPU.jpg?auth=6abc10330bef824881efca862d2d625fc32b18676bff5f1a1bc605cb7d0a0f3a"
   },
   {
-   "titulo": "Trump y Xi acuerdan cooperar en el sector de los chips tras cenar en Florida al término del G20",
-   "enlace": "https://www.europapress.es/internacional/noticia-trump-abordara-xi-posibles-limites-ia-cifra-580000-millones-euros-inversiones-logradas-g20-20261216033033.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T02:30:33+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216033033_120_v2.jpg"
-  },
-  {
    "titulo": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
    "enlace": "https://www.expansion.com/mercados/2026/12/16/nueve-oportunidades-tacticas-bolsa-espanola-cambio-ano.html",
    "fuente": "Expansión",
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973799521940.png"
-  },
-  {
-   "titulo": "Grupo Oca contrata a KPMG para buscar nuevo accionista",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/grupo-oca-contrata-kpmg-buscar-nuevo-accionista.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T00:05:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973794943440.jpg"
-  },
-  {
-   "titulo": "Sánchez estudia renovar las ayudas por la guerra de Irán en su último Consejo de Ministros el lunes",
-   "enlace": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T23:34:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973776380785.jpg"
-  },
-  {
-   "titulo": "El BCE subirá mañana los tipos al 2,75% y entrará en fase restrictiva",
-   "enlace": "https://www.expansion.com/mercados/2026/12/16/bce-subira-manana-tipos-2-75-entrara-fase-restrictiva.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T23:32:33+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973775413489.jpg"
-  },
-  {
-   "titulo": "Dentro del G20: Trump blinda más de 100 kilómetros de Florida para una cumbre con la que hace caja",
-   "enlace": "https://www.expansion.com/economia/2026/12/16/g20-trump-blinda-100-kilometros-florida-cumbre-caja.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T23:14:26+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973764586277.jpg"
-  },
-  {
-   "titulo": "Los fondos elevan la inversión en Bolsa pese al temor por la IA",
-   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/16/fondos-elevan-inversion-bolsa-pese-temor-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T23:14:07+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973764343460.png"
   }
  ],
  "cambio": {
