@@ -1,6 +1,114 @@
 {
- "actualizado": "2026-12-16T03:51:11+00:00",
+ "actualizado": "2026-12-16T04:52:10+00:00",
  "noticias": [
+  {
+   "titulo": "Las ofertas del Black Friday alivian la inflación al acentuar las rebajas en los precios de la ropa",
+   "enlace": "https://elpais.com/economia/2026-12-16/las-ofertas-del-black-friday-alivian-la-inflacion-al-acentuar-las-rebajas-en-los-precios-de-la-ropa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:45:01+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/E4HMDZGFCRNANIOOI5WCYRKULE.jpg?auth=46e2eaa7ff8ab15b03daa326195b56a59acdd3ecc0292b1949dde52d34dc3a3e"
+  },
+  {
+   "titulo": "La banca de inversión certifica el cierre del grifo de Nvidia para la IA",
+   "enlace": "https://elpais.com/economia/2026-12-16/la-banca-de-inversion-certifica-el-cierre-del-grifo-de-nvidia-para-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:45:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NDGFCSQRVVPMVOUYU6Z7SAOE7Y.jpg?auth=102241eb7120f260b98ada8c3e84a38f35d201856641d17899f867af77271922"
+  },
+  {
+   "titulo": "Repsol recibe petróleo de Venezuela al mayor ritmo en casi 25 años en pleno choque entre Feijóo y Delcy Rodríguez",
+   "enlace": "https://elpais.com/economia/2026-12-16/repsol-recibe-petroleo-de-venezuela-al-mayor-ritmo-en-25-anos-en-plena-ofensiva-de-feijoo-contra-delcy-rodriguez.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:45:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OFN5YLEHUBN6RD3TU6QUERRWA4.jpg?auth=ad8407119ebff811bb3f8ba5732d47db69a22f4d070b004f438ee3712ef33abe"
+  },
+  {
+   "titulo": "Impecable pero conservador: los diseñadores españoles evalúan los nuevos billetes del euro",
+   "enlace": "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Z7VCCLI2MNC2JKOAY3YM4BLELQ.jpg?auth=ae82e04a95304e5c3ad44e42480d6af27fbc12064f5d6c942d27c3e39e0531e8"
+  },
+  {
+   "titulo": "Los nuevos billetes de euro son un aburrimiento",
+   "enlace": "https://elpais.com/economia/2026-12-16/los-nuevos-billetes-de-euro-son-un-aburrimiento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ATX2YYDRYJHZXLATQCYBLLXUM4.jpg?auth=9557d4521edaf35eaebb438c6018749be2de0991af4928302f50b54d7d70e6ec"
+  },
+  {
+   "titulo": "La justicia tumba el concurso de viajes de los ministerios al exigir que el 40% del personal sean mujeres",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/la-justicia-tumba-el-concurso-de-viajes-de-los-ministerios-al-exigir-que-el-40-del-personal-sean-mujeres.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:30:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HERRN53NQZFR5A5255V6CBHUJU.jpg?auth=327d68f40837bd9be02f987990a9aa037931d4f848fcc3eb2e27dab3a8863bc4"
+  },
+  {
+   "titulo": "Hughes Beuzelin, consejero delegado de la gestora BDL: “Todo en la IA va demasiado rápido, la gente perderá mucho dinero”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-16/hughes-beuzelin-consejero-delegado-de-la-gestora-bdl-todo-en-la-ia-va-demasiado-rapido-la-gente-perdera-mucho-dinero.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IT2KLQL5HZFTPD3QGZ2Y3DQUYE.jpg?auth=feb422a46526371bdba8be5d9e523307c595663f3c2d0c9f44fc0ebd264e915a"
+  },
+  {
+   "titulo": "En abril de 2028 acaba mi contrato de alquiler, por lo que he pedido la prórroga extraordinaria de dos años. ¿Puedo solicitar después la de tres años?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-16/en-abril-de-2028-acaba-mi-contrato-de-alquiler-por-lo-que-he-pedido-la-prorroga-extraordinaria-de-dos-anos-puedo-solicitar-despues-la-de-tres-anos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CUHCLO6IIZHXRG45WPRAWPF3CU.jpg?auth=1ff1dae85811042c6c75b6b78e77d1f5369dd4f32e820a91a9d2d9eb18212ef8"
+  },
+  {
+   "titulo": "El cibercrimen se convierte en la principal amenaza de la banca: “Estamos viviendo unos meses frenéticos”",
+   "enlace": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:15:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YVZ5Z22YIVFGZAHKHUO7RP26YY.png?auth=8a580f925fb0405839166ce13b955edf8d266d7dc98e06edc96545595efac3aa"
+  },
+  {
+   "titulo": "De fábrica a viviendas en Chamartín: el laboratorio Alter pone a la venta su histórica sede madrileña",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/de-fabrica-a-viviendas-en-chamartin-el-laboratorio-alter-pone-a-la-venta-su-historica-sede-madrilena.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GMXWSILHMVFSJC4WVMHRLN36ZM.png?auth=4de756170401fd592742a8a10a42b1c9eefea932a3a244b3fa9ac20f5a2ca84e"
+  },
+  {
+   "titulo": "Rosalía Gil-Albarellos (Tecniberia): “La ingeniería pública debe ajustarse y sus trabajadores se recolocarían en la privada”",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/rosalia-gil-albarellos-tecniberia-la-ingenieria-publica-debe-ajustarse-y-sus-trabajadores-se-recolocarian-en-la-privada.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ULIW5ES7AJAD7OBRI7TVLJX5JQ.jpg?auth=c593a53529d56e51e63394fb93414a1b50089acc5ce8a6c64b4b74e16ee5b611"
+  },
+  {
+   "titulo": "Larry Ellison apura su ‘annus horribilis’ con Oracle y Skydance castigadas en Bolsa por la deuda",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/larry-ellison-apura-su-annus-horribilis-con-oracle-y-skydance-castigadas-en-bolsa-por-la-deuda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VTC3VF65E5ITXOMNGTMWXE2MPU.jpg?auth=6abc10330bef824881efca862d2d625fc32b18676bff5f1a1bc605cb7d0a0f3a"
+  },
   {
    "titulo": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
    "enlace": "https://www.expansion.com/mercados/2026/12/16/nueve-oportunidades-tacticas-bolsa-espanola-cambio-ano.html",
@@ -432,114 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ALEXRINIYNEFDFEKA3XOLTKP2Y.jpg?auth=c2543a9fc2c4dd9accb015f28b59835ca4b3b47ff05956a5dc533f555989066e"
-  },
-  {
-   "titulo": "Santander superará sus objetivos para 2026 y ganará más de 15.000 millones",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/santander-superara-objetivos-2026-ganara-15-000-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T14:15:59+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/19/17950439541264.jpg"
-  },
-  {
-   "titulo": "La banca bloquea tarjetas tras el incidente de Redsys, con todas ellas \"hipervigiladas\"",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banca-comienza-bloquear-tarjetas-incidente-redsys-asegura-todas-estan-hipervigiladas-20261215150324.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T14:03:24+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215150324_120.jpg"
-  },
-  {
-   "titulo": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T13:26:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MZHWIJKVRJMS5EFANGFY5RRKSM.jpg?auth=c540d733768e897aca000bd51835f026fbf084a86c0ddf44bdae54044796da69"
-  },
-  {
-   "titulo": "La deuda pública baja al 100,3% del PIB en el tercer trimestre, casi tres puntos menos que hace un año",
-   "enlace": "https://elpais.com/economia/2026-12-15/la-deuda-publica-baja-al-1003-del-pib-en-el-tercer-trimestre-casi-tres-puntos-menos-que-hace-un-ano.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T13:26:33+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QMTYBPIZRZGKZPAHYIGZHEIIOU.JPG?auth=d054617f4057bc06af5c29774f1b8f993667f96d4c911c3e49330831e1ac47c5"
-  },
-  {
-   "titulo": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
-   "enlace": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T13:15:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973404985468.jpg"
-  },
-  {
-   "titulo": "Eiffage activará un área concesional y hará compras en agua y ferrocarril para crecer en España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/eiffage-activara-un-area-concesional-y-hara-compras-en-agua-y-ferrocarril-para-crecer-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T13:13:11+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/G5YOISESDZFARABQYVO3CZN5T4.jpg?auth=52312486a8b8d6d0410ee32dc357287e0229c906a4946a04e1855bc6977b2c6e"
-  },
-  {
-   "titulo": "La Eurocámara da su visto bueno a la elección de De Cos como relevo de Lagarde al frente del BCE",
-   "enlace": "https://www.europapress.es/economia/noticia-eurocamara-da-visto-bueno-eleccion-cos-relevo-lagarde-frente-bce-20261215134023.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T12:40:23+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215134023_120.jpg"
-  },
-  {
-   "titulo": "Cómo cobrar el próximo dividendo de Iberdrola",
-   "enlace": "https://www.expansion.com/inversion/2026/12/15/cobrar-proximo-dividendo-iberdrola.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T12:37:42+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973382511526.jpg"
-  },
-  {
-   "titulo": "Lepas amplía su gama en España con el L6 y apunta a 10.000 ventas en 2027",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/15/lepas-amplia-gama-espana-l6-apunta-10-000-ventas-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T12:25:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973375158416.jpg"
-  },
-  {
-   "titulo": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández de Cos para la presidencia del BCE",
-   "enlace": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T12:22:59+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RJIYGBP2CNGSZARC4CHHFG3MO4.jpg?auth=33a2cb38c17343424e47c4c4b3830160d80c8308538e822ed396ae5bcde4bc44"
-  },
-  {
-   "titulo": "BusUp logra financiación de BBVA Spark para crecer en EEUU",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/15/busup-logra-financiacion-bbva-spark-crecer-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T12:20:37+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973372223374.jpg"
-  },
-  {
-   "titulo": "Euríbor hoy vuelve a las andadas y supera el 3,3%; así queda la hipoteca variable con esta subida",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/15/euribor-hoy-vuelve-andadas-supera-3-3-asi-queda-hipoteca-variable-subida.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T12:17:14+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
   }
  ],
  "cambio": {
