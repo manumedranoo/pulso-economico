@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-16T22:43:37+00:00",
+ "actualizado": "2026-12-16T23:41:13+00:00",
  "noticias": [
+  {
+   "titulo": "BlackRock apuesta por banca y salud como nuevos ganadores en IA",
+   "enlace": "https://www.expansion.com/mercados/2026/12/17/blackrock-apuesta-banca-salud-nuevos-ganadores-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T23:32:53+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974639669076.jpg"
+  },
+  {
+   "titulo": "El cisne negro del Ibex este año puede remontar el vuelo un 55% en 2027",
+   "enlace": "https://www.expansion.com/inversion/2026/12/17/cisne-negro-ibex-ano-remontar-vuelo-55-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T23:24:11+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974634470895.jpg"
+  },
+  {
+   "titulo": "Tres estadísticas que alertan sobre el riesgo de no diversificar en Bolsa",
+   "enlace": "https://www.expansion.com/mercados/2026/12/17/tres-estadisticas-alertan-sobre-riesgo-diversificar-bolsa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T23:23:23+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974633934506.jpg"
+  },
+  {
+   "titulo": "Mes negro en la compraventa de vivienda: ¿se acerca el cambio de ciclo?",
+   "enlace": "https://www.expansion.com/economia/2026/12/17/mes-negro-compraventa-vivienda-acerca-cambio-ciclo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T23:10:28+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974626279233.jpg"
+  },
+  {
+   "titulo": "El motor naufraga en Bolsa por el freno al coche eléctrico",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/17/motor-naufraga-bolsa-freno-coche-electrico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T23:09:25+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974625557776.jpg"
+  },
+  {
+   "titulo": "La banca dispara la remuneración del ahorro antes del BCE",
+   "enlace": "https://www.expansion.com/ahorro/2026/12/17/banca-dispara-remuneracion-ahorro-bce.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T23:07:47+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974624534506.jpg"
+  },
   {
    "titulo": "Los líderes de la UE ratifican a De Cos como futuro presidente del BCE",
    "enlace": "https://www.expansion.com/mercados/2026/12/16/lideres-ue-ratifican-cos-futuro-presidente-bce.html",
@@ -9,6 +63,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974597111299.jpg"
+  },
+  {
+   "titulo": "Los líderes de la UE completan el nombramiento de De Cos, que relevará en febrero a Lagarde al frente del BCE",
+   "enlace": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T21:59:10+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216225910_120_v2.jpg"
   },
   {
    "titulo": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
@@ -263,13 +326,13 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974409542247.jpg"
   },
   {
-   "titulo": "El Ibex 35 pierde un 1,24% y se aleja de los 19.000 puntos en su quinto desplome consecutivo",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-pierde-124-aleja-19000-puntos-quinto-desplome-consecutivo-20261216180644.html",
+   "titulo": "La UE e India firman un \"histórico\" acuerdo de libre comercio que esperan entre en vigor en verano de 2027",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ue-india-firman-historico-acuerdo-libre-comercio-esperan-vigor-verano-2027-20261216180838.html",
    "fuente": "Europa Press",
-   "fecha": "2026-12-16T17:06:44+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216180644_120.jpg"
+   "fecha": "2026-12-16T17:08:38+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216180838_120.jpg"
   },
   {
    "titulo": "Telefónica España integra Tech con el negocio de B2B",
@@ -477,69 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216133247_120.jpg"
-  },
-  {
-   "titulo": "El fabricante de Yosoy cambia su cúpula y ficha a una exdirectiva de Nestlé",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/16/fabricante-yosoy-cambia-cupula-ficha-exdirectiva-nestle.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T12:22:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974237281876.jpg"
-  },
-  {
-   "titulo": "Competencia autoriza a Clun y Leche Celta la creación del nuevo grupo lácteo CoRural",
-   "enlace": "https://www.expansion.com/galicia/2026/12/16/competencia-autoriza-clun-leche-celta-creacion-nuevo-grupo-lacteo-corural.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T12:08:04+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974228751751.jpg"
-  },
-  {
-   "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
-   "enlace": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T12:03:11+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LI33YERTXVHI5LI43RNI3HSEG4.jpg?auth=1b49a7e42df55ac1e588547ad2b603a12d987f09820a84a50c1531db9ff9f174"
-  },
-  {
-   "titulo": "OHLA obtiene el visto bueno para la obra de 760 millones de ampliación del puerto de Miami",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/ohla-obtiene-el-visto-bueno-para-la-obra-de-760-millones-de-ampliacion-del-puerto-de-miami.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T12:02:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TYDGFKVFSRKOHIZL3SR24PTDSM.jpg?auth=cf8310c17b8c9fc8b33a3cd364b597019fd468f7d82010cbd7be0ae0d60c1057"
-  },
-  {
-   "titulo": "Inditex supera a la matriz de Louis Vuitton en Bolsa y se erige como líder mundial de la moda",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-inditex-supera-matriz-louis-vuitton-bolsa-erige-lider-mundial-moda-20261216125904.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T11:59:04+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216125904_120.jpg"
-  },
-  {
-   "titulo": "Euríbor hoy, 16 de diciembre: El euríbor enfila a máximos",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/16/euribor-hoy-16-diciembre-euribor-enfila-maximos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T11:37:41+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/20/17951765246185.jpg"
-  },
-  {
-   "titulo": "EXPANSIÓN premia a las 'start up' más innovadoras",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/16/expansion-premia-start-up-innovadoras.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T11:37:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974210264215.jpg"
   }
  ],
  "cambio": {
