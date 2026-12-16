@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-16T09:58:30+00:00",
+ "actualizado": "2026-12-16T10:57:26+00:00",
  "noticias": [
+  {
+   "titulo": "Aena cede ante la presión de las constructoras y renunciará a las subastas para abaratar sus obras",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/aena-cede-ante-la-presion-de-las-constructoras-y-renunciara-a-las-subastas-para-abaratar-sus-obras.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T10:23:56+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2JSW5OLTCNKGNMZESVK2ZNQHGE.jpg?auth=998a6cb250a77b1bd5decda8ce1630a0fe92a8d9e9014e983f2692f9f855abba"
+  },
+  {
+   "titulo": "El PMI de la eurozona toca mínimos de 6 meses y sugiere un crecimiento del 0,2% en el cuarto trimestre",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/pmi-eurozona-toca-minimos-6-meses-sugiere-crecimiento-0-2-cuarto-trimestre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T10:12:04+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637963612.png"
+  },
+  {
+   "titulo": "Amancio Ortega se disputa con Deka la compra de un activo comercial y de oficinas en Dublín",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/16/amancio-ortega-disputa-deka-compra-activo-comercial-oficinas-dublin.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T10:09:06+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974157323605.jpg"
+  },
+  {
+   "titulo": "El precio del Bitcoin hoy: el Bitcoin no consigue remontar y cae de los 45.000 dólares",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/16/precio-bitcoin-hoy-bitcoin-consigue-remontar-cae-45-000-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T10:04:08+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
+  },
   {
    "titulo": "EBN sube al 3,3% su depósito a 12 meses",
    "enlace": "https://www.expansion.com/inversion/2026/12/16/ebn-sube-3-3-deposito-12-meses.html",
@@ -504,42 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/L22OWLDQLRPGFPINHARKJHXKTA.jpg?auth=df68f62d833d05effacaf8fb33b85948346cc8fad3087ceae317a13d10fb6cc2"
-  },
-  {
-   "titulo": "Bruselas aprueba la nueva regulación contra las estafas en pagos",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/bruselas-aprueba-nueva-regulacion-estafas-pagos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T18:51:47+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973607034506.jpg"
-  },
-  {
-   "titulo": "Imperial Brands rechaza la opa de Altria y Japan Tobacco",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/15/imperial-brands-rechaza-opa-altria-japan-tobacco.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T18:38:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960620641988.jpg"
-  },
-  {
-   "titulo": "Elon Musk celebra una nueva victoria de Tesla en Europa: Bruselas autoriza la conducción autónoma asistida",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/15/elon-musk-celebra-nueva-victoria-tesla-europa-bruselas-autoriza-conduccion-autonoma-asistida.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T18:19:39+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973587747226.jpg"
-  },
-  {
-   "titulo": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
-   "enlace": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T18:14:36+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/36D4WULQXJJJ7B5WEUNL26CW7A.jpg?auth=c1c9fb0545141c68acf04aecab61542083c13b61ad9ed89105d5694e1b34476d"
   }
  ],
  "cambio": {
