@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-16T19:46:18+00:00",
+ "actualizado": "2026-12-16T20:50:17+00:00",
  "noticias": [
+  {
+   "titulo": "El G20 no logra desbloquear el relevo al frente de la ONU",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T20:21:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974524686277.jpg"
+  },
+  {
+   "titulo": "Repsol y dos energéticas indias firman un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-repsol-dos-energeticas-indias-firman-contrato-venezuela-explotar-yacimiento-petrocarabobo-20261216204110.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T19:41:10+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216204110_120.jpg"
+  },
   {
    "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
@@ -144,6 +162,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974424527292.jpg"
+  },
+  {
+   "titulo": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+   "enlace": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T17:24:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5WICANKS25PCZOCFEYXOYMSTIE.jpg?auth=5d6358dfc3724e9346c40870bbe6407fa68875733593976ef33a8834d23aa75e"
   },
   {
    "titulo": "Stellantis estrenará en 2027 una nueva plataforma para abaratar un 20% sus costes de fabricación",
@@ -513,33 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637963612.png"
-  },
-  {
-   "titulo": "Amancio Ortega se disputa con Deka la compra de un activo comercial y de oficinas en Dublín",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/16/amancio-ortega-disputa-deka-compra-activo-comercial-oficinas-dublin.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T10:09:06+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974157323605.jpg"
-  },
-  {
-   "titulo": "Nvidia pierde unos 3 billones de dólares de capitalización desde octubre",
-   "enlace": "https://www.europapress.es/economia/noticia-nvidia-pierde-billones-dolares-capitalizacion-octubre-20261216110529.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T10:05:29+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216110529_120.jpg"
-  },
-  {
-   "titulo": "El precio del Bitcoin hoy: el Bitcoin no consigue remontar y cae de los 45.000 dólares",
-   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/16/precio-bitcoin-hoy-bitcoin-consigue-remontar-cae-45-000-dolares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T10:04:08+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
   }
  ],
  "cambio": {
