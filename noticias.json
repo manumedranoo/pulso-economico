@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-16T14:02:35+00:00",
+ "actualizado": "2026-12-16T14:57:03+00:00",
  "noticias": [
+  {
+   "titulo": "Bruselas lleva a España ante la Justicia europea por la temporalidad en el sector público",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/bruselas-lleva-espana-justicia-europea-temporalidad-sector-publico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T14:31:11+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974314686876.jpg"
+  },
+  {
+   "titulo": "Un ciberataque tumba hasta 2027 la compra online en la mayor cadena de supermercados de Australia",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/un-ciberataque-tumba-hasta-2027-la-compra-online-en-la-mayor-cadena-de-supermercados-de-australia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T14:08:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BNJN3DGCAFKJFIAD6B6W5JH3KY.jpg?auth=1544b27161cbc453f7913a1b878ace3bc886911ab50c46a1bfb1c48070a75f06"
+  },
   {
    "titulo": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
    "enlace": "https://www.expansion.com/inversion/2026/12/16/cotizadas-espanolas-reparten-43-300-millones-dividendos-marcan-record-2026.html",
@@ -522,53 +540,35 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973803632367.jpg"
-  },
-  {
-   "titulo": "Tres valores españoles y siete internacionales con tirón en 2027",
-   "enlace": "https://www.expansion.com/inversion/2026/12/16/tres-valores-espanoles-siete-internacionales-tiron-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T00:19:26+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973803548718.jpg"
-  },
-  {
-   "titulo": "El último consejo de inversión que Buffett dejó en su testamento",
-   "enlace": "https://www.expansion.com/mercados/2026/12/16/ultimo-consejo-inversion-buffett-dejo-testamento.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T00:16:46+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962957053096.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0733,
-    "variacion": -0.2
+    "valor": 1.0704,
+    "variacion": -0.27
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83685,
-    "variacion": 0.18
+    "valor": 0.83885,
+    "variacion": 0.24
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.92,
-    "variacion": -0.09
+    "valor": 173.42,
+    "variacion": -0.29
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9321,
-    "variacion": 0.16
+    "valor": 0.9326,
+    "variacion": 0.05
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1896,
-    "variacion": -0.1
+    "valor": 7.1843,
+    "variacion": -0.07
    }
   ]
  }
