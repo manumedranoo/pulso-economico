@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-16T07:04:40+00:00",
+ "actualizado": "2026-12-16T08:03:54+00:00",
  "noticias": [
+  {
+   "titulo": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T07:38:50+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216083850_120.jpg"
+  },
   {
    "titulo": "¿Qué fondos son los más rentables del momento?",
    "enlace": "https://www.expansion.com/mercados/2026/12/16/fondos-son-rentables-momento.html",
@@ -29,7 +38,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/3YJJ7BGSS5HMVJZ44ZJS4KPFGY.jpg?auth=8aa0b6e10dc0d248ac4e62ecb785e24e6ea2adc944ca37324f7f0a64578ce37d"
   },
   {
-   "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres menos que este año",
+   "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres días menos",
    "enlace": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-16T06:17:09+00:00",
@@ -144,6 +153,15 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://imagenes.elpais.com/resizer/v2/VTC3VF65E5ITXOMNGTMWXE2MPU.jpg?auth=6abc10330bef824881efca862d2d625fc32b18676bff5f1a1bc605cb7d0a0f3a"
+  },
+  {
+   "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo",
+   "enlace": "https://www.europapress.es/economia/noticia-ue-acuerda-cuotas-pesqueras-2027-140-dias-faena-mediterraneo-20261216035712.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T02:57:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216035712_120.jpg"
   },
   {
    "titulo": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/3RPFZHSQEFLAZLOHTABR56J3BQ.jpg?auth=1d074ccefc1615ff1e98e241b1c5fa8a7e23c27d2702ec377dd8d9c54e6acfec"
-  },
-  {
-   "titulo": "El Parlamento Europeo da luz verde a una nueva normativa para dar protección extra ante el fraude bancario",
-   "enlace": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-da-luz-verde-a-una-nueva-normativa-para-dar-proteccion-extra-ante-el-fraude-bancario.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T15:24:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KPQ2ZCTCEVJCLPZ3E4GH4J6JH4.jpg?auth=edc4b5640582cca51d6b25b7b8821d144eb951fd7bab77a9745519800fe0c0ce"
-  },
-  {
-   "titulo": "La centenaria Suris pasa a manos del grupo francés Eiffage",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/15/centenaria-suris-pasa-manos-grupo-frances-eiffage.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T15:17:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973478668131.jpg"
   }
  ],
  "cambio": {
