@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-16T05:49:31+00:00",
+ "actualizado": "2026-12-16T07:04:40+00:00",
  "noticias": [
+  {
+   "titulo": "¿Qué fondos son los más rentables del momento?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/16/fondos-son-rentables-momento.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T07:00:36+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974044231675.jpg"
+  },
+  {
+   "titulo": "Redsys pide disculpas por el ciberataque pero pide tranquilidad: \"Podéis seguir usando las tarjetas con normalidad\"",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/16/redsys-pide-disculpas-ciberataque-pide-tranquilidad-podeis-seguir-usando-tarjetas-normalidad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T06:53:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974039757776.jpg"
+  },
+  {
+   "titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+   "enlace": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T06:50:20+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3YJJ7BGSS5HMVJZ44ZJS4KPFGY.jpg?auth=8aa0b6e10dc0d248ac4e62ecb785e24e6ea2adc944ca37324f7f0a64578ce37d"
+  },
+  {
+   "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres menos que este año",
+   "enlace": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T06:17:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OIHWR7VTMVOFNCDZRQ4FEF2FWQ.jpg?auth=b53feb8e918253b3a0ffbcb07cac498189419f3307d8d53938345383653927d9"
+  },
   {
    "titulo": "Las ofertas del Black Friday alivian la inflación al acentuar las rebajas en los precios de la ropa",
    "enlace": "https://elpais.com/economia/2026-12-16/las-ofertas-del-black-friday-alivian-la-inflacion-al-acentuar-las-rebajas-en-los-precios-de-la-ropa.html",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973478668131.jpg"
-  },
-  {
-   "titulo": "Santander rebaja el ERE en las filiales tecnológicas de 2.308 a 1.952 empleos",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/santander-rebaja-ere-filiales-tecnologicas-2-308-1-952-empleos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T15:13:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961367252172.jpg"
-  },
-  {
-   "titulo": "Cómo puede Eisenkot pasar página a la era Netanyahu en Israel",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/eisenkot-pasar-pagina-netanyahu-israel.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T15:10:40+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969995370404.jpg"
-  },
-  {
-   "titulo": "Los bancos vigilan y bloquean miles de tarjetas por el ciberataque a Redsys",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/15/bancos-vigilan-bloquean-miles-tarjetas-ciberataque-redsys.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T14:21:14+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972779842247.jpg"
-  },
-  {
-   "titulo": "El Santander espera superar este año los 15.000 millones en beneficio ordinario por primera vez en su historia",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-espera-superar-este-ano-los-15000-millones-en-beneficio-ordinario-por-primera-vez-en-su-historia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T14:16:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ALEXRINIYNEFDFEKA3XOLTKP2Y.jpg?auth=c2543a9fc2c4dd9accb015f28b59835ca4b3b47ff05956a5dc533f555989066e"
   }
  ],
  "cambio": {
