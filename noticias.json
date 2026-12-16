@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-16T09:03:34+00:00",
+ "actualizado": "2026-12-16T09:58:30+00:00",
  "noticias": [
+  {
+   "titulo": "EBN sube al 3,3% su depósito a 12 meses",
+   "enlace": "https://www.expansion.com/inversion/2026/12/16/ebn-sube-3-3-deposito-12-meses.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T09:48:22+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974144928857.jpg"
+  },
+  {
+   "titulo": "El BEI sube su apuesta en seguridad y defensa: se alía con BBVA para movilizar 300 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/el-bei-sube-su-apuesta-en-seguridad-y-defensa-se-alia-con-bbva-para-movilizar-300-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T09:38:23+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VPASR6JD3FE35LWK4EKKXG4TXQ.JPG?auth=54da6376ed0e9dfea157303fe8cb38244357c279047ab52265e4b57efeda5e5d"
+  },
+  {
+   "titulo": "Goldman y UBS elevan su participación en Indra en pleno rally",
+   "enlace": "https://www.expansion.com/mercados/2026/12/16/goldman-ubs-elevan-participacion-indra-pleno-rally.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T09:34:47+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974136719776.jpg"
+  },
+  {
+   "titulo": "Playtomic y Hexagon lanzan el Playtomic Team, liderado por Sito Pons y Paquito Navarro",
+   "enlace": "https://www.expansion.com/sociedad/2026/12/16/playtomic-hexagon-lanzan-playtomic-team-liderado-sito-pons-paquito-navarro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T09:33:34+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974135967326.jpg"
+  },
+  {
+   "titulo": "La 'fiberco' Onivia duplica su huella de fibra a 22 millones de hogares",
+   "enlace": "https://www.expansion.com/empresas/2026/12/16/fiberco-onivia-duplica-huella-fibra-22-millones-hogares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T09:20:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974127916331.jpg"
+  },
+  {
+   "titulo": "Los inversores buscan bonos que se beneficien de los recortes de tipos previstos para 2027",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/16/inversores-buscan-bonos-beneficien-recortes-tipos-previstos-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T09:08:04+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974120781876.jpg"
+  },
+  {
+   "titulo": "CBNK Banco acelera la digitalización de su modelo de asesoramiento en inversión con la suma de OpenSolution",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-cbnk-banco-acelera-digitalizacion-modelo-asesoramiento-inversion-suma-opensolution-20261216095953.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T08:59:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216095953_120.jpg"
+  },
   {
    "titulo": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
    "enlace": "https://elpais.com/economia/2026-12-16/andy-burnham-advierte-de-que-un-ciberataque-asistido-por-ia-podria-bloquear-las-retiradas-de-efectivo-de-los-cajeros.html",
@@ -20,6 +83,15 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216093728_120_v2.jpg"
   },
   {
+   "titulo": "Los españoles eligen España en Navidad (+157%) y el extranjero en Año Nuevo (+191%), según Trip.com",
+   "enlace": "https://www.europapress.es/economia/noticia-espanoles-eligen-espana-navidad-157-extranjero-ano-nuevo-191-tripcom-20261216093313.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T08:33:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216093313_120.jpg"
+  },
+  {
    "titulo": "Europa da oxígeno al motor de combustión y abre la puerta a los coches VEEF",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/16/europa-da-oxigeno-motor-combustion-abre-puerta-coches-veef.html",
    "fuente": "Expansión",
@@ -27,6 +99,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974099662301.jpg"
+  },
+  {
+   "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo",
+   "enlace": "https://www.europapress.es/galicia/pesca-00247/noticia-ue-acuerda-cuotas-pesqueras-2027-140-dias-faena-mediterraneo-20261216093105.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T08:31:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216093105_120.jpg"
   },
   {
    "titulo": "La compraventa de viviendas registra en octubre su mayor caída en tres años (-22,4%)",
@@ -218,13 +299,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/VTC3VF65E5ITXOMNGTMWXE2MPU.jpg?auth=6abc10330bef824881efca862d2d625fc32b18676bff5f1a1bc605cb7d0a0f3a"
   },
   {
-   "titulo": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo",
-   "enlace": "https://www.europapress.es/economia/noticia-ue-acuerda-cuotas-pesqueras-2027-140-dias-faena-mediterraneo-20261216035712.html",
+   "titulo": "Trump y Xi acuerdan cooperar en el sector de los chips tras cenar en Florida al término del G20",
+   "enlace": "https://www.europapress.es/internacional/noticia-trump-abordara-xi-posibles-limites-ia-cifra-580000-millones-euros-inversiones-logradas-g20-20261216033033.html",
    "fuente": "Europa Press",
-   "fecha": "2026-12-16T02:57:12+00:00",
-   "seccion": "España",
+   "fecha": "2026-12-16T02:30:33+00:00",
+   "seccion": "Internacional",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216035712_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216033033_120_v2.jpg"
   },
   {
    "titulo": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
@@ -459,87 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/36D4WULQXJJJ7B5WEUNL26CW7A.jpg?auth=c1c9fb0545141c68acf04aecab61542083c13b61ad9ed89105d5694e1b34476d"
-  },
-  {
-   "titulo": "El operador de vehículos eléctricos Powerdot levanta 458 millones para acelerar su expansión",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/el-operador-de-vehiculos-electricos-powerdot-levanta-458-millones-para-acelerar-su-expansion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T18:04:56+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AXJVXPXRURBBXMFCWFA77GVMRE.jpeg?auth=42627983a7330b6a6a70ed9fa018ed527fe802dc05ec8c0f7d2d13f8aa7692fc"
-  },
-  {
-   "titulo": "Vocento nombra a Ana María Mijangos como consejera dominical a propuesta de los hermanos Bergareche",
-   "enlace": "https://www.expansion.com/empresas/2026/12/15/vocento-nombra-ana-maria-mijangos-consejera-dominical-propuesta-hermanos-bergareche.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T18:03:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973578111299.png"
-  },
-  {
-   "titulo": "Oracle se dispara un 10% en Bolsa por el crecimiento de su negocio en la nube",
-   "enlace": "https://www.expansion.com/mercados/2026/12/15/oracle-dispara-10-bolsa-crecimiento-negocio-nube.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T17:14:14+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973548434506.jpg"
-  },
-  {
-   "titulo": "Profand, a través de Unión Martín, entra en la sevillana Ikamar",
-   "enlace": "https://www.expansion.com/galicia/2026/12/15/profand-traves-union-martin-entra-sevillana-ikamar.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T17:13:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973547947464.jpg"
-  },
-  {
-   "titulo": "Bruselas plantea una tasa individual de basura por peso y volumen de residuos",
-   "enlace": "https://www.expansion.com/fiscal/2026/12/15/bruselas-plantea-tasa-individual-basura-peso-volumen-residuos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T17:10:22+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973546199369.jpg"
-  },
-  {
-   "titulo": "China sigue defraudando incluso a los pesimistas",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/china-sigue-defraudando-pesimistas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T17:09:33+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973545645649.jpg"
-  },
-  {
-   "titulo": "Facua denuncia al centro comercial que hizo pasar a concursantes 52 horas con la mano en un coche sin moverse",
-   "enlace": "https://www.expansion.com/galicia/2026/12/15/facua-denuncia-centro-comercial-hizo-pasar-concursantes-52-horas-mano-coche-moverse.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T16:54:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973536789882.jpg"
-  },
-  {
-   "titulo": "El grupo Volkswagen se acerca a la huelga de sus trabajadores en Alemania ante la falta de acuerdo sindical por los recortes",
-   "enlace": "https://elpais.com/economia/2026-12-15/ig-metall-amenaza-con-huelgas-a-partir-de-enero-si-no-hay-acuerdo-en-las-negociaciones-con-vw.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T16:52:51+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2FAQZKHVUZPMBI5PXX5JVL33XQ.jpg?auth=39da7f0094b689b4627c4890dceca8f5791617dd64d02536cf7bfac4acc681df"
-  },
-  {
-   "titulo": "Cuánto pagarán los autónomos en 2027: así quedan las cotizaciones tras la aprobación de la subida de pensiones",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-cuanto-pagaran-autonomos-2027-asi-quedan-cotizaciones-aprobacion-subida-pensiones-20261215174042.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T16:40:42+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215174042_120.jpg"
   }
  ],
  "cambio": {
