@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-16T18:52:41+00:00",
+ "actualizado": "2026-12-16T19:46:18+00:00",
  "noticias": [
+  {
+   "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T19:40:39+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XTOENNKP3RB7DB352GPDRGLGTU.jpg?auth=9113656b42583dd1bf48b700545ce865b0b43a0a3fd22d3aee0d05313a6a72a1"
+  },
+  {
+   "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
+   "enlace": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T19:24:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/L6PFDV4ZIFDJZIKXXI4A6AAWQA.JPG?auth=834c47bd8a716411310ef85ba3bd6c8b99bf2bcb549e0894d4a0a860f8bddb8a"
+  },
+  {
+   "titulo": "Aena sufre una filtración de datos tras un ciberataque",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/16/aena-sufre-filtracion-datos-ciberataque.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T19:18:24+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963905132298.jpg"
+  },
+  {
+   "titulo": "El Banco de España da seis consejos a la banca tras el ciberataque a Redsys",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/16/banco-espana-da-seis-consejos-banca-ciberataque-redsys.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T19:12:50+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963864654297.jpg"
+  },
+  {
+   "titulo": "Accor se alía con By Salomon para traer su marca Handwritten a España",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/16/accor-alia-by-salomon-traer-marca-handwritten-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T19:11:51+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974483078975.jpg"
+  },
+  {
+   "titulo": "Aena sufre un acceso no autorizado externo y la filtración de datos",
+   "enlace": "https://www.europapress.es/economia/noticia-aena-sufre-acceso-no-autorizado-externo-filtracion-datos-20261216195521.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T18:55:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216195521_120.jpg"
+  },
   {
    "titulo": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
    "enlace": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
@@ -99,15 +153,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/2O3FKVVEUFIURDP6FYPJB4VFWE.jpg?auth=3985d1619a033e2b5a2dad4ce607360994635ea9ee5f6345214f00d8534d08f6"
-  },
-  {
-   "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T17:15:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XTOENNKP3RB7DB352GPDRGLGTU.jpg?auth=9113656b42583dd1bf48b700545ce865b0b43a0a3fd22d3aee0d05313a6a72a1"
   },
   {
    "titulo": "CAF gana en Arabia Saudí un contrato equivalente a más del 13% de su facturación anual",
@@ -452,15 +497,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974192073689.jpg"
   },
   {
-   "titulo": "Los principales fabricantes europeos caen en Bolsa ante el giro de Europa a favor de la combustión",
-   "enlace": "https://www.europapress.es/motor/sector-00644/noticia-principales-fabricantes-europeos-caen-bolsa-giro-europa-favor-combustion-20261216112823.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T10:28:23+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216112823_120.jpg"
-  },
-  {
    "titulo": "Aena cede ante la presión de las constructoras y renunciará a las subastas para abaratar sus obras",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-16/aena-cede-ante-la-presion-de-las-constructoras-y-renunciara-a-las-subastas-para-abaratar-sus-obras.html",
    "fuente": "Cinco Días",
@@ -504,42 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Divisas",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949131955935.jpg"
-  },
-  {
-   "titulo": "EBN sube al 3,3% su depósito a 12 meses",
-   "enlace": "https://www.expansion.com/inversion/2026/12/16/ebn-sube-3-3-deposito-12-meses.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T09:48:22+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974144928857.jpg"
-  },
-  {
-   "titulo": "El BEI sube su apuesta en seguridad y defensa: se alía con BBVA para movilizar 300 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/el-bei-sube-su-apuesta-en-seguridad-y-defensa-se-alia-con-bbva-para-movilizar-300-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T09:38:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VPASR6JD3FE35LWK4EKKXG4TXQ.JPG?auth=54da6376ed0e9dfea157303fe8cb38244357c279047ab52265e4b57efeda5e5d"
-  },
-  {
-   "titulo": "Goldman y UBS elevan su participación en Indra en pleno rally",
-   "enlace": "https://www.expansion.com/mercados/2026/12/16/goldman-ubs-elevan-participacion-indra-pleno-rally.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T09:34:47+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974136719776.jpg"
-  },
-  {
-   "titulo": "Playtomic y Hexagon lanzan el Playtomic Team, liderado por Sito Pons y Paquito Navarro",
-   "enlace": "https://www.expansion.com/sociedad/2026/12/16/playtomic-hexagon-lanzan-playtomic-team-liderado-sito-pons-paquito-navarro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T09:33:34+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974135967326.jpg"
   }
  ],
  "cambio": {
