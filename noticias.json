@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-16T16:50:06+00:00",
+ "actualizado": "2026-12-16T17:43:30+00:00",
  "noticias": [
+  {
+   "titulo": "Rovi nombra consejera a Soraya Sáenz de Santamaría en sustitución de Fátima Báñez",
+   "enlace": "https://www.expansion.com/empresas/industria/2026/12/16/rovi-nombra-consejera-soraya-saenz-santamaria-sustitucion-fatima-banez.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T17:34:25+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974424527292.jpg"
+  },
+  {
+   "titulo": "Stellantis estrenará en 2027 una nueva plataforma para abaratar un 20% sus costes de fabricación",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/stellantis-estrenara-en-2027-una-nueva-plataforma-para-abaratar-un-20-sus-costes-de-fabricacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T17:19:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2O3FKVVEUFIURDP6FYPJB4VFWE.jpg?auth=3985d1619a033e2b5a2dad4ce607360994635ea9ee5f6345214f00d8534d08f6"
+  },
+  {
+   "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T17:15:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XTOENNKP3RB7DB352GPDRGLGTU.jpg?auth=9113656b42583dd1bf48b700545ce865b0b43a0a3fd22d3aee0d05313a6a72a1"
+  },
+  {
+   "titulo": "CAF gana en Arabia Saudí un contrato equivalente a más del 13% de su facturación anual",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/caf-gana-en-arabia-saudi-un-contrato-equivalente-a-mas-del-13-de-su-facturacion-anual.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T17:12:46+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KVTXHQQAVBFN5MFH2BRD6HIIWA.JPG?auth=10d224c02513d78d4627f833cb5f0bf41878a03f83e5d578b8e79fb7f42fcdf1"
+  },
+  {
+   "titulo": "Europcar, Hertz, Sixt, Avis, Enterprise... el ‘rent a car’ cerrará 2026 con una facturación récord de 2.800 millones de euros",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/16/europcar-hertz-sixt-avis-enterprise-rent-car-cerrara-2026-facturacion-record-2-800-millones-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T17:11:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974410643460.jpg"
+  },
+  {
+   "titulo": "Mañana arranca la negociación de PP y Vox con el Gobierno para el traspaso de poderes",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T17:09:26+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974409542247.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 pierde un 1,24% y se aleja de los 19.000 puntos en su quinto desplome consecutivo",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-pierde-124-aleja-19000-puntos-quinto-desplome-consecutivo-20261216180644.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T17:06:44+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216180644_120.jpg"
+  },
+  {
+   "titulo": "Telefónica España integra Tech con el negocio de B2B",
+   "enlace": "https://www.expansion.com/empresas/2026/12/16/telefonica-espana-integra-tech-negocio-b2b.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T16:59:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963819920425.jpg"
+  },
+  {
+   "titulo": "Altria y Japan Tobacco ofrecen 34.000 millones por Imperial Brands",
+   "enlace": "https://www.expansion.com/empresas/2026/12/16/altria-japan-tobacco-ofrecen-34-000-millones-imperial-brands.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T16:56:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960620641988.jpg"
+  },
   {
    "titulo": "Opinión | Emprender en femenino: una década de avances y desafíos",
    "enlace": "https://www.expansion.com/catalunya/2026/12/16/opinion-emprender-femenino-decada-avances-desafios.html",
@@ -281,15 +362,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974207058416.jpg"
   },
   {
-   "titulo": "El Ibex 35 cae un 1,25% en la media sesión y se aleja de los 19.000 puntos en su quinto desplome consecutivo",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-125-media-sesion-aleja-19000-puntos-quinto-desplome-consecutivo-20261216123023.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T11:30:23+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216123023_120.jpg"
-  },
-  {
    "titulo": "Inversión ferroviaria y seguridad en el AVE",
    "enlace": "https://www.expansion.com/opinion/2026/12/16/inversion-ferroviaria-seguridad-ave.html",
    "fuente": "Expansión",
@@ -468,78 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216083850_120.jpg"
-  },
-  {
-   "titulo": "¿Qué fondos son los más rentables del momento?",
-   "enlace": "https://www.expansion.com/mercados/2026/12/16/fondos-son-rentables-momento.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T07:00:36+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974044231675.jpg"
-  },
-  {
-   "titulo": "Redsys pide disculpas por el ciberataque pero pide tranquilidad: \"Podéis seguir usando las tarjetas con normalidad\"",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/16/redsys-pide-disculpas-ciberataque-pide-tranquilidad-podeis-seguir-usando-tarjetas-normalidad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T06:53:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974039757776.jpg"
-  },
-  {
-   "titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-   "enlace": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T06:50:20+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3YJJ7BGSS5HMVJZ44ZJS4KPFGY.jpg?auth=8aa0b6e10dc0d248ac4e62ecb785e24e6ea2adc944ca37324f7f0a64578ce37d"
-  },
-  {
-   "titulo": "La UE acuerda que los pescadores del Mediterráneo puedan faenar 140 días en 2027, tres días menos",
-   "enlace": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T06:17:09+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OIHWR7VTMVOFNCDZRQ4FEF2FWQ.jpg?auth=b53feb8e918253b3a0ffbcb07cac498189419f3307d8d53938345383653927d9"
-  },
-  {
-   "titulo": "Las ofertas del Black Friday alivian la inflación al acentuar las rebajas en los precios de la ropa",
-   "enlace": "https://elpais.com/economia/2026-12-16/las-ofertas-del-black-friday-alivian-la-inflacion-al-acentuar-las-rebajas-en-los-precios-de-la-ropa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T04:45:01+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/E4HMDZGFCRNANIOOI5WCYRKULE.jpg?auth=46e2eaa7ff8ab15b03daa326195b56a59acdd3ecc0292b1949dde52d34dc3a3e"
-  },
-  {
-   "titulo": "La banca de inversión certifica el cierre del grifo de Nvidia para la IA",
-   "enlace": "https://elpais.com/economia/2026-12-16/la-banca-de-inversion-certifica-el-cierre-del-grifo-de-nvidia-para-la-ia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T04:45:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NDGFCSQRVVPMVOUYU6Z7SAOE7Y.jpg?auth=102241eb7120f260b98ada8c3e84a38f35d201856641d17899f867af77271922"
-  },
-  {
-   "titulo": "Repsol recibe petróleo de Venezuela al mayor ritmo en casi 25 años en pleno choque entre Feijóo y Delcy Rodríguez",
-   "enlace": "https://elpais.com/economia/2026-12-16/repsol-recibe-petroleo-de-venezuela-al-mayor-ritmo-en-25-anos-en-plena-ofensiva-de-feijoo-contra-delcy-rodriguez.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T04:45:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OFN5YLEHUBN6RD3TU6QUERRWA4.jpg?auth=ad8407119ebff811bb3f8ba5732d47db69a22f4d070b004f438ee3712ef33abe"
-  },
-  {
-   "titulo": "Impecable pero conservador: los diseñadores españoles evalúan los nuevos billetes del euro",
-   "enlace": "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/Z7VCCLI2MNC2JKOAY3YM4BLELQ.jpg?auth=ae82e04a95304e5c3ad44e42480d6af27fbc12064f5d6c942d27c3e39e0531e8"
   }
  ],
  "cambio": {
