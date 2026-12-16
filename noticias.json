@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-16T17:43:30+00:00",
+ "actualizado": "2026-12-16T18:52:41+00:00",
  "noticias": [
+  {
+   "titulo": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
+   "enlace": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T18:39:02+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/S5SAH6GB7ZNQ5LJ4FYFQWZIJJM.jpg?auth=fc71a9167bb479944150381bd50873c987e07b02c9ebf63c69764c923660e466"
+  },
+  {
+   "titulo": "Reental tokeniza un hotel de la cadena Marriott y espera rentabilidades del 14%",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/16/reental-tokeniza-hotel-cadena-marriott-espera-rentabilidades-14.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T18:38:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974462830037.png"
+  },
+  {
+   "titulo": "Repsol sella con Venezuela un acuerdo de más de 10.000 millones",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/16/repsol-sella-venezuela-acuerdo-10-000-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T18:33:25+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974459921713.jpg"
+  },
+  {
+   "titulo": "Haleon, fabricante de Sensodyne, necesita una estrategia nueva y refrescante",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/16/haleon-fabricante-sensodyne-necesita-estrategia-nueva-refrescante.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T18:33:01+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974459623960.jpg"
+  },
+  {
+   "titulo": "Freo y Urbanitae compran un edificio de oficinas en el centro de Barcelona",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/16/freo-urbanitae-compran-edificio-oficinas-centro-barcelona.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T18:31:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974458843440.jpg"
+  },
+  {
+   "titulo": "Oryzon aprueba un aumento de capital de hasta 125 millones y tantea a ‘farmas’",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/16/oryzon-aprueba-aumento-capital-125-millones-tantea-farmas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T18:27:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974456629895.jpg"
+  },
+  {
+   "titulo": "Volkswagen aprueba la construcción de la primera fábrica de Audi en EEUU para evitar los aranceles de Trump",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/16/volkswagen-aprueba-construccion-primera-fabrica-audi-eeuu-evitar-aranceles-trump.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T17:58:26+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974438993048.jpg"
+  },
+  {
+   "titulo": "Plus Ultra cierra el ERE sin acuerdo y despedirá a su plantilla sin indemnización",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/16/plus-ultra-cierra-ere-acuerdo-despedira-plantilla-indemnizacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T17:51:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974434669221.jpg"
+  },
+  {
+   "titulo": "Los sindicatos presentan una contrapropuesta al Santander para reducir el impacto del ERE en las filiales tecnológicas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/los-sindicatos-presentan-una-contrapropuesta-al-santander-para-reducir-el-impacto-del-ere-en-las-filiales-tecnologicas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T17:50:04+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HPW7OBOHIJEKTGEQKLRRSPSEZA.jpg?auth=78653c7f4c195cbac37c05ca4174f853eb3a7e58271f8783db95667556570648"
+  },
   {
    "titulo": "Rovi nombra consejera a Soraya Sáenz de Santamaría en sustitución de Fátima Báñez",
    "enlace": "https://www.expansion.com/empresas/industria/2026/12/16/rovi-nombra-consejera-soraya-saenz-santamaria-sustitucion-fatima-banez.html",
@@ -459,87 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974135967326.jpg"
-  },
-  {
-   "titulo": "La 'fiberco' Onivia duplica su huella de fibra a 22 millones de hogares",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/fiberco-onivia-duplica-huella-fibra-22-millones-hogares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T09:20:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974127916331.jpg"
-  },
-  {
-   "titulo": "Los inversores buscan bonos que se beneficien de los recortes de tipos previstos para 2027",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/16/inversores-buscan-bonos-beneficien-recortes-tipos-previstos-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T09:08:04+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974120781876.jpg"
-  },
-  {
-   "titulo": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
-   "enlace": "https://elpais.com/economia/2026-12-16/andy-burnham-advierte-de-que-un-ciberataque-asistido-por-ia-podria-bloquear-las-retiradas-de-efectivo-de-los-cajeros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T08:37:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UUSJSCXWERJITLMZFHVVNGBKXM.jpg?auth=9763c597275c2b12778cd733aa6b39e5d3bd486a53422266ef00086cd2c1ef37"
-  },
-  {
-   "titulo": "La afiliación de extranjeros marca un nuevo máximo en noviembre tras subir en 17.288 cotizantes",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-afiliacion-extranjeros-marca-nuevo-maximo-noviembre-subir-17288-cotizantes-20261216093728.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T08:37:28+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216093728_120_v2.jpg"
-  },
-  {
-   "titulo": "Europa da oxígeno al motor de combustión y abre la puerta a los coches VEEF",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/16/europa-da-oxigeno-motor-combustion-abre-puerta-coches-veef.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T08:32:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974099662301.jpg"
-  },
-  {
-   "titulo": "La compraventa de viviendas registra en octubre su mayor caída en tres años (-22,4%)",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventa-viviendas-registra-octubre-mayor-caida-tres-anos-224-20261216092517.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T08:25:17+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216092517_120_v3.jpg"
-  },
-  {
-   "titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T08:22:34+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZBWIPOHQRJDQLLSV5IMHERE4DA.jpg?auth=27dacf00871fb8aa7af5f587ec3338c1f43fb347bc64cf71b2597282d5b965c0"
-  },
-  {
-   "titulo": "El BEI y BBVA movilizarán 300 millones para apoyar a pymes y midcaps de defensa",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/16/bei-bbva-movilizaran-300-millones-apoyar-pymes-midcaps-defensa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T08:00:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974080469221.jpg"
-  },
-  {
-   "titulo": "El BOE publica el decreto de subida de las pensiones, que deberá ser convalidado por la Diputación Permanente",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T07:38:50+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216083850_120.jpg"
   }
  ],
  "cambio": {
