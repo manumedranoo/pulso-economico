@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-16T21:47:01+00:00",
+ "actualizado": "2026-12-16T22:43:37+00:00",
  "noticias": [
+  {
+   "titulo": "Los líderes de la UE ratifican a De Cos como futuro presidente del BCE",
+   "enlace": "https://www.expansion.com/mercados/2026/12/16/lideres-ue-ratifican-cos-futuro-presidente-bce.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T22:22:04+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974597111299.jpg"
+  },
+  {
+   "titulo": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T21:54:17+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OKCQSTJTD5GPRE2OINVBYBYT5A.png?auth=155ff8f51f1bddf23727ee48798628756c2cdfa8448cfbd868e447178b52b03d"
+  },
+  {
+   "titulo": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
+   "enlace": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T21:47:27+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UE7DVFMYTZBIFFSLOU6WY43IHI.JPG?auth=cec1655b44df8e32cc309c4b7986406ebc853783732a709eae4ac95ac00e736d"
+  },
+  {
+   "titulo": "Telefónica cierra la venta de su filial en México por 422 millones de euros",
+   "enlace": "https://www.europapress.es/economia/noticia-telefonica-cierra-venta-filial-mexico-422-millones-euros-20261216224615.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T21:46:15+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216224615_120.jpg"
+  },
   {
    "titulo": "Ferrovial reconoce un deterioro de 330 millones en su inversión en la terminal del JFK de Nueva York",
    "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/16/ferrovial-reconoce-deterioro-330-millones-inversion-terminal-jfk-nueva-york.html",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974210264215.jpg"
-  },
-  {
-   "titulo": "Inditex supera a LVMH en capitalización bursátil",
-   "enlace": "https://www.expansion.com/mercados/2026/12/16/inditex-supera-lvmh-capitalizacion-bursatil.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T11:36:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974209585468.jpg"
-  },
-  {
-   "titulo": "Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T11:35:32+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216123532_120.jpg"
-  },
-  {
-   "titulo": "Balance poco realista sobre las pensiones",
-   "enlace": "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T11:31:54+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974207058416.jpg"
-  },
-  {
-   "titulo": "Inversión ferroviaria y seguridad en el AVE",
-   "enlace": "https://www.expansion.com/opinion/2026/12/16/inversion-ferroviaria-seguridad-ave.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T11:06:55+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974192073689.jpg"
   }
  ],
  "cambio": {
