@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-16T13:01:54+00:00",
+ "actualizado": "2026-12-16T14:02:35+00:00",
  "noticias": [
+  {
+   "titulo": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
+   "enlace": "https://www.expansion.com/inversion/2026/12/16/cotizadas-espanolas-reparten-43-300-millones-dividendos-marcan-record-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T13:30:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974278193048.jpg"
+  },
+  {
+   "titulo": "Bruselas lleva a España ante la justicia europea por el abuso de temporalidad en el sector público",
+   "enlace": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-16T13:10:10+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CGEJRMAANBFFDIEIEIJWVQPIZ4.jpg?auth=a6e1e6d3ab85da21f577b2a6ed194d99af5699b016beff79437528cc62c54a83"
+  },
+  {
+   "titulo": "Un poco de alegría navideña para la Bolsa",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/16/poco-alegria-navidena-bolsa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T13:02:23+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974261350632.jpg"
+  },
   {
    "titulo": "Santalucía lanza un vehículo de inversión en ‘start-ups’ con una inyección de 30 millones",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-16/santalucia-lanza-un-vehiculo-de-inversion-en-start-ups-con-una-inyeccion-de-30-millones.html",
@@ -513,33 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962957053096.jpg"
-  },
-  {
-   "titulo": "El fondo de Pablo Casado mantendrá los Falcon que usarán el Rey y Feijóo",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/fondo-pablo-casado-mantendra-falcon-usaran-rey-feijoo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T00:16:36+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973801894529.jpg"
-  },
-  {
-   "titulo": "La Llave de Oro compra a Colonial la sede de Abertis en Barcelona",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/16/llave-oro-compra-colonial-sede-abertis-barcelona.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T00:14:13+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973800345100.png"
-  },
-  {
-   "titulo": "Arquimea desarrollará una constelación de satélites de comunicación militares",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/arquimea-desarrollara-constelacion-satelites-comunicacion-militares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T00:12:47+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973799521940.png"
   }
  ],
  "cambio": {
