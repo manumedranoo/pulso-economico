@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-16T20:50:17+00:00",
+ "actualizado": "2026-12-16T21:47:01+00:00",
  "noticias": [
+  {
+   "titulo": "Ferrovial reconoce un deterioro de 330 millones en su inversión en la terminal del JFK de Nueva York",
+   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/16/ferrovial-reconoce-deterioro-330-millones-inversion-terminal-jfk-nueva-york.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T21:44:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974574878975.jpg"
+  },
+  {
+   "titulo": "Konecta negocia una inyección de 130 millones con sus acreedores",
+   "enlace": "https://www.expansion.com/empresas/2026/12/16/konecta-negocia-inyeccion-130-millones-acreedores.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T21:14:44+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17948728229737.jpg"
+  },
   {
    "titulo": "El G20 no logra desbloquear el relevo al frente de la ONU",
    "enlace": "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
@@ -522,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974192073689.jpg"
-  },
-  {
-   "titulo": "Aena cede ante la presión de las constructoras y renunciará a las subastas para abaratar sus obras",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/aena-cede-ante-la-presion-de-las-constructoras-y-renunciara-a-las-subastas-para-abaratar-sus-obras.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T10:23:56+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2JSW5OLTCNKGNMZESVK2ZNQHGE.jpg?auth=998a6cb250a77b1bd5decda8ce1630a0fe92a8d9e9014e983f2692f9f855abba"
-  },
-  {
-   "titulo": "El PMI de la eurozona toca mínimos de 6 meses y sugiere un crecimiento del 0,2% en el cuarto trimestre",
-   "enlace": "https://www.expansion.com/economia/2026/12/16/pmi-eurozona-toca-minimos-6-meses-sugiere-crecimiento-0-2-cuarto-trimestre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T10:12:04+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968637963612.png"
   }
  ],
  "cambio": {
