@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-15T22:25:26+00:00",
+ "actualizado": "2026-12-16T00:21:17+00:00",
  "noticias": [
+  {
+   "titulo": "¿Empieza el mercado a descontar una recesión en Estados Unidos?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/16/empieza-mercado-descontar-recesion-estados-unidos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T00:19:33+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973803632367.jpg"
+  },
+  {
+   "titulo": "Tres valores españoles y siete internacionales con tirón en 2027",
+   "enlace": "https://www.expansion.com/inversion/2026/12/16/tres-valores-espanoles-siete-internacionales-tiron-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T00:19:26+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973803548718.jpg"
+  },
+  {
+   "titulo": "El último consejo de inversión que Buffett dejó en su testamento",
+   "enlace": "https://www.expansion.com/mercados/2026/12/16/ultimo-consejo-inversion-buffett-dejo-testamento.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T00:16:46+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962957053096.jpg"
+  },
+  {
+   "titulo": "La Llave de Oro compra a Colonial la sede de Abertis en Barcelona",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/16/llave-oro-compra-colonial-sede-abertis-barcelona.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T00:14:13+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973800345100.png"
+  },
+  {
+   "titulo": "Arquimea desarrollará una constelación de satélites de comunicación militares",
+   "enlace": "https://www.expansion.com/empresas/2026/12/16/arquimea-desarrollara-constelacion-satelites-comunicacion-militares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T00:12:47+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973799521940.png"
+  },
+  {
+   "titulo": "Grupo Oca contrata a KPMG para buscar nuevo accionista",
+   "enlace": "https://www.expansion.com/empresas/2026/12/16/grupo-oca-contrata-kpmg-buscar-nuevo-accionista.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T00:05:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973794943440.jpg"
+  },
+  {
+   "titulo": "Sánchez estudia renovar las ayudas por la guerra de Irán en su último Consejo de Ministros el lunes",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T23:34:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973776380785.jpg"
+  },
+  {
+   "titulo": "El BCE subirá mañana los tipos al 2,75% y entrará en fase restrictiva",
+   "enlace": "https://www.expansion.com/mercados/2026/12/16/bce-subira-manana-tipos-2-75-entrara-fase-restrictiva.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T23:32:33+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973775413489.jpg"
+  },
+  {
+   "titulo": "Dentro del G20: Trump blinda más de 100 kilómetros de Florida para una cumbre con la que hace caja",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/g20-trump-blinda-100-kilometros-florida-cumbre-caja.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T23:14:26+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973764586277.jpg"
+  },
+  {
+   "titulo": "Los fondos elevan la inversión en Bolsa pese al temor por la IA",
+   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/16/fondos-elevan-inversion-bolsa-pese-temor-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T23:14:07+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973764343460.png"
+  },
   {
    "titulo": "Iberdrola supera a NextEra y se corona como la eléctrica de mayor valor en Bolsa del mundo",
    "enlace": "https://www.expansion.com/empresas/energia/2026/12/15/iberdrola-supera-nextera-corona-electrica-mayor-valor-bolsa-mundo.html",
@@ -450,96 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973353966898.jpg"
-  },
-  {
-   "titulo": "La división de medios de pago de Indra sufre un ciberataque",
-   "enlace": "https://www.expansion.com/empresas/2026/12/15/division-medios-pago-indra-sufre-ciberataque.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T11:44:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973350357776.jpg"
-  },
-  {
-   "titulo": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
-   "enlace": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T11:32:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5SBZ7T36DVHUZE6I3T2P52HFEY.jpg?auth=a4d0e23453ff75414d4f876ce18c5b4155989a901732778b70846fdc70a1e31e"
-  },
-  {
-   "titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-   "enlace": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T11:30:54+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c"
-  },
-  {
-   "titulo": "El Gobierno aprueba subir un 3,5% las pensiones contributivas para 2027 y hasta un 14,2% las mínimas",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprueba-subir-35-pensiones-contributivas-2027-eleva-142-minimas-20261215122211.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T11:22:11+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261215122211_120_v4.jpg"
-  },
-  {
-   "titulo": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T11:19:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/S7CZXCXM6REUHHZU2MMEWAP3CU.JPG?auth=e5913f85dcd9b1a6ddd19fc1c82db1311e18e596f4d0fd33ae365b5330acd9fd"
-  },
-  {
-   "titulo": "Choque Trump-Xi en el G20 por los aranceles",
-   "enlace": "https://www.expansion.com/opinion/2026/12/15/choque-trump-xi-g20-aranceles.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T11:14:24+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973332562491.jpg"
-  },
-  {
-   "titulo": "Margen para mejorar la eficiencia del gasto",
-   "enlace": "https://www.expansion.com/opinion/2026/12/15/margen-mejorar-eficiencia-gasto.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T11:05:11+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973326923374.jpg"
-  },
-  {
-   "titulo": "NGL cierra una ronda de 2,6 millones con BeAble Capital y CDTI para llevar su biomaterial a la industria del lujo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-15/ngl-cierra-una-ronda-de-26-millones-con-beable-capital-y-cdti-para-llevar-su-biomaterial-a-la-industria-del-lujo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T10:44:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VRV7ZP55PZEBLMH4ASE4MUUGUE.jpg?auth=51aebdf7304df3b80aaf03d8033e9c0e65e9b3d1ca96e909307ced38f1b5d0d5"
-  },
-  {
-   "titulo": "Telefónica cierra la venta del 100% de su filial logística Zeleris a Ontime tras el 'ok' de la CNMC",
-   "enlace": "https://www.expansion.com/empresas/2026/12/15/telefonica-cierra-venta-100-filial-logistica-zeleris-ontime-ok-cnmc.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15T10:27:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960865163837.jpg"
-  },
-  {
-   "titulo": "El líder de la CEOE insiste con la defensa de la inmigración: “No hay que confundir trabajadores con delincuentes”",
-   "enlace": "https://elpais.com/economia/2026-12-15/el-lider-de-la-ceoe-insiste-con-la-defensa-de-la-inmigracion-no-hay-que-confundir-trabajadores-con-delincuentes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-15T10:18:07+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FVH6DIWCSZL67JRVDZCW66GHGI.jpg?auth=3b2882069d7da1def1df898f019d48407679b06f94c82da55d2a5ebb395e36b5"
   }
  ],
  "cambio": {
