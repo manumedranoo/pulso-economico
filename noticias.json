@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-17T14:55:03+00:00",
+ "actualizado": "2026-12-17T15:48:21+00:00",
  "noticias": [
+  {
+   "titulo": "Última hora de la actualidad política, en directo | La Junta Electoral resuelve que Ester Muñoz (PP) no pidió el voto el 29-N y rechaza enviar el caso a la Fiscalía",
+   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T15:40:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
+  },
+  {
+   "titulo": "Acciona absorbe su filial de renovables por debajo del precio de la salida a Bolsa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T15:33:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XEO3EDLT3RBZ7IB77FEKZNNR7M.jpg?auth=835de67180e11d0f5fcf9cf40412689c34f70f164bf5c035a14b0a8b4c34d3f1"
+  },
+  {
+   "titulo": "Moderna se dispara en Bolsa, más de un 800% en el año, con los avances de su vacuna contra el cáncer",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/moderna-se-dispara-en-bolsa-mas-de-un-750-en-el-ano-con-los-avances-de-su-vacuna-contra-el-cancer.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T15:19:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WZGD7WW6HNOZ3B23G5425BQXOA.jpg?auth=7ea9e1308cd410a72f1daf03586401c3e4125b955b6428e8911f80138106ef44"
+  },
+  {
+   "titulo": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T15:18:16+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FIOLDNMUORAOFOD47L5Q6L3ZEM.jpg?auth=66c1588a0ebe2b11b4d8f8861e909d29f8e47d21807cae960e10187553f05001"
+  },
+  {
+   "titulo": "Acciona absorberá Acciona Energía para reforzar la capacidad de inversión y simplificar su estructura",
+   "enlace": "https://www.europapress.es/economia/noticia-acciona-absorbera-acciona-energia-reforzar-capacidad-inversion-simplificar-estructura-20261217160115.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T15:01:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217160115_120.jpg"
+  },
+  {
+   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T14:54:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
+  },
   {
    "titulo": "La inversión inmobiliaria se sitúa en 19.100 millones al cierre de 2026, un 16,8% más",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/la-inversion-inmobiliaria-se-situa-en-19100-millones-al-cierre-de-2026-un-168-mas.html",
@@ -11,15 +65,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/3VY23HTDSRHYLCJC44FC3PETG4.JPG?auth=235be72a7a0cbf03b4f071806817010e6da38355f85f9adf0fbcfc55dc21fcc3"
   },
   {
-   "titulo": "Moderna se dispara en Bolsa, más de un 750% en el año, con los avances de su vacuna contra el cáncer",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/moderna-se-dispara-en-bolsa-mas-de-un-750-en-el-ano-con-los-avances-de-su-vacuna-contra-el-cancer.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T14:46:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WZGD7WW6HNOZ3B23G5425BQXOA.jpg?auth=7ea9e1308cd410a72f1daf03586401c3e4125b955b6428e8911f80138106ef44"
-  },
-  {
    "titulo": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
    "enlace": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
    "fuente": "Cinco Días",
@@ -27,15 +72,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c"
-  },
-  {
-   "titulo": "Última hora de la actualidad política, en directo | Vox promete “máxima disposición” ante la investigación de la Fiscalía Europea",
-   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T14:44:24+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
   },
   {
    "titulo": "El BCE no prevé que la inflación baje del 3% hasta 2028 y retrasa el objetivo del 2% a 2029",
@@ -92,15 +128,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217143000_120.jpg"
   },
   {
-   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T13:21:06+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
-  },
-  {
    "titulo": "El BCE eleva la tasa de depósito al 2,75% en su tercera subida de tipos en lo que va de año",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
    "fuente": "Europa Press",
@@ -117,15 +144,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499156000.jpg"
-  },
-  {
-   "titulo": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T13:15:15+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FIOLDNMUORAOFOD47L5Q6L3ZEM.jpg?auth=66c1588a0ebe2b11b4d8f8861e909d29f8e47d21807cae960e10187553f05001"
   },
   {
    "titulo": "Monetary policy decisions",
@@ -198,15 +216,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963018752172.png"
-  },
-  {
-   "titulo": "La gasolina encadena su undécima semana de caídas y ya acumula un abaratamiento más del 25%",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-gasolina-encadena-undecima-semana-caidas-ya-acumula-abaratamiento-mas-25-20261217124854.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T11:48:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217124854_120_v2.jpg"
   },
   {
    "titulo": "El Santander recibe la autorización del BCE para aplicar el ‘compromiso danés’ en el negocio de seguros",
@@ -531,44 +540,35 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974674178975.jpg"
-  },
-  {
-   "titulo": "Volvo apunta a 17.000 ventas en España por el 'boom' del coche eléctrico",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/17/volvo-apunta-17-000-ventas-espana-boom-coche-electrico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:29:52+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974673821067.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0704,
-    "variacion": -0.27
+    "valor": 1.0711,
+    "variacion": 0.07
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83885,
-    "variacion": 0.24
+    "valor": 0.83848,
+    "variacion": -0.04
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.42,
-    "variacion": -0.29
+    "valor": 172.65,
+    "variacion": -0.44
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9326,
-    "variacion": 0.05
+    "valor": 0.9302,
+    "variacion": -0.26
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1843,
-    "variacion": -0.07
+    "valor": 7.1818,
+    "variacion": -0.03
    }
   ]
  }
