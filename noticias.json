@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T04:54:13+00:00",
+ "actualizado": "2026-12-17T05:50:29+00:00",
  "noticias": [
   {
    "titulo": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
@@ -90,6 +90,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/NO5VUOJMTNDSFDFXAATAL6ELGA.jpg?auth=73f6d324e7accba105f7bc6b4e6b6482eb6539359a4c80a1e8cb6fb4dbec33be"
+  },
+  {
+   "titulo": "Naturgy alerta a sus inversores de que puede perder su contrato de gas ruso por 11.000 millones por el veto de la UE",
+   "enlace": "https://elpais.com/economia/2026-12-17/naturgy-alerta-a-sus-inversores-de-que-puede-perder-su-contrato-de-11000-millones-de-gas-ruso-por-el-veto-de-la-ue.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4M23Q7VD6BGJVJ2C7AG3ACJCRM.jpg?auth=8746bba45ba17c486760166870cfa000553e167978f4b8e18f9fbe00378ac682"
   },
   {
    "titulo": "Forvis Mazars abre nuevas oficinas en Valencia",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960620641988.jpg"
-  },
-  {
-   "titulo": "Opinión | Emprender en femenino: una década de avances y desafíos",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/16/opinion-emprender-femenino-decada-avances-desafios.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T16:39:15+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974391479233.jpg"
   }
  ],
  "cambio": {
