@@ -1,11 +1,56 @@
 {
- "actualizado": "2026-12-17T22:42:36+00:00",
+ "actualizado": "2026-12-17T23:39:48+00:00",
  "noticias": [
   {
-   "titulo": "Última hora de la actualidad política, en directo | Ayuso, sobre la investigación de la Fiscalía Europea a Vox: “Se ha montado un circo para que dé la sensación de que viene una coalición fallida”",
+   "titulo": "Cómo actuar en Bolsa frente a la ola de ciberataques",
+   "enlace": "https://www.expansion.com/mercados/2026/12/18/actuar-bolsa-frente-ola-ciberataques.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T23:29:35+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975501646909.jpg"
+  },
+  {
+   "titulo": "M&G aconseja girar desde la IA al ‘value’ europeo",
+   "enlace": "https://www.expansion.com/inversion/2026/12/18/m-g-aconseja-girar-ia-value-europeo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T23:26:57+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975500025663.jpg"
+  },
+  {
+   "titulo": "El número 1 del dividendo dará las campanadas con un pago de 80 millones de euros",
+   "enlace": "https://www.expansion.com/inversion/2026/12/18/numero-1-dividendo-dara-campanadas-pago-80-millones-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T23:11:26+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975490761109.jpg"
+  },
+  {
+   "titulo": "Tresmares Capital, la gestora de Santander que busca las pymes campeonas del futuro",
+   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/18/tresmares-capital-gestora-santander-busca-pymes-campeonas-futuro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T23:09:25+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975489416886.jpg"
+  },
+  {
+   "titulo": "Las subidas de tipos dejan en pérdidas al fondo de Diego Megía, dueño de Estudiantes",
+   "enlace": "https://www.expansion.com/mercados/2026/12/18/subidas-tipos-dejan-perdidas-fondo-diego-megia-dueno-estudiantes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T23:08:55+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975489286451.jpg"
+  },
+  {
+   "titulo": "Jornada política del 17 de diciembre de 2026 | Ayuso, sobre la investigación de la Fiscalía Europea a Vox: “Se ha montado un circo para que dé la sensación de que viene una coalición fallida”",
    "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-17T22:04:10+00:00",
+   "fecha": "2026-12-17T22:45:32+00:00",
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a"
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZJSL2JTK5ZPFXK6SIYTJTURINE.jpg?auth=ba240907fc02b7a9634a490f652f0ff36b0fc933c169b082c7e3d1c3e9d83278"
-  },
-  {
-   "titulo": "Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/deoleo-preve-su-disolucion-y-liquidacion-tras-vender-su-negocio-a-dcoop-y-acesur.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T08:23:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NXKRHD3FRZHWTETLPV7U32N5NU.jpg?auth=10f741eaf50ff607b44e5b1ce4c7c171c992d58e9b314c24913b332e370440d5"
-  },
-  {
-   "titulo": "Stellantis acelera con Leapmotor en España: incrementa la fabricación en Zaragoza y ya es la marca que más crece en ventas",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/17/stellantis-acelera-leapmotor-espana-incrementa-fabricacion-zaragoza-marca-crece-ventas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T08:21:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974957069076.jpg"
-  },
-  {
-   "titulo": "Deoleo seguirá cotizando tras repartir los fondos de su venta a los accionistas",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/17/deoleo-seguira-cotizando-repartir-fondos-venta-accionistas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T07:55:55+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974941473082.jpg"
-  },
-  {
-   "titulo": "FCC sale de Aqualia tras vender el 51%que le quedaba a IFM por 2.900 millones",
-   "enlace": "https://www.expansion.com/empresas/2026/12/17/fcc-sale-aqualia-vender-51-le-quedaba-ifm-2-900-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T07:02:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974909134506.jpg"
-  },
-  {
-   "titulo": "Talento, que prevé facturar un 37% más, amplía su radio a Colombia y Honduras",
-   "enlace": "https://www.expansion.com/galicia/2026/12/17/talento-preve-facturar-37-amplia-radio-colombia-honduras.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T07:00:28+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974908161009.jpg"
   }
  ],
  "cambio": {
