@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-17T17:43:55+00:00",
+ "actualizado": "2026-12-17T18:53:13+00:00",
  "noticias": [
+  {
+   "titulo": "Última hora de la actualidad política, en directo | La UDEF sale de la sede nacional de Vox tras más de 10 horas",
+   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T18:49:14+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NACPGXG42FEUZMUUQBUAETV3WU.JPG?auth=c8299f5cf59865c0e66276901ce8f1f193f58e178f6a55402025682358a04c40"
+  },
+  {
+   "titulo": "Vodafone duplica en dos años los municipios con 5G en Cataluña, hasta casi 800",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/17/vodafone-duplica-dos-anos-municipios-5g-cataluna-800.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T18:23:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975317746909.jpg"
+  },
+  {
+   "titulo": "Lactalis Nestlé España crece un 7% y llega a 312 millones",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/17/lactalis-nestle-espana-crece-7-llega-312-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T18:16:19+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975313627960.jpg"
+  },
+  {
+   "titulo": "El magistrado Elías Gadea solicita personarse como acusación en el caso de Leire Díez",
+   "enlace": "https://www.expansion.com/economia/2026/12/17/magistrado-elias-gadea-solicita-personarse-acusacion-caso-leire-diez.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T18:14:11+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975312316886.jpg"
+  },
+  {
+   "titulo": "El grupo vietnamita FPT abre un ‘hub’ de IA en Barcelona con 500 empleados",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/17/grupo-vietnamita-fpt-abre-hub-ia-barcelona-500-empleados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T18:12:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975311456437.jpg"
+  },
+  {
+   "titulo": "Better Consultans gana un 10% más pese a reducir ventas",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/17/better-consultans-gana-10-pese-reducir-ventas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T18:03:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975305773082.jpg"
+  },
+  {
+   "titulo": "CIE se refuerza en Brasil en automoción con la compra de la empresa Paranoá por 37 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/cie-se-refuerza-en-brasil-en-automocion-con-la-compra-de-la-empresa-paranoa-por-37-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T17:54:15+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Y5VG46OYGZG4PJRYVHGCQVDYMI.jpg?auth=b81cfa6ddee8b4f88c80f3dad1ad5a0d24695575db26e16f7c8b83baa105ab5c"
+  },
+  {
+   "titulo": "La Agencia Tributaria detecta consultas masivas no autorizadas de nombres y apellidos en su sede electrónica",
+   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-consultas-masivas-no-autorizadas-nombres-apellidos-sede-electronica-20261217185057.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T17:50:57+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217185057_120.jpg"
+  },
+  {
+   "titulo": "Imperial rechaza la opa de 34.400 millones de Altria y Japan Tobacco",
+   "enlace": "https://www.expansion.com/empresas/2026/12/17/imperial-rechaza-opa-34-400-millones-altria-japan-tobacco.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T17:50:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960620641988.jpg"
+  },
+  {
+   "titulo": "Wall Street crea una cadena de producción para las demandas por daños",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/17/wall-street-crea-cadena-produccion-demandas-danos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T17:50:10+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975297922971.jpg"
+  },
   {
    "titulo": "Omoda y Jaecoo apuntan a más de 40.000 ventas en su tercer año en España, con un 72% en particulares",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/17/omoda-jaecoo-apuntan-40-000-ventas-tercer-ano-espana-72-particulares.html",
@@ -20,15 +110,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975287886876.jpg"
   },
   {
-   "titulo": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
-   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T17:28:43+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/72JZMMNGEZBL3AJUQI24RIZ7OY.JPG?auth=454f98d56a0b630347862c9b2490c8b4c2ab71fc7a08b56817a158452ed9f8c4"
-  },
-  {
    "titulo": "Italia lanza una ofensiva de 200.000 millones de inversión con FS en el mercado ferroviario europeo",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/italia-lanza-una-ofensiva-de-200000-millones-de-inversion-con-fs-en-el-mercado-ferroviario-europeo.html",
    "fuente": "Cinco Días",
@@ -44,7 +125,7 @@
    "fecha": "2026-12-17T17:19:16+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BCLDCQCBOEF6OUFJQXY7BYGKKY.jpg?auth=ee7843e9dccac708a27cf557bc37c940318523d0b7f1e3a2dd9ee677445e9c77"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KNGD725Y75B2DO62DETI6VLSGA.jpg?auth=79c2a606da4d8f2c7b91b8573e7ca8668bee403da9d7f015fbeed5def1ff251d"
   },
   {
    "titulo": "Acciona absorbe su filial de renovables por debajo del precio de la salida a Bolsa",
@@ -254,15 +335,6 @@
    "imagen": null
   },
   {
-   "titulo": "Los alimentos navideños suben un 8,7%, impulsados por almejas, pularda, lubina y jamón ibérico de cebo",
-   "enlace": "https://www.europapress.es/economia/noticia-alimentos-navidenos-suben-87-impulsados-almejas-pularda-lubina-jamon-iberico-cebo-20261217141028.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T13:10:28+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217141028_120.jpg"
-  },
-  {
    "titulo": "Jainaga gana la opa sobre Azkoyen con un apoyo del 59,63% del capital",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/jainaga-gana-la-opa-sobre-azkoyen-con-un-apoyo-del-5963-del-capital.html",
    "fuente": "Cinco Días",
@@ -468,78 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YGOMKPQ53ZJ2PJTIWDC4G6YTBA.jpg?auth=8f8dcb00acc40b82d72f0fc5b890d9a2004c16d4cb4269717001f7cf4e63c1d0"
-  },
-  {
-   "titulo": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
-   "enlace": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T06:02:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974873461009.jpg"
-  },
-  {
-   "titulo": "Se reanuda la alta velocidad entre Sevilla y Madrid, con la tranquilidad entre los viajeros: “El alarmismo lo han puesto los políticos”",
-   "enlace": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T05:49:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QVEWXVNJSFGU5J32TYQMNQDIXM.jpg?auth=69c4f5ccf15825f235f7f7b03b332fdf0a376d7cf494c4f053fbc842b8077167"
-  },
-  {
-   "titulo": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6KLAFWLZ2ZFAJFVX6COWXRU2EA.jpg?auth=ed36aad869d2d28c70953b857171df645c8698e35aa596aefb3a95eced2bc71d"
-  },
-  {
-   "titulo": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
-   "enlace": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:45:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YOQ75YXIIFIYXACU7TZJCGUWKM.jpg?auth=7d48cc6a473b4c869caab099e94eb6e83749bfde9451a6c88a0f1b05f85b1a55"
-  },
-  {
-   "titulo": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:30:01+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691"
-  },
-  {
-   "titulo": "Gerard García, el emprendedor con vértigo que quiere ser empresario",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-17/gerard-garcia-el-emprendedor-con-vertigo-que-quiere-ser-empresario.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/A5P7VVJO75CFLACYED5GVR6WZE.JPG?auth=9c5bc450723fccde3333dd5aa5771a39f4403f42825a65c34db4dcef28569c8f"
-  },
-  {
-   "titulo": "Llevo tres años sin actualizar el alquiler de mi inquilino. ¿Puedo aplicar ahora las subidas acumuladas?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-17/llevo-tres-anos-sin-actualizar-el-alquiler-de-mi-inquilino-puedo-aplicar-ahora-las-subidas-acumuladas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/M2ALSKBQ7NCCLNGR4XBLMNBYFI.jpg?auth=24b38d968bdfed7246a446cebcfbdf0f40a648336b3b316ca1423f0340c43592"
-  },
-  {
-   "titulo": "Hausum, la ‘start-up’ que destapa vicios ocultos de una vivienda antes de comprarla",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-17/hausum-la-start-up-que-destapa-vicios-ocultos-de-una-vivienda-antes-de-comprarla.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RUIOYXWPRNAYFBTO6ILP27A3XE.png?auth=9ec5f0d9194ef055559b327c5190801df84d971f741da92523d343344793d6df"
   }
  ],
  "cambio": {
