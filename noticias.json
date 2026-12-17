@@ -1,14 +1,59 @@
 {
- "actualizado": "2026-12-17T15:48:21+00:00",
+ "actualizado": "2026-12-17T16:51:04+00:00",
  "noticias": [
   {
-   "titulo": "Última hora de la actualidad política, en directo | La Junta Electoral resuelve que Ester Muñoz (PP) no pidió el voto el 29-N y rechaza enviar el caso a la Fiscalía",
+   "titulo": "Última hora de la actualidad política, en directo | PP y Vox se reúnen en la Moncloa con el equipo negociador del Gobierno",
    "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-17T15:40:24+00:00",
+   "fecha": "2026-12-17T16:40:50+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/72JZMMNGEZBL3AJUQI24RIZ7OY.JPG?auth=454f98d56a0b630347862c9b2490c8b4c2ab71fc7a08b56817a158452ed9f8c4"
+  },
+  {
+   "titulo": "Accenture crece un 10% y gana 2.278 millones de euros en su primer trimestre",
+   "enlace": "https://www.expansion.com/empresas/2026/12/17/accenture-crece-10-gana-2-278-millones-euros-primer-trimestre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T16:30:56+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975250471467.jpg"
+  },
+  {
+   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T16:24:17+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
+  },
+  {
+   "titulo": "El mercado no espera más subidas de tipos con Lagarde y aplaza cualquier cambio a marzo, con De Cos al mando",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-mercado-no-espera-mas-subidas-tipos-lagarde-aplaza-cualquier-cambio-marzo-cos-mando-20261217170402.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T16:04:02+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217170402_120.jpg"
+  },
+  {
+   "titulo": "El presidente de MB92 se jubila y el director general de Squircle Capital asumirá el cargo",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/17/presidente-mb92-jubila-director-general-squircle-capital-asumira-cargo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T15:56:25+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975229718008.jpg"
+  },
+  {
+   "titulo": "Moderna se dispara en Bolsa, más de un 800% en el año, con los avances de su vacuna contra el cáncer",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/moderna-se-dispara-en-bolsa-mas-de-un-750-en-el-ano-con-los-avances-de-su-vacuna-contra-el-cancer.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T15:51:55+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WZGD7WW6HNOZ3B23G5425BQXOA.jpg?auth=7ea9e1308cd410a72f1daf03586401c3e4125b955b6428e8911f80138106ef44"
   },
   {
    "titulo": "Acciona absorbe su filial de renovables por debajo del precio de la salida a Bolsa",
@@ -17,16 +62,7 @@
    "fecha": "2026-12-17T15:33:54+00:00",
    "seccion": "Mercados",
    "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XEO3EDLT3RBZ7IB77FEKZNNR7M.jpg?auth=835de67180e11d0f5fcf9cf40412689c34f70f164bf5c035a14b0a8b4c34d3f1"
-  },
-  {
-   "titulo": "Moderna se dispara en Bolsa, más de un 800% en el año, con los avances de su vacuna contra el cáncer",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/moderna-se-dispara-en-bolsa-mas-de-un-750-en-el-ano-con-los-avances-de-su-vacuna-contra-el-cancer.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T15:19:52+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WZGD7WW6HNOZ3B23G5425BQXOA.jpg?auth=7ea9e1308cd410a72f1daf03586401c3e4125b955b6428e8911f80138106ef44"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MPZ7YRP3KBNGTA5MTTLV75XYCM.jpg?auth=11fab4366ad2407b54192c040e2631071e583e87d6934adb27dddc51d886c70f"
   },
   {
    "titulo": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
@@ -45,15 +81,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217160115_120.jpg"
-  },
-  {
-   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T14:54:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
   },
   {
    "titulo": "La inversión inmobiliaria se sitúa en 19.100 millones al cierre de 2026, un 16,8% más",
@@ -299,15 +326,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZJSL2JTK5ZPFXK6SIYTJTURINE.jpg?auth=ba240907fc02b7a9634a490f652f0ff36b0fc933c169b082c7e3d1c3e9d83278"
   },
   {
-   "titulo": "FCC sube casi un 6% tras salir de su filial Aqualia con la venta de su 51% a IFM por 2.900 millones",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-fcc-sube-casi-salir-filial-aqualia-venta-51-ifm-2900-millones-20261217095938.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T08:59:38+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095938_120.jpg"
-  },
-  {
    "titulo": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
    "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sube-06-apertura-18757-puntos-espera-bce-crudo-alza-20261217092352.html",
    "fuente": "Europa Press",
@@ -522,24 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974684221067.jpg"
-  },
-  {
-   "titulo": "Italia reclama a Deliveroo 700 millones por impagos",
-   "enlace": "https://www.expansion.com/empresas/2026/12/17/italia-reclama-deliveroo-700-millones-impagos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:44:26+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974682527292.jpg"
-  },
-  {
-   "titulo": "La producción de coches caerá un 3,5% en España por la transición al eléctrico",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/17/produccion-coches-caera-3-5-espana-transicion-electrico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:30:25+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974674178975.jpg"
   }
  ],
  "cambio": {
