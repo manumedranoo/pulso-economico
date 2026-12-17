@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-17T08:58:27+00:00",
+ "actualizado": "2026-12-17T09:55:08+00:00",
  "noticias": [
+  {
+   "titulo": "Armani acepta vender participaciones a L’Oreal y EssilorLuxottica para cumplir los deseos de su fundador",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/armani-acepta-vender-participaciones-a-loreal-y-essilorluxottica-para-cumplir-los-deseos-de-su-fundador.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T09:48:38+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZJSL2JTK5ZPFXK6SIYTJTURINE.jpg?auth=ba240907fc02b7a9634a490f652f0ff36b0fc933c169b082c7e3d1c3e9d83278"
+  },
+  {
+   "titulo": "FCC sube casi un 6% tras salir de su filial Aqualia con la venta de su 51% a IFM por 2.900 millones",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-fcc-sube-casi-salir-filial-aqualia-venta-51-ifm-2900-millones-20261217095938.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T08:59:38+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095938_120.jpg"
+  },
+  {
+   "titulo": "El secretario de Comercio de EEUU comparece este jueves ante el Senado por el caso de Nvidia y China",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-secretario-comercio-eeuu-comparece-jueves-senado-caso-nvidia-china-20261217095638.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T08:56:38+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095638_120.jpg"
+  },
   {
    "titulo": "Las ventas de la industria suavizan su ritmo de avance en octubre al 6,4% y suman ocho meses de alzas",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ventas-industria-suavizan-ritmo-avance-octubre-64-suman-ocho-meses-alzas-20261217093306.html",
@@ -8,7 +35,7 @@
    "fecha": "2026-12-17T08:33:06+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217093306_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217093306_120_v2.jpg"
   },
   {
    "titulo": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
@@ -443,15 +470,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974524686277.jpg"
   },
   {
-   "titulo": "Repsol y dos energéticas indias firman un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-repsol-dos-energeticas-indias-firman-contrato-venezuela-explotar-yacimiento-petrocarabobo-20261216204110.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T19:41:10+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216204110_120.jpg"
-  },
-  {
    "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
    "fuente": "Cinco Días",
@@ -522,24 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974459921713.jpg"
-  },
-  {
-   "titulo": "Haleon, fabricante de Sensodyne, necesita una estrategia nueva y refrescante",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/16/haleon-fabricante-sensodyne-necesita-estrategia-nueva-refrescante.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T18:33:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974459623960.jpg"
-  },
-  {
-   "titulo": "Freo y Urbanitae compran un edificio de oficinas en el centro de Barcelona",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/16/freo-urbanitae-compran-edificio-oficinas-centro-barcelona.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T18:31:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974458843440.jpg"
   }
  ],
  "cambio": {
