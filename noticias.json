@@ -1,14 +1,95 @@
 {
- "actualizado": "2026-12-17T16:51:04+00:00",
+ "actualizado": "2026-12-17T17:43:55+00:00",
  "noticias": [
   {
-   "titulo": "Última hora de la actualidad política, en directo | PP y Vox se reúnen en la Moncloa con el equipo negociador del Gobierno",
+   "titulo": "Omoda y Jaecoo apuntan a más de 40.000 ventas en su tercer año en España, con un 72% en particulares",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/17/omoda-jaecoo-apuntan-40-000-ventas-tercer-ano-espana-72-particulares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T17:35:05+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975288982344.jpg"
+  },
+  {
+   "titulo": "Concluye la primera reunión del traspaso de poderes sin que el Gobierno entregue ningún documento a PP y Vox",
+   "enlace": "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T17:33:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975287886876.jpg"
+  },
+  {
+   "titulo": "Última hora de la actualidad política, en directo | Termina tras 80 minutos la reunión entre los equipos del Gobierno, PP y Vox para el traspaso de poderes",
    "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-17T16:40:50+00:00",
+   "fecha": "2026-12-17T17:28:43+00:00",
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/72JZMMNGEZBL3AJUQI24RIZ7OY.JPG?auth=454f98d56a0b630347862c9b2490c8b4c2ab71fc7a08b56817a158452ed9f8c4"
+  },
+  {
+   "titulo": "Italia lanza una ofensiva de 200.000 millones de inversión con FS en el mercado ferroviario europeo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/italia-lanza-una-ofensiva-de-200000-millones-de-inversion-con-fs-en-el-mercado-ferroviario-europeo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T17:28:32+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CFM3PAX2V4BBZFD5IJOLETZ2PU.jpg?auth=8ff48a81c42ce1612922074d4d5bb28894184e4c23051b750214feea8599c5df"
+  },
+  {
+   "titulo": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
+   "enlace": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T17:19:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BCLDCQCBOEF6OUFJQXY7BYGKKY.jpg?auth=ee7843e9dccac708a27cf557bc37c940318523d0b7f1e3a2dd9ee677445e9c77"
+  },
+  {
+   "titulo": "Acciona absorbe su filial de renovables por debajo del precio de la salida a Bolsa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T17:16:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MPZ7YRP3KBNGTA5MTTLV75XYCM.jpg?auth=11fab4366ad2407b54192c040e2631071e583e87d6934adb27dddc51d886c70f"
+  },
+  {
+   "titulo": "Los accionistas de la matriz de Alsa aprueban la opa de Cosmen y Asterion",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/los-accionistas-de-la-matriz-de-alsa-aprueban-la-opa-de-cosmen-y-asterion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T17:12:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LO7JEMQRWRMXHMM5F4TPNQBYIA.jpg?auth=c3da8c8cfa5e251bcd8a8b3f801681542855754e3ef20d57aa0b29ffba44c517"
+  },
+  {
+   "titulo": "El Ibex 35 se apoya en los 18.800 puntos (+1,04%) tras la decisión del BCE",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-apoya-18800-puntos-104-decision-bce-20261217180700.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T17:07:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217180700_120.jpg"
+  },
+  {
+   "titulo": "Coca-Cola EP elevará su peso en los países nórdicos tras el fin del acuerdo de Carlsberg",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/17/coca-cola-ep-elevara-peso-paises-nordicos-acuerdo-carlsberg.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T16:58:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975266851934.jpg"
+  },
+  {
+   "titulo": "Lutnick anuncia que la presunta espía china que fue amante del CEO de Nvidia será imputada “muy pronto”",
+   "enlace": "https://www.expansion.com/empresas/2026/12/17/lutnick-anuncia-presunta-espia-china-amante-ceo-nvidia-sera-imputada-pronto.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T16:51:32+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975262888429.jpg"
   },
   {
    "titulo": "Accenture crece un 10% y gana 2.278 millones de euros en su primer trimestre",
@@ -54,15 +135,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://imagenes.elpais.com/resizer/v2/WZGD7WW6HNOZ3B23G5425BQXOA.jpg?auth=7ea9e1308cd410a72f1daf03586401c3e4125b955b6428e8911f80138106ef44"
-  },
-  {
-   "titulo": "Acciona absorbe su filial de renovables por debajo del precio de la salida a Bolsa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T15:33:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MPZ7YRP3KBNGTA5MTTLV75XYCM.jpg?auth=11fab4366ad2407b54192c040e2631071e583e87d6934adb27dddc51d886c70f"
   },
   {
    "titulo": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
@@ -317,6 +389,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975013716331.jpg"
   },
   {
+   "titulo": "Un AVE Madrid-Sevilla sufre una parada técnica en Adamuz el día del restablecimiento del servicio",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-ave-destino-sevilla-sufre-parada-tecnica-adamuz-dia-restablecimiento-servicio-20261217105421.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T09:54:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217105421_120.jpg"
+  },
+  {
    "titulo": "Armani acepta vender participaciones a L’Oreal y EssilorLuxottica para cumplir los deseos de su fundador",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/armani-acepta-vender-participaciones-a-loreal-y-essilorluxottica-para-cumplir-los-deseos-de-su-fundador.html",
    "fuente": "Cinco Días",
@@ -324,15 +405,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZJSL2JTK5ZPFXK6SIYTJTURINE.jpg?auth=ba240907fc02b7a9634a490f652f0ff36b0fc933c169b082c7e3d1c3e9d83278"
-  },
-  {
-   "titulo": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sube-06-apertura-18757-puntos-espera-bce-crudo-alza-20261217092352.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T08:23:52+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217092352_120.jpg"
   },
   {
    "titulo": "Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur",
@@ -360,15 +432,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974941473082.jpg"
-  },
-  {
-   "titulo": "Sale con normalidad de Sevilla el primer AVE con destino Madrid tras el restablecimiento del servicio",
-   "enlace": "https://www.europapress.es/andalucia/sevilla-00357/noticia-sale-normalidad-sevilla-santa-justa-primer-ave-destino-madrid-restablecimiento-servicio-20261217081431.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T07:14:31+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217081431_120.jpg"
   },
   {
    "titulo": "FCC sale de Aqualia tras vender el 51%que le quedaba a IFM por 2.900 millones",
@@ -477,69 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/RUIOYXWPRNAYFBTO6ILP27A3XE.png?auth=9ec5f0d9194ef055559b327c5190801df84d971f741da92523d343344793d6df"
-  },
-  {
-   "titulo": "Vivanta analiza nuevas ofertas por sus clínicas tras fracasar la venta a los dueños de Vitaldent",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/vivanta-analiza-nuevas-ofertas-por-sus-clinicas-tras-fracasar-la-venta-a-los-duenos-de-vitaldent.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FHNVIOFRUZDOFM2ZJKA6IY4Q6Y.jpg?auth=218872498e9d80d47d45c383b10917a3ec6b7ceeb971b8777c540742121154b0"
-  },
-  {
-   "titulo": "Indra logra un contrato millonario en Singapur para impulsar su negocio de control de tráfico aéreo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/indra-logra-un-contrato-millonario-para-impulsar-su-negocio-de-control-de-trafico-aereo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HLHBQH7ULZHZRAT7HMAGNAZKGU.jpg?auth=ca242c43732b11d3c9199b1eec995d22bd1f321c705df37b004f60cc557473c0"
-  },
-  {
-   "titulo": "La justicia tumba la reclamación de 1.050 millones de Trinitario Casanova en Madrid Nuevo Norte",
-   "enlace": "https://elpais.com/economia/2026-12-17/la-justicia-tumba-la-reclamacion-de-1050-millones-de-trinitario-casanova-en-madrid-nuevo-norte.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JFRYXWKLMFBN5F6O5TQLF276L4.JPG?auth=df309fd6d52c03684e8dd7fdeb125755748e6e876798e727ddc48a90c2448ca4"
-  },
-  {
-   "titulo": "Las administraciones públicas españolas disparan la compra de IA y alcanzan los 148 millones este año",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/las-administraciones-publicas-espanolas-disparan-la-compra-de-ia-y-alcanzan-los-148-millones-este-ano.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NO5VUOJMTNDSFDFXAATAL6ELGA.jpg?auth=73f6d324e7accba105f7bc6b4e6b6482eb6539359a4c80a1e8cb6fb4dbec33be"
-  },
-  {
-   "titulo": "Naturgy alerta a sus inversores de que puede perder su contrato de gas ruso por 11.000 millones por el veto de la UE",
-   "enlace": "https://elpais.com/economia/2026-12-17/naturgy-alerta-a-sus-inversores-de-que-puede-perder-su-contrato-de-11000-millones-de-gas-ruso-por-el-veto-de-la-ue.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4M23Q7VD6BGJVJ2C7AG3ACJCRM.jpg?auth=8746bba45ba17c486760166870cfa000553e167978f4b8e18f9fbe00378ac682"
-  },
-  {
-   "titulo": "Forvis Mazars abre nuevas oficinas en Valencia",
-   "enlace": "https://www.expansion.com/empresas/2026/12/17/forvis-mazars-abre-nuevas-oficinas-valencia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T01:11:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974698423605.jpg"
-  },
-  {
-   "titulo": "El consejero delegado de Panza Capital, Gustavo Trillo, sale de la gestora",
-   "enlace": "https://www.expansion.com/mercados/2026/12/17/consejero-delegado-panza-capital-gustavo-trillo-sale-gestora.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:47:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974684221067.jpg"
   }
  ],
  "cambio": {
