@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-17T10:51:38+00:00",
+ "actualizado": "2026-12-17T11:47:28+00:00",
  "noticias": [
+  {
+   "titulo": "El Santander recibe la autorización del BCE para aplicar el ‘compromiso danés’ en el negocio de seguros",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/el-santander-recibe-la-autorizacion-del-bce-para-aplicar-el-compromiso-danes-en-el-negocio-de-seguros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T11:30:51+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MDMK3VB5Q5KF3AI67IFPCHPQ3E.jpg?auth=43d55c6e993fe690182fd2c68df2c2676da6ca13561ee11995841cfc5f2fe0cc"
+  },
+  {
+   "titulo": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
+   "enlace": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T11:28:24+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EMYOWYSWO5PTZKOSB26WDLVB7E.jpg?auth=8b0fb65f3c7f086775db326b2d17cd0f36c839c103e3da11d5adae5c8b9491c9"
+  },
+  {
+   "titulo": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
+   "enlace": "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T11:09:14+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975057470550.jpg"
+  },
+  {
+   "titulo": "Indra completa la venta de su división de consultoría estratégica a Waterland",
+   "enlace": "https://www.expansion.com/empresas/2026/12/17/indra-completa-venta-division-consultoria-estrategica-waterland.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T11:05:47+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975055488429.jpg"
+  },
+  {
+   "titulo": "Bruselas impone una multa récord a TikTok de casi 2.000 millones por su diseño adictivo",
+   "enlace": "https://www.expansion.com/empresas/2026/12/17/bruselas-impone-multa-record-tiktok-2-000-millones-diseno-adictivo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T11:00:32+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975052257194.jpg"
+  },
+  {
+   "titulo": "Última hora de la actualidad política, en directo | Vox promete “máxima disposición” ante la investigación de la Fiscalía Europea",
+   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T10:58:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
+  },
+  {
+   "titulo": "Indra completa la venta del 100% de Minsait Business Consulting a Waterland Private Equity",
+   "enlace": "https://www.europapress.es/economia/noticia-indra-completa-venta-100-minsait-business-consulting-waterland-private-equity-20261217115639.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T10:56:39+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217115639_120.jpg"
+  },
   {
    "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
    "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
@@ -9,6 +72,15 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
+  },
+  {
+   "titulo": "La tasa de inflación de la eurozona se moderó al 3,7% en noviembre",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tasa-inflacion-eurozona-modero-37-noviembre-20261217112632.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T10:26:32+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217112632_120.jpg"
   },
   {
    "titulo": "El precio del Bitcoin hoy, 17 de diciembre: el Bitcoin no consigue remontar la caída",
@@ -36,15 +108,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZJSL2JTK5ZPFXK6SIYTJTURINE.jpg?auth=ba240907fc02b7a9634a490f652f0ff36b0fc933c169b082c7e3d1c3e9d83278"
-  },
-  {
-   "titulo": "FCC sube casi un 6% tras salir de su filial Aqualia con la venta de su 51% a IFM por 2.900 millones",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-fcc-sube-casi-salir-filial-aqualia-venta-51-ifm-2900-millones-20261217095938.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T08:59:38+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095938_120.jpg"
   },
   {
    "titulo": "El secretario de Comercio de EEUU comparece este jueves ante el Senado por el caso de Nvidia y China",
@@ -434,15 +497,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974597111299.jpg"
   },
   {
-   "titulo": "Los líderes de la UE completan el nombramiento de De Cos, que relevará en febrero a Lagarde al frente del BCE",
-   "enlace": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T21:59:10+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216225910_120_v2.jpg"
-  },
-  {
    "titulo": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
    "fuente": "Cinco Días",
@@ -486,60 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974524686277.jpg"
-  },
-  {
-   "titulo": "Rovi nombra consejera a la ex vicepresidenta del Gobierno Soraya Sáenz de Santamaría",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T19:40:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XTOENNKP3RB7DB352GPDRGLGTU.jpg?auth=9113656b42583dd1bf48b700545ce865b0b43a0a3fd22d3aee0d05313a6a72a1"
-  },
-  {
-   "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
-   "enlace": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T19:24:29+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/L6PFDV4ZIFDJZIKXXI4A6AAWQA.JPG?auth=834c47bd8a716411310ef85ba3bd6c8b99bf2bcb549e0894d4a0a860f8bddb8a"
-  },
-  {
-   "titulo": "Aena sufre una filtración de datos tras un ciberataque",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/16/aena-sufre-filtracion-datos-ciberataque.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T19:18:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963905132298.jpg"
-  },
-  {
-   "titulo": "El Banco de España da seis consejos a la banca tras el ciberataque a Redsys",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/16/banco-espana-da-seis-consejos-banca-ciberataque-redsys.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T19:12:50+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963864654297.jpg"
-  },
-  {
-   "titulo": "Accor se alía con By Salomon para traer su marca Handwritten a España",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/16/accor-alia-by-salomon-traer-marca-handwritten-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T19:11:51+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974483078975.jpg"
-  },
-  {
-   "titulo": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
-   "enlace": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T18:39:02+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/S5SAH6GB7ZNQ5LJ4FYFQWZIJJM.jpg?auth=fc71a9167bb479944150381bd50873c987e07b02c9ebf63c69764c923660e466"
   }
  ],
  "cambio": {
