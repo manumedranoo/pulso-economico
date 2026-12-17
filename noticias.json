@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-17T11:47:28+00:00",
+ "actualizado": "2026-12-17T12:59:00+00:00",
  "noticias": [
+  {
+   "titulo": "Jainaga gana la opa sobre Azkoyen con un apoyo del 59,63% del capital",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/jainaga-gana-la-opa-sobre-azkoyen-con-un-apoyo-del-5963-del-capital.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T12:32:25+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6W6APPIKCRHNDDPZTD2FTG4K5U.jpg?auth=f0900f5aa300dc0cd92ac3c1d1f5a96e9e1cd5a0802395bb76211bca9cc12020"
+  },
+  {
+   "titulo": "La subida del coste laboral de las empresas se atenúa por segundo trimestre consecutivo",
+   "enlace": "https://elpais.com/economia/2026-12-17/la-subida-del-coste-laboral-de-las-empresas-se-atenua-por-segundo-trimestre-consecutivo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T12:11:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UITZTGC45ZBBLIDKYZYWQ27ZNU.jpg?auth=808b372d16f769386503ac81ff1a05579635c5a602d9bb54641729cf6f1e26ae"
+  },
+  {
+   "titulo": "La inflación de la eurozona se modera tres décimas en noviembre, hasta el 3,7%",
+   "enlace": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T12:10:43+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943024346912.jpg"
+  },
+  {
+   "titulo": "Jainaga triunfa en su opa sobre Azkoyen pese a la resistencia de Navarra",
+   "enlace": "https://www.expansion.com/empresas/fusiones-y-adquisiciones/2026/12/17/jainaga-triunfa-opa-sobre-azkoyen-pese-resistencia-navarra.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T12:08:22+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962368826818.jpg"
+  },
+  {
+   "titulo": "Creciente desequilibrio de Europa con China",
+   "enlace": "https://www.expansion.com/opinion/2026/12/17/creciente-desequilibrio-europa-china.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T11:59:34+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975087646909.jpg"
+  },
+  {
+   "titulo": "Euríbor hoy, 17 de diciembre: El euríbor diario incrementa de nuevo y supera el 3,33%",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/17/euribor-hoy-17-diciembre-euribor-diario-incrementa-nuevo-supera-3-33.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T11:59:08+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963018752172.png"
+  },
+  {
+   "titulo": "La gasolina encadena su undécima semana de caídas y ya acumula un abaratamiento más del 25%",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-gasolina-encadena-undecima-semana-caidas-ya-acumula-abaratamiento-mas-25-20261217124854.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T11:48:54+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217124854_120_v2.jpg"
+  },
   {
    "titulo": "El Santander recibe la autorización del BCE para aplicar el ‘compromiso danés’ en el negocio de seguros",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/el-santander-recibe-la-autorizacion-del-bce-para-aplicar-el-compromiso-danes-en-el-negocio-de-seguros.html",
@@ -56,15 +119,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
   },
   {
-   "titulo": "Indra completa la venta del 100% de Minsait Business Consulting a Waterland Private Equity",
-   "enlace": "https://www.europapress.es/economia/noticia-indra-completa-venta-100-minsait-business-consulting-waterland-private-equity-20261217115639.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T10:56:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217115639_120.jpg"
-  },
-  {
    "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
    "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
    "fuente": "Cinco Días",
@@ -110,6 +164,24 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZJSL2JTK5ZPFXK6SIYTJTURINE.jpg?auth=ba240907fc02b7a9634a490f652f0ff36b0fc933c169b082c7e3d1c3e9d83278"
   },
   {
+   "titulo": "Santander y BBVA reciben autorización del BCE para aplicar el 'compromiso danés'",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-recibe-autorizacion-bce-aplicar-compromiso-danes-20261217104217.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T09:42:17+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217104217_120.jpg"
+  },
+  {
+   "titulo": "FCC sube casi un 6% tras salir de su filial Aqualia con la venta de su 51% a IFM por 2.900 millones",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-fcc-sube-casi-salir-filial-aqualia-venta-51-ifm-2900-millones-20261217095938.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T08:59:38+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095938_120.jpg"
+  },
+  {
    "titulo": "El secretario de Comercio de EEUU comparece este jueves ante el Senado por el caso de Nvidia y China",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-secretario-comercio-eeuu-comparece-jueves-senado-caso-nvidia-china-20261217095638.html",
    "fuente": "Europa Press",
@@ -117,15 +189,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095638_120.jpg"
-  },
-  {
-   "titulo": "Las ventas de la industria suavizan su ritmo de avance en octubre al 6,4% y suman ocho meses de alzas",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ventas-industria-suavizan-ritmo-avance-octubre-64-suman-ocho-meses-alzas-20261217093306.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T08:33:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217093306_120_v2.jpg"
   },
   {
    "titulo": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
@@ -153,15 +216,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974957069076.jpg"
-  },
-  {
-   "titulo": "Las ventas del sector servicios moderan su crecimiento en octubre al 6,6% y suman 31 meses de ascensos",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ventas-sector-servicios-moderan-crecimiento-octubre-66-suman-31-meses-ascensos-20261217092033.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T08:20:33+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217092033_120.jpg"
   },
   {
    "titulo": "Deoleo seguirá cotizando tras repartir los fondos de su venta a los accionistas",
@@ -486,60 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974624534506.jpg"
-  },
-  {
-   "titulo": "Los líderes de la UE ratifican a De Cos como futuro presidente del BCE",
-   "enlace": "https://www.expansion.com/mercados/2026/12/16/lideres-ue-ratifican-cos-futuro-presidente-bce.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T22:22:04+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974597111299.jpg"
-  },
-  {
-   "titulo": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T21:54:17+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OKCQSTJTD5GPRE2OINVBYBYT5A.png?auth=155ff8f51f1bddf23727ee48798628756c2cdfa8448cfbd868e447178b52b03d"
-  },
-  {
-   "titulo": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
-   "enlace": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T21:47:27+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UE7DVFMYTZBIFFSLOU6WY43IHI.JPG?auth=cec1655b44df8e32cc309c4b7986406ebc853783732a709eae4ac95ac00e736d"
-  },
-  {
-   "titulo": "Ferrovial reconoce un deterioro de 330 millones en su inversión en la terminal del JFK de Nueva York",
-   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/16/ferrovial-reconoce-deterioro-330-millones-inversion-terminal-jfk-nueva-york.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T21:44:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974574878975.jpg"
-  },
-  {
-   "titulo": "Konecta negocia una inyección de 130 millones con sus acreedores",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/konecta-negocia-inyeccion-130-millones-acreedores.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T21:14:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17948728229737.jpg"
-  },
-  {
-   "titulo": "El G20 no logra desbloquear el relevo al frente de la ONU",
-   "enlace": "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T20:21:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974524686277.jpg"
   }
  ],
  "cambio": {
