@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-17T09:55:08+00:00",
+ "actualizado": "2026-12-17T10:51:38+00:00",
  "noticias": [
+  {
+   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T10:29:36+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
+  },
+  {
+   "titulo": "El precio del Bitcoin hoy, 17 de diciembre: el Bitcoin no consigue remontar la caída",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/17/precio-bitcoin-hoy-17-diciembre-bitcoin-consigue-remontar-caida.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T10:11:28+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975022724917.jpg"
+  },
+  {
+   "titulo": "Los costes laborales y los salarios marcan cifras récord en 26 años para un tercer trimestre",
+   "enlace": "https://www.expansion.com/economia/2026/12/17/costes-laborales-salarios-marcan-cifras-record-26-anos-tercer-trimestre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T09:56:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975013716331.jpg"
+  },
   {
    "titulo": "Armani acepta vender participaciones a L’Oreal y EssilorLuxottica para cumplir los deseos de su fundador",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/armani-acepta-vender-participaciones-a-loreal-y-essilorluxottica-para-cumplir-los-deseos-de-su-fundador.html",
@@ -72,15 +99,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217092033_120.jpg"
-  },
-  {
-   "titulo": "Los costes laborales y los salarios marcan cifras récord en 26 años para un tercer trimestre",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-costes-laborales-salarios-marcan-cifras-record-26-anos-tercer-trimestre-20261217091353.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T08:13:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217091353_120_v2.jpg"
   },
   {
    "titulo": "Deoleo seguirá cotizando tras repartir los fondos de su venta a los accionistas",
@@ -522,24 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/S5SAH6GB7ZNQ5LJ4FYFQWZIJJM.jpg?auth=fc71a9167bb479944150381bd50873c987e07b02c9ebf63c69764c923660e466"
-  },
-  {
-   "titulo": "Reental tokeniza un hotel de la cadena Marriott y espera rentabilidades del 14%",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/16/reental-tokeniza-hotel-cadena-marriott-espera-rentabilidades-14.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T18:38:20+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974462830037.png"
-  },
-  {
-   "titulo": "Repsol sella con Venezuela un acuerdo de más de 10.000 millones",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/16/repsol-sella-venezuela-acuerdo-10-000-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T18:33:25+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974459921713.jpg"
   }
  ],
  "cambio": {
