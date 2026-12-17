@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-17T12:59:00+00:00",
+ "actualizado": "2026-12-17T14:03:26+00:00",
  "noticias": [
+  {
+   "titulo": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "enlace": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-17T14:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Bankinter da un potencial del 30% a la Bolsa americana y del 18% a España",
+   "enlace": "https://www.expansion.com/inversion/2026/12/17/bankinter-da-potencial-30-bolsa-americana-18-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T13:48:21+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/14/17946817536871.jpg"
+  },
+  {
+   "titulo": "Los problemas económicos de Francia se agudizan antes de unas elecciones presidenciales inciertas",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/17/problemas-economicos-francia-agudizan-elecciones-presidenciales-inciertas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T13:38:34+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975147073689.jpg"
+  },
+  {
+   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T13:21:06+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
+  },
+  {
+   "titulo": "El BCE eleva la tasa de depósito al 2,75% en su tercera subida de tipos en lo que va de año",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T13:18:21+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217141821_120.jpg"
+  },
+  {
+   "titulo": "La inversión inmobiliaria se disparará un 17% hasta 19.118 millones pese a la incertidumbre",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/17/inversion-inmobiliaria-disparara-17-19-118-millones-pese-incertidumbre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T13:15:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499156000.jpg"
+  },
+  {
+   "titulo": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T13:15:15+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691"
+  },
+  {
+   "titulo": "Monetary policy decisions",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-17T13:15:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Última hora de la actualidad política, en directo | Vox promete “máxima disposición” ante la investigación de la Fiscalía Europea",
+   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T12:59:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
+  },
   {
    "titulo": "Jainaga gana la opa sobre Azkoyen con un apoyo del 59,63% del capital",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/jainaga-gana-la-opa-sobre-azkoyen-con-un-apoyo-del-5963-del-capital.html",
@@ -110,24 +191,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975052257194.jpg"
   },
   {
-   "titulo": "Última hora de la actualidad política, en directo | Vox promete “máxima disposición” ante la investigación de la Fiscalía Europea",
-   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T10:58:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
-  },
-  {
-   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T10:29:36+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
-  },
-  {
    "titulo": "La tasa de inflación de la eurozona se moderó al 3,7% en noviembre",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tasa-inflacion-eurozona-modero-37-noviembre-20261217112632.html",
    "fuente": "Europa Press",
@@ -135,6 +198,15 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217112632_120.jpg"
+  },
+  {
+   "titulo": "Del ciclismo al tiro con arco: el catálogo deportivo con más de 2,1 millones de referencias",
+   "enlace": "https://cincodias.elpais.com/extras/2026-12-17/del-ciclismo-al-tiro-con-arco-el-catalogo-deportivo-con-mas-de-21-millones-de-referencias.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T10:13:56+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/75RZQX7OJBBBBH7B443IH7QFTQ.jpeg?auth=ce42199f9330aa2e7465c7167a2fcc5e9491e09de665dcd545e004dc2a2ce4f7"
   },
   {
    "titulo": "El precio del Bitcoin hoy, 17 de diciembre: el Bitcoin no consigue remontar la caída",
@@ -234,15 +306,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217081431_120.jpg"
-  },
-  {
-   "titulo": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T07:11:16+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217081116_120.jpg"
   },
   {
    "titulo": "FCC sale de Aqualia tras vender el 51%que le quedaba a IFM por 2.900 millones",
@@ -477,69 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974660621940.jpg"
-  },
-  {
-   "titulo": "El negocio de Defensa de Airbus en España crece un 14% y supera los 5.000 millones de ingresos",
-   "enlace": "https://www.expansion.com/empresas/2026/12/17/negocio-defensa-airbus-espana-crece-14-supera-5-000-millones-ingresos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:07:11+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974660211526.jpg"
-  },
-  {
-   "titulo": "BlackRock apuesta por banca y salud como nuevos ganadores en IA",
-   "enlace": "https://www.expansion.com/mercados/2026/12/17/blackrock-apuesta-banca-salud-nuevos-ganadores-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T23:32:53+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974639669076.jpg"
-  },
-  {
-   "titulo": "El cisne negro del Ibex este año puede remontar el vuelo un 55% en 2027",
-   "enlace": "https://www.expansion.com/inversion/2026/12/17/cisne-negro-ibex-ano-remontar-vuelo-55-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T23:24:11+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974634470895.jpg"
-  },
-  {
-   "titulo": "Tres estadísticas que alertan sobre el riesgo de no diversificar en Bolsa",
-   "enlace": "https://www.expansion.com/mercados/2026/12/17/tres-estadisticas-alertan-sobre-riesgo-diversificar-bolsa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T23:23:23+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974633934506.jpg"
-  },
-  {
-   "titulo": "Mes negro en la compraventa de vivienda: ¿se acerca el cambio de ciclo?",
-   "enlace": "https://www.expansion.com/economia/2026/12/17/mes-negro-compraventa-vivienda-acerca-cambio-ciclo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T23:10:28+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974626279233.jpg"
-  },
-  {
-   "titulo": "El motor naufraga en Bolsa por el freno al coche eléctrico",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/17/motor-naufraga-bolsa-freno-coche-electrico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T23:09:25+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974625557776.jpg"
-  },
-  {
-   "titulo": "La banca dispara la remuneración del ahorro antes del BCE",
-   "enlace": "https://www.expansion.com/ahorro/2026/12/17/banca-dispara-remuneracion-ahorro-bce.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T23:07:47+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974624534506.jpg"
   }
  ],
  "cambio": {
