@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-17T01:05:22+00:00",
+ "actualizado": "2026-12-17T01:58:11+00:00",
  "noticias": [
+  {
+   "titulo": "Forvis Mazars abre nuevas oficinas en Valencia",
+   "enlace": "https://www.expansion.com/empresas/2026/12/17/forvis-mazars-abre-nuevas-oficinas-valencia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T01:11:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974698423605.jpg"
+  },
   {
    "titulo": "El consejero delegado de Panza Capital, Gustavo Trillo, sale de la gestora",
    "enlace": "https://www.expansion.com/mercados/2026/12/17/consejero-delegado-panza-capital-gustavo-trillo-sale-gestora.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/A6AQL4MDDVEDTHLQHDETB4S2ZA.jpeg?auth=d809abb7852730473f2515068b0bbb2c75df0828b778848b103199e8ec333301"
-  },
-  {
-   "titulo": "Interpath desembarca en EEUU con la compra de una firma de investigación forense",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/interpath-desembarca-eeuu-compra-firma-investigacion-forense.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T15:23:16+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974345849424.jpg"
   }
  ],
  "cambio": {
