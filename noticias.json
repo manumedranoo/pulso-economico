@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-17T07:06:14+00:00",
+ "actualizado": "2026-12-17T08:06:33+00:00",
  "noticias": [
+  {
+   "titulo": "Deoleo seguirá cotizando tras repartir los fondos de su venta a los accionistas",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/17/deoleo-seguira-cotizando-repartir-fondos-venta-accionistas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T07:55:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974941473082.jpg"
+  },
+  {
+   "titulo": "Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur",
+   "enlace": "https://www.europapress.es/economia/noticia-deoleo-preve-disolucion-liquidacion-vender-negocio-dcoop-acesur-20261217085245.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T07:52:45+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217085245_120.jpg"
+  },
+  {
+   "titulo": "Sale con normalidad de Sevilla el primer AVE con destino Madrid tras el restablecimiento del servicio",
+   "enlace": "https://www.europapress.es/andalucia/sevilla-00357/noticia-sale-normalidad-sevilla-santa-justa-primer-ave-destino-madrid-restablecimiento-servicio-20261217081431.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T07:14:31+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217081431_120.jpg"
+  },
+  {
+   "titulo": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T07:11:16+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217081116_120.jpg"
+  },
   {
    "titulo": "FCC sale de Aqualia tras vender el 51%que le quedaba a IFM por 2.900 millones",
    "enlace": "https://www.expansion.com/empresas/2026/12/17/fcc-sale-aqualia-vender-51-le-quedaba-ifm-2-900-millones.html",
@@ -9,6 +45,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974909134506.jpg"
+  },
+  {
+   "titulo": "Las compras públicas de IA casi se triplican y alcanzan las 699 hasta noviembre de 2026",
+   "enlace": "https://www.europapress.es/economia/noticia-compras-publicas-ia-casi-triplican-alcanzan-699-noviembre-2026-20261217080053.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T07:00:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217080053_120.jpg"
   },
   {
    "titulo": "Talento, que prevé facturar un 37% más, amplía su radio a Colombia y Honduras",
@@ -29,7 +74,16 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974907763446.jpg"
   },
   {
-   "titulo": "FCC vende el 51% de Aqualia a su socio IFM por 2.900 millones",
+   "titulo": "FCC sale de su filial Aqualia tras acordar la venta de su 51% a IFM por 2.900 millones de euros",
+   "enlace": "https://www.europapress.es/economia/noticia-fcc-sale-filial-aqualia-acordar-venta-51-ifm-2900-millones-euros-20261217075431.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T06:54:31+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217075431_120.jpg"
+  },
+  {
+   "titulo": "FCC hace caja con el negocio del agua: vende el 51% de Aqualia a su socio IFM por 2.900 millones",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-17/fcc-vende-el-51-de-aqualia-a-su-socio-ifm-por-2900-millones.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-17T06:50:50+00:00",
@@ -335,15 +389,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/UE7DVFMYTZBIFFSLOU6WY43IHI.JPG?auth=cec1655b44df8e32cc309c4b7986406ebc853783732a709eae4ac95ac00e736d"
   },
   {
-   "titulo": "Telefónica cierra la venta de su filial en México por 422 millones de euros",
-   "enlace": "https://www.europapress.es/economia/noticia-telefonica-cierra-venta-filial-mexico-422-millones-euros-20261216224615.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T21:46:15+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261216224615_120.jpg"
-  },
-  {
    "titulo": "Ferrovial reconoce un deterioro de 330 millones en su inversión en la terminal del JFK de Nueva York",
    "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/16/ferrovial-reconoce-deterioro-330-millones-inversion-terminal-jfk-nueva-york.html",
    "fuente": "Expansión",
@@ -495,51 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974438993048.jpg"
-  },
-  {
-   "titulo": "Plus Ultra cierra el ERE sin acuerdo y despedirá a su plantilla sin indemnización",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/16/plus-ultra-cierra-ere-acuerdo-despedira-plantilla-indemnizacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T17:51:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974434669221.jpg"
-  },
-  {
-   "titulo": "Los sindicatos presentan una contrapropuesta al Santander para reducir el impacto del ERE en las filiales tecnológicas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/los-sindicatos-presentan-una-contrapropuesta-al-santander-para-reducir-el-impacto-del-ere-en-las-filiales-tecnologicas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T17:50:04+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HPW7OBOHIJEKTGEQKLRRSPSEZA.jpg?auth=78653c7f4c195cbac37c05ca4174f853eb3a7e58271f8783db95667556570648"
-  },
-  {
-   "titulo": "Rovi nombra consejera a Soraya Sáenz de Santamaría en sustitución de Fátima Báñez",
-   "enlace": "https://www.expansion.com/empresas/industria/2026/12/16/rovi-nombra-consejera-soraya-saenz-santamaria-sustitucion-fatima-banez.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T17:34:25+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974424527292.jpg"
-  },
-  {
-   "titulo": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
-   "enlace": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T17:24:07+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5WICANKS25PCZOCFEYXOYMSTIE.jpg?auth=5d6358dfc3724e9346c40870bbe6407fa68875733593976ef33a8834d23aa75e"
-  },
-  {
-   "titulo": "Stellantis estrenará en 2027 una nueva plataforma para abaratar un 20% sus costes de fabricación",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/stellantis-estrenara-en-2027-una-nueva-plataforma-para-abaratar-un-20-sus-costes-de-fabricacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T17:19:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2O3FKVVEUFIURDP6FYPJB4VFWE.jpg?auth=3985d1619a033e2b5a2dad4ce607360994635ea9ee5f6345214f00d8534d08f6"
   }
  ],
  "cambio": {
