@@ -1,14 +1,32 @@
 {
- "actualizado": "2026-12-17T19:46:13+00:00",
+ "actualizado": "2026-12-17T20:47:51+00:00",
  "noticias": [
   {
-   "titulo": "Última hora de la actualidad política, en directo | La UDEF sale de la sede nacional de Vox tras más de 10 horas",
+   "titulo": "Última hora de la actualidad política, en directo | Buxadé, sobre la investigación de la Fiscalía Europea: “Yo no sé nada, de verdad”",
    "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-17T19:20:13+00:00",
+   "fecha": "2026-12-17T20:32:51+00:00",
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a"
+  },
+  {
+   "titulo": "InmoCaixa compra las Torres Sarrià por 120 millones",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/17/inmocaixa-compra-torres-sarria-120-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-17T19:54:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975372770550.jpg"
+  },
+  {
+   "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
+   "enlace": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T18:31:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TPETR4HCNJIRVHWUZFHEGTVLKQ.jpg?auth=1637c289348247fd6f42c07d0440df7571a9f2e46d3a2cca897212a690090f05"
   },
   {
    "titulo": "Vodafone duplica en dos años los municipios con 5G en Cataluña, hasta casi 800",
@@ -272,7 +290,7 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217150333_120.jpg"
   },
   {
-   "titulo": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "titulo": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
    "enlace": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
    "fuente": "BCE",
    "fecha": "2026-12-17T14:00:00+00:00",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974908161009.jpg"
-  },
-  {
-   "titulo": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/17/sale-primer-tren-ave-andalucia-madrid-accidente-urda.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T06:59:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974907763446.jpg"
-  },
-  {
-   "titulo": "FCC hace caja con el negocio del agua: vende el 51% de Aqualia a su socio IFM por 2.900 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/fcc-vende-el-51-de-aqualia-a-su-socio-ifm-por-2900-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T06:50:50+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YGOMKPQ53ZJ2PJTIWDC4G6YTBA.jpg?auth=8f8dcb00acc40b82d72f0fc5b890d9a2004c16d4cb4269717001f7cf4e63c1d0"
   }
  ],
  "cambio": {
