@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-17T14:03:26+00:00",
+ "actualizado": "2026-12-17T14:55:03+00:00",
  "noticias": [
+  {
+   "titulo": "La inversión inmobiliaria se sitúa en 19.100 millones al cierre de 2026, un 16,8% más",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/la-inversion-inmobiliaria-se-situa-en-19100-millones-al-cierre-de-2026-un-168-mas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T14:49:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3VY23HTDSRHYLCJC44FC3PETG4.JPG?auth=235be72a7a0cbf03b4f071806817010e6da38355f85f9adf0fbcfc55dc21fcc3"
+  },
+  {
+   "titulo": "Moderna se dispara en Bolsa, más de un 750% en el año, con los avances de su vacuna contra el cáncer",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/moderna-se-dispara-en-bolsa-mas-de-un-750-en-el-ano-con-los-avances-de-su-vacuna-contra-el-cancer.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T14:46:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WZGD7WW6HNOZ3B23G5425BQXOA.jpg?auth=7ea9e1308cd410a72f1daf03586401c3e4125b955b6428e8911f80138106ef44"
+  },
+  {
+   "titulo": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T14:44:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c"
+  },
+  {
+   "titulo": "Última hora de la actualidad política, en directo | Vox promete “máxima disposición” ante la investigación de la Fiscalía Europea",
+   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T14:44:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
+  },
+  {
+   "titulo": "El BCE no prevé que la inflación baje del 3% hasta 2028 y retrasa el objetivo del 2% a 2029",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-no-preve-inflacion-baje-2028-retrasa-objetivo-2029-20261217150912.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T14:09:12+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217150912_120.jpg"
+  },
+  {
+   "titulo": "¿Última subida de tipos del BCE? Quién gana, quién pierde y cómo afecta a ahorros, hipotecas y empresas",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ultima-subida-tipos-bce-quien-gana-quien-pierde-afecta-ahorros-hipotecas-empresas-20261217150333.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T14:03:33+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217150333_120.jpg"
+  },
   {
    "titulo": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
    "enlace": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
@@ -27,6 +81,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975147073689.jpg"
+  },
+  {
+   "titulo": "Los españoles aprovechan el descalabro en Bolsa de Nvidia para elevar un 69% sus acciones en cartera",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-espanoles-aprovechan-descalabro-bolsa-nvidia-elevar-69-acciones-cartera-20261217143000.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T13:30:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217143000_120.jpg"
   },
   {
    "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
@@ -62,7 +125,7 @@
    "fecha": "2026-12-17T13:15:15+00:00",
    "seccion": "Bancos centrales",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FIOLDNMUORAOFOD47L5Q6L3ZEM.jpg?auth=66c1588a0ebe2b11b4d8f8861e909d29f8e47d21807cae960e10187553f05001"
   },
   {
    "titulo": "Monetary policy decisions",
@@ -74,13 +137,13 @@
    "imagen": null
   },
   {
-   "titulo": "Última hora de la actualidad política, en directo | Vox promete “máxima disposición” ante la investigación de la Fiscalía Europea",
-   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T12:59:17+00:00",
+   "titulo": "Los alimentos navideños suben un 8,7%, impulsados por almejas, pularda, lubina y jamón ibérico de cebo",
+   "enlace": "https://www.europapress.es/economia/noticia-alimentos-navidenos-suben-87-impulsados-almejas-pularda-lubina-jamon-iberico-cebo-20261217141028.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T13:10:28+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7DSIVLNJWNE5TGC5DLHJPJXSZE.JPG?auth=7aff23cdf1b2385d311e176b2d1759e1faae9ccd3eef394863fde79014fbd24d"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217141028_120.jpg"
   },
   {
    "titulo": "Jainaga gana la opa sobre Azkoyen con un apoyo del 59,63% del capital",
@@ -191,15 +254,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975052257194.jpg"
   },
   {
-   "titulo": "La tasa de inflación de la eurozona se moderó al 3,7% en noviembre",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tasa-inflacion-eurozona-modero-37-noviembre-20261217112632.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T10:26:32+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217112632_120.jpg"
-  },
-  {
    "titulo": "Del ciclismo al tiro con arco: el catálogo deportivo con más de 2,1 millones de referencias",
    "enlace": "https://cincodias.elpais.com/extras/2026-12-17/del-ciclismo-al-tiro-con-arco-el-catalogo-deportivo-con-mas-de-21-millones-de-referencias.html",
    "fuente": "Cinco Días",
@@ -236,15 +290,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZJSL2JTK5ZPFXK6SIYTJTURINE.jpg?auth=ba240907fc02b7a9634a490f652f0ff36b0fc933c169b082c7e3d1c3e9d83278"
   },
   {
-   "titulo": "Santander y BBVA reciben autorización del BCE para aplicar el 'compromiso danés'",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-recibe-autorizacion-bce-aplicar-compromiso-danes-20261217104217.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T09:42:17+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217104217_120.jpg"
-  },
-  {
    "titulo": "FCC sube casi un 6% tras salir de su filial Aqualia con la venta de su 51% a IFM por 2.900 millones",
    "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-fcc-sube-casi-salir-filial-aqualia-venta-51-ifm-2900-millones-20261217095938.html",
    "fuente": "Europa Press",
@@ -252,15 +297,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095938_120.jpg"
-  },
-  {
-   "titulo": "El secretario de Comercio de EEUU comparece este jueves ante el Senado por el caso de Nvidia y China",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-secretario-comercio-eeuu-comparece-jueves-senado-caso-nvidia-china-20261217095638.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T08:56:38+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217095638_120.jpg"
   },
   {
    "titulo": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974673821067.jpg"
-  },
-  {
-   "titulo": "El déficit comercial de la UE con China bate récords: 367.000 millones hasta octubre",
-   "enlace": "https://www.expansion.com/economia/2026/12/17/deficit-comercial-ue-china-bate-records-367-000-millones-octubre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:19:07+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974667328857.jpg"
-  },
-  {
-   "titulo": "La banca española se deja en Bolsa un 21% en tres meses",
-   "enlace": "https://www.expansion.com/mercados/2026/12/17/banca-espanola-deja-bolsa-21-tres-meses.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:13:32+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974663943460.jpg"
-  },
-  {
-   "titulo": "Bankinter competirá en Irlanda con su ‘Cuenta Nómina’ en primavera",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/17/bankinter-competira-irlanda-cuenta-nomina-primavera.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:09:28+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/14/17946241655651.jpg"
-  },
-  {
-   "titulo": "All Iron duplicará su ebitda y el pago de dividendos para 2027",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/17/all-iron-duplicara-ebitda-pago-dividendos-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T00:07:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974660621940.jpg"
   }
  ],
  "cambio": {
