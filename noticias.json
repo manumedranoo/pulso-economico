@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-17T03:49:28+00:00",
+ "actualizado": "2026-12-17T04:54:13+00:00",
  "noticias": [
+  {
+   "titulo": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6KLAFWLZ2ZFAJFVX6COWXRU2EA.jpg?auth=ed36aad869d2d28c70953b857171df645c8698e35aa596aefb3a95eced2bc71d"
+  },
+  {
+   "titulo": "Los europeos recelan de la IA: piden frenar su desarrollo, advierten del riesgo de burbuja y dudan de su valor",
+   "enlace": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:45:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YOQ75YXIIFIYXACU7TZJCGUWKM.jpg?auth=7d48cc6a473b4c869caab099e94eb6e83749bfde9451a6c88a0f1b05f85b1a55"
+  },
+  {
+   "titulo": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
+   "enlace": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:30:01+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691"
+  },
+  {
+   "titulo": "Gerard García, el emprendedor con vértigo que quiere ser empresario",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-17/gerard-garcia-el-emprendedor-con-vertigo-que-quiere-ser-empresario.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/A5P7VVJO75CFLACYED5GVR6WZE.JPG?auth=9c5bc450723fccde3333dd5aa5771a39f4403f42825a65c34db4dcef28569c8f"
+  },
+  {
+   "titulo": "Llevo tres años sin actualizar el alquiler de mi inquilino. ¿Puedo aplicar ahora las subidas acumuladas?",
+   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-17/llevo-tres-anos-sin-actualizar-el-alquiler-de-mi-inquilino-puedo-aplicar-ahora-las-subidas-acumuladas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M2ALSKBQ7NCCLNGR4XBLMNBYFI.jpg?auth=24b38d968bdfed7246a446cebcfbdf0f40a648336b3b316ca1423f0340c43592"
+  },
+  {
+   "titulo": "Hausum, la ‘start-up’ que destapa vicios ocultos de una vivienda antes de comprarla",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-17/hausum-la-start-up-que-destapa-vicios-ocultos-de-una-vivienda-antes-de-comprarla.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RUIOYXWPRNAYFBTO6ILP27A3XE.png?auth=9ec5f0d9194ef055559b327c5190801df84d971f741da92523d343344793d6df"
+  },
+  {
+   "titulo": "Vivanta analiza nuevas ofertas por sus clínicas tras fracasar la venta a los dueños de Vitaldent",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/vivanta-analiza-nuevas-ofertas-por-sus-clinicas-tras-fracasar-la-venta-a-los-duenos-de-vitaldent.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FHNVIOFRUZDOFM2ZJKA6IY4Q6Y.jpg?auth=218872498e9d80d47d45c383b10917a3ec6b7ceeb971b8777c540742121154b0"
+  },
+  {
+   "titulo": "Indra logra un contrato millonario en Singapur para impulsar su negocio de control de tráfico aéreo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/indra-logra-un-contrato-millonario-para-impulsar-su-negocio-de-control-de-trafico-aereo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HLHBQH7ULZHZRAT7HMAGNAZKGU.jpg?auth=ca242c43732b11d3c9199b1eec995d22bd1f321c705df37b004f60cc557473c0"
+  },
+  {
+   "titulo": "La justicia tumba la reclamación de 1.050 millones de Trinitario Casanova en Madrid Nuevo Norte",
+   "enlace": "https://elpais.com/economia/2026-12-17/la-justicia-tumba-la-reclamacion-de-1050-millones-de-trinitario-casanova-en-madrid-nuevo-norte.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JFRYXWKLMFBN5F6O5TQLF276L4.JPG?auth=df309fd6d52c03684e8dd7fdeb125755748e6e876798e727ddc48a90c2448ca4"
+  },
+  {
+   "titulo": "Las administraciones públicas españolas disparan la compra de IA y alcanzan los 148 millones este año",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/las-administraciones-publicas-espanolas-disparan-la-compra-de-ia-y-alcanzan-los-148-millones-este-ano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-17T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NO5VUOJMTNDSFDFXAATAL6ELGA.jpg?auth=73f6d324e7accba105f7bc6b4e6b6482eb6539359a4c80a1e8cb6fb4dbec33be"
+  },
   {
    "titulo": "Forvis Mazars abre nuevas oficinas en Valencia",
    "enlace": "https://www.expansion.com/empresas/2026/12/17/forvis-mazars-abre-nuevas-oficinas-valencia.html",
@@ -450,96 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974391479233.jpg"
-  },
-  {
-   "titulo": "EM&E aterriza en Eslovenia y busca expandir su negocio de torretas y sistemas antidrón en Europa Central",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/em-e-aterriza-eslovenia-busca-expandir-negocio-torretas-sistemas-antidron-europa-central.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T16:37:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974390349424.jpg"
-  },
-  {
-   "titulo": "La banca recomienda a los clientes afectados por el ciberataque que renueven sus tarjetas",
-   "enlace": "https://elpais.com/economia/2026-12-16/la-banca-recomienda-a-los-clientes-afectados-por-el-ciberataque-que-renueven-sus-tarjetas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T16:36:21+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MQJJMVSOW5A5ZHLKKZPL56QJ2M.jpg?auth=4c189e17698039ba19863ce0ac01d7bd1b5d88e5868c21812ce77f168794eb9b"
-  },
-  {
-   "titulo": "Carlos Ocaña, el vocal de la SEPI sale de la comisión de Nombramientos de Telefónica",
-   "enlace": "https://www.expansion.com/empresas/2026/12/16/carlos-ocana-vocal-sepi-sale-comision-nombramientos-telefonica.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T16:24:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17960865163837.jpg"
-  },
-  {
-   "titulo": "Digi vuelve a congelar sus tarifas para 2027 frente a las subidas de Telefónica, Orange y Vodafone",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/digi-vuelve-a-congelar-sus-tarifas-para-2027-frente-a-las-subidas-de-telefonica-orange-y-vodafone.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T16:21:55+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PCENIUTAZRHO7D2AONI2IFBT7E.jpg?auth=02349d287018467c6d7f432fded15b07a5fcb9256f1ee0be96ed08e5b2984600"
-  },
-  {
-   "titulo": "Murtra releva al representante del Gobierno de la Comisión de Nombramientos de Telefónica",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/murtra-releva-al-representante-del-gobierno-de-la-comision-de-nombramientos-de-telefonica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T16:21:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AYLEFZCIVRGEZHGN6JWO5HN2SQ.png?auth=93064eee1627909e3ae7518c1b12cd96d46c2de5161787f94a332ca3e09e5a77"
-  },
-  {
-   "titulo": "Un trabajador de 61 años muere aplastado en las obras de ampliación del Puerto de Valencia",
-   "enlace": "https://elpais.com/economia/2026-12-16/un-trabajador-de-61-anos-muere-aplastado-en-las-obras-en-la-ampliacion-del-puerto-de-valencia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T16:17:11+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OJEDE3SE2JDITHWK7R6AVXGPQY.jpg?auth=4179f0a616e49151883128f300b713040225aa8992d58acc1f866af2c5002d17"
-  },
-  {
-   "titulo": "El exjefe de Lloyd's presenta una demanda de 12 millones por una lesión cerebral tras un accidente de ciclismo",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/16/exjefe-lloyd-s-presenta-demanda-12-millones-lesion-cerebral-accidente-ciclismo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T16:06:29+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974371745100.jpg"
-  },
-  {
-   "titulo": "La negociación del ERE de Plus Ultra concluye sin pacto: saldrá toda la plantilla y se teme por las indemnizaciones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/la-negociacion-del-ere-de-plus-ultra-concluye-sin-pacto-saldra-toda-la-plantilla-y-se-teme-por-las-indemnizaciones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T16:03:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YD6DOJOKGFD47HQ7KNHTLCSJ2M.JPG?auth=06d2f213057bc8d9427a23f9c70248027dde145a7a490e86e4b9e3c8621795b6"
-  },
-  {
-   "titulo": "La UE culmina con India “la madre de todos los acuerdos comerciales”",
-   "enlace": "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-16T15:32:42+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974351570895.jpg"
-  },
-  {
-   "titulo": "Alvores refinancia su deuda y garantiza la ampliación del centro comercial Jaén Plaza",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-16/alvores-refinancia-su-deuda-y-garantiza-la-ampliacion-del-centro-comercial-jaen-plaza.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-16T15:30:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/A6AQL4MDDVEDTHLQHDETB4S2ZA.jpeg?auth=d809abb7852730473f2515068b0bbb2c75df0828b778848b103199e8ec333301"
   }
  ],
  "cambio": {
