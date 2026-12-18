@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-18T14:54:07+00:00",
+ "actualizado": "2026-12-18T15:45:15+00:00",
  "noticias": [
+  {
+   "titulo": "Foment reclama a Feijóo que reforme la financiación y arregle Rodalies",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/18/foment-reclama-feijoo-reforme-financiacion-arregle-rodalies.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T15:11:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976066682344.jpg"
+  },
   {
    "titulo": "Volvo acelera la reestructuración: vende a Geely su fábrica en Bélgica y una planta en China",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-18/volvo-acelera-la-reestructuracion-vende-a-geely-su-fabrica-en-belgica-y-una-planta-en-china.html",
@@ -170,7 +179,7 @@
    "fecha": "2026-12-18T11:00:22+00:00",
    "seccion": "Bancos centrales",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QLACDC5OMBCYHAS4PM32FMO5QY.jpg?auth=70c4c00f5f0142c972a02d1c7d2201ceeeaee342859af01158aef741006903e6"
   },
   {
    "titulo": "El BCE cumple y avisa de lo que está por llegar",
@@ -344,7 +353,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/KR2DVO546VIUVAGQCYHWMTG7R4.jpg?auth=3d39b10b470ab3be10c3fe02556a7e37d3f4ef0d7b1ad38804dfca628b64b439"
   },
   {
-   "titulo": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
+   "titulo": "El Banco de Japón eleva los tipos de interés al 1,5%, el nivel más alto en tres décadas",
    "enlace": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-18T06:24:21+00:00",
@@ -369,6 +378,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
+  },
+  {
+   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
   },
   {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
@@ -522,53 +540,35 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975513057194.jpg"
-  },
-  {
-   "titulo": "Mensaje de S&P al futuro Gobierno: la sostenibilidad de las pensiones “exige nuevas reformas”",
-   "enlace": "https://www.expansion.com/economia/2026/12/18/mensaje-s-p-futuro-gobierno-sostenibilidad-pensiones-exige-nuevas-reformas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:44:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975510827960.jpg"
-  },
-  {
-   "titulo": "Carlos Slim exprime FCC con la venta de activos por 6.500 millones",
-   "enlace": "https://www.expansion.com/empresas/construccion-servicios/2026/12/18/carlos-slim-exprime-fcc-venta-activos-6-500-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:43:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975510119776.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0711,
-    "variacion": 0.07
+    "valor": 1.0704,
+    "variacion": -0.07
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83848,
-    "variacion": -0.04
+    "valor": 0.83648,
+    "variacion": -0.24
    },
    {
     "par": "EUR/JPY",
-    "valor": 172.65,
-    "variacion": -0.44
+    "valor": 172.87,
+    "variacion": 0.13
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9302,
-    "variacion": -0.26
+    "valor": 0.9293,
+    "variacion": -0.1
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1818,
-    "variacion": -0.03
+    "valor": 7.1757,
+    "variacion": -0.08
    }
   ]
  }
