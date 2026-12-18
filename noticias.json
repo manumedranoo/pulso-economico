@@ -1,14 +1,95 @@
 {
- "actualizado": "2026-12-18T08:12:47+00:00",
+ "actualizado": "2026-12-18T08:57:44+00:00",
  "noticias": [
   {
-   "titulo": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
+   "titulo": "Nextil sube casi un 5% tras comprar el 51% de un grupo de confección de Centroamérica por 13,8 millones",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-nextil-sube-casi-comprar-51-grupo-confeccion-centroamerica-138-millones-20261218095053.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T08:50:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218095053_120.jpg"
+  },
+  {
+   "titulo": "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/18/precio-bitcoin-hoy-18-diciembre-bitcoin-logra-mantener-45-000-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T08:49:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966892479213.jpg"
+  },
+  {
+   "titulo": "La reforma olvidada",
+   "enlace": "https://www.expansion.com/opinion/2026/12/18/reforma-olvidada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T08:39:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975831468226.jpg"
+  },
+  {
+   "titulo": "España acumula 108,9 millones de pasajeros internacionales hasta noviembre(+4,7%), pese al freno de noviembre",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-espana-acumula-1089-millones-pasajeros-internacionales-noviembre47-pese-freno-noviembre-20261218093410.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T08:34:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218093410_120.jpg"
+  },
+  {
+   "titulo": "Hernández de Cos cesa como director del BPI tras su confirmación como próximo presidente del BCE",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-hernandez-cos-cesa-director-bpi-confirmacion-proximo-presidente-bce-20261218093138.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T08:31:38+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218093138_120.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 baja un 0,1% pero mantiene los 18.800 puntos en la última 'cuádruple hora bruja' del año",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-baja-01-mantiene-18800-puntos-ultima-cuadruple-hora-bruja-ano-20261218092810.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T08:28:10+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218092810_120.jpg"
+  },
+  {
+   "titulo": "La facturación de las empresas sube un 8,6% en octubre y encadena ocho meses de alzas",
+   "enlace": "https://www.europapress.es/economia/noticia-facturacion-empresas-sube-86-octubre-encadena-ocho-meses-alzas-20261218091705.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T08:17:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218091705_120_v2.jpg"
+  },
+  {
+   "titulo": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T08:11:59+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YRKCYJAAJVOB5GMKYM77HVJJUU.jpg?auth=63bc999a0c253ba986b488f33332734bea029b4dd0951d66e0938ebed265b743"
+  },
+  {
+   "titulo": "El Banco de Japón sube los tipos de interés al 1,5%, su nivel más alto en 31 años",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-japon-sube-tipos-interes-15-nivel-mas-alto-31-anos-20261218090521.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T08:05:21+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218090521_120.jpg"
+  },
+  {
+   "titulo": "Las hipotecas sobre viviendas se hunden un 19,6% en octubre y rompen con dos meses de ascensos",
    "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-hipotecas-viviendas-desploman-196-octubre-rompen-dos-meses-ascensos-20261218090034.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-18T08:00:34+00:00",
    "seccion": "Tus finanzas",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218090034_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218090034_120_v2.jpg"
   },
   {
    "titulo": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
@@ -18,6 +99,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/KR2DVO546VIUVAGQCYHWMTG7R4.jpg?auth=3d39b10b470ab3be10c3fe02556a7e37d3f4ef0d7b1ad38804dfca628b64b439"
+  },
+  {
+   "titulo": "El Senado argentino aprueba con modificaciones el Presupuesto 2027, que vuelve a la Cámara de Diputados",
+   "enlace": "https://www.europapress.es/internacional/noticia-senado-argentino-aprueba-modificaciones-presupuesto-2027-vuelve-camara-diputados-20261218072533.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T06:25:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218072533_120.jpg"
   },
   {
    "titulo": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
@@ -380,15 +470,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/Y5VG46OYGZG4PJRYVHGCQVDYMI.jpg?auth=b81cfa6ddee8b4f88c80f3dad1ad5a0d24695575db26e16f7c8b83baa105ab5c"
   },
   {
-   "titulo": "La Agencia Tributaria detecta consultas masivas no autorizadas de nombres y apellidos en su sede electrónica",
-   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-consultas-masivas-no-autorizadas-nombres-apellidos-sede-electronica-20261217185057.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T17:50:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217185057_120.jpg"
-  },
-  {
    "titulo": "Imperial rechaza la opa de 34.400 millones de Altria y Japan Tobacco",
    "enlace": "https://www.expansion.com/empresas/2026/12/17/imperial-rechaza-opa-34-400-millones-altria-japan-tobacco.html",
    "fuente": "Expansión",
@@ -459,87 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/LO7JEMQRWRMXHMM5F4TPNQBYIA.jpg?auth=c3da8c8cfa5e251bcd8a8b3f801681542855754e3ef20d57aa0b29ffba44c517"
-  },
-  {
-   "titulo": "El Ibex 35 se apoya en los 18.800 puntos (+1,04%) tras la decisión del BCE",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-apoya-18800-puntos-104-decision-bce-20261217180700.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T17:07:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217180700_120.jpg"
-  },
-  {
-   "titulo": "Coca-Cola EP elevará su peso en los países nórdicos tras el fin del acuerdo de Carlsberg",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/17/coca-cola-ep-elevara-peso-paises-nordicos-acuerdo-carlsberg.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T16:58:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975266851934.jpg"
-  },
-  {
-   "titulo": "Lutnick anuncia que la presunta espía china que fue amante del CEO de Nvidia será imputada “muy pronto”",
-   "enlace": "https://www.expansion.com/empresas/2026/12/17/lutnick-anuncia-presunta-espia-china-amante-ceo-nvidia-sera-imputada-pronto.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T16:51:32+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975262888429.jpg"
-  },
-  {
-   "titulo": "Accenture crece un 10% y gana 2.278 millones de euros en su primer trimestre",
-   "enlace": "https://www.expansion.com/empresas/2026/12/17/accenture-crece-10-gana-2-278-millones-euros-primer-trimestre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T16:30:56+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975250471467.jpg"
-  },
-  {
-   "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T16:24:17+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MI3WU7PVTBKHXLWGVH2ER4QRMY.jpg?auth=c49b9cefd06f6e5e4e88d7a30ea5d82c9c86ede089d1700cb3b6fc145158efff"
-  },
-  {
-   "titulo": "El mercado no espera más subidas de tipos con Lagarde y aplaza cualquier cambio a marzo, con De Cos al mando",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-mercado-no-espera-mas-subidas-tipos-lagarde-aplaza-cualquier-cambio-marzo-cos-mando-20261217170402.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T16:04:02+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217170402_120.jpg"
-  },
-  {
-   "titulo": "El presidente de MB92 se jubila y el director general de Squircle Capital asumirá el cargo",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/17/presidente-mb92-jubila-director-general-squircle-capital-asumira-cargo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T15:56:25+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975229718008.jpg"
-  },
-  {
-   "titulo": "Moderna se dispara en Bolsa, más de un 800% en el año, con los avances de su vacuna contra el cáncer",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/moderna-se-dispara-en-bolsa-mas-de-un-750-en-el-ano-con-los-avances-de-su-vacuna-contra-el-cancer.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T15:51:55+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WZGD7WW6HNOZ3B23G5425BQXOA.jpg?auth=7ea9e1308cd410a72f1daf03586401c3e4125b955b6428e8911f80138106ef44"
-  },
-  {
-   "titulo": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
-   "enlace": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T15:18:16+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FIOLDNMUORAOFOD47L5Q6L3ZEM.jpg?auth=66c1588a0ebe2b11b4d8f8861e909d29f8e47d21807cae960e10187553f05001"
   }
  ],
  "cambio": {
