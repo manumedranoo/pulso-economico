@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-18T16:45:02+00:00",
+ "actualizado": "2026-12-18T17:43:02+00:00",
  "noticias": [
+  {
+   "titulo": "La cadena BestPrice capta 10 millones antes de saltar al BME Growth",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/18/cadena-bestprice-capta-10-millones-saltar-bme-growth.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T17:21:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976144630037.jpg"
+  },
+  {
+   "titulo": "Amancio Ortega ultima la compra del 10% de Exolum a la gestora de ‘private equity’ CVC",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:17:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EOJRPG7O2FBFZMX7EDFJIK6UEM.jpg?auth=a53d09e55fcf0cd90e5e2e93a79cb48b6c8afa035d36b48e4afcdc788c8d1905"
+  },
+  {
+   "titulo": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+   "enlace": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:11:44+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HU7QHTX2VBMOXNLJ6JJ4GUVD3A.jpg?auth=5485749ad69243d8b0b4bfceeef085718cfd00484067a217138fecb0b479cdc4"
+  },
+  {
+   "titulo": "El Ibex 35 cierra la semana plano en los 19.000 puntos (-0,2%), con el crudo en 90 dólares el barril",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-semana-plano-19000-puntos-02-crudo-90-dolares-barril-20261218180540.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T17:05:40+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218180540_120.jpg"
+  },
+  {
+   "titulo": "El principal accionista de Izertis compra otro 1,23% del capital y acude en ayuda de la consultora, que pierde un 32% en Bolsa este año",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/el-principal-accionista-de-izertis-compra-otro-123-del-capital-y-acude-en-ayuda-de-la-consultora-que-pierde-un-33-en-bolsa-este-ano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:02:44+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XNDW6YWFGBGB5EUEPXYRAI67CQ.jpg?auth=a150a4d58fae3c5f9f061d2b7e78898afb992b7ddf568fcd6ad385bae7261a14"
+  },
+  {
+   "titulo": "Iberdrola adquiere cuatro parques eólicos a Aer Soléir en Grecia",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/iberdrola-adquiere-cuatro-parques-eolicos-a-aer-soleir-en-grecia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:02:13+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KDWQ2SEABZF3LGTB3RH2FTDIHY.jpg?auth=064f272f9b605ae2cbf56f3c8380faa5ded9c1fb9058fd237ef78782e5e42068"
+  },
   {
    "titulo": "Amancio Ortega ultima la compra de un 10% de Exolum a CVC",
    "enlace": "https://www.expansion.com/empresas/2026/12/18/amancio-ortega-ultima-compra-10-exolum-cvc.html",
@@ -119,15 +173,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
   },
   {
-   "titulo": "El principal accionista de Izertis compra otro 1,23% del capital y acude en ayuda de la consultora, que pierde un 33% en Bolsa este año",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/el-principal-accionista-de-izertis-compra-otro-123-del-capital-y-acude-en-ayuda-de-la-consultora-que-pierde-un-33-en-bolsa-este-ano.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T12:21:39+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XNDW6YWFGBGB5EUEPXYRAI67CQ.jpg?auth=a150a4d58fae3c5f9f061d2b7e78898afb992b7ddf568fcd6ad385bae7261a14"
-  },
-  {
    "titulo": "Luz verde de la Asamblea de Madrid a los Presupuestos de 2027, con un gasto récord de 32.911 millones",
    "enlace": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
    "fuente": "Expansión",
@@ -189,15 +234,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218123014_120.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 recupera los 18.900 puntos (+0,41%) en la última 'cuádruple hora bruja' del año",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-recupera-18900-puntos-041-ultima-cuadruple-hora-bruja-ano-20261218120756.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T11:07:56+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218120756_120.jpg"
   },
   {
    "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
@@ -377,7 +413,7 @@
    "fecha": "2026-12-18T08:11:59+00:00",
    "seccion": "Tus finanzas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YRKCYJAAJVOB5GMKYM77HVJJUU.jpg?auth=63bc999a0c253ba986b488f33332734bea029b4dd0951d66e0938ebed265b743"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WGNHJIWWXVBI3O56B3LBGMRWCU.JPG?auth=d621b61788ec1d910672891bb30f390faa808252042dbad3f629a90536b02555"
   },
   {
    "titulo": "Las hipotecas sobre viviendas se hunden un 19,6% en octubre y rompen con dos meses de ascensos",
@@ -416,15 +452,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/OMKPBWOXM5FO7LO4NNGQKD3MDA.jpg?auth=80adf7518104ab868e3a17d0b525f814869edfd12c284436356b1e8a18740cdc"
   },
   {
-   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
-  },
-  {
    "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
    "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
    "fuente": "Cinco Días",
@@ -432,6 +459,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
+  },
+  {
+   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
   },
   {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
@@ -504,42 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975549273339.jpg"
-  },
-  {
-   "titulo": "Lagarde aconseja a De Cos “dormir” antes de la tormenta",
-   "enlace": "https://www.expansion.com/mercados/2026/12/18/lagarde-aconseja-cos-dormir-tormenta.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:48:55+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957741665942.jpg"
-  },
-  {
-   "titulo": "Alcampo se alía a Shell para abrir tiendas 24 horas en sus estaciones de servicio",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/18/alcampo-alia-shell-abrir-tiendas-24-horas-estaciones-servicio.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:48:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975549182344.jpg"
-  },
-  {
-   "titulo": "Inversores locales compran el 30% de Baleària Canarias",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/18/inversores-locales-compran-30-balearia-canarias.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:48:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975549064789.png"
-  },
-  {
-   "titulo": "Henko levanta 300 millones con su tercer fondo",
-   "enlace": "https://www.expansion.com/empresas/2026/12/18/henko-levanta-300-millones-tercer-fondo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:48:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975548974845.png"
   }
  ],
  "cambio": {
