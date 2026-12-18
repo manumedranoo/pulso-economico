@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-18T20:44:40+00:00",
+ "actualizado": "2026-12-18T21:42:58+00:00",
  "noticias": [
+  {
+   "titulo": "Narayan Subramaniam, CEO de Ultraviolette Automotive: “España es un mercado muy interesante”",
+   "enlace": "https://www.expansion.com/empresas/2026/12/18/narayan-subramaniam-ceo-ultraviolette-automotive-espana-mercado-interesante.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T21:40:05+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976299930037.jpg"
+  },
+  {
+   "titulo": "El próximo fin de semana, gratis con EXPANSIÓN, Los pronósticos para 2027 de grandes gurús globales",
+   "enlace": "https://www.expansion.com/economia/2026/12/18/proximo-semana-gratis-expansion-pronosticos-2027-grandes-gurus-globales.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T21:31:55+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976295064789.jpg"
+  },
+  {
+   "titulo": "El Atlético de Madrid pone a jugar la IA en su negocio",
+   "enlace": "https://www.expansion.com/empresas/2026/12/18/atletico-madrid-pone-jugar-ia-negocio.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T21:09:50+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976281815600.jpg"
+  },
+  {
+   "titulo": "Luz verde a la reestructuración de Antolin por 1.300 millones",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/18/luz-verde-reestructuracion-antolin-1-300-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T20:40:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976264173339.jpg"
+  },
   {
    "titulo": "Este fin de semana, gratis con EXPANSIÓN, Guía de Fondos 2027",
    "enlace": "https://www.expansion.com/mercados/2026/12/18/semana-gratis-expansion-guia-fondos-2027.html",
@@ -504,42 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218093138_120.jpg"
-  },
-  {
-   "titulo": "La facturación de las empresas sube un 8,6% en octubre y encadena ocho meses de alzas",
-   "enlace": "https://www.europapress.es/economia/noticia-facturacion-empresas-sube-86-octubre-encadena-ocho-meses-alzas-20261218091705.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T08:17:05+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218091705_120_v2.jpg"
-  },
-  {
-   "titulo": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T08:11:59+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WGNHJIWWXVBI3O56B3LBGMRWCU.JPG?auth=d621b61788ec1d910672891bb30f390faa808252042dbad3f629a90536b02555"
-  },
-  {
-   "titulo": "Las hipotecas sobre viviendas se hunden un 19,6% en octubre y rompen con dos meses de ascensos",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-hipotecas-viviendas-desploman-196-octubre-rompen-dos-meses-ascensos-20261218090034.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T08:00:34+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218090034_120_v2.jpg"
-  },
-  {
-   "titulo": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/el-nuevo-ceo-no-logra-salvar-a-nike-y-decepciona-con-sus-beneficios-por-la-caida-record-de-ventas-en-china.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T07:55:16+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KR2DVO546VIUVAGQCYHWMTG7R4.jpg?auth=3d39b10b470ab3be10c3fe02556a7e37d3f4ef0d7b1ad38804dfca628b64b439"
   }
  ],
  "cambio": {
