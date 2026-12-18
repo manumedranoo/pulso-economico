@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T04:54:38+00:00",
+ "actualizado": "2026-12-18T05:50:13+00:00",
  "noticias": [
   {
    "titulo": "Jeremy Nicholls, el apóstol de la contabilidad para frenar los desmanes corporativos: “No puedes creer en el mercado y dejar fuera los daños que crean las empresas”",
@@ -11,15 +11,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/OMKPBWOXM5FO7LO4NNGQKD3MDA.jpg?auth=80adf7518104ab868e3a17d0b525f814869edfd12c284436356b1e8a18740cdc"
   },
   {
-   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
-  },
-  {
    "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
    "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
    "fuente": "Cinco Días",
@@ -27,6 +18,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
+  },
+  {
+   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
   },
   {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
