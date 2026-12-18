@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-18T12:59:42+00:00",
+ "actualizado": "2026-12-18T13:58:31+00:00",
  "noticias": [
+  {
+   "titulo": "Vuelven los coches 4x4: la electrificación ‘rehabilita’ a los todoterrenos auténticos",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/18/vuelven-coches-4x4-electrificacion-rehabilita-todoterrenos-autenticos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T13:17:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975998557776.jpg"
+  },
+  {
+   "titulo": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T13:13:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IOIG3QXVERAEDG7HNL2VQZZXFE.jpg?auth=1fb5c2d03bff5e46c8820c9ae6610606c3afe66513eec76bfa2d446566eabeaa"
+  },
+  {
+   "titulo": "El encarecimiento del combustible golpea a una veintena de aerolíneas en 2026, entre quiebras y reestructuraciones",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-encarecimiento-combustible-golpea-veintena-aerolineas-2026-quiebras-reestructuraciones-20261218141018.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T13:10:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218141018_120.jpg"
+  },
   {
    "titulo": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
    "enlace": "https://www.expansion.com/mercados/euribor/2026/12/18/euribor-hoy-18-de-diciembre-cuarta-subida-seguida-hasta-el-3-348.html",
@@ -29,7 +56,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975954330037.jpg"
   },
   {
-   "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+   "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer más de 500 viviendas",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-18T12:03:03+00:00",
@@ -38,7 +65,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/RJRBFHUOUZFTXMQ3RVA252CA7A.jpg?auth=5f0f08d7cbc685e4e89c26c7dadd14397dbd45d4fc40c4483ff23f662dff6094"
   },
   {
-   "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría y más mantenimiento",
+   "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más mantenimiento",
    "enlace": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-18T11:56:23+00:00",
@@ -209,15 +236,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975860865484.jpg"
   },
   {
-   "titulo": "La deuda se modera en octubre al 98,9% del PIB y su importe de aleja de los máximos anotados en septiembre",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deuda-modera-octubre-989-pib-importe-aleja-maximos-anotados-septiembre-20261218102650.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T09:26:50+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218102650_120_v2.jpg"
-  },
-  {
    "titulo": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
    "enlace": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
    "fuente": "Expansión",
@@ -317,15 +335,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/OMKPBWOXM5FO7LO4NNGQKD3MDA.jpg?auth=80adf7518104ab868e3a17d0b525f814869edfd12c284436356b1e8a18740cdc"
   },
   {
-   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
-  },
-  {
    "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
    "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
    "fuente": "Cinco Días",
@@ -333,6 +342,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
+  },
+  {
+   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
   },
   {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
@@ -522,24 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975509882876.png"
-  },
-  {
-   "titulo": "Cómo actuar en Bolsa frente a la ola de ciberataques",
-   "enlace": "https://www.expansion.com/mercados/2026/12/18/actuar-bolsa-frente-ola-ciberataques.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:29:35+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975501646909.jpg"
-  },
-  {
-   "titulo": "M&G aconseja girar desde la IA al ‘value’ europeo",
-   "enlace": "https://www.expansion.com/inversion/2026/12/18/m-g-aconseja-girar-ia-value-europeo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:26:57+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975500025663.jpg"
   }
  ],
  "cambio": {
