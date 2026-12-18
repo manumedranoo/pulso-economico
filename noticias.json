@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-18T22:42:01+00:00",
+ "actualizado": "2026-12-18T23:39:29+00:00",
  "noticias": [
+  {
+   "titulo": "ING cederá cuota en hipotecas en España si no mejora la rentabilidad del negocio",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/18/ing-cedera-cuota-hipotecas-espana-mejora-rentabilidad-negocio.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T22:44:01+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976338264789.jpg"
+  },
   {
    "titulo": "Trenes, vivienda... y regeneración",
    "enlace": "https://www.expansion.com/economia/politica/2026/12/18/trenes-vivienda-regeneracion.html",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975870220791.jpg"
-  },
-  {
-   "titulo": "Mercadona aprueba una subida salarial del 6,5% adicional al aumento por el IPC",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/18/mercadona-aprueba-subida-salarial-6-5-adicional-aumento-ipc.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T09:37:41+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975866441915.jpg"
   }
  ],
  "cambio": {
