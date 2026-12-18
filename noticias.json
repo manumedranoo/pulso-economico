@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-18T11:48:47+00:00",
+ "actualizado": "2026-12-18T12:59:42+00:00",
  "noticias": [
+  {
+   "titulo": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/18/euribor-hoy-18-de-diciembre-cuarta-subida-seguida-hasta-el-3-348.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T12:44:37+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
+  },
+  {
+   "titulo": "El principal accionista de Izertis compra otro 1,23% del capital y acude en ayuda de la consultora, que pierde un 33% en Bolsa este año",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/el-principal-accionista-de-izertis-compra-otro-123-del-capital-y-acude-en-ayuda-de-la-consultora-que-pierde-un-33-en-bolsa-este-ano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T12:21:39+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XNDW6YWFGBGB5EUEPXYRAI67CQ.jpg?auth=a150a4d58fae3c5f9f061d2b7e78898afb992b7ddf568fcd6ad385bae7261a14"
+  },
+  {
+   "titulo": "Luz verde de la Asamblea de Madrid a los Presupuestos de 2027, con un gasto récord de 32.911 millones",
+   "enlace": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T12:04:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975954330037.jpg"
+  },
+  {
+   "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T12:03:03+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RJRBFHUOUZFTXMQ3RVA252CA7A.jpg?auth=5f0f08d7cbc685e4e89c26c7dadd14397dbd45d4fc40c4483ff23f662dff6094"
+  },
+  {
+   "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría y más mantenimiento",
+   "enlace": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T11:56:23+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/M22HINAAANMHDC7UK5RKSEJNAE.jpg?auth=660a9b503202e57156c3c47f1f0e76c919fc30ca7836c08a9505036224da1725"
+  },
   {
    "titulo": "¿Invertir por inercia o poner el foco en la volatilidad y los fundamentos?",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/18/invertir-inercia-poner-foco-volatilidad-fundamentos.html",
@@ -9,15 +54,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975940734260.jpg"
-  },
-  {
-   "titulo": "El principal accionista de Izertis compra otro 1,23% del capital y acude en ayuda de la consultora, que pierde un 33% en Bolsa este año",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/el-principal-accionista-de-izertis-compra-otro-123-del-capital-y-acude-en-ayuda-de-la-consultora-que-pierde-un-33-en-bolsa-este-ano.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T11:38:51+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XNDW6YWFGBGB5EUEPXYRAI67CQ.jpg?auth=a150a4d58fae3c5f9f061d2b7e78898afb992b7ddf568fcd6ad385bae7261a14"
   },
   {
    "titulo": "Vidrala encadenará el próximo ejercicio 25 años consecutivos con aumentos del dividendo",
@@ -38,13 +74,31 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/SVEFKEALB5AXTCNLKCWNISK5TU.jpg?auth=9f2bf5dba37ee271ca6d4aba99dd192ac61334cf3023cc5c4ab074a421dc2a5a"
   },
   {
+   "titulo": "Elizabeth Holmes, fundadora de Theranos y condenada por fraude, pide a un tribunal de EEUU que anule su sentencia",
+   "enlace": "https://www.europapress.es/economia/noticia-economia-elizabeth-holmes-fundadora-theranos-condenada-fraude-pide-tribunal-eeuu-anule-sentencia-20261218124024.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T11:30:14+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218123014_120.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 recupera los 18.900 puntos (+0,41%) en la última 'cuádruple hora bruja' del año",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-recupera-18900-puntos-041-ultima-cuadruple-hora-bruja-ano-20261218120756.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T11:07:56+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218120756_120.jpg"
+  },
+  {
    "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-18T11:00:52+00:00",
    "seccion": "Bancos centrales",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218120052_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218120052_120_v3.jpg"
   },
   {
    "titulo": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
@@ -74,15 +128,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975907458286.jpg"
   },
   {
-   "titulo": "Los hogares españoles dedican 1.875 euros a la cesta de la compra de media por persona y año",
-   "enlace": "https://www.europapress.es/economia/noticia-hogares-espanoles-dedican-1875-euros-cesta-compra-media-persona-ano-20261218114535.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T10:45:35+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218114535_120.jpg"
-  },
-  {
    "titulo": "La deuda se modera en octubre al 98,9% del PIB y se aleja de los máximos de septiembre",
    "enlace": "https://www.expansion.com/economia/2026/12/18/deuda-modera-octubre-98-9-pib-aleja-maximos-septiembre.html",
    "fuente": "Expansión",
@@ -108,15 +153,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218111351_120.jpg"
-  },
-  {
-   "titulo": "El Banco de Francia rebaja sus previsiones para 2026 y 2027 por la energía y la incertidumbre política",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-francia-rebaja-previsiones-2026-2027-energia-incertidumbre-politica-20261218110020.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T10:00:20+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218110020_120.jpg"
   },
   {
    "titulo": "El absentismo laboral está fuera de control",
@@ -227,15 +263,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218093138_120.jpg"
   },
   {
-   "titulo": "El Ibex 35 baja un 0,1% pero mantiene los 18.800 puntos en la última 'cuádruple hora bruja' del año",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-baja-01-mantiene-18800-puntos-ultima-cuadruple-hora-bruja-ano-20261218092810.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T08:28:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218092810_120.jpg"
-  },
-  {
    "titulo": "La facturación de las empresas sube un 8,6% en octubre y encadena ocho meses de alzas",
    "enlace": "https://www.europapress.es/economia/noticia-facturacion-empresas-sube-86-octubre-encadena-ocho-meses-alzas-20261218091705.html",
    "fuente": "Europa Press",
@@ -290,15 +317,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/OMKPBWOXM5FO7LO4NNGQKD3MDA.jpg?auth=80adf7518104ab868e3a17d0b525f814869edfd12c284436356b1e8a18740cdc"
   },
   {
-   "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
-  },
-  {
    "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
    "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
    "fuente": "Cinco Días",
@@ -306,6 +324,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
+  },
+  {
+   "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
   },
   {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
@@ -513,33 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975500025663.jpg"
-  },
-  {
-   "titulo": "El número 1 del dividendo dará las campanadas con un pago de 80 millones de euros",
-   "enlace": "https://www.expansion.com/inversion/2026/12/18/numero-1-dividendo-dara-campanadas-pago-80-millones-euros.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:11:26+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975490761109.jpg"
-  },
-  {
-   "titulo": "Tresmares Capital, la gestora de Santander que busca las pymes campeonas del futuro",
-   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/18/tresmares-capital-gestora-santander-busca-pymes-campeonas-futuro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:09:25+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975489416886.jpg"
-  },
-  {
-   "titulo": "Las subidas de tipos dejan en pérdidas al fondo de Diego Megía, dueño de Estudiantes",
-   "enlace": "https://www.expansion.com/mercados/2026/12/18/subidas-tipos-dejan-perdidas-fondo-diego-megia-dueno-estudiantes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:08:55+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975489286451.jpg"
   }
  ],
  "cambio": {
