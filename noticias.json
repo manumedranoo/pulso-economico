@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-18T07:07:52+00:00",
+ "actualizado": "2026-12-18T08:12:47+00:00",
  "noticias": [
+  {
+   "titulo": "Las hipotecas sobre viviendas se desploman un 19,6% en octubre y rompen con dos meses de ascensos",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-hipotecas-viviendas-desploman-196-octubre-rompen-dos-meses-ascensos-20261218090034.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T08:00:34+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218090034_120.jpg"
+  },
+  {
+   "titulo": "El nuevo CEO no logra salvar a Nike, que decepciona con sus beneficios por la caída récord de ventas en China",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/el-nuevo-ceo-no-logra-salvar-a-nike-y-decepciona-con-sus-beneficios-por-la-caida-record-de-ventas-en-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T07:55:16+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KR2DVO546VIUVAGQCYHWMTG7R4.jpg?auth=3d39b10b470ab3be10c3fe02556a7e37d3f4ef0d7b1ad38804dfca628b64b439"
+  },
   {
    "titulo": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
    "enlace": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
@@ -164,6 +182,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975531255196.jpg"
   },
   {
+   "titulo": "Milei presume en Miami de que la economía argentina \"continúa creciendo\" un día después de entrar en recesión técnica",
+   "enlace": "https://www.europapress.es/internacional/noticia-milei-presume-miami-economia-argentina-continua-creciendo-dia-despues-entrar-recesion-tecnica-20261218011340.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T00:13:40+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218011340_120.jpg"
+  },
+  {
    "titulo": "BSM cerrará 2026 en máximos y esboza un 2027 de contención",
    "enlace": "https://www.expansion.com/catalunya/2026/12/18/bsm-cerrara-2026-maximos-esboza-2027-contencion.html",
    "fuente": "Expansión",
@@ -279,15 +306,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a"
-  },
-  {
-   "titulo": "Adif y Transportes detallan a Madrid, Andalucía y C-LM las medidas tras reabrir la línea Madrid-Sevilla",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-adif-transportes-detallan-madrid-andalucia-medidas-tecnicas-reabrir-linea-madrid-sevilla-20261217210408.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T20:04:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217210408_120.jpg"
   },
   {
    "titulo": "InmoCaixa compra las Torres Sarrià por 120 millones",
@@ -522,24 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/FIOLDNMUORAOFOD47L5Q6L3ZEM.jpg?auth=66c1588a0ebe2b11b4d8f8861e909d29f8e47d21807cae960e10187553f05001"
-  },
-  {
-   "titulo": "Acciona absorberá Acciona Energía para reforzar la capacidad de inversión y simplificar su estructura",
-   "enlace": "https://www.europapress.es/economia/noticia-acciona-absorbera-acciona-energia-reforzar-capacidad-inversion-simplificar-estructura-20261217160115.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T15:01:15+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217160115_120.jpg"
-  },
-  {
-   "titulo": "La inversión inmobiliaria se sitúa en 19.100 millones al cierre de 2026, un 16,8% más",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-17/la-inversion-inmobiliaria-se-situa-en-19100-millones-al-cierre-de-2026-un-168-mas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T14:49:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3VY23HTDSRHYLCJC44FC3PETG4.JPG?auth=235be72a7a0cbf03b4f071806817010e6da38355f85f9adf0fbcfc55dc21fcc3"
   }
  ],
  "cambio": {
