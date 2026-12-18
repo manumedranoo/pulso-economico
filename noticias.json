@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-18T19:50:29+00:00",
+ "actualizado": "2026-12-18T20:44:40+00:00",
  "noticias": [
+  {
+   "titulo": "Este fin de semana, gratis con EXPANSIÓN, Guía de Fondos 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/18/semana-gratis-expansion-guia-fondos-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T20:38:11+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976262869076.jpg"
+  },
+  {
+   "titulo": "Nextil compra el 51% de un grupo de confección de América Central",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/18/nextil-compra-51-grupo-confeccion-america-central.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T20:26:28+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976255873689.jpg"
+  },
+  {
+   "titulo": "El valor del Ibex que sube un 266% en cinco años y es el que más gusta para 2027",
+   "enlace": "https://www.expansion.com/inversion/2026/12/18/valor-ibex-sube-266-cinco-anos-gusta-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T19:52:58+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976235620791.jpg"
+  },
   {
    "titulo": "Oughourlian hace caja con la venta de un 1,6% en Indra y la acción en máximos",
    "enlace": "https://www.expansion.com/empresas/2026/12/18/oughourlian-caja-venta-1-6-indra-accion-maximos.html",
@@ -38,7 +65,7 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218192745_120.jpg"
   },
   {
-   "titulo": "Amber Capital reduce su posición en Indra a mínimos históricos, hasta el 1,79%",
+   "titulo": "Amber Capital reduce su posición en Indra hasta el 1,79% del capital",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-18/amber-capital-reduce-su-posicion-en-indra-a-minimos-historicos-hasta-el-179.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-18T18:22:35+00:00",
@@ -107,7 +134,7 @@
    "fecha": "2026-12-18T17:11:44+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ND7YOETW6FEXXNPB53HWIAZANM.jpg?auth=d50df9a05d21b5c5b4642f5b653cce594b67d35519b7a66e21fb765ebe8bc752"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYMU6RNDCRHSBCONWKIWEHCQ4E.jpg?auth=64a3c4d64448dbf7ad22f5fce4e1fa9e8182cf3308b4b4d7755ec6baeb4668d5"
   },
   {
    "titulo": "El Ibex 35 cierra la semana plano en los 19.000 puntos (-0,2%), con el crudo en 90 dólares el barril",
@@ -308,6 +335,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/SVEFKEALB5AXTCNLKCWNISK5TU.jpg?auth=9f2bf5dba37ee271ca6d4aba99dd192ac61334cf3023cc5c4ab074a421dc2a5a"
   },
   {
+   "titulo": "Mercadona sube los sueldos de la plantilla un 6,5% más el IPC",
+   "enlace": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T11:17:55+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DBKX2ZSXGJEQJBRYSPID3RJK2U.JPG?auth=f19a8a31d26fcbd9406fc182320615561df30ce633e05cf27e68a4d91b06fce8"
+  },
+  {
    "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
    "fuente": "Europa Press",
@@ -504,42 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/KR2DVO546VIUVAGQCYHWMTG7R4.jpg?auth=3d39b10b470ab3be10c3fe02556a7e37d3f4ef0d7b1ad38804dfca628b64b439"
-  },
-  {
-   "titulo": "El Banco de Japón eleva los tipos de interés al 1,5%, el nivel más alto en tres décadas",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T06:24:21+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4BYRD7DPH5AXFCXL3SA3M4LOL4.jpg?auth=b6426af0c3d8417626da6680a2caae374935933b616eb78a5e9b369f3afb977d"
-  },
-  {
-   "titulo": "Jeremy Nicholls, el apóstol de la contabilidad para frenar los desmanes corporativos: “No puedes creer en el mercado y dejar fuera los daños que crean las empresas”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-18/jeremy-nicholls-el-apostol-de-la-contabilidad-para-frenar-los-desmanes-corporativos-no-puedes-creer-en-el-mercado-y-dejar-fuera-los-danos-que-crean-las-empresas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OMKPBWOXM5FO7LO4NNGQKD3MDA.jpg?auth=80adf7518104ab868e3a17d0b525f814869edfd12c284436356b1e8a18740cdc"
-  },
-  {
-   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
-  },
-  {
-   "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
   }
  ],
  "cambio": {
