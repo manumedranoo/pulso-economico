@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-18T15:45:15+00:00",
+ "actualizado": "2026-12-18T16:45:02+00:00",
  "noticias": [
+  {
+   "titulo": "Amancio Ortega ultima la compra de un 10% de Exolum a CVC",
+   "enlace": "https://www.expansion.com/empresas/2026/12/18/amancio-ortega-ultima-compra-10-exolum-cvc.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T16:35:48+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964010864435.jpg"
+  },
+  {
+   "titulo": "EDP vende al fondo Ares el 49% de su negocio de autoconsumo solar en España y Portugal por 100 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/edp-vende-al-fondo-ares-el-49-de-su-negocio-de-autoconsumo-solar-en-espana-y-portugal-por-100-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T16:32:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AJLMXTMK47WALGEAFAS4B4UK24.jpg?auth=16fa3fbd08aaf71a0170fb31b34f8c4b0976e28caff147dfd30e571dc5352691"
+  },
+  {
+   "titulo": "Luca de Meo arremete contra la plantilla de Gucci en una dura reunión general",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/18/luca-meo-arremete-plantilla-gucci-dura-reunion-general.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T16:07:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976100615600.jpg"
+  },
+  {
+   "titulo": "Micron se desploma en Bolsa tras decepcionar con sus previsiones y reabre dudas con la IA",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/micron-se-desploma-en-bolsa-tras-decepcionar-con-sus-previsiones-y-reabre-dudas-con-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T15:57:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TCRJ722KE5IQZNEY6NRINIGM34.jpg?auth=85662f1d616ea978cf57a93a97588559b9d8997b2493cf94d5fc52da224ad815"
+  },
+  {
+   "titulo": "OHLA nombra a Antonio López nuevo director general económico-financiero tras la renuncia de Víctor Pastor",
+   "enlace": "https://www.europapress.es/economia/noticia-ohla-nombra-antonio-lopez-nuevo-director-general-economico-financiero-cese-victor-pastor-20261218165503.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T15:55:03+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218165503_120.jpg"
+  },
   {
    "titulo": "Foment reclama a Feijóo que reforme la financiación y arregle Rodalies",
    "enlace": "https://www.expansion.com/catalunya/2026/12/18/foment-reclama-feijoo-reforme-financiacion-arregle-rodalies.html",
@@ -101,7 +146,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/RJRBFHUOUZFTXMQ3RVA252CA7A.jpg?auth=5f0f08d7cbc685e4e89c26c7dadd14397dbd45d4fc40c4483ff23f662dff6094"
   },
   {
-   "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más rigor en el mantenimiento",
+   "titulo": "El comité de expertos del ferrocarril exige a Transportes una auditoría de las redes y más rigor en el mantenimiento",
    "enlace": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-18T11:56:23+00:00",
@@ -371,15 +416,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/OMKPBWOXM5FO7LO4NNGQKD3MDA.jpg?auth=80adf7518104ab868e3a17d0b525f814869edfd12c284436356b1e8a18740cdc"
   },
   {
-   "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
-  },
-  {
    "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
    "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
    "fuente": "Cinco Días",
@@ -387,6 +423,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
+  },
+  {
+   "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
   },
   {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975548974845.png"
-  },
-  {
-   "titulo": "Ángel Simón prepara su salida de Indra ante el cambio de Gobierno",
-   "enlace": "https://www.expansion.com/empresas/industria/2026/12/18/angel-simon-prepara-salida-indra-cambio-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:48:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975548973612.jpg"
-  },
-  {
-   "titulo": "El verdadero reto de Feijóo",
-   "enlace": "https://www.expansion.com/opinion/2026/12/18/verdadero-reto-feijoo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:19:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975531255196.jpg"
-  },
-  {
-   "titulo": "BSM cerrará 2026 en máximos y esboza un 2027 de contención",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/18/bsm-cerrara-2026-maximos-esboza-2027-contencion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:06:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975523673689.jpg"
-  },
-  {
-   "titulo": "¿Quién se cree que ni Rajoy ni Sánchez conocieran sus cloacas?",
-   "enlace": "https://www.expansion.com/opinion/2026/12/18/cree-rajoy-sanchez-conocieran-cloacas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:05:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975522857194.jpg"
-  },
-  {
-   "titulo": "La china Superhisen toma el control de la juguetera Famosa",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/18/china-superhisen-toma-control-juguetera-famosa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:48:38+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975513057194.jpg"
   }
  ],
  "cambio": {
