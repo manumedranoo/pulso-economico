@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T02:53:42+00:00",
+ "actualizado": "2026-12-18T03:54:37+00:00",
  "noticias": [
   {
    "titulo": "El absentismo desbocado apunta a un cierre de año récord por encima del 8%",
@@ -180,6 +180,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a"
+  },
+  {
+   "titulo": "Adif y Transportes detallan a Madrid, Andalucía y C-LM las medidas tras reabrir la línea Madrid-Sevilla",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-adif-transportes-detallan-madrid-andalucia-medidas-tecnicas-reabrir-linea-madrid-sevilla-20261217210408.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T20:04:08+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261217210408_120.jpg"
   },
   {
    "titulo": "InmoCaixa compra las Torres Sarrià por 120 millones",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/6W6APPIKCRHNDDPZTD2FTG4K5U.jpg?auth=f0900f5aa300dc0cd92ac3c1d1f5a96e9e1cd5a0802395bb76211bca9cc12020"
-  },
-  {
-   "titulo": "La subida del coste laboral de las empresas se atenúa por segundo trimestre consecutivo",
-   "enlace": "https://elpais.com/economia/2026-12-17/la-subida-del-coste-laboral-de-las-empresas-se-atenua-por-segundo-trimestre-consecutivo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T12:11:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UITZTGC45ZBBLIDKYZYWQ27ZNU.jpg?auth=808b372d16f769386503ac81ff1a05579635c5a602d9bb54641729cf6f1e26ae"
   }
  ],
  "cambio": {
