@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-18T17:43:02+00:00",
+ "actualizado": "2026-12-18T18:55:05+00:00",
  "noticias": [
+  {
+   "titulo": "Los Verdi: el cine más antiguo de Barcelona y que sigue creciendo",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/18/verdi-cine-antiguo-barcelona-sigue-creciendo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T18:46:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976195555196.jpg"
+  },
+  {
+   "titulo": "Una avalancha de peticiones anómala alertó a Hacienda de la fuga “masiva” de datos de la Agencia Tributaria",
+   "enlace": "https://elpais.com/economia/2026-12-18/una-avalancha-de-peticiones-anomala-alerto-a-hacienda-de-la-fuga-masiva-de-datos-de-la-agencia-tributaria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T18:30:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EDQV7APZGND4BPJJSI5S6YVTLM.jpg?auth=169ce483c534d654a7221b099e855342fe4fe32227092cb0cc7f83b471e08252"
+  },
+  {
+   "titulo": "El bitcoin se estanca en el entorno de los 45.000 dólares y pierde alrededor de un 50% de su valor este año",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bitcoin-estanca-entorno-45000-dolares-pierde-alrededor-50-valor-ano-20261218192745.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T18:27:45+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218192745_120.jpg"
+  },
+  {
+   "titulo": "Amber Capital reduce su posición en Indra a mínimos históricos, hasta el 1,79%",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/amber-capital-reduce-su-posicion-en-indra-a-minimos-historicos-hasta-el-179.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T18:22:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/346KRDIJTBASPF4UU7LBEAIEZM.JPG?auth=6e844e6cdbf77314c8556b53ea4ff0b9832d3052df52091a8ab6b199abfca661"
+  },
+  {
+   "titulo": "Renfe sufrió un ciberataque el pasado viernes y confirma el robo de datos de usuarios",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/18/renfe-sufrio-ciberataque-pasado-viernes-confirma-robo-datos-usuarios.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T18:16:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974907763446.jpg"
+  },
+  {
+   "titulo": "Iberdrola lanza con 400 millones su mayor compra en Grecia",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/18/iberdrola-lanza-400-millones-mayor-compra-grecia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T17:52:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/31/17934422271705.jpg"
+  },
+  {
+   "titulo": "Prim negocia la compra de Newpath Med para crecer en implantes y dispositivos quirúrgicos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/prim-negocia-la-compra-de-newpath-med-para-crecer-en-implantes-y-dispositivos-quirurgicos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:48:26+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GKJOP7VIVNGZVBHXPDUSZEHZGE.jpg?auth=3144278f4c3625dfa113dbde045e8423f1b2543cc1a1deaa16093ab244948dc2"
+  },
+  {
+   "titulo": "Cox pone el foco en su hoja de ruta a 2029 en acelerar la expansión en las Américas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/cox-pone-el-foco-en-su-hoja-de-ruta-a-2029-en-acelerar-la-expansion-en-las-americas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:46:45+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YC7GIXOTOJDR5MD64KJFSRPN2E.jpeg?auth=12e75b8b40dd9204aaf3d16ebd20a110937982de1d7d409e741948987f994d15"
+  },
   {
    "titulo": "La cadena BestPrice capta 10 millones antes de saltar al BME Growth",
    "enlace": "https://www.expansion.com/catalunya/2026/12/18/cadena-bestprice-capta-10-millones-saltar-bme-growth.html",
@@ -26,7 +98,7 @@
    "fecha": "2026-12-18T17:11:44+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HU7QHTX2VBMOXNLJ6JJ4GUVD3A.jpg?auth=5485749ad69243d8b0b4bfceeef085718cfd00484067a217138fecb0b479cdc4"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ND7YOETW6FEXXNPB53HWIAZANM.jpg?auth=d50df9a05d21b5c5b4642f5b653cce594b67d35519b7a66e21fb765ebe8bc752"
   },
   {
    "titulo": "El Ibex 35 cierra la semana plano en los 19.000 puntos (-0,2%), con el crudo en 90 dólares el barril",
@@ -225,15 +297,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SVEFKEALB5AXTCNLKCWNISK5TU.jpg?auth=9f2bf5dba37ee271ca6d4aba99dd192ac61334cf3023cc5c4ab074a421dc2a5a"
-  },
-  {
-   "titulo": "Elizabeth Holmes, fundadora de Theranos y condenada por fraude, pide a un tribunal de EEUU que anule su sentencia",
-   "enlace": "https://www.europapress.es/economia/noticia-economia-elizabeth-holmes-fundadora-theranos-condenada-fraude-pide-tribunal-eeuu-anule-sentencia-20261218124024.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T11:30:14+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218123014_120.jpg"
   },
   {
    "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
@@ -452,15 +515,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/OMKPBWOXM5FO7LO4NNGQKD3MDA.jpg?auth=80adf7518104ab868e3a17d0b525f814869edfd12c284436356b1e8a18740cdc"
   },
   {
-   "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
-  },
-  {
    "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
    "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
    "fuente": "Cinco Días",
@@ -470,6 +524,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
   },
   {
+   "titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
+  },
+  {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
    "enlace": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
    "fuente": "Cinco Días",
@@ -477,69 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/F2JAPFWK35OKZO6HVDQXJ4MM64.jpg?auth=357dc4ffa7b8d0c3be716a54e9e0747ae7d6833df88973473e15b0c11ad647f7"
-  },
-  {
-   "titulo": "Mi hermano y yo hemos heredado una vivienda en Madrid. ¿Podemos venderla a la Administración?, ¿qué impuestos pagaríamos?",
-   "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-18/mi-hermano-y-yo-hemos-heredado-una-vivienda-en-madrid-podemos-venderla-a-la-administracion-que-impuestos-pagariamos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/F7UAOH5S4JFXTOUICZDKYDMJ6U.jpg?auth=1e151817167074781e856c83c4f511e38ec0967ba635ac611eb0126326938fe3"
-  },
-  {
-   "titulo": "Jean-Brice Dumont, director ejecutivo de la armamentística MBDA: “Tenemos que convertirnos en los Estados Unidos de Europa”",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/jean-brice-dumont-director-ejecutivo-de-la-armamentistica-mbda-tenemos-que-convertirnos-en-los-estados-unidos-de-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7VKV7LI7KBBOPOJPRJ6UELPXFU.jpg?auth=c30b1775112c0125ed6553322b69c885397fe933fe1c28042c030868c934e58b"
-  },
-  {
-   "titulo": "Las entidades financieras podrán afrontar expedientes y multas del Banco de España por el ciberataque",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/las-entidades-financieras-podran-afrontar-expedientes-y-multas-del-banco-de-espana-por-el-ciberataque.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:15:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XVXR4CILXBAGJDFUKNUIKYHCVI.jpg?auth=ffefd015af72a6e3f7d02610a842ad67d4654e42d415d5a82d6717520186f1e7"
-  },
-  {
-   "titulo": "Más gasto en defensa no garantiza capacidades tecnológicas propias",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/mas-gasto-en-defensa-no-garantiza-capacidades-tecnologicas-propias.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://vmedia1.cincodias.com/mcv/cincodias/multimedia/20261217/1250536_075403_still.0000001.jpg"
-  },
-  {
-   "titulo": "Jaime Siles: “Aqualia y el resto de empresas que tenemos en España podrían estar en el Ibex 35”",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/jaime-siles-aqualia-y-el-resto-de-empresas-que-tenemos-en-espana-podrian-estar-en-el-ibex-35.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:15:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7KS2BCFRQFDKNHROXN3VWOIO3Y.jpg?auth=3ab7530ba3e8159dfe8574d253b1a6acfe01f45e3e83db53c800aeb5efe847e4"
-  },
-  {
-   "titulo": "Los rivales de Telefónica vuelven a la carga en Bruselas para frenar la subida de los ductos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/los-rivales-de-telefonica-vuelven-a-la-carga-en-bruselas-para-frenar-la-subida-de-los-ductos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OGDGIJZMBNPS7A3BPTMRDTIWXU.jpg?auth=497e7f9cc8d3fc2935a46051718650e997c9ca1d57d3496143a18aa8fdb569b3"
-  },
-  {
-   "titulo": "El absentismo desbocado apunta a un cierre de año récord por encima del 8%",
-   "enlace": "https://www.expansion.com/economia/2026/12/18/absentismo-desbocado-apunta-cierre-ano-record-encima-8.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T00:49:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975549273339.jpg"
   }
  ],
  "cambio": {
