@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-18T13:58:31+00:00",
+ "actualizado": "2026-12-18T14:54:07+00:00",
  "noticias": [
+  {
+   "titulo": "Volvo acelera la reestructuración: vende a Geely su fábrica en Bélgica y una planta en China",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/volvo-acelera-la-reestructuracion-vende-a-geely-su-fabrica-en-belgica-y-una-planta-en-china.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T14:06:18+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EDQQMCKUJRLBLGPFXRTU3MLUKY.jpg?auth=dbd068f07ead82b8a2ece77fd752826183c9fdbedd304a81c063f4126ca81762"
+  },
+  {
+   "titulo": "Cosentino fabricará sin sílice sus encimeras Silestone a partir de 2027",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/18/cosentino-fabricara-silice-encimeras-silestone-partir-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T14:00:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976024457194.jpg"
+  },
+  {
+   "titulo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "enlace": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-18T14:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
   {
    "titulo": "Vuelven los coches 4x4: la electrificación ‘rehabilita’ a los todoterrenos auténticos",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/18/vuelven-coches-4x4-electrificacion-rehabilita-todoterrenos-autenticos.html",
@@ -65,7 +92,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/RJRBFHUOUZFTXMQ3RVA252CA7A.jpg?auth=5f0f08d7cbc685e4e89c26c7dadd14397dbd45d4fc40c4483ff23f662dff6094"
   },
   {
-   "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más mantenimiento",
+   "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más rigor en el mantenimiento",
    "enlace": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-18T11:56:23+00:00",
@@ -344,15 +371,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
   },
   {
-   "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8"
-  },
-  {
    "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
    "enlace": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
    "fuente": "Cinco Días",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975510119776.jpg"
-  },
-  {
-   "titulo": "Pensiones en 2027: así aumentarán las nóminas de los jubilados",
-   "enlace": "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:43:40+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975510163758.jpg"
-  },
-  {
-   "titulo": "Dos dividendos para cazar rápido",
-   "enlace": "https://www.expansion.com/inversion/2026/12/18/dos-dividendos-cazar-rapido.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T23:43:19+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975509882876.png"
   }
  ],
  "cambio": {
