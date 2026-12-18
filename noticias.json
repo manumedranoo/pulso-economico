@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-18T10:51:29+00:00",
+ "actualizado": "2026-12-18T11:48:47+00:00",
  "noticias": [
+  {
+   "titulo": "¿Invertir por inercia o poner el foco en la volatilidad y los fundamentos?",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/18/invertir-inercia-poner-foco-volatilidad-fundamentos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T11:41:33+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975940734260.jpg"
+  },
+  {
+   "titulo": "El principal accionista de Izertis compra otro 1,23% del capital y acude en ayuda de la consultora, que pierde un 33% en Bolsa este año",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/el-principal-accionista-de-izertis-compra-otro-123-del-capital-y-acude-en-ayuda-de-la-consultora-que-pierde-un-33-en-bolsa-este-ano.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T11:38:51+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XNDW6YWFGBGB5EUEPXYRAI67CQ.jpg?auth=a150a4d58fae3c5f9f061d2b7e78898afb992b7ddf568fcd6ad385bae7261a14"
+  },
+  {
+   "titulo": "Vidrala encadenará el próximo ejercicio 25 años consecutivos con aumentos del dividendo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/vidrala-encadenara-el-proximo-ejercicio-25-anos-consecutivos-con-aumentos-del-dividendo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T11:37:17+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G6HOL5CT25O3LBOGYSYYF7BZ2I.jpg?auth=cf5782b5606d8f21edd109bc55bbc383a5e973d988d45230e312e128e34f6e3c"
+  },
+  {
+   "titulo": "Kutxabank reelige a Antón Arriola como presidente ejecutivo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/kutxabank-reelige-a-anton-arriola-como-presidente-ejecutivo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T11:35:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SVEFKEALB5AXTCNLKCWNISK5TU.jpg?auth=9f2bf5dba37ee271ca6d4aba99dd192ac61334cf3023cc5c4ab074a421dc2a5a"
+  },
+  {
+   "titulo": "El Banco de España mantiene en el 2,6% y el 2,2% el PIB para 2026 y 2027 y mejora su estimación de inflación",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T11:00:52+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218120052_120.jpg"
+  },
+  {
+   "titulo": "El Banco de España prevé un freno suave del PIB en 2027, con inflación más moderada",
+   "enlace": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T11:00:51+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975916434260.jpg"
+  },
+  {
+   "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+   "enlace": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T11:00:22+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d"
+  },
   {
    "titulo": "El BCE cumple y avisa de lo que está por llegar",
    "enlace": "https://www.expansion.com/opinion/2026/12/18/bce-cumple-avisa-llegar.html",
@@ -9,6 +72,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975907458286.jpg"
+  },
+  {
+   "titulo": "Los hogares españoles dedican 1.875 euros a la cesta de la compra de media por persona y año",
+   "enlace": "https://www.europapress.es/economia/noticia-hogares-espanoles-dedican-1875-euros-cesta-compra-media-persona-ano-20261218114535.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T10:45:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218114535_120.jpg"
   },
   {
    "titulo": "La deuda se modera en octubre al 98,9% del PIB y se aleja de los máximos de septiembre",
@@ -146,15 +218,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975831468226.jpg"
   },
   {
-   "titulo": "España acumula 108,9 millones de pasajeros internacionales hasta noviembre(+4,7%), pese al freno de noviembre",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-espana-acumula-1089-millones-pasajeros-internacionales-noviembre47-pese-freno-noviembre-20261218093410.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T08:34:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218093410_120.jpg"
-  },
-  {
    "titulo": "Hernández de Cos cesa como director del BPI tras su confirmación como próximo presidente del BCE",
    "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-hernandez-cos-cesa-director-bpi-confirmacion-proximo-presidente-bce-20261218093138.html",
    "fuente": "Europa Press",
@@ -281,15 +344,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/XVXR4CILXBAGJDFUKNUIKYHCVI.jpg?auth=ffefd015af72a6e3f7d02610a842ad67d4654e42d415d5a82d6717520186f1e7"
   },
   {
-   "titulo": "Jaime Siles: “Aqualia y el resto de empresas que tenemos en España podrían estar en el Ibex 35″",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/jaime-siles-aqualia-y-el-resto-de-empresas-que-tenemos-en-espana-podrian-estar-en-el-ibex-35.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:15:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7KS2BCFRQFDKNHROXN3VWOIO3Y.jpg?auth=3ab7530ba3e8159dfe8574d253b1a6acfe01f45e3e83db53c800aeb5efe847e4"
-  },
-  {
    "titulo": "Más gasto en defensa no garantiza capacidades tecnológicas propias",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-18/mas-gasto-en-defensa-no-garantiza-capacidades-tecnologicas-propias.html",
    "fuente": "Cinco Días",
@@ -297,6 +351,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://vmedia1.cincodias.com/mcv/cincodias/multimedia/20261217/1250536_075403_still.0000001.jpg"
+  },
+  {
+   "titulo": "Jaime Siles: “Aqualia y el resto de empresas que tenemos en España podrían estar en el Ibex 35”",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/jaime-siles-aqualia-y-el-resto-de-empresas-que-tenemos-en-espana-podrian-estar-en-el-ibex-35.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7KS2BCFRQFDKNHROXN3VWOIO3Y.jpg?auth=3ab7530ba3e8159dfe8574d253b1a6acfe01f45e3e83db53c800aeb5efe847e4"
   },
   {
    "titulo": "Los rivales de Telefónica vuelven a la carga en Bruselas para frenar la subida de los ductos",
@@ -369,15 +432,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975531255196.jpg"
-  },
-  {
-   "titulo": "Milei presume en Miami de que la economía argentina \"continúa creciendo\" un día después de entrar en recesión técnica",
-   "enlace": "https://www.europapress.es/internacional/noticia-milei-presume-miami-economia-argentina-continua-creciendo-dia-despues-entrar-recesion-tecnica-20261218011340.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T00:13:40+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218011340_120.jpg"
   },
   {
    "titulo": "BSM cerrará 2026 en máximos y esboza un 2027 de contención",
@@ -486,60 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975489286451.jpg"
-  },
-  {
-   "titulo": "Jornada política del 17 de diciembre de 2026 | Ayuso, sobre la investigación de la Fiscalía Europea a Vox: “Se ha montado un circo para que dé la sensación de que viene una coalición fallida”",
-   "enlace": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T22:45:32+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a"
-  },
-  {
-   "titulo": "InmoCaixa compra las Torres Sarrià por 120 millones",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/17/inmocaixa-compra-torres-sarria-120-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T19:54:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975372770550.jpg"
-  },
-  {
-   "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
-   "enlace": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-17T18:31:05+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TPETR4HCNJIRVHWUZFHEGTVLKQ.jpg?auth=1637c289348247fd6f42c07d0440df7571a9f2e46d3a2cca897212a690090f05"
-  },
-  {
-   "titulo": "Vodafone duplica en dos años los municipios con 5G en Cataluña, hasta casi 800",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/17/vodafone-duplica-dos-anos-municipios-5g-cataluna-800.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T18:23:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975317746909.jpg"
-  },
-  {
-   "titulo": "Lactalis Nestlé España crece un 7% y llega a 312 millones",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/17/lactalis-nestle-espana-crece-7-llega-312-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T18:16:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975313627960.jpg"
-  },
-  {
-   "titulo": "El magistrado Elías Gadea solicita personarse como acusación en el caso de Leire Díez",
-   "enlace": "https://www.expansion.com/economia/2026/12/17/magistrado-elias-gadea-solicita-personarse-acusacion-caso-leire-diez.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T18:14:11+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975312316886.jpg"
   }
  ],
  "cambio": {
