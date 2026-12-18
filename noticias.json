@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-18T18:55:05+00:00",
+ "actualizado": "2026-12-18T19:50:29+00:00",
  "noticias": [
+  {
+   "titulo": "Oughourlian hace caja con la venta de un 1,6% en Indra y la acción en máximos",
+   "enlace": "https://www.expansion.com/empresas/2026/12/18/oughourlian-caja-venta-1-6-indra-accion-maximos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-18T19:06:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976207825663.jpg"
+  },
   {
    "titulo": "Los Verdi: el cine más antiguo de Barcelona y que sigue creciendo",
    "enlace": "https://www.expansion.com/catalunya/2026/12/18/verdi-cine-antiguo-barcelona-sigue-creciendo.html",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321"
-  },
-  {
-   "titulo": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
-   "enlace": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T04:30:01+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/F2JAPFWK35OKZO6HVDQXJ4MM64.jpg?auth=357dc4ffa7b8d0c3be716a54e9e0747ae7d6833df88973473e15b0c11ad647f7"
   }
  ],
  "cambio": {
