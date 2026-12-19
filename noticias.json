@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-19T12:53:30+00:00",
+ "actualizado": "2026-12-19T13:46:06+00:00",
  "noticias": [
+  {
+   "titulo": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales de proveedores y destinatarios",
+   "enlace": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-19T13:13:36+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261219141336_120.jpg"
+  },
+  {
+   "titulo": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+   "enlace": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T12:53:39+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2V3EBOLJ5NEYZF7ZILS3HJK2R4.jpg?auth=2c882f4c1f4935e6e53959ed55e1f691a49f204c9feb2cd593c99fd5134b9fca"
+  },
+  {
+   "titulo": "Más de 2.000 candidatos se examinan para 144 plazas de Renfe de operadores de centros de gestión y operaciones",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-mas-2000-candidatos-examinan-144-plazas-renfe-operadores-centros-gestion-operaciones-20261219123757.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-19T11:37:57+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261219123757_120.jpg"
+  },
   {
    "titulo": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de sus 1.300 millones de deuda",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
@@ -443,15 +470,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/TCRJ722KE5IQZNEY6NRINIGM34.jpg?auth=85662f1d616ea978cf57a93a97588559b9d8997b2493cf94d5fc52da224ad815"
   },
   {
-   "titulo": "OHLA nombra a Antonio López nuevo director general económico-financiero tras la renuncia de Víctor Pastor",
-   "enlace": "https://www.europapress.es/economia/noticia-ohla-nombra-antonio-lopez-nuevo-director-general-economico-financiero-cese-victor-pastor-20261218165503.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T15:55:03+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218165503_120.jpg"
-  },
-  {
    "titulo": "Foment reclama a Feijóo que reforme la financiación y arregle Rodalies",
    "enlace": "https://www.expansion.com/catalunya/2026/12/18/foment-reclama-feijoo-reforme-financiacion-arregle-rodalies.html",
    "fuente": "Expansión",
@@ -522,24 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
-  },
-  {
-   "titulo": "Luz verde de la Asamblea de Madrid a los Presupuestos de 2027, con un gasto récord de 32.911 millones",
-   "enlace": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T12:04:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975954330037.jpg"
-  },
-  {
-   "titulo": "Acciona se queda con los suelos del estadio de Mestalla por 150 millones para hacer más de 500 viviendas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T12:03:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RJRBFHUOUZFTXMQ3RVA252CA7A.jpg?auth=5f0f08d7cbc685e4e89c26c7dadd14397dbd45d4fc40c4483ff23f662dff6094"
   }
  ],
  "cambio": {
