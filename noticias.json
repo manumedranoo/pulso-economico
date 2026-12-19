@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-19T06:56:45+00:00",
+ "actualizado": "2026-12-19T07:52:08+00:00",
  "noticias": [
+  {
+   "titulo": "Última hora de la actualidad política, en directo",
+   "enlace": "https://elpais.com/espana/2026-12-19/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T07:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LFEBYZLLOJHLHODS4MGHUXPMCI.jpg?auth=46dcab19360405c36900d61049086fcfb8dae325f20ea90c2059ac7d7dbdafeb"
+  },
   {
    "titulo": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
    "enlace": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
@@ -531,15 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975940734260.jpg"
-  },
-  {
-   "titulo": "Vidrala encadenará el próximo ejercicio 25 años consecutivos con aumentos del dividendo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/vidrala-encadenara-el-proximo-ejercicio-25-anos-consecutivos-con-aumentos-del-dividendo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T11:37:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/G6HOL5CT25O3LBOGYSYYF7BZ2I.jpg?auth=cf5782b5606d8f21edd109bc55bbc383a5e973d988d45230e312e128e34f6e3c"
   }
  ],
  "cambio": {
