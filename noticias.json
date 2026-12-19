@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-19T17:37:45+00:00",
+ "actualizado": "2026-12-19T18:47:39+00:00",
  "noticias": [
+  {
+   "titulo": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
+   "enlace": "https://www.europapress.es/economia/noticia-redes-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales-20261219185739.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-19T17:57:39+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261219185739_120.jpg"
+  },
   {
    "titulo": "Si está pensando en comprar o alquilar esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
    "enlace": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
@@ -531,15 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "Vuelven los coches 4x4: la electrificación ‘rehabilita’ a los todoterrenos auténticos",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/18/vuelven-coches-4x4-electrificacion-rehabilita-todoterrenos-autenticos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T13:17:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975998557776.jpg"
   }
  ],
  "cambio": {
