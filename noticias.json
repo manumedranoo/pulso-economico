@@ -1,8 +1,17 @@
 {
- "actualizado": "2026-12-19T16:45:15+00:00",
+ "actualizado": "2026-12-19T17:37:45+00:00",
  "noticias": [
   {
-   "titulo": "La borrasca Diane provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
+   "titulo": "Si está pensando en comprar o alquilar esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T16:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TQ5KIEKDGVFGXJ6OPAXD6RJM4I.jpg?auth=d48fd1ebca69af4dce00a37db64561e0780ae66118b71252e9c546d9575038a7"
+  },
+  {
+   "titulo": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
    "enlace": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-19T16:32:21+00:00",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975998557776.jpg"
-  },
-  {
-   "titulo": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T13:13:33+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IOIG3QXVERAEDG7HNL2VQZZXFE.jpg?auth=1fb5c2d03bff5e46c8820c9ae6610606c3afe66513eec76bfa2d446566eabeaa"
   }
  ],
  "cambio": {
