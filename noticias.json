@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-19T09:44:15+00:00",
+ "actualizado": "2026-12-19T10:41:06+00:00",
  "noticias": [
+  {
+   "titulo": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de su deuda",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T10:20:02+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/R54FLJUMZFA5DOXP3CT7AYDTEY.jpg?auth=25ce9266ed30cff9ccaaa203153c6ad0f576df6a7434be8f0b0c87caf6209e31"
+  },
   {
    "titulo": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites",
    "enlace": "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/RJRBFHUOUZFTXMQ3RVA252CA7A.jpg?auth=5f0f08d7cbc685e4e89c26c7dadd14397dbd45d4fc40c4483ff23f662dff6094"
-  },
-  {
-   "titulo": "El comité de expertos del ferrocarril exige a Transportes una auditoría de las redes y más rigor en el mantenimiento",
-   "enlace": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T11:56:23+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/M22HINAAANMHDC7UK5RKSEJNAE.jpg?auth=660a9b503202e57156c3c47f1f0e76c919fc30ca7836c08a9505036224da1725"
   }
  ],
  "cambio": {
