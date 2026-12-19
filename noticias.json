@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-19T18:47:39+00:00",
+ "actualizado": "2026-12-19T19:42:03+00:00",
  "noticias": [
+  {
+   "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
+   "enlace": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T19:09:42+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XZZQBXASKNGYNKG4PRYM3TNHNA.jpg?auth=42952866f0230d78efc19fbeb59f9ba220960b5a5680ddeec014eec5e7cd50d0"
+  },
   {
    "titulo": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
    "enlace": "https://www.europapress.es/economia/noticia-redes-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales-20261219185739.html",
@@ -18,15 +27,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/TQ5KIEKDGVFGXJ6OPAXD6RJM4I.jpg?auth=d48fd1ebca69af4dce00a37db64561e0780ae66118b71252e9c546d9575038a7"
-  },
-  {
-   "titulo": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
-   "enlace": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T16:32:21+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/XZZQBXASKNGYNKG4PRYM3TNHNA.jpg?auth=42952866f0230d78efc19fbeb59f9ba220960b5a5680ddeec014eec5e7cd50d0"
   },
   {
    "titulo": "El atractivo de la renta fija regresa en 2027",
