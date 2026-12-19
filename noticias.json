@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-19T15:40:28+00:00",
+ "actualizado": "2026-12-19T16:45:15+00:00",
  "noticias": [
+  {
+   "titulo": "La borrasca Diane provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
+   "enlace": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T16:32:21+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XZZQBXASKNGYNKG4PRYM3TNHNA.jpg?auth=42952866f0230d78efc19fbeb59f9ba220960b5a5680ddeec014eec5e7cd50d0"
+  },
+  {
+   "titulo": "El atractivo de la renta fija regresa en 2027",
+   "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-19T16:06:01+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976963571467.jpg"
+  },
   {
    "titulo": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales de proveedores y destinatarios",
    "enlace": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
@@ -522,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/IOIG3QXVERAEDG7HNL2VQZZXFE.jpg?auth=1fb5c2d03bff5e46c8820c9ae6610606c3afe66513eec76bfa2d446566eabeaa"
-  },
-  {
-   "titulo": "El encarecimiento del combustible golpea a una veintena de aerolíneas en 2026, entre quiebras y reestructuraciones",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-encarecimiento-combustible-golpea-veintena-aerolineas-2026-quiebras-reestructuraciones-20261218141018.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T13:10:18+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218141018_120.jpg"
-  },
-  {
-   "titulo": "Euríbor hoy, 18 de diciembre: cuarta subida seguida hasta el 3,348%",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/18/euribor-hoy-18-de-diciembre-cuarta-subida-seguida-hasta-el-3-348.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T12:44:37+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937083358680.jpg"
   }
  ],
  "cambio": {
