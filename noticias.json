@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-19T08:47:39+00:00",
+ "actualizado": "2026-12-19T09:44:15+00:00",
  "noticias": [
+  {
+   "titulo": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites",
+   "enlace": "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-19T09:08:26+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958649362748.jpg"
+  },
   {
    "titulo": "Última hora de la actualidad política, en directo",
    "enlace": "https://elpais.com/espana/2026-12-19/ultima-hora-de-la-actualidad-politica-en-directo.html",
@@ -35,7 +44,7 @@
    "fecha": "2026-12-19T04:45:01+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QJIGVRLNEJI6RIRFCKOXRVDWSQ.jpg?auth=0270cea5d162a77cbc6237c6161b07097b2f1e2e261b70fa73e676aed716d672"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/X4TGNYP3WZDHRNRHD3ZNWXPBXI.jpg?auth=171febd981ed1437b70d5c948049bd3b3af8381c2d70180c34816d4d343ddefb"
   },
   {
    "titulo": "Victorias de la regulación europea",
@@ -108,6 +117,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c"
+  },
+  {
+   "titulo": "Renfe sufre un nuevo ciberataque y confirma el robo de datos a usuarios",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-18T23:49:25+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261219004925_120.jpg"
   },
   {
    "titulo": "ING cederá cuota en hipotecas en España si no mejora la rentabilidad del negocio",
@@ -279,15 +297,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/EDQV7APZGND4BPJJSI5S6YVTLM.jpg?auth=169ce483c534d654a7221b099e855342fe4fe32227092cb0cc7f83b471e08252"
-  },
-  {
-   "titulo": "El bitcoin se estanca en el entorno de los 45.000 dólares y pierde alrededor de un 50% de su valor este año",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bitcoin-estanca-entorno-45000-dolares-pierde-alrededor-50-valor-ano-20261218192745.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T18:27:45+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218192745_120.jpg"
   },
   {
    "titulo": "Amber Capital reduce su posición en Indra hasta el 1,79% del capital",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/M22HINAAANMHDC7UK5RKSEJNAE.jpg?auth=660a9b503202e57156c3c47f1f0e76c919fc30ca7836c08a9505036224da1725"
-  },
-  {
-   "titulo": "¿Invertir por inercia o poner el foco en la volatilidad y los fundamentos?",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/18/invertir-inercia-poner-foco-volatilidad-fundamentos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T11:41:33+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975940734260.jpg"
   }
  ],
  "cambio": {
