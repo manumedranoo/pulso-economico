@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-19T03:48:31+00:00",
+ "actualizado": "2026-12-19T04:47:54+00:00",
  "noticias": [
+  {
+   "titulo": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/K3E5FP5CTRGFZK6G4KIMXRPHLQ.JPG?auth=4e0dbe98ab0dcaccfe33fc148af764aba6a8130b96670527159293e80bb1925e"
+  },
+  {
+   "titulo": "La cena de empresa es un termómetro de la salud laboral: si hay poca asistencia saltan las alarmas",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ELSFGIQBRRABPKCPJUF5TFVDRM.jpg?auth=1923af8055741f295e8909fb352706a61b96353f88e094a5418764f8f472271b"
+  },
+  {
+   "titulo": "El consumo amarga las fiestas a los mercadillos navideños alemanes",
+   "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-19/el-consumo-amarga-las-fiestas-a-los-mercadillos-navidenos-alemanes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HZOGMEC27FHCHNB6XQX2OD4TUA.jpg?auth=2d4b020d8b8a0dfc8ece80add8610f1dd143e678340a609e21c33ac69bfc0f13"
+  },
+  {
+   "titulo": "ING abre la guerra por el ahorro en España: “El modelo donde la gente gana un tipo de interés cero no es bueno”",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/ing-abre-la-guerra-por-el-ahorro-en-espana-el-modelo-donde-la-gente-gana-un-tipo-de-interes-cero-no-es-bueno.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T04:15:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GCRXLPCBYVGGZKHIBTRE3GHIHE.jpg?auth=75fa9bce23c9996483ac492c8f255144069824d06b6d9fc0fb9924990fca7a11"
+  },
+  {
+   "titulo": "Los nuevos gigantes tecnológicos ya buscan el billón de dólares de facturación con la magia de la IA",
+   "enlace": "https://elpais.com/economia/2026-12-19/los-nuevos-gigantes-tecnologicos-ya-buscan-el-billon-de-dolares-de-facturacion-con-la-magia-de-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/47S6G22WXROCDHWKK2JC7YJA7E.jpg?auth=64813daca160efe7144bc2db6c439e46ddaf403ed590ed454dc794310adff4f8"
+  },
+  {
+   "titulo": "El tope del Gobierno a la tarifa regulada del gas deja en el 10,6% una subida que sería del 42%",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/la-tarifa-regulada-del-gas-natural-subira-un-10-por-el-tope-que-fijo-el-gobierno-en-octubre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/E66XAXKYKJH2PBAFI3B6PZJUF4.jpg?auth=83de88c0e00ba1f8f1d2d49fee5557f6f59744ce8b5f0b88ffb5f8d2a5507e3c"
+  },
+  {
+   "titulo": "La subida de tipos de interés hasta el 2,75% reta a la inversión inmobiliaria",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/la-subida-de-tipos-de-interes-hasta-el-275-reta-a-la-inversion-inmobiliaria.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-19T04:13:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c"
+  },
   {
    "titulo": "ING cederá cuota en hipotecas en España si no mejora la rentabilidad del negocio",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/18/ing-cedera-cuota-hipotecas-espana-mejora-rentabilidad-negocio.html",
@@ -477,69 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975916434260.jpg"
-  },
-  {
-   "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-   "enlace": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T11:00:22+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/QLACDC5OMBCYHAS4PM32FMO5QY.jpg?auth=70c4c00f5f0142c972a02d1c7d2201ceeeaee342859af01158aef741006903e6"
-  },
-  {
-   "titulo": "El BCE cumple y avisa de lo que está por llegar",
-   "enlace": "https://www.expansion.com/opinion/2026/12/18/bce-cumple-avisa-llegar.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T10:45:52+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975907458286.jpg"
-  },
-  {
-   "titulo": "La deuda se modera en octubre al 98,9% del PIB y se aleja de los máximos de septiembre",
-   "enlace": "https://www.expansion.com/economia/2026/12/18/deuda-modera-octubre-98-9-pib-aleja-maximos-septiembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T10:36:19+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975901730037.jpg"
-  },
-  {
-   "titulo": "Indra se alía con el gigante alemán Rheinmetall en camiones para el Ejército español",
-   "enlace": "https://www.expansion.com/empresas/2026/12/18/indra-alia-gigante-aleman-rheinmetall-camiones-ejercito-espanol.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T10:25:35+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975895239807.jpg"
-  },
-  {
-   "titulo": "China reafirma su \"clara\" posición sobre los semiconductores ante el endurecimiento del control por parte de EEUU",
-   "enlace": "https://www.europapress.es/economia/noticia-china-reafirma-clara-posicion-semiconductores-endurecimiento-control-parte-eeuu-20261218111351.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T10:13:51+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261218111351_120.jpg"
-  },
-  {
-   "titulo": "El absentismo laboral está fuera de control",
-   "enlace": "https://www.expansion.com/opinion/2026/12/18/absentismo-laboral-fuera-control.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T09:50:14+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975874074845.jpg"
-  },
-  {
-   "titulo": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
-   "enlace": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T09:43:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975870220791.jpg"
   }
  ],
  "cambio": {
