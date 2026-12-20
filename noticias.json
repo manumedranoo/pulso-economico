@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-20T12:56:46+00:00",
+ "actualizado": "2026-12-20T13:58:15+00:00",
  "noticias": [
+  {
+   "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
+   "enlace": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T13:25:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DS25X2EHVBH2VAPDLH5B4BUIRU.jpg?auth=c5d59b350f267756f6794a0f729fbeef26270a0e3120723288c5f6c695e49e25"
+  },
+  {
+   "titulo": "El Santander y los sindicatos retoman este lunes la negociación del ERE de sus filiales tecnológicas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-20/el-santander-y-los-sindicatos-retoman-este-lunes-la-negociacion-del-ere-de-sus-filiales-tecnologicas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T13:03:47+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
+  },
+  {
+   "titulo": "Bouygues, Free-Iliad y Orange firman la compra definitiva de SFR por 20.350 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T12:58:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AQWA6TQGNNFV5K56GB5G3XSFTI.png?auth=5170590e7c17b1acb4a6aa5f8d8c81ee30f046e14725168a37ad53b5275ad370"
+  },
   {
    "titulo": "Técnicas Reunidas vuelve al Ibex 35 siete años después para sustituir a Acciona Energía",
    "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-tecnicas-reunidas-vuelve-ibex-35-siete-anos-despues-sustituir-acciona-energia-20261220130002.html",
@@ -47,13 +74,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e"
   },
   {
-   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+   "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+   "enlace": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-20T04:30:01+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
   },
   {
    "titulo": "La inteligencia artificial, del despegue a los ciberataques",
@@ -101,15 +128,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La creciente competencia por el ahorro de los hogares",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
-  },
-  {
    "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
    "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
    "fuente": "Cinco Días",
@@ -117,6 +135,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
+  },
+  {
+   "titulo": "La creciente competencia por el ahorro de los hogares",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
@@ -513,33 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/31/17934422271705.jpg"
-  },
-  {
-   "titulo": "Prim negocia la compra de Newpath Med para crecer en implantes y dispositivos quirúrgicos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/prim-negocia-la-compra-de-newpath-med-para-crecer-en-implantes-y-dispositivos-quirurgicos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T17:48:26+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GKJOP7VIVNGZVBHXPDUSZEHZGE.jpg?auth=3144278f4c3625dfa113dbde045e8423f1b2543cc1a1deaa16093ab244948dc2"
-  },
-  {
-   "titulo": "Cox pone el foco en su hoja de ruta a 2029 en acelerar la expansión en las Américas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/cox-pone-el-foco-en-su-hoja-de-ruta-a-2029-en-acelerar-la-expansion-en-las-americas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T17:46:45+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YC7GIXOTOJDR5MD64KJFSRPN2E.jpeg?auth=12e75b8b40dd9204aaf3d16ebd20a110937982de1d7d409e741948987f994d15"
-  },
-  {
-   "titulo": "La cadena BestPrice capta 10 millones antes de saltar al BME Growth",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/18/cadena-bestprice-capta-10-millones-saltar-bme-growth.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T17:21:16+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976144630037.jpg"
   }
  ],
  "cambio": {
