@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:01:11+00:00",
+ "actualizado": "2026-12-20T17:55:11+00:00",
  "noticias": [
   {
    "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
@@ -74,15 +74,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e"
   },
   {
-   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
-  },
-  {
    "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
    "enlace": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
    "fuente": "Cinco Días",
@@ -90,6 +81,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
+  },
+  {
+   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
   },
   {
    "titulo": "La inteligencia artificial, del despegue a los ciberataques",
@@ -137,15 +137,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La creciente competencia por el ahorro de los hogares",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
-  },
-  {
    "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
    "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
    "fuente": "Cinco Días",
@@ -153,6 +144,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
+  },
+  {
+   "titulo": "La creciente competencia por el ahorro de los hogares",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
