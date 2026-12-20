@@ -1,6 +1,141 @@
 {
- "actualizado": "2026-12-20T22:53:07+00:00",
+ "actualizado": "2026-12-20T23:46:43+00:00",
  "noticias": [
+  {
+   "titulo": "MUFG refuerza su apuesta por España con un equipo de Project Finance en Madrid",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/mufg-refuerza-apuesta-espana-equipo-project-finance-madrid.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:35:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978097273401.jpg"
+  },
+  {
+   "titulo": "Forvis Mazars aumentará un 30% su plantilla en España",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/forvis-mazars-aumentara-30-plantilla-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:29:07+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978093337427.jpg"
+  },
+  {
+   "titulo": "Johnson&Johnson, Abbott y Healthineers sacan valor a sus activos del sector salud",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/johnson-johnson-abbott-healthineers-sacan-valor-activos-sector-salud.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:27:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978092372872.jpg"
+  },
+  {
+   "titulo": "GAM adelanta a 2027 su objetivo de facturar 400 millones gracias al M&A",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/gam-adelanta-2027-objetivo-facturar-400-millones-gracias-m.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:26:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978091873285.jpg"
+  },
+  {
+   "titulo": "Técnicas Reunidas vuelve hoy al Ibex siete años después con un potencial del 24%",
+   "enlace": "https://www.expansion.com/inversion/2026/12/21/tecnicas-reunidas-vuelve-hoy-ibex-siete-anos-despues-potencial-24.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:18:58+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978087388014.jpg"
+  },
+  {
+   "titulo": "Semana clave para el traspaso de poderes y la constitución de las Cortes antes de Navidad",
+   "enlace": "https://www.expansion.com/economia/2026/12/21/semana-clave-traspaso-poderes-constitucion-cortes-navidad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:13:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978084279011.jpg"
+  },
+  {
+   "titulo": "Mohamed Kande (PwC): “La IA creará la próxima generación de negocios en servicios profesionales”",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/mohamed-kande-pwc-ia-creara-proxima-generacion-negocios-servicios-profesionales.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:09:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978081682876.jpg"
+  },
+  {
+   "titulo": "De Al Pacino a Rafa Nadal, cinco lecciones para gestionar el ahorro",
+   "enlace": "https://www.expansion.com/inversion/2026/12/21/pacino-rafa-nadal-cinco-lecciones-gestionar-ahorro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:05:41+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978079229869.jpg"
+  },
+  {
+   "titulo": "La presencia de altas directivas en las empresas cotizadas se ralentiza",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/presencia-altas-directivas-empresas-cotizadas-ralentiza.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:03:17+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077874845.jpg"
+  },
+  {
+   "titulo": "CEOE urgirá al nuevo Gobierno a derogar la prevalencia del convenio autonómico",
+   "enlace": "https://www.expansion.com/economia/2026/12/21/ceoe-urgira-nuevo-gobierno-derogar-prevalencia-convenio-autonomico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:03:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077673285.jpg"
+  },
+  {
+   "titulo": "Santander espera la luz verde al proyecto ‘Unity’ en EEUU",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/santander-espera-luz-verde-proyecto-unity-eeuu.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:02:42+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077416886.jpg"
+  },
+  {
+   "titulo": "Los fondos One Rock y Oxy Capital estudian la compra de Purever",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/fondos-one-rock-oxy-capital-estudian-compra-purever.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:02:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077464789.png"
+  },
+  {
+   "titulo": "Antón Díez (N26): “No buscamos guerra de remuneración, sino crear lealtad”",
+   "enlace": "https://www.expansion.com/podcasts/en-accion/2026/12/21/anton-diez-n26-buscamos-guerra-remuneracion-crear-lealtad.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:01:59+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077046909.jpg"
+  },
+  {
+   "titulo": "La burocracia fiscal aprieta a la gran empresa en Europa",
+   "enlace": "https://www.expansion.com/fiscal/2026/12/21/burocracia-fiscal-aprieta-gran-empresa-europa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T23:01:39+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978076834260.jpg"
+  },
+  {
+   "titulo": "El Gordo que se repartirá",
+   "enlace": "https://www.expansion.com/opinion/2026/12/20/gordo-repartira.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T22:51:43+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17978070856437.jpg"
+  },
   {
    "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado Álvaro García Ortiz",
    "enlace": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html",
@@ -119,15 +254,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
   },
   {
-   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
-  },
-  {
    "titulo": "La inteligencia artificial, del despegue a los ciberataques",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
    "fuente": "Cinco Días",
@@ -135,6 +261,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
+  },
+  {
+   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
   },
   {
    "titulo": "Con este crecimiento no pagamos el futuro",
