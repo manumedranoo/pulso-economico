@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-20T21:54:02+00:00",
+ "actualizado": "2026-12-20T22:53:07+00:00",
  "noticias": [
+  {
+   "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado Álvaro García Ortiz",
+   "enlace": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T22:42:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17978065317644.png"
+  },
   {
    "titulo": "La empresa de la T-mobilitat bate su récord de beneficios y gana 4,9 millones",
    "enlace": "https://www.expansion.com/catalunya/2026/12/20/empresa-t-mobilitat-bate-record-beneficios-gana-4-9-millones.html",
@@ -92,15 +101,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e"
   },
   {
-   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
-  },
-  {
    "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
    "enlace": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
    "fuente": "Cinco Días",
@@ -108,6 +108,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
+  },
+  {
+   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
   },
   {
    "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
@@ -155,15 +164,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La creciente competencia por el ahorro de los hogares",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
-  },
-  {
    "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
    "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
    "fuente": "Cinco Días",
@@ -171,6 +171,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
+  },
+  {
+   "titulo": "La creciente competencia por el ahorro de los hogares",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
@@ -369,51 +378,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "ING cederá cuota en hipotecas en España si no mejora la rentabilidad del negocio",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/18/ing-cedera-cuota-hipotecas-espana-mejora-rentabilidad-negocio.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T22:44:01+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976338264789.jpg"
-  },
-  {
-   "titulo": "Trenes, vivienda... y regeneración",
-   "enlace": "https://www.expansion.com/economia/politica/2026/12/18/trenes-vivienda-regeneracion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T22:39:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976335673401.jpg"
-  },
-  {
-   "titulo": "Los economistas piden reducir el peso del IRPF como puntal para sostener el gasto público",
-   "enlace": "https://www.expansion.com/economia/2026/12/18/economistas-piden-reducir-peso-irpf-puntal-sostener-gasto-publico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T22:28:44+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976329178975.jpg"
-  },
-  {
-   "titulo": "Mercadona, Lidl, Dia y Aldi impulsan la marca blanca a un récord del 49,2%",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/18/mercadona-lidl-dia-aldi-impulsan-marca-blanca-record-49-2.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T22:24:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976326451934.jpg"
-  },
-  {
-   "titulo": "Las criptos, ante el reto de una fuerte escalada en 2027",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/18/criptos-reto-fuerte-escalada-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T22:02:27+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966892479213.jpg"
   }
  ],
  "cambio": {
