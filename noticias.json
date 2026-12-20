@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T10:41:24+00:00",
+ "actualizado": "2026-12-20T11:40:52+00:00",
  "noticias": [
   {
    "titulo": "Bruegel advierte de que la electrificación de la UE sigue estancada en el 23% y pide reformar impuestos y red",
@@ -36,15 +36,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e"
-  },
-  {
-   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
   },
   {
    "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
@@ -540,6 +531,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976144630037.jpg"
+  },
+  {
+   "titulo": "Amancio Ortega ultima la compra del 10% de Exolum a la gestora de ‘private equity’ CVC",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:17:35+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EOJRPG7O2FBFZMX7EDFJIK6UEM.jpg?auth=a53d09e55fcf0cd90e5e2e93a79cb48b6c8afa035d36b48e4afcdc788c8d1905"
   }
  ],
  "cambio": {
