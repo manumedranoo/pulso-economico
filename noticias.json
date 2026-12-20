@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-20T09:42:45+00:00",
+ "actualizado": "2026-12-20T10:41:24+00:00",
  "noticias": [
+  {
+   "titulo": "Bruegel advierte de que la electrificación de la UE sigue estancada en el 23% y pide reformar impuestos y red",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-bruegel-advierte-electrificacion-ue-sigue-estancada-23-pide-reformar-impuestos-red-20261220110049.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-20T10:00:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261220110049_120.jpg"
+  },
   {
    "titulo": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
    "enlace": "https://www.expansion.com/economia/2026/12/20/nueva-formula-calcular-pension-jubilacion-permitira-descartar-dos-peores-anos-cotizacion.html",
@@ -29,6 +38,15 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e"
   },
   {
+   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
+  },
+  {
    "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
    "enlace": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
    "fuente": "Cinco Días",
@@ -38,15 +56,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
   },
   {
-   "titulo": "La inteligencia artificial, del despegue a los ciberataques",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
-  },
-  {
    "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
    "fuente": "Cinco Días",
@@ -54,6 +63,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
+  },
+  {
+   "titulo": "La inteligencia artificial, del despegue a los ciberataques",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
   },
   {
    "titulo": "Con este crecimiento no pagamos el futuro",
@@ -83,15 +101,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
-  },
-  {
    "titulo": "La creciente competencia por el ahorro de los hogares",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
    "fuente": "Cinco Días",
@@ -99,6 +108,15 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
+  },
+  {
+   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976144630037.jpg"
-  },
-  {
-   "titulo": "Amancio Ortega ultima la compra del 10% de Exolum a la gestora de ‘private equity’ CVC",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T17:17:35+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EOJRPG7O2FBFZMX7EDFJIK6UEM.jpg?auth=a53d09e55fcf0cd90e5e2e93a79cb48b6c8afa035d36b48e4afcdc788c8d1905"
-  },
-  {
-   "titulo": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
-   "enlace": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-18T17:11:44+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYMU6RNDCRHSBCONWKIWEHCQ4E.jpg?auth=64a3c4d64448dbf7ad22f5fce4e1fa9e8182cf3308b4b4d7755ec6baeb4668d5"
   }
  ],
  "cambio": {
