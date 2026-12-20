@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-20T18:54:39+00:00",
+ "actualizado": "2026-12-20T19:45:26+00:00",
  "noticias": [
+  {
+   "titulo": "La empresa de la T-mobilitat bate su récord de beneficios y gana 4,9 millones",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/20/empresa-t-mobilitat-bate-record-beneficios-gana-4-9-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T19:30:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977950128902.jpg"
+  },
+  {
+   "titulo": "La familia Fajula agrupa en un hólding sus negocios de OCA Global y Nascor",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/20/familia-fajula-agrupa-holding-negocios-oca-global-nascor.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T19:19:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977943618386.jpg"
+  },
   {
    "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
    "enlace": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
@@ -92,15 +110,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
   },
   {
-   "titulo": "La inteligencia artificial, del despegue a los ciberataques",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
-  },
-  {
    "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
    "fuente": "Cinco Días",
@@ -108,6 +117,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
+  },
+  {
+   "titulo": "La inteligencia artificial, del despegue a los ciberataques",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
   },
   {
    "titulo": "Con este crecimiento no pagamos el futuro",
@@ -137,15 +155,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La creciente competencia por el ahorro de los hogares",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
-  },
-  {
    "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
    "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
    "fuente": "Cinco Días",
@@ -153,6 +162,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
+  },
+  {
+   "titulo": "La creciente competencia por el ahorro de los hogares",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
@@ -495,15 +513,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976235620791.jpg"
-  },
-  {
-   "titulo": "Oughourlian hace caja con la venta de un 1,6% en Indra y la acción en máximos",
-   "enlace": "https://www.expansion.com/empresas/2026/12/18/oughourlian-caja-venta-1-6-indra-accion-maximos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T19:06:42+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976207825663.jpg"
   }
  ],
  "cambio": {
