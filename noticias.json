@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:45:26+00:00",
+ "actualizado": "2026-12-20T21:00:27+00:00",
  "noticias": [
   {
    "titulo": "La empresa de la T-mobilitat bate su récord de beneficios y gana 4,9 millones",
@@ -155,15 +155,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
-  },
-  {
    "titulo": "La creciente competencia por el ahorro de los hogares",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
    "fuente": "Cinco Días",
@@ -171,6 +162,15 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
+  },
+  {
+   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
@@ -477,42 +477,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976281815600.jpg"
-  },
-  {
-   "titulo": "Luz verde a la reestructuración de Antolin por 1.300 millones",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/18/luz-verde-reestructuracion-antolin-1-300-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T20:40:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976264173339.jpg"
-  },
-  {
-   "titulo": "Este fin de semana, gratis con EXPANSIÓN, Guía de Fondos 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/18/semana-gratis-expansion-guia-fondos-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T20:38:11+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976262869076.jpg"
-  },
-  {
-   "titulo": "Nextil compra el 51% de un grupo de confección de América Central",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/18/nextil-compra-51-grupo-confeccion-america-central.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T20:26:28+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976255873689.jpg"
-  },
-  {
-   "titulo": "El valor del Ibex que sube un 266% en cinco años y es el que más gusta para 2027",
-   "enlace": "https://www.expansion.com/inversion/2026/12/18/valor-ibex-sube-266-cinco-anos-gusta-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-18T19:52:58+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976235620791.jpg"
   }
  ],
  "cambio": {
