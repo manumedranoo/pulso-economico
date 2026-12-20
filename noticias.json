@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T08:50:27+00:00",
+ "actualizado": "2026-12-20T09:42:45+00:00",
  "noticias": [
   {
    "titulo": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
@@ -36,15 +36,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
-  },
-  {
-   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
   },
   {
    "titulo": "La inteligencia artificial, del despegue a los ciberataques",
@@ -540,6 +531,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/EOJRPG7O2FBFZMX7EDFJIK6UEM.jpg?auth=a53d09e55fcf0cd90e5e2e93a79cb48b6c8afa035d36b48e4afcdc788c8d1905"
+  },
+  {
+   "titulo": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+   "enlace": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-18T17:11:44+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZYMU6RNDCRHSBCONWKIWEHCQ4E.jpg?auth=64a3c4d64448dbf7ad22f5fce4e1fa9e8182cf3308b4b4d7755ec6baeb4668d5"
   }
  ],
  "cambio": {
