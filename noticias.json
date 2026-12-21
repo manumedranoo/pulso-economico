@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-21T10:58:56+00:00",
+ "actualizado": "2026-12-21T11:52:55+00:00",
  "noticias": [
+  {
+   "titulo": "El portugués Caixa Geral de Depósitos sufre un ciberataque",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/portugues-caixa-geral-depositos-sufre-ciberataque.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T11:50:24+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978538164789.jpg"
+  },
+  {
+   "titulo": "Ana Botín aprovecha la caída de Santander en Bolsa por el ciberataque a Redsys y compra 200.000 acciones más",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ana-botin-aprovecha-caida-santander-bolsa-ciberataque-redsys-compra-200000-acciones-mas-20261221124605.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T11:46:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221124605_120.jpg"
+  },
+  {
+   "titulo": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
+   "enlace": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T11:34:23+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978528557194.jpg"
+  },
+  {
+   "titulo": "El cantante Luis Miguel entra en el capital de la firma de lujo textil MR. AB",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/21/cantante-luis-miguel-entra-capital-firma-lujo-textil-mr-ab.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T11:29:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978525797247.jpg"
+  },
+  {
+   "titulo": "Los rivales de Telefónica cierran filas ante la CNMC para frenar el alza de los conductos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/los-rivales-de-telefonica-cierran-filas-ante-la-cnmc-para-frenar-el-alza-de-los-conductos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T11:22:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PKYZP73JR5J43BX2F7XBV6ZEOE.jpg?auth=36cd768cab17781c1cfa3d6d37499e845b22c61b13a24a9c84f10f9c8d6abd61"
+  },
+  {
+   "titulo": "El Ibex 35 reconquista los 19.100 puntos a media sesión (+0,62%), pese a caídas de Logista y Enagás",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-reconquista-19100-puntos-media-sesion-062-pese-caidas-logista-enagas-20261221121117.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T11:11:17+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221121117_120.jpg"
+  },
+  {
+   "titulo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-21T11:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-21T11:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
   {
    "titulo": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
    "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/21/precio-bitcoin-hoy-21-diciembre-bitcoin-recupera-caida-vuelve-alza.html",
@@ -119,15 +191,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221095123_120.jpg"
   },
   {
-   "titulo": "El Ibex sube un 0,2% en la apertura y se sitúa en los 19.036 puntos, con el crudo a la baja",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ibex-sube-02-apertura-situa-19036-puntos-crudo-baja-20261221092624.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T08:26:24+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221092624_120.jpg"
-  },
-  {
    "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
    "fuente": "Cinco Días",
@@ -243,6 +306,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/OKORDCAXMZCS7NXIUDUM54VG74.jpeg?auth=b10c3d37d137313d307a0ec93d9d65c841819c20c0ab4203518f56953344c483"
+  },
+  {
+   "titulo": "Philip R. Lane: The December 2026 monetary policy decision",
+   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "fuente": "BCE",
+   "fecha": "2026-12-21T00:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
   },
   {
    "titulo": "MUFG refuerza su apuesta por España con un equipo de Project Finance en Madrid",
@@ -449,7 +521,7 @@
    "fecha": "2026-12-20T10:00:49+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261220110049_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
@@ -468,78 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977505539807.jpg"
-  },
-  {
-   "titulo": "Cómo prevenir estafas bancarias y qué hacer si ya le han robado dinero de la cuenta",
-   "enlace": "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e"
-  },
-  {
-   "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-   "enlace": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
-  },
-  {
-   "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
-   "enlace": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
-  },
-  {
-   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
-  },
-  {
-   "titulo": "La inteligencia artificial, del despegue a los ciberataques",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
-  },
-  {
-   "titulo": "Con este crecimiento no pagamos el futuro",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/con-este-crecimiento-no-pagamos-el-futuro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VXWKF6FQXZBHRJH6PMSPVVKBGE.jpg?auth=c2979d593cea471469cc4521bc1e8ae91b7c7a8f7e60cf5da4389dd38c275f61"
-  },
-  {
-   "titulo": "Fira despide el año por todo lo alto",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/fira-despide-el-ano-por-todo-lo-alto.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/CDSS65FRXFGSFCCPZJFR2KXJBY.jpg?auth=ee4b3cdab141066c4d2660a0372faf67aaec23c2394c115f01f0faf86edd9b1a"
-  },
-  {
-   "titulo": "Soberanía tecnológica: cómo proteger el valor estratégico de las empresas",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/soberania-tecnologica-como-proteger-el-valor-estrategico-de-las-empresas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   }
  ],
  "cambio": {
