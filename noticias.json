@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-21T11:52:55+00:00",
+ "actualizado": "2026-12-21T13:09:06+00:00",
  "noticias": [
+  {
+   "titulo": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+   "enlace": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T12:53:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NV3ZYW4KTZGJTFTJP5INTVGKXA.JPG?auth=0f19c271b0a741e7bb22ee7d0b40d2475b466b7835825503e31758975776ee81"
+  },
+  {
+   "titulo": "Britoil Offshore, participada por Pérez y Cía., compra Seacor Marine por 470 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/britoil-offshore-participada-perez-cia-compra-seacor-marine-470-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T12:33:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978564297247.png"
+  },
+  {
+   "titulo": "Ciberataques en España: qué empresas y organismos han sido afectados, qué datos se han filtrado y cómo protegerse",
+   "enlace": "https://www.europapress.es/economia/noticia-ciberataques-espana-empresas-organismos-sido-afectados-datos-filtrado-protegerse-20261221132117.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T12:21:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221132117_120.jpg"
+  },
+  {
+   "titulo": "Ana Botín aprovecha la caída del Santander en Bolsa y compra 200.000 acciones más",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/ana-botin-aprovecha-la-caida-de-santander-en-bolsa-y-compra-200000-acciones-mas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T12:06:24+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NRHBYKLY3JG4LNL2WCUGRB7N6M.jpg?auth=a5378b4f0d1fdc1d28c099f1c62bd20f34e91036c34c3333222b883d2526b8bc"
+  },
+  {
+   "titulo": "La multinacional gallega Cortizo invertirá más de 40 millones en una fábrica de PVC en Rumanía",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/la-multinacional-gallega-cortizo-invertira-mas-de-40-millones-en-una-fabrica-de-pvc-en-rumania.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T12:05:29+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MIKMEBMNVNDVTD6WM4J7NPANXE.jpg?auth=00bd901c79da60b8969bf793b6a4e0676ddd9a527adbfe3675435183e226d42b"
+  },
+  {
+   "titulo": "La base mínima de cotización de autónomos colaboradores y societarios no podrá ser de 1.000 euros en 2027",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-base-minima-cotizacion-autonomos-colaboradores-societarios-no-podra-ser-1000-euros-2027-20261221125641.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T11:56:41+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221125641_120.jpg"
+  },
+  {
+   "titulo": "El Gobierno prorroga hasta el 31 de diciembre de 2027 el 'escudo antiopas'",
+   "enlace": "https://www.europapress.es/economia/noticia-gobierno-prorroga-31-diciembre-2027-escudo-antiopas-20261221125104.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T11:51:04+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221125104_120.jpg"
+  },
   {
    "titulo": "El portugués Caixa Geral de Depósitos sufre un ciberataque",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/portugues-caixa-geral-depositos-sufre-ciberataque.html",
@@ -11,7 +74,25 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978538164789.jpg"
   },
   {
-   "titulo": "Ana Botín aprovecha la caída de Santander en Bolsa por el ciberataque a Redsys y compra 200.000 acciones más",
+   "titulo": "El Gobierno prorroga en enero los descuentos a carburantes y al bono social ante la subida de precios",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T11:48:35+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221124835_120.jpg"
+  },
+  {
+   "titulo": "Ryanair pagará un dividendo provisional de 0,273 euros por acción el 24 de febrero",
+   "enlace": "https://www.europapress.es/economia/noticia-ryanair-pagara-dividendo-provisional-0273-euros-accion-24-febrero-20261221124638.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T11:46:38+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221124638_120.jpg"
+  },
+  {
+   "titulo": "Botín aprovecha la volatilidad del sector bancario en Bolsa y compra 200.000 acciones más de Santander",
    "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ana-botin-aprovecha-caida-santander-bolsa-ciberataque-redsys-compra-200000-acciones-mas-20261221124605.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-21T11:46:05+00:00",
@@ -144,15 +225,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221102559_120.jpg"
-  },
-  {
-   "titulo": "easyJet transportará casi 4,3 millones de pasajeros en Navidad, la cifra más alta de su historia",
-   "enlace": "https://www.europapress.es/economia/noticia-easyjet-transportara-casi-43-millones-pasajeros-navidad-cifra-mas-alta-historia-20261221102420.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T09:24:20+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221102420_120.jpg"
   },
   {
    "titulo": "La regulación laboral, en el foco de PP y Vox",
@@ -468,78 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977950128902.jpg"
-  },
-  {
-   "titulo": "La familia Fajula agrupa en un hólding sus negocios de OCA Global y Nascor",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/20/familia-fajula-agrupa-holding-negocios-oca-global-nascor.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T19:19:36+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977943618386.jpg"
-  },
-  {
-   "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
-   "enlace": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T13:25:29+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DS25X2EHVBH2VAPDLH5B4BUIRU.jpg?auth=c5d59b350f267756f6794a0f729fbeef26270a0e3120723288c5f6c695e49e25"
-  },
-  {
-   "titulo": "El Santander y los sindicatos retoman este lunes la negociación del ERE de sus filiales tecnológicas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-20/el-santander-y-los-sindicatos-retoman-este-lunes-la-negociacion-del-ere-de-sus-filiales-tecnologicas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T13:03:47+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
-  },
-  {
-   "titulo": "Bouygues, Free-Iliad y Orange firman la compra definitiva de SFR por 20.350 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T12:58:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AQWA6TQGNNFV5K56GB5G3XSFTI.png?auth=5170590e7c17b1acb4a6aa5f8d8c81ee30f046e14725168a37ad53b5275ad370"
-  },
-  {
-   "titulo": "Técnicas Reunidas vuelve al Ibex 35 siete años después para sustituir a Acciona Energía",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-tecnicas-reunidas-vuelve-ibex-35-siete-anos-despues-sustituir-acciona-energia-20261220130002.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-20T12:00:02+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261220130002_120.jpg"
-  },
-  {
-   "titulo": "Bruegel advierte de que la electrificación de la UE sigue estancada en el 23% y pide reformar impuestos y red",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-bruegel-advierte-electrificacion-ue-sigue-estancada-23-pide-reformar-impuestos-red-20261220110049.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-20T10:00:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
-   "enlace": "https://www.expansion.com/economia/2026/12/20/nueva-formula-calcular-pension-jubilacion-permitira-descartar-dos-peores-anos-cotizacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T07:16:38+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977509882876.jpg"
-  },
-  {
-   "titulo": "Víctor Arpa, abogado laboralista, sobre cuánto se cobra por un accidente laboral en 2026: \"Cada operación se valora entre 500 y 2.000 euros\"",
-   "enlace": "https://www.expansion.com/expansion-empleo/2026/12/20/victor-arpa-abogado-laboralista-sobre-cuanto-cobra-accidente-laboral-2026-operacion-valora-500-2-000-euros.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T07:09:25+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977505539807.jpg"
   }
  ],
  "cambio": {
