@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-21T13:09:06+00:00",
+ "actualizado": "2026-12-21T14:11:58+00:00",
  "noticias": [
+  {
+   "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T13:49:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BBRJKOJ2FZJFVELUS7BNDEB7O4.jpg?auth=dcfc5aa8f5c9a209a41820061ef02d8065711902090de54fcd51435704158627"
+  },
+  {
+   "titulo": "La UE revisará los acuerdos de libre comercio para erradicar las barreras ocultas",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/21/ue-revisara-acuerdos-libre-comercio-erradicar-barreras-ocultas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T13:46:19+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978607786876.jpg"
+  },
+  {
+   "titulo": "El italiano BFF Bank se dispara un 60% en Bolsa tras anunciar una inyección de capital de 400 millones",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/italiano-bff-bank-dispara-60-bolsa-anunciar-inyeccion-capital-400-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T13:32:17+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978599255196.jpg"
+  },
+  {
+   "titulo": "Euríbor hoy, 21 de diciembre: El Euríbor se aproxima al 3,4% en el inicio de la semana",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/21/euribor-hoy-21-de-diciembre-el-euribor-se-aproxima-al-3-4-en-el-inicio-de-la-semana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T13:08:55+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/18/17949998669439.png"
+  },
   {
    "titulo": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
    "enlace": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
@@ -263,15 +299,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221095123_120.jpg"
   },
   {
-   "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T07:27:13+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BBRJKOJ2FZJFVELUS7BNDEB7O4.jpg?auth=dcfc5aa8f5c9a209a41820061ef02d8065711902090de54fcd51435704158627"
-  },
-  {
    "titulo": "El Ibex se agarra al soporte de los 18.500 como a un clavo ardiendo",
    "enlace": "https://www.expansion.com/mercados/2026/12/21/ibex-agarra-soporte-18-500-clavo-ardiendo.html",
    "fuente": "Expansión",
@@ -513,33 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978076834260.jpg"
-  },
-  {
-   "titulo": "El Gordo que se repartirá",
-   "enlace": "https://www.expansion.com/opinion/2026/12/20/gordo-repartira.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T22:51:43+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17978070856437.jpg"
-  },
-  {
-   "titulo": "El Gobierno indultará este lunes al ex fiscal general del Estado Álvaro García Ortiz",
-   "enlace": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T22:42:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17978065317644.png"
-  },
-  {
-   "titulo": "La empresa de la T-mobilitat bate su récord de beneficios y gana 4,9 millones",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/20/empresa-t-mobilitat-bate-record-beneficios-gana-4-9-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T19:30:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977950128902.jpg"
   }
  ],
  "cambio": {
