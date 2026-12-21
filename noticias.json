@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-21T03:59:50+00:00",
+ "actualizado": "2026-12-21T05:05:21+00:00",
  "noticias": [
+  {
+   "titulo": "Los europeos tenemos mucho que perder",
+   "enlace": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SRQI6TWKHRNTTBWN5WQQXCAW2M.jpg?auth=b3a9d157a7a7fe50548e3e645e977df297f4a675beee6140a5e99659f248fd99"
+  },
+  {
+   "titulo": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+   "enlace": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:45:01+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7ZMOFC5JHZLZ5JPADAF35Z4LVQ.jpg?auth=a2bb7c595f8c3df085012c1421752b292049361926943519a0a5c3dee6ca38d2"
+  },
+  {
+   "titulo": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:45:01+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/N6ZXZW2EONOBJK7PWJUBNBHHPM.jpg?auth=d7b9762aa32583bef8035235567fc657c70d556e2529d3e9e52612905a6ae046"
+  },
+  {
+   "titulo": "Ángel Velasco (Torrons Vicens): “Me enteré por la radio de que Rania de Jordania había comprado turrones en nuestra tienda”",
+   "enlace": "https://elpais.com/economia/negocios/entrevistas-afterwork/2026-12-21/angel-velasco-torrons-vicens-me-entere-por-la-radio-de-que-rania-de-jordania-habia-comprado-turrones-en-nuestra-tienda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OIA4ND6O5BBPREJVL64L7LGUCM.jpg?auth=f425638934f9eb29e827657845c86324dd9137b3aa04b3aea845199204b2bb16"
+  },
+  {
+   "titulo": "El plan estratégico de Indra seduce a los inversores, pero depende de La Moncloa",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-21/el-plan-estrategico-de-indra-seduce-a-los-inversores-pero-depende-de-la-moncloa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/A3WPA5ZOGRB2NNCWCAMCXOWPUY.jpg?auth=f08f5d51cb9ac498b132cbbebafed67bd5bb316ce0104c74a65d2571693bb311"
+  },
+  {
+   "titulo": "La promotora Culmia y la mayor reaseguradora del mundo llevan a Portfolio una socimi de vivienda de alquiler asequible",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/la-promotora-culmia-y-la-mayor-reaseguradora-del-mundo-llevan-a-portfolio-una-socimi-de-vivienda-de-alquiler-asequible.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7I44OVWZ4VEETHMX7P52HAVNSU.jpg?auth=5056f16c8f324983e458f232bae01f10fc6a06b9ec1bdee164efd28e872fd0ac"
+  },
+  {
+   "titulo": "La Audiencia Nacional confirmó la investigación a la antigua cúpula de Soltec por la dimensión de los afectados",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/la-audiencia-nacional-confirmo-la-investigacion-a-la-antigua-cupula-de-soltec-por-la-dimension-de-los-afectados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HF6O6647ZDLXA22XDRJIQCEPUU.jpg?auth=0e7de1483c07aebcb64b8a1e6da532c0d16cbf0562bac06c28099e57cc92f7ad"
+  },
+  {
+   "titulo": "Noxus, respaldada por Seaya y Santander, acelera la expansión en España con su IA empresarial",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/noxus-respaldada-por-seaya-y-santander-acelera-la-expansion-en-espana-con-su-ia-empresarial.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OKORDCAXMZCS7NXIUDUM54VG74.jpeg?auth=b10c3d37d137313d307a0ec93d9d65c841819c20c0ab4203518f56953344c483"
+  },
   {
    "titulo": "MUFG refuerza su apuesta por España con un equipo de Project Finance en Madrid",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/mufg-refuerza-apuesta-espana-equipo-project-finance-madrid.html",
@@ -254,15 +326,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
   },
   {
-   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
-  },
-  {
    "titulo": "La inteligencia artificial, del despegue a los ciberataques",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
    "fuente": "Cinco Días",
@@ -270,6 +333,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
+  },
+  {
+   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
   },
   {
    "titulo": "Con este crecimiento no pagamos el futuro",
@@ -299,15 +371,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
-  },
-  {
    "titulo": "La creciente competencia por el ahorro de los hogares",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
    "fuente": "Cinco Días",
@@ -315,6 +378,15 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
+  },
+  {
+   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
@@ -405,105 +477,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/LFEBYZLLOJHLHODS4MGHUXPMCI.jpg?auth=46dcab19360405c36900d61049086fcfb8dae325f20ea90c2059ac7d7dbdafeb"
-  },
-  {
-   "titulo": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6X3TQQOARJEOZKXB3AVNRRUGKU.jpg?auth=b0820c9d98cf0bcfcf3a9fd403fa35893d38838ebf738e892054bf06b712ada5"
-  },
-  {
-   "titulo": "La nueva congelación de la cuota de los autónomos aleja las mejoras en su pensión",
-   "enlace": "https://elpais.com/economia/2026-12-19/la-nueva-congelacion-de-la-cuota-de-los-autonomos-aleja-las-mejoras-en-su-pension.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OZ5YD5FYPBBHTHP3HYFAMV4RYI.jpg?auth=f84de0488ce2c6860019347161dfa41d1eee75887940390b64b1e2d6c41c934f"
-  },
-  {
-   "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-   "enlace": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/X4TGNYP3WZDHRNRHD3ZNWXPBXI.jpg?auth=171febd981ed1437b70d5c948049bd3b3af8381c2d70180c34816d4d343ddefb"
-  },
-  {
-   "titulo": "Victorias de la regulación europea",
-   "enlace": "https://elpais.com/economia/2026-12-19/victorias-de-la-regulacion-europea.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TWLVPOKJ6BFIZCGFH62SBYUY6M.jpg?auth=5171f6a30df171281ac151eb21ed565c9bf2aaa4ee881098f1fa6b0b0c18fc1e"
-  },
-  {
-   "titulo": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/K3E5FP5CTRGFZK6G4KIMXRPHLQ.JPG?auth=4e0dbe98ab0dcaccfe33fc148af764aba6a8130b96670527159293e80bb1925e"
-  },
-  {
-   "titulo": "La cena de empresa es un termómetro de la salud laboral: si hay poca asistencia saltan las alarmas",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ELSFGIQBRRABPKCPJUF5TFVDRM.jpg?auth=1923af8055741f295e8909fb352706a61b96353f88e094a5418764f8f472271b"
-  },
-  {
-   "titulo": "El consumo amarga las fiestas a los mercadillos navideños alemanes",
-   "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-19/el-consumo-amarga-las-fiestas-a-los-mercadillos-navidenos-alemanes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HZOGMEC27FHCHNB6XQX2OD4TUA.jpg?auth=2d4b020d8b8a0dfc8ece80add8610f1dd143e678340a609e21c33ac69bfc0f13"
-  },
-  {
-   "titulo": "ING abre la guerra por el ahorro en España: “El modelo donde la gente gana un tipo de interés cero no es bueno”",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/ing-abre-la-guerra-por-el-ahorro-en-espana-el-modelo-donde-la-gente-gana-un-tipo-de-interes-cero-no-es-bueno.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:15:00+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GCRXLPCBYVGGZKHIBTRE3GHIHE.jpg?auth=75fa9bce23c9996483ac492c8f255144069824d06b6d9fc0fb9924990fca7a11"
-  },
-  {
-   "titulo": "Los nuevos gigantes tecnológicos ya buscan el billón de dólares de facturación con la magia de la IA",
-   "enlace": "https://elpais.com/economia/2026-12-19/los-nuevos-gigantes-tecnologicos-ya-buscan-el-billon-de-dolares-de-facturacion-con-la-magia-de-la-ia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/47S6G22WXROCDHWKK2JC7YJA7E.jpg?auth=64813daca160efe7144bc2db6c439e46ddaf403ed590ed454dc794310adff4f8"
-  },
-  {
-   "titulo": "El tope del Gobierno a la tarifa regulada del gas deja en el 10,6% una subida que sería del 42%",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/la-tarifa-regulada-del-gas-natural-subira-un-10-por-el-tope-que-fijo-el-gobierno-en-octubre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/E66XAXKYKJH2PBAFI3B6PZJUF4.jpg?auth=83de88c0e00ba1f8f1d2d49fee5557f6f59744ce8b5f0b88ffb5f8d2a5507e3c"
-  },
-  {
-   "titulo": "La subida de tipos de interés hasta el 2,75% reta a la inversión inmobiliaria",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/la-subida-de-tipos-de-interes-hasta-el-275-reta-a-la-inversion-inmobiliaria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T04:13:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c"
   }
  ],
  "cambio": {
