@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-21T09:08:18+00:00",
+ "actualizado": "2026-12-21T10:06:59+00:00",
  "noticias": [
+  {
+   "titulo": "Luis Garicano, nuevo catedrático de Economía de IE University",
+   "enlace": "https://www.expansion.com/empresas/2026/12/21/luis-garicano-nuevo-catedratico-economia-ie-university.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T10:02:05+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978473156785.jpg"
+  },
+  {
+   "titulo": "Botín invierte otros dos millones en acciones de Santander tras la corrección en Bolsa",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/botin-invierte-otros-dos-millones-acciones-santander-correccion-bolsa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T09:53:37+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978468069076.jpg"
+  },
+  {
+   "titulo": "¿Ha terminado la caída del sector tecnológico?",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/21/terminado-caida-sector-tecnologico.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T09:48:06+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978464772872.jpg"
+  },
+  {
+   "titulo": "Altria descarta una opa sobre Logista, que cae con fuerza en Bolsa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/altria-descarta-una-opa-sobre-logista-que-cae-con-fuerza-en-bolsa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T09:39:12+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UU6ZVVXO5VBVHHCMWHKDUJQU6Y.jpg?auth=4923a675c70e3a15d8ac248d4a53c1ace6fb55c33dec97ddc9e17e2628d4942e"
+  },
+  {
+   "titulo": "La actualización de las normas contables de infraestructuras de mercados entrarán en vigor en enero",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-actualizacion-normas-contables-infraestructuras-mercados-entraran-vigor-enero-20261221102559.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T09:25:59+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221102559_120.jpg"
+  },
+  {
+   "titulo": "easyJet transportará casi 4,3 millones de pasajeros en Navidad, la cifra más alta de su historia",
+   "enlace": "https://www.europapress.es/economia/noticia-easyjet-transportara-casi-43-millones-pasajeros-navidad-cifra-mas-alta-historia-20261221102420.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T09:24:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221102420_120.jpg"
+  },
+  {
+   "titulo": "La regulación laboral, en el foco de PP y Vox",
+   "enlace": "https://www.expansion.com/opinion/2026/12/21/regulacion-laboral-foco-pp-vox.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T09:24:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978450456785.jpg"
+  },
+  {
+   "titulo": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
+   "enlace": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T09:17:03+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HYEYJ42O7RKVTMNPFEV7MPNGVA.jpg?auth=6e022c598e99e6fd985fb6bc9d4ee982bc3c6391c5b01a293738d7d87a806e81"
+  },
+  {
+   "titulo": "Nextil crece en Europa con la compra del 51% de la portuguesa CBI",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/21/nextil-crece-europa-compra-51-portuguesa-cbi.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T09:07:50+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978440582876.jpg"
+  },
   {
    "titulo": "Anthropic se incorpora este lunes al Nasdaq 100",
    "enlace": "https://www.europapress.es/economia/noticia-anthropic-incorpora-lunes-nasdaq-100-20261221095123.html",
@@ -9,6 +90,15 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221095123_120.jpg"
+  },
+  {
+   "titulo": "El Ibex sube un 0,2% en la apertura y se sitúa en los 19.036 puntos, con el crudo a la baja",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ibex-sube-02-apertura-situa-19036-puntos-crudo-baja-20261221092624.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T08:26:24+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221092624_120.jpg"
   },
   {
    "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
@@ -56,13 +146,22 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221074750_120.jpg"
   },
   {
+   "titulo": "Los europeos tenemos mucho que perder",
+   "enlace": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SRQI6TWKHRNTTBWN5WQQXCAW2M.jpg?auth=b3a9d157a7a7fe50548e3e645e977df297f4a675beee6140a5e99659f248fd99"
+  },
+  {
    "titulo": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
    "enlace": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-21T04:45:01+00:00",
    "seccion": "Bancos centrales",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7ZMOFC5JHZLZ5JPADAF35Z4LVQ.jpg?auth=a2bb7c595f8c3df085012c1421752b292049361926943519a0a5c3dee6ca38d2"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5QWNCA6FWVHRDJEMJ3MABPWSHY.jpg?auth=7d44b08653eb082104a361b26209bb93fe6c0f27344554ea2922b42a8bfac936"
   },
   {
    "titulo": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
@@ -371,15 +470,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
   },
   {
-   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
-  },
-  {
    "titulo": "La inteligencia artificial, del despegue a los ciberataques",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
    "fuente": "Cinco Días",
@@ -387,6 +477,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
+  },
+  {
+   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
   },
   {
    "titulo": "Con este crecimiento no pagamos el futuro",
@@ -441,78 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/XZZQBXASKNGYNKG4PRYM3TNHNA.jpg?auth=42952866f0230d78efc19fbeb59f9ba220960b5a5680ddeec014eec5e7cd50d0"
-  },
-  {
-   "titulo": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
-   "enlace": "https://www.europapress.es/economia/noticia-redes-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales-20261219185739.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-19T17:57:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Si está pensando en comprar o alquilar, esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T16:45:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TQ5KIEKDGVFGXJ6OPAXD6RJM4I.jpg?auth=d48fd1ebca69af4dce00a37db64561e0780ae66118b71252e9c546d9575038a7"
-  },
-  {
-   "titulo": "El atractivo de la renta fija regresa en 2027",
-   "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-19T16:06:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976963571467.jpg"
-  },
-  {
-   "titulo": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales de proveedores y destinatarios",
-   "enlace": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-19T13:13:36+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
-   "enlace": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T12:53:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2V3EBOLJ5NEYZF7ZILS3HJK2R4.jpg?auth=2c882f4c1f4935e6e53959ed55e1f691a49f204c9feb2cd593c99fd5134b9fca"
-  },
-  {
-   "titulo": "Más de 2.000 candidatos se examinan para 144 plazas de Renfe de operadores de centros de gestión y operaciones",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-mas-2000-candidatos-examinan-144-plazas-renfe-operadores-centros-gestion-operaciones-20261219123757.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-19T11:37:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de sus 1.300 millones de deuda",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-19T10:20:02+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/R54FLJUMZFA5DOXP3CT7AYDTEY.jpg?auth=25ce9266ed30cff9ccaaa203153c6ad0f576df6a7434be8f0b0c87caf6209e31"
-  },
-  {
-   "titulo": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites",
-   "enlace": "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-19T09:08:26+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958649362748.jpg"
   }
  ],
  "cambio": {
