@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-21T14:59:17+00:00",
+ "actualizado": "2026-12-21T15:56:01+00:00",
  "noticias": [
+  {
+   "titulo": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
+   "enlace": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T15:40:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HYEYJ42O7RKVTMNPFEV7MPNGVA.jpg?auth=6e022c598e99e6fd985fb6bc9d4ee982bc3c6391c5b01a293738d7d87a806e81"
+  },
+  {
+   "titulo": "El milagro eslavo: por qué Eslovenia es la economía con mejor desempeño de 2026, según 'The Economist'",
+   "enlace": "https://www.europapress.es/economia/noticia-milagro-eslavo-eslovenia-economia-mejor-desempeno-2026-the-economist-20261221161404.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T15:14:04+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221161404_120.jpg"
+  },
   {
    "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
@@ -117,15 +135,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta fija",
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221124835_120.jpg"
-  },
-  {
-   "titulo": "Ryanair pagará un dividendo provisional de 0,273 euros por acción el 24 de febrero",
-   "enlace": "https://www.europapress.es/economia/noticia-ryanair-pagara-dividendo-provisional-0273-euros-accion-24-febrero-20261221124638.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T11:46:38+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221124638_120.jpg"
   },
   {
    "titulo": "Botín aprovecha la volatilidad del sector bancario en Bolsa y compra 200.000 acciones más de Santander",
@@ -270,15 +279,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978450456785.jpg"
-  },
-  {
-   "titulo": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
-   "enlace": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T09:17:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HYEYJ42O7RKVTMNPFEV7MPNGVA.jpg?auth=6e022c598e99e6fd985fb6bc9d4ee982bc3c6391c5b01a293738d7d87a806e81"
   },
   {
    "titulo": "Nextil crece en Europa con la compra del 51% de la portuguesa CBI",
