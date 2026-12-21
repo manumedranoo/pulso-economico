@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-21T15:56:01+00:00",
+ "actualizado": "2026-12-21T16:54:59+00:00",
  "noticias": [
+  {
+   "titulo": "La DGT sufre un ciberataque que puede provocar limitaciones temporales en sus servicios durante los próximos días",
+   "enlace": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T16:28:45+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IG4LLDQLENHIXCSM2VGWQVWUHM.jpg?auth=c06b35edd526844148c99ce4dcf49c337fd9f0f658efc129e84b209fb5d77327"
+  },
+  {
+   "titulo": "Eurostars compra el histórico Regent Berlin que reabrirá a finales de 2027",
+   "enlace": "https://www.europapress.es/economia/noticia-eurostars-compra-historico-regent-berlin-reabrira-finales-2027-20261221172355.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T16:23:55+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221172355_120.jpg"
+  },
+  {
+   "titulo": "Werfen ficha como consejero al exCEO de Novo Nordisk",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/21/werfen-ficha-consejero-exceo-novo-nordisk.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T16:23:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978702257194.jpg"
+  },
+  {
+   "titulo": "Los ciberataques notificados al BCE por los bancos se duplican en 2026",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ciberataques-notificados-bce-bancos-duplican-2026-20261221170902.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T16:09:02+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221170902_120.jpg"
+  },
   {
    "titulo": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
    "enlace": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
@@ -9,15 +45,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/HYEYJ42O7RKVTMNPFEV7MPNGVA.jpg?auth=6e022c598e99e6fd985fb6bc9d4ee982bc3c6391c5b01a293738d7d87a806e81"
-  },
-  {
-   "titulo": "El milagro eslavo: por qué Eslovenia es la economía con mejor desempeño de 2026, según 'The Economist'",
-   "enlace": "https://www.europapress.es/economia/noticia-milagro-eslavo-eslovenia-economia-mejor-desempeno-2026-the-economist-20261221161404.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T15:14:04+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221161404_120.jpg"
   },
   {
    "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
@@ -99,15 +126,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/MIKMEBMNVNDVTD6WM4J7NPANXE.jpg?auth=00bd901c79da60b8969bf793b6a4e0676ddd9a527adbfe3675435183e226d42b"
-  },
-  {
-   "titulo": "La base mínima de cotización de autónomos colaboradores y societarios no podrá ser de 1.000 euros en 2027",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-base-minima-cotizacion-autonomos-colaboradores-societarios-no-podra-ser-1000-euros-2027-20261221125641.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T11:56:41+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221125641_120.jpg"
   },
   {
    "titulo": "El Gobierno prorroga hasta el 31 de diciembre de 2027 el 'escudo antiopas'",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077464789.png"
-  },
-  {
-   "titulo": "Antón Díez (N26): “No buscamos guerra de remuneración, sino crear lealtad”",
-   "enlace": "https://www.expansion.com/podcasts/en-accion/2026/12/21/anton-diez-n26-buscamos-guerra-remuneracion-crear-lealtad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T23:01:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077046909.jpg"
-  },
-  {
-   "titulo": "La burocracia fiscal aprieta a la gran empresa en Europa",
-   "enlace": "https://www.expansion.com/fiscal/2026/12/21/burocracia-fiscal-aprieta-gran-empresa-europa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T23:01:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978076834260.jpg"
   }
  ],
  "cambio": {
