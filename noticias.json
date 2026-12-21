@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-21T21:48:51+00:00",
+ "actualizado": "2026-12-21T22:48:35+00:00",
  "noticias": [
+  {
+   "titulo": "El hólding público Avançsa entra en el capital de Qilimanjaro",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/21/holding-publico-avancsa-entra-capital-qilimanjaro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T22:22:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978917312358.jpg"
+  },
   {
    "titulo": "Seeliger y Conde crece un 7% y renueva a su fundador",
    "enlace": "https://www.expansion.com/catalunya/2026/12/21/seeliger-conde-crece-7-renueva-fundador.html",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/OIA4ND6O5BBPREJVL64L7LGUCM.jpg?auth=f425638934f9eb29e827657845c86324dd9137b3aa04b3aea845199204b2bb16"
-  },
-  {
-   "titulo": "El plan estratégico de Indra seduce a los inversores, pero depende de La Moncloa",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-21/el-plan-estrategico-de-indra-seduce-a-los-inversores-pero-depende-de-la-moncloa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/A3WPA5ZOGRB2NNCWCAMCXOWPUY.jpg?auth=f08f5d51cb9ac498b132cbbebafed67bd5bb316ce0104c74a65d2571693bb311"
   }
  ],
  "cambio": {
