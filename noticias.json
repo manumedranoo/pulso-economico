@@ -1,14 +1,32 @@
 {
- "actualizado": "2026-12-21T06:04:57+00:00",
+ "actualizado": "2026-12-21T07:31:07+00:00",
  "noticias": [
   {
-   "titulo": "Los europeos tenemos mucho que perder",
-   "enlace": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
+   "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-21T04:45:01+00:00",
-   "seccion": "España",
+   "fecha": "2026-12-21T06:56:11+00:00",
+   "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SRQI6TWKHRNTTBWN5WQQXCAW2M.jpg?auth=b3a9d157a7a7fe50548e3e645e977df297f4a675beee6140a5e99659f248fd99"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BBRJKOJ2FZJFVELUS7BNDEB7O4.jpg?auth=dcfc5aa8f5c9a209a41820061ef02d8065711902090de54fcd51435704158627"
+  },
+  {
+   "titulo": "¿En qué valores invierto si me toca la lotería?",
+   "enlace": "https://www.expansion.com/mercados/2026/12/21/valores-invierto-me-toca-loteria.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T06:53:07+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978359729895.jpg"
+  },
+  {
+   "titulo": "CaixaBank compra el negocio de Consumo de BNP en Portugal por 620 millones",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/caixabank-compra-negocio-consumo-bnp-portugal-620-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T06:48:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978356941915.jpg"
   },
   {
    "titulo": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
@@ -18,6 +36,15 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7ZMOFC5JHZLZ5JPADAF35Z4LVQ.jpg?auth=a2bb7c595f8c3df085012c1421752b292049361926943519a0a5c3dee6ca38d2"
+  },
+  {
+   "titulo": "Los europeos tenemos mucho que perder",
+   "enlace": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SRQI6TWKHRNTTBWN5WQQXCAW2M.jpg?auth=b3a9d157a7a7fe50548e3e645e977df297f4a675beee6140a5e99659f248fd99"
   },
   {
    "titulo": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
@@ -326,15 +353,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
   },
   {
-   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
-  },
-  {
    "titulo": "La inteligencia artificial, del despegue a los ciberataques",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
    "fuente": "Cinco Días",
@@ -342,6 +360,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
+  },
+  {
+   "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e"
   },
   {
    "titulo": "Con este crecimiento no pagamos el futuro",
@@ -371,15 +398,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ACRP3APEFFBL3P6UAILT75GVXI.jpg?auth=0907ca21fca51096d6a45a2139f83dccc148afaef93188ca553c3684108b206e"
   },
   {
-   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-20T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
-  },
-  {
    "titulo": "La creciente competencia por el ahorro de los hogares",
    "enlace": "https://elpais.com/economia/negocios/2026-12-20/la-creciente-competencia-por-el-ahorro-de-los-hogares.html",
    "fuente": "Cinco Días",
@@ -387,6 +405,15 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/MIOFRWT4RZEP7LYJ3PKVQYKMGU.jpg?auth=10b24584469c6c8a59cab89d97ac8418fced2515c56fa2bc8510dc1b29352c73"
+  },
+  {
+   "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-20T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YGULM6KRQFCTFLTQPVIOQSGRKQ.jpg?auth=a5081c7fcc0c27383d1c691dd777c123ac1bf16300a71bb1b0e76be8ec84b80a"
   },
   {
    "titulo": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
