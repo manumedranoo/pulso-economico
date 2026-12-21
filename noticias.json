@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-21T16:54:59+00:00",
+ "actualizado": "2026-12-21T17:49:42+00:00",
  "noticias": [
+  {
+   "titulo": "Las familias disparan sus compras de Letras del Tesoro",
+   "enlace": "https://www.expansion.com/inversion/2026/12/21/familias-disparan-compras-letras-tesoro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T17:37:39+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978746465484.jpg"
+  },
+  {
+   "titulo": "El Tesoro eleva a 60.000 millones la emisión neta prevista para 2027",
+   "enlace": "https://www.expansion.com/economia/2026/12/21/tesoro-eleva-60-000-millones-emision-neta-prevista-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T17:33:55+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978744228902.jpg"
+  },
+  {
+   "titulo": "La estructura de una acción, un voto es un lujo que las aerolíneas europeas difícilmente pueden permitirse",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/21/estructura-accion-voto-lujo-aerolineas-europeas-dificilmente-permitirse.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T17:28:24+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949496722910.jpg"
+  },
+  {
+   "titulo": "Cambio en la cúpula de Prim: el director financiero pasa a ser primer ejecutivo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/cambio-en-la-cupula-de-prim-el-director-financiero-pasa-a-ser-primer-ejecutivo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-21T17:11:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7GKRUSOSCVG4BEQLEIRTUIEK6A.jpg?auth=aff8681e643074635ee6f3796ad2d850fac10fb81ed2b0c8a283f3e1cc576d29"
+  },
+  {
+   "titulo": "Hachazo a 1,3 millones de autónomos societarios: su cuota sube un 50% en dos años",
+   "enlace": "https://www.expansion.com/economia/2026/12/21/hachazo-1-3-millones-autonomos-societarios-cuota-sube-50-dos-anos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T17:07:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978728478975.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 avanza un 0,71% al cierre y se afianza por encima de los 19.100 puntos",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-avanza-071-cierre-afianza-encima-19100-puntos-20261221180601.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T17:06:01+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221180601_120.jpg"
+  },
+  {
+   "titulo": "Enagás se deja un 7% tras la propuesta de la CNMC de recortar su retribución",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-enagas-deja-propuesta-cnmc-recortar-retribucion-20261221180230.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-21T17:02:30+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221180230_120.jpg"
+  },
   {
    "titulo": "La DGT sufre un ciberataque que puede provocar limitaciones temporales en sus servicios durante los próximos días",
    "enlace": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
@@ -9,15 +72,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/IG4LLDQLENHIXCSM2VGWQVWUHM.jpg?auth=c06b35edd526844148c99ce4dcf49c337fd9f0f658efc129e84b209fb5d77327"
-  },
-  {
-   "titulo": "Eurostars compra el histórico Regent Berlin que reabrirá a finales de 2027",
-   "enlace": "https://www.europapress.es/economia/noticia-eurostars-compra-historico-regent-berlin-reabrira-finales-2027-20261221172355.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T16:23:55+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221172355_120.jpg"
   },
   {
    "titulo": "Werfen ficha como consejero al exCEO de Novo Nordisk",
@@ -189,15 +243,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/PKYZP73JR5J43BX2F7XBV6ZEOE.jpg?auth=36cd768cab17781c1cfa3d6d37499e845b22c61b13a24a9c84f10f9c8d6abd61"
-  },
-  {
-   "titulo": "El Ibex 35 reconquista los 19.100 puntos a media sesión (+0,62%), pese a caídas de Logista y Enagás",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-reconquista-19100-puntos-media-sesion-062-pese-caidas-logista-enagas-20261221121117.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T11:11:17+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221121117_120.jpg"
   },
   {
    "titulo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978081682876.jpg"
-  },
-  {
-   "titulo": "De Al Pacino a Rafa Nadal, cinco lecciones para gestionar el ahorro",
-   "enlace": "https://www.expansion.com/inversion/2026/12/21/pacino-rafa-nadal-cinco-lecciones-gestionar-ahorro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T23:05:41+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978079229869.jpg"
-  },
-  {
-   "titulo": "La presencia de altas directivas en las empresas cotizadas se ralentiza",
-   "enlace": "https://www.expansion.com/empresas/2026/12/21/presencia-altas-directivas-empresas-cotizadas-ralentiza.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T23:03:17+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077874845.jpg"
-  },
-  {
-   "titulo": "CEOE urgirá al nuevo Gobierno a derogar la prevalencia del convenio autonómico",
-   "enlace": "https://www.expansion.com/economia/2026/12/21/ceoe-urgira-nuevo-gobierno-derogar-prevalencia-convenio-autonomico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T23:03:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077673285.jpg"
-  },
-  {
-   "titulo": "Santander espera la luz verde al proyecto ‘Unity’ en EEUU",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/santander-espera-luz-verde-proyecto-unity-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T23:02:42+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077416886.jpg"
-  },
-  {
-   "titulo": "Los fondos One Rock y Oxy Capital estudian la compra de Purever",
-   "enlace": "https://www.expansion.com/empresas/2026/12/21/fondos-one-rock-oxy-capital-estudian-compra-purever.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-20T23:02:36+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978077464789.png"
   }
  ],
  "cambio": {
