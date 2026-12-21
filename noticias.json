@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:11:58+00:00",
+ "actualizado": "2026-12-21T14:59:17+00:00",
  "noticias": [
   {
    "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
@@ -44,7 +44,7 @@
    "fecha": "2026-12-21T12:53:10+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NV3ZYW4KTZGJTFTJP5INTVGKXA.JPG?auth=0f19c271b0a741e7bb22ee7d0b40d2475b466b7835825503e31758975776ee81"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5TF6Z2FTYNHCVISDOZWX4TTKM4.jpg?auth=f1bd6321f039602542e24c9c13acb18454363b33d05bf14829c91b97e5cc52c1"
   },
   {
    "titulo": "Britoil Offshore, participada por Pérez y Cía., compra Seacor Marine por 470 millones",
@@ -543,32 +543,32 @@
   }
  ],
  "cambio": {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-21",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0704,
-    "variacion": -0.07
+    "valor": 1.0707,
+    "variacion": 0.03
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83648,
-    "variacion": -0.24
+    "valor": 0.83743,
+    "variacion": 0.11
    },
    {
     "par": "EUR/JPY",
-    "valor": 172.87,
-    "variacion": 0.13
+    "valor": 173.05,
+    "variacion": 0.1
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9293,
-    "variacion": -0.1
+    "valor": 0.9277,
+    "variacion": -0.17
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1757,
-    "variacion": -0.08
+    "valor": 7.1782,
+    "variacion": 0.03
    }
   ]
  }
