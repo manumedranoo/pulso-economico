@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-22T03:56:28+00:00",
+ "actualizado": "2026-12-22T04:57:46+00:00",
  "noticias": [
+  {
+   "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
+   "enlace": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/T2I5T5AMOH3OZRYJLI6M6ECLQ4.jpg?auth=abbf6a9e973cb21cc098515bce49352c705208f548b3df7b110f63226ff59d4f"
+  },
+  {
+   "titulo": "Glovo reparte problemas de competencia",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GAFQYDSVL5G4LHPJSRE45BEJUI.jpg?auth=fad2a7f8c4855b68e58e2f37c03dbb2ba0ca8e44aa2c58c319d833437dcc07ec"
+  },
+  {
+   "titulo": "Recta final para la candidatura española de la gigafactoría de IA con la incorporación de un centro de Merlin",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/recta-final-para-la-candidatura-espanola-de-la-gigafactoria-de-ia-con-la-incorporacion-de-un-centro-de-merlin.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f"
+  },
+  {
+   "titulo": "La minería se perfila como un aliado frente a la despoblación en la España rural",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/la-mineria-se-perfila-como-un-aliado-frente-a-la-despoblacion-en-la-espana-rural.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GJL5MY5XENGGVLD77S4ZB2B32M.jpg?auth=905ff3e12b5b78d3955f61accbf738a133cb5d6349ed3edc7859100b60cf3919"
+  },
+  {
+   "titulo": "Gerard Llobet se perfila como candidato al nuevo puesto de economista jefe de la CNMC",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48"
+  },
   {
    "titulo": "¿Adiós al rally de Navidad? Los datos ya lo cuestionan",
    "enlace": "https://www.expansion.com/mercados/2026/12/22/adios-rally-navidad-datos-cuestionan.html",
@@ -495,51 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-21T11:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
-   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/21/precio-bitcoin-hoy-21-diciembre-bitcoin-recupera-caida-vuelve-alza.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T10:36:17+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978493628902.jpg"
-  },
-  {
-   "titulo": "Sidenor compra una fábrica en Francia para diversificarse hacia el sector eólico",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/sidenor-compra-una-fabrica-en-francia-para-diversificarse-hacia-el-sector-eolico.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T10:31:16+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JP3PFG6RVFITTIP4VXEZPPXQKU.jpg?auth=6066be4f9ce1937b490d5d4c340f1fbb9f945098749b39187ff8d4b76f0c640f"
-  },
-  {
-   "titulo": "Enagás descuenta en el Ibex un ajuste a la baja en su remuneración",
-   "enlace": "https://www.expansion.com/mercados/2026/12/21/enagas-descuenta-ibex-ajuste-baja-remuneracion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T10:21:19+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978484616886.jpg"
-  },
-  {
-   "titulo": "Luis Garicano, nuevo catedrático de Economía de IE University",
-   "enlace": "https://www.expansion.com/empresas/2026/12/21/luis-garicano-nuevo-catedratico-economia-ie-university.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T10:02:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978473156785.jpg"
   }
  ],
  "cambio": {
