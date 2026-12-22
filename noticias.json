@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-22T15:55:24+00:00",
+ "actualizado": "2026-12-22T16:57:28+00:00",
  "noticias": [
+  {
+   "titulo": "Jensen Huang confirma que Nvidia ha creado un plan de sucesión para situaciones de emergencia",
+   "enlace": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T16:50:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581"
+  },
+  {
+   "titulo": "Aena licita obras por 1.000 millones para la ampliación de Barajas",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/22/aena-licita-obras-1-000-millones-ampliacion-barajas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T16:44:38+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979578624769.jpg"
+  },
+  {
+   "titulo": "¿Qué implicarán para Nvidia y el mundo los controles estadounidenses a la exportación de chips?",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/implicaran-nvidia-mundo-controles-estadounidenses-exportacion-chips.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T16:06:10+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/23/17954680133218.jpg"
+  },
+  {
+   "titulo": "Acciona logra un préstamo de 1.130 millones de euros",
+   "enlace": "https://www.expansion.com/empresas/2026/12/22/acciona-logra-prestamo-1-130-millones-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T16:02:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945269417737.jpg"
+  },
   {
    "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
    "enlace": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978949941376.jpg"
-  },
-  {
-   "titulo": "Konecta ultima un acuerdo para su reestructuración",
-   "enlace": "https://www.expansion.com/empresas/2026/12/22/konecta-ultima-acuerdo-reestructuracion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:16:33+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17948728229737.jpg"
-  },
-  {
-   "titulo": "Sánchez salda con el indulto su deuda oculta con su fiscal general del Estado",
-   "enlace": "https://www.expansion.com/economia/2026/12/22/sanchez-salda-indulto-deuda-oculta-fiscal-general.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:13:45+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978948139867.jpg"
-  },
-  {
-   "titulo": "El traspaso de poderes avanza hoy con dos reuniones técnicas en economía y política exterior",
-   "enlace": "https://www.expansion.com/economia/2026/12/22/traspaso-poderes-avanza-hoy-dos-reuniones-tecnicas-economia-politica-exterior.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:13:40+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978948183425.jpg"
-  },
-  {
-   "titulo": "Semana decisiva para la herencia sanchista y el nuevo Gobierno",
-   "enlace": "https://www.expansion.com/opinion/2026/12/22/semana-decisiva-herencia-sanchista-nuevo-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:13:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978947743996.jpg"
   }
  ],
  "cambio": {
