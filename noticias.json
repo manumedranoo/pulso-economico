@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-22T13:04:46+00:00",
+ "actualizado": "2026-12-22T14:09:40+00:00",
  "noticias": [
+  {
+   "titulo": "CAF aspira a crecer más de un 49% en ventas de cara a 2030",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/caf-aspira-a-crecer-mas-de-un-49-en-ventas-de-cara-a-2030.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T13:57:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KVTXHQQAVBFN5MFH2BRD6HIIWA.JPG?auth=10d224c02513d78d4627f833cb5f0bf41878a03f83e5d578b8e79fb7f42fcdf1"
+  },
+  {
+   "titulo": "¿Será ‘Doomsday’ un éxito lo suficientemente grande como para salvar a los Vengadores?",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/sera-doomsday-exito-suficientemente-grande-salvar-vengadores.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T13:56:49+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979478047824.jpg"
+  },
   {
    "titulo": "Amper se adjudica contratos por 10,5 millones para el Eurofighter y acelera la recuperación en Bolsa",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
@@ -18,6 +36,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/L542LMA7ANEI3JBLXDO4GNLWZ4.jpg?auth=2ca3b709860cbaff2b4420d257785b599db3a0b4efb04f23dfba7c0641e9decd"
+  },
+  {
+   "titulo": "El Supremo rebaja la indemnización de Santander a Orcel a 41,4 millones al no ver daño moral",
+   "enlace": "https://www.europapress.es/economia/legal-00345/noticia-supremo-rebaja-indemnizacion-santander-andrea-orcel-414-millones-no-ver-dano-moral-20261222134329.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T12:43:29+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222134329_120.jpg"
   },
   {
    "titulo": "El Supremo rebaja a 41 millones la indemnización de Orcel por el fichaje frustrado por el Santander",
@@ -65,6 +92,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979415821020.jpg"
   },
   {
+   "titulo": "Feijóo apuesta por Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T11:55:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222125512_120.jpg"
+  },
+  {
    "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
    "enlace": "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
    "fuente": "Expansión",
@@ -72,15 +108,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979404499047.jpg"
-  },
-  {
-   "titulo": "España ampara la prórroga del impuesto a la banca en 2027 en la \"reciprocidad\" tras el rescate de 2012",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-espana-ampara-prorroga-impuesto-banca-2027-reciprocidad-rescate-2012-20261222125239.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T11:52:39+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222125239_120.jpg"
   },
   {
    "titulo": "Gestamp afronta la sucesión y nombra a Patricia Riberas primera ejecutiva del grupo industrial",
@@ -216,15 +243,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979326726071.jpg"
-  },
-  {
-   "titulo": "BBVA integra en su operativa un modelo de inspiración cuántica en la detección de cuentas con dinero ilícito",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-integra-operativa-modelo-inspiracion-cuantica-deteccion-cuentas-dinero-ilicito-20261222104257.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T09:42:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222104257_120.jpg"
   },
   {
    "titulo": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
@@ -522,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978807856437.jpg"
-  },
-  {
-   "titulo": "Santander Global Technology rebaja en otros 222 empleados el perímetro del ERE",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/santander-global-technology-rebaja-otros-222-empleados-perimetro-ere.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T19:02:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978797515600.jpg"
-  },
-  {
-   "titulo": "El responsable de la banca de inversión de Santander en Alemania abandona la entidad",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/responsable-banca-inversion-santander-alemania-abandona-entidad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T18:36:59+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961367252172.jpg"
   }
  ],
  "cambio": {
