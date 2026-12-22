@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-22T14:09:40+00:00",
+ "actualizado": "2026-12-22T14:57:43+00:00",
  "noticias": [
+  {
+   "titulo": "El ERE en la filial tecnológica de Santander afectará a 1.730 empleados, el 26% de la plantilla",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/22/ere-filial-tecnologica-santander-afectara-1-730-empleados-26-plantilla.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T14:37:32+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979502484486.jpg"
+  },
+  {
+   "titulo": "El Santander pacta con los sindicatos el ERE para 1.730 empleados de sus filiales tecnológicas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/el-santander-pacta-con-los-sindicatos-el-ere-para-1730-empleados-de-sus-filiales-tecnologicas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T14:20:39+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SJVLMA5VCZN3TID6I5FMUTAU24.jpg?auth=59cb418e7eced5d3aea73b068b81790a9f73f5eaee0eac058013c5e736c71c57"
+  },
+  {
+   "titulo": "El Congreso convalida los cuatro decretos previos a las elecciones y el de subida de las pensiones",
+   "enlace": "https://www.europapress.es/economia/noticia-congreso-convalida-cuatro-decretos-previos-elecciones-subida-pensiones-20261222151924.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T14:19:24+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222151924_120.jpg"
+  },
+  {
+   "titulo": "Pensiones, impuesto a la banca o los nuevos permisos por nacimiento y duelo: la Diputación convalida los decretos electorales de Sánchez",
+   "enlace": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T14:09:28+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979485663758.jpg"
+  },
+  {
+   "titulo": "La Diputación Permanente del Congreso convalida el decreto de ampliación de permisos sin el PP",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-diputacion-permanente-congreso-convalida-decreto-ampliacion-permisos-pp-20261222150915.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T14:09:15+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222150915_120.jpg"
+  },
+  {
+   "titulo": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
+   "enlace": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T14:06:42+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MFBOIAD47NGOVLG75BYVSCORFI.jpg?auth=43a75a69da7d6522b292057eadbc9db7c44c03141c8fbabe78224825ffccb85f"
+  },
   {
    "titulo": "CAF aspira a crecer más de un 49% en ventas de cara a 2030",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-22/caf-aspira-a-crecer-mas-de-un-49-en-ventas-de-cara-a-2030.html",
@@ -90,15 +144,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979415821020.jpg"
-  },
-  {
-   "titulo": "Feijóo apuesta por Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T11:55:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222125512_120.jpg"
   },
   {
    "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
@@ -279,15 +324,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
-  },
-  {
-   "titulo": "Logista nombrará a un directivo de Imperial Brands como consejero dominical en su junta del 4 de febrero",
-   "enlace": "https://www.europapress.es/economia/noticia-logista-nombrara-directivo-imperial-brands-consejero-dominical-junta-febrero-20261222090020.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T08:00:20+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222090020_120.jpg"
   },
   {
    "titulo": "El BOE publica la prórroga del 'escudo antiopas' hasta el 31 de diciembre de 2027",
@@ -504,71 +540,35 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978917312358.jpg"
-  },
-  {
-   "titulo": "Seeliger y Conde crece un 7% y renueva a su fundador",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/21/seeliger-conde-crece-7-renueva-fundador.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T20:07:29+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978836373401.jpg"
-  },
-  {
-   "titulo": "El mayor banco de Portugal, Caixa Geral de Depositos, suspende toda su operativa online por un ciberataque",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/el-mayor-banco-de-portugal-caixa-geral-de-depositos-suspende-toda-su-operativa-online-por-un-ciberataque.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T20:02:32+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2T3BHWATMRUYN2CXGPIUDBKKMM.jpg?auth=d6ef42d7743320a9e1277e99dfcf90fac0a96207d998ed6f94768441bc0fb6e6"
-  },
-  {
-   "titulo": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T19:44:37+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ANFOKHC2LZN5VHDCYBBIRPYAKQ.jpg?auth=0b7aeae07d9aaa70a9f4ce123bba0daacbc9b05825ac4369df72308d2a9608a2"
-  },
-  {
-   "titulo": "Pimec elevará sus ingresos hasta 28 millones en 2027 tras aumentar el número de socios",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/21/pimec-elevara-ingresos-28-millones-2027-aumentar-numero-socios.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T19:19:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978807856437.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0707,
-    "variacion": 0.03
+    "valor": 1.069,
+    "variacion": -0.16
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83743,
-    "variacion": 0.11
+    "valor": 0.83609,
+    "variacion": -0.16
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.05,
-    "variacion": 0.1
+    "valor": 172.84,
+    "variacion": -0.12
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9277,
-    "variacion": -0.17
+    "valor": 0.9247,
+    "variacion": -0.32
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1782,
-    "variacion": 0.03
+    "valor": 7.1692,
+    "variacion": -0.13
    }
   ]
  }
