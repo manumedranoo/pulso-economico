@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-22T14:57:43+00:00",
+ "actualizado": "2026-12-22T15:55:24+00:00",
  "noticias": [
+  {
+   "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
+   "enlace": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T15:35:47+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NFINBSNBKFERDBAGSBM742E66M.jpg?auth=232a5a4cba757224729ad1b86fd9d8f538de3ac47fbf85811fc6e41d594bda16"
+  },
+  {
+   "titulo": "La gestora de los exsocios españoles de Trilantic se estrena en defensa con la entrada en Aicox y un vehículo de 250 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/la-gestora-de-los-exsocios-espanoles-de-trilantic-se-estrena-en-defensa-con-la-entrada-en-aicox-y-un-vehiculo-de-250-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T15:00:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SO7N55OPU5GLNPAE7QRZUD6DX4.jpg?auth=d7a409f4fae1411daa6dddf14d7a0084884cd2d2d5597295e838079bb7f32b5c"
+  },
   {
    "titulo": "El ERE en la filial tecnológica de Santander afectará a 1.730 empleados, el 26% de la plantilla",
    "enlace": "https://www.expansion.com/empresas/banca/2026/12/22/ere-filial-tecnologica-santander-afectara-1-730-empleados-26-plantilla.html",
@@ -522,24 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978947743996.jpg"
-  },
-  {
-   "titulo": "AFI Family prevé sacar a Bolsa la firma de Defensa HDS",
-   "enlace": "https://www.expansion.com/empresas/2026/12/22/afi-family-preve-sacar-bolsa-firma-defensa-hds.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:12:32+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978947426071.jpg"
-  },
-  {
-   "titulo": "El hólding público Avançsa entra en el capital de Qilimanjaro",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/21/holding-publico-avancsa-entra-capital-qilimanjaro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T22:22:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978917312358.jpg"
   }
  ],
  "cambio": {
