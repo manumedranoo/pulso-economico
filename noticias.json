@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-22T22:45:56+00:00",
+ "actualizado": "2026-12-22T23:43:43+00:00",
  "noticias": [
+  {
+   "titulo": "Areas, Celsa y Moeve anticipan más de 20.000 millones en operaciones de ‘M&A’ en 2027",
+   "enlace": "https://www.expansion.com/empresas/2026/12/23/areas-celsa-moeve-anticipan-20-000-millones-operaciones-m-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T23:34:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979824692586.jpg"
+  },
+  {
+   "titulo": "Merkel Capital acelera con la compra de nuevos suelos",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/23/merkel-capital-acelera-compra-nuevos-suelos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T23:32:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979823624230.jpg"
+  },
+  {
+   "titulo": "Créditos al consumo: así queda la nueva protección al usuario aprobada por el Gobierno",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/creditos-consumo-asi-queda-nueva-proteccion-usuario-aprobada-gobierno.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T23:19:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979815431814.jpg"
+  },
+  {
+   "titulo": "Miura Partners toma la mayoría de Grupo Cerama",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/22/miura-partners-toma-mayoria-grupo-cerama.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T22:59:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979803583155.jpg"
+  },
   {
    "titulo": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
    "enlace": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
@@ -504,42 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/T2I5T5AMOH3OZRYJLI6M6ECLQ4.jpg?auth=abbf6a9e973cb21cc098515bce49352c705208f548b3df7b110f63226ff59d4f"
-  },
-  {
-   "titulo": "Glovo reparte problemas de competencia",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GAFQYDSVL5G4LHPJSRE45BEJUI.jpg?auth=fad2a7f8c4855b68e58e2f37c03dbb2ba0ca8e44aa2c58c319d833437dcc07ec"
-  },
-  {
-   "titulo": "Recta final para la candidatura española de la gigafactoría de IA con la incorporación de un centro de Merlin",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/recta-final-para-la-candidatura-espanola-de-la-gigafactoria-de-ia-con-la-incorporacion-de-un-centro-de-merlin.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f"
-  },
-  {
-   "titulo": "La minería se perfila como un aliado frente a la despoblación en la España rural",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/la-mineria-se-perfila-como-un-aliado-frente-a-la-despoblacion-en-la-espana-rural.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GJL5MY5XENGGVLD77S4ZB2B32M.jpg?auth=905ff3e12b5b78d3955f61accbf738a133cb5d6349ed3edc7859100b60cf3919"
-  },
-  {
-   "titulo": "Gerard Llobet se perfila como candidato al nuevo puesto de economista jefe de la CNMC",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48"
   }
  ],
  "cambio": {
