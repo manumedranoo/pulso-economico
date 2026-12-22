@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-22T17:51:00+00:00",
+ "actualizado": "2026-12-22T18:58:38+00:00",
  "noticias": [
+  {
+   "titulo": "Aena licita 1.000 millones en obras para la ampliación de Barajas",
+   "enlace": "https://www.expansion.com/empresas/2026/12/22/aena-licita-1-000-millones-obras-ampliacion-barajas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T18:48:53+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979653230855.jpg"
+  },
+  {
+   "titulo": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T18:31:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972691142247.jpg"
+  },
+  {
+   "titulo": "FGC invertirá casi 2.000 millones de euros en cinco años",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/22/fgc-invertira-2-000-millones-euros-cinco-anos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T18:17:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979634583155.jpg"
+  },
+  {
+   "titulo": "Las exportaciones catalanas suben un 2% hasta octubre",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/22/exportaciones-catalanas-suben-2-octubre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T18:12:28+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977678556785.jpg"
+  },
   {
    "titulo": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
    "enlace": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
@@ -504,42 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978962992586.jpg"
-  },
-  {
-   "titulo": "El fondo agrícola vinculado a Harvard se asocia con Atitlan y Santander en la compra de Projar",
-   "enlace": "https://www.expansion.com/empresas/2026/12/22/fondo-agricola-vinculado-harvard-asocia-atitlan-santander-compra-projar.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:38:22+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978962879522.jpg"
-  },
-  {
-   "titulo": "Bruselas arremete contra la Ley Match de Estados Unidos, que amenaza con restringir la soberanía económica de Europa",
-   "enlace": "https://elpais.com/economia/2026-12-21/bruselas-arremete-contra-la-ley-match-de-estados-unidos-que-amenaza-con-restringir-la-soberania-economica-de-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T23:35:14+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ECRZ3JPU6ZM65GSSRGT5OG3SJQ.jpg?auth=db7437949624fe667602a07f69f9489306e849f14503a78abccd3e4a89163895"
-  },
-  {
-   "titulo": "Las energéticas europeas cerrarán el mejor año en Bolsa de su historia",
-   "enlace": "https://www.expansion.com/mercados/2026/12/22/energeticas-europeas-cerraran-mejor-ano-bolsa-historia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:17:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978950238397.jpg"
-  },
-  {
-   "titulo": "La operativa bursátil de los 20 días arrasa a los grandes índices",
-   "enlace": "https://www.expansion.com/mercados/2026/12/22/operativa-bursatil-20-dias-arrasa-grandes-indices.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:17:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978950134805.jpg"
   }
  ],
  "cambio": {
