@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-22T07:13:21+00:00",
+ "actualizado": "2026-12-22T08:18:39+00:00",
  "noticias": [
+  {
+   "titulo": "Anthropic reabre temores: Ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
+   "enlace": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-preve-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T08:13:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
+  },
+  {
+   "titulo": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
+   "enlace": "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T07:28:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979245173612.jpg"
+  },
   {
    "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
    "enlace": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978525797247.jpg"
-  },
-  {
-   "titulo": "Los rivales de Telefónica cierran filas ante la CNMC para frenar el alza de los conductos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/los-rivales-de-telefonica-cierran-filas-ante-la-cnmc-para-frenar-el-alza-de-los-conductos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T11:22:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PKYZP73JR5J43BX2F7XBV6ZEOE.jpg?auth=36cd768cab17781c1cfa3d6d37499e845b22c61b13a24a9c84f10f9c8d6abd61"
-  },
-  {
-   "titulo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-21T11:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
