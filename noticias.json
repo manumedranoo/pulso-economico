@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-22T18:58:38+00:00",
+ "actualizado": "2026-12-22T19:55:20+00:00",
  "noticias": [
+  {
+   "titulo": "El Racc se refuerza en asistencia en carretera con la compra de Marthe",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/22/racc-refuerza-asistencia-carretera-compra-marthe.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T19:31:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979678582344.jpg"
+  },
   {
    "titulo": "Aena licita 1.000 millones en obras para la ampliación de Barajas",
    "enlace": "https://www.expansion.com/empresas/2026/12/22/aena-licita-1-000-millones-obras-ampliacion-barajas.html",
@@ -531,15 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978963126071.jpg"
-  },
-  {
-   "titulo": "El valor que pisa el acelerador este mes y adelanta al segundo puesto del año",
-   "enlace": "https://www.expansion.com/inversion/2026/12/22/valor-pisa-acelerador-mes-adelanta-segundo-puesto-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:38:30+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978962992586.jpg"
   }
  ],
  "cambio": {
