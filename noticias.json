@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-22T09:55:52+00:00",
+ "actualizado": "2026-12-22T10:54:08+00:00",
  "noticias": [
+  {
+   "titulo": "El imperio de Carl Icahn se reduce en miles de millones por culpa de una mala apuesta",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/imperio-carl-icahn-reduce-miles-millones-culpa-mala-apuesta.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T10:25:45+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979351339867.jpg"
+  },
   {
    "titulo": "Amper cierra nuevos contratos para fabricar equipos eléctricos críticos del Eurofighter",
    "enlace": "https://www.expansion.com/empresas/2026/12/22/amper-cierra-nuevos-contratos-fabricar-equipos-electricos-criticos-eurofighter.html",
@@ -9,6 +18,33 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979326726071.jpg"
+  },
+  {
+   "titulo": "BBVA integra en su operativa un modelo de inspiración cuántica en la detección de cuentas con dinero ilícito",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-integra-operativa-modelo-inspiracion-cuantica-deteccion-cuentas-dinero-ilicito-20261222104257.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T09:42:57+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222104257_120.jpg"
+  },
+  {
+   "titulo": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
+   "enlace": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T09:36:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222103606_120.jpg"
+  },
+  {
+   "titulo": "BBVA lanza un servicio de banca de inversión para 'family offices'",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-lanza-servicio-banca-inversion-family-offices-20261222103253.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T09:32:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222103253_120.jpg"
   },
   {
    "titulo": "Santander acelera el relevo de los jefes de banca comercial en los países",
@@ -20,6 +56,24 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979318183155.jpg"
   },
   {
+   "titulo": "Marriott estrenará su marca insignia en Cartagena de Indias (Colombia)",
+   "enlace": "https://www.europapress.es/economia/noticia-marriott-estrenara-marca-insignia-cartagena-indias-colombia-20261222102112.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T09:21:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222102112_120.jpg"
+  },
+  {
+   "titulo": "Afectados por la Ocupación envían una última carta a Isabel Rodríguez tras cinco años de \"silencio\"",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-afectados-ocupacion-envian-ultima-carta-isabel-rodriguez-cinco-anos-silencio-20261222101828.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T09:18:28+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222101828_120.jpg"
+  },
+  {
    "titulo": "MyInvestor mejora su cuenta hasta el 2,75%",
    "enlace": "https://www.expansion.com/inversion/2026/12/22/myinvestor-mejora-cuenta-2-75.html",
    "fuente": "Expansión",
@@ -27,15 +81,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979307438397.jpg"
-  },
-  {
-   "titulo": "ASML mantiene sus planes de inversión, pero advierte de posibles perturbaciones por la MATCH Act de EEUU",
-   "enlace": "https://www.europapress.es/economia/noticia-asml-mantiene-planes-inversion-advierte-posibles-perturbaciones-match-act-eeuu-20261222100223.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T09:02:23+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222100223_120.jpg"
   },
   {
    "titulo": "El Ibex 35 abre con un alza del 0,8% y toca los 19.300 puntos, con el crudo en más de 90 dólares",
@@ -47,15 +92,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222092313_120.jpg"
   },
   {
-   "titulo": "La CEO de Commerzbank y otros tres directivos ofrecen resolver sus contratos para facilitar la transición",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ceo-commerzbank-otros-tres-directivos-ofrecen-resolver-contratos-facilitar-transicion-20261222091604.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T08:16:04+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222091604_120.jpg"
-  },
-  {
    "titulo": "Anthropic reabre temores: ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
    "enlace": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-preve-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html",
    "fuente": "Cinco Días",
@@ -63,15 +99,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
-  },
-  {
-   "titulo": "Amper logra contratos por 10,5 millones para suministrar equipos eléctricos críticos para el Eurofighter",
-   "enlace": "https://www.europapress.es/economia/noticia-amper-logra-contratos-105-millones-suministrar-equipos-electricos-criticos-eurofighter-20261222090412.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T08:04:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222090412_120.jpg"
   },
   {
    "titulo": "Logista nombrará a un directivo de Imperial Brands como consejero dominical en su junta del 4 de febrero",
@@ -191,7 +218,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978962879522.jpg"
   },
   {
-   "titulo": "Bruselas arremete contra la Ley MATCH de Estados Unidos, que amenaza con restringir la soberanía económica de Europa",
+   "titulo": "Bruselas arremete contra la Ley Match de Estados Unidos, que amenaza con restringir la soberanía económica de Europa",
    "enlace": "https://elpais.com/economia/2026-12-21/bruselas-arremete-contra-la-ley-match-de-estados-unidos-que-amenaza-con-restringir-la-soberania-economica-de-europa.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-21T23:35:14+00:00",
@@ -513,33 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/5TF6Z2FTYNHCVISDOZWX4TTKM4.jpg?auth=f1bd6321f039602542e24c9c13acb18454363b33d05bf14829c91b97e5cc52c1"
-  },
-  {
-   "titulo": "Britoil Offshore, participada por Pérez y Cía., compra Seacor Marine por 470 millones",
-   "enlace": "https://www.expansion.com/empresas/2026/12/21/britoil-offshore-participada-perez-cia-compra-seacor-marine-470-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T12:33:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978564297247.png"
-  },
-  {
-   "titulo": "Ciberataques en España: qué empresas y organismos han sido afectados, qué datos se han filtrado y cómo protegerse",
-   "enlace": "https://www.europapress.es/economia/noticia-ciberataques-espana-empresas-organismos-sido-afectados-datos-filtrado-protegerse-20261221132117.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T12:21:17+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221132117_120.jpg"
-  },
-  {
-   "titulo": "Ana Botín aprovecha la caída del Santander en Bolsa y compra 200.000 acciones más",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/ana-botin-aprovecha-la-caida-de-santander-en-bolsa-y-compra-200000-acciones-mas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T12:06:24+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NRHBYKLY3JG4LNL2WCUGRB7N6M.jpg?auth=a5378b4f0d1fdc1d28c099f1c62bd20f34e91036c34c3333222b883d2526b8bc"
   }
  ],
  "cambio": {
