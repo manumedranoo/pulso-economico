@@ -1,14 +1,95 @@
 {
- "actualizado": "2026-12-22T08:18:39+00:00",
+ "actualizado": "2026-12-22T09:55:52+00:00",
  "noticias": [
   {
-   "titulo": "Anthropic reabre temores: Ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
+   "titulo": "Amper cierra nuevos contratos para fabricar equipos eléctricos críticos del Eurofighter",
+   "enlace": "https://www.expansion.com/empresas/2026/12/22/amper-cierra-nuevos-contratos-fabricar-equipos-electricos-criticos-eurofighter.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T09:44:50+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979326726071.jpg"
+  },
+  {
+   "titulo": "Santander acelera el relevo de los jefes de banca comercial en los países",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/22/santander-acelera-relevo-jefes-banca-comercial-paises.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T09:30:19+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979318183155.jpg"
+  },
+  {
+   "titulo": "MyInvestor mejora su cuenta hasta el 2,75%",
+   "enlace": "https://www.expansion.com/inversion/2026/12/22/myinvestor-mejora-cuenta-2-75.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T09:12:32+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979307438397.jpg"
+  },
+  {
+   "titulo": "ASML mantiene sus planes de inversión, pero advierte de posibles perturbaciones por la MATCH Act de EEUU",
+   "enlace": "https://www.europapress.es/economia/noticia-asml-mantiene-planes-inversion-advierte-posibles-perturbaciones-match-act-eeuu-20261222100223.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T09:02:23+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222100223_120.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 abre con un alza del 0,8% y toca los 19.300 puntos, con el crudo en más de 90 dólares",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-08-toca-19300-puntos-crudo-mas-90-dolares-20261222092313.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T08:23:13+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222092313_120.jpg"
+  },
+  {
+   "titulo": "La CEO de Commerzbank y otros tres directivos ofrecen resolver sus contratos para facilitar la transición",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ceo-commerzbank-otros-tres-directivos-ofrecen-resolver-contratos-facilitar-transicion-20261222091604.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T08:16:04+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222091604_120.jpg"
+  },
+  {
+   "titulo": "Anthropic reabre temores: ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
    "enlace": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-preve-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-22T08:13:10+00:00",
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
+  },
+  {
+   "titulo": "Amper logra contratos por 10,5 millones para suministrar equipos eléctricos críticos para el Eurofighter",
+   "enlace": "https://www.europapress.es/economia/noticia-amper-logra-contratos-105-millones-suministrar-equipos-electricos-criticos-eurofighter-20261222090412.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T08:04:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222090412_120.jpg"
+  },
+  {
+   "titulo": "Logista nombrará a un directivo de Imperial Brands como consejero dominical en su junta del 4 de febrero",
+   "enlace": "https://www.europapress.es/economia/noticia-logista-nombrara-directivo-imperial-brands-consejero-dominical-junta-febrero-20261222090020.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T08:00:20+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222090020_120.jpg"
+  },
+  {
+   "titulo": "El BOE publica la prórroga del 'escudo antiopas' hasta el 31 de diciembre de 2027",
+   "enlace": "https://www.europapress.es/economia/noticia-boe-publica-prorroga-escudo-antiopas-31-diciembre-2027-20261222083841.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T07:38:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222083841_120.jpg"
   },
   {
    "titulo": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
@@ -18,6 +99,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979245173612.jpg"
+  },
+  {
+   "titulo": "El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T07:24:06+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222082406_120.jpg"
   },
   {
    "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
@@ -353,24 +443,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978728478975.jpg"
   },
   {
-   "titulo": "El Ibex 35 avanza un 0,71% al cierre y se afianza por encima de los 19.100 puntos",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-avanza-071-cierre-afianza-encima-19100-puntos-20261221180601.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T17:06:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221180601_120.jpg"
-  },
-  {
-   "titulo": "Enagás se deja un 7% tras la propuesta de la CNMC de recortar su retribución",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-enagas-deja-propuesta-cnmc-recortar-retribucion-20261221180230.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T17:02:30+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221180230_120.jpg"
-  },
-  {
    "titulo": "La DGT sufre un ciberataque que puede provocar limitaciones temporales en sus servicios durante los próximos días",
    "enlace": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
    "fuente": "Cinco Días",
@@ -387,15 +459,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978702257194.jpg"
-  },
-  {
-   "titulo": "Los ciberataques notificados al BCE por los bancos se duplican en 2026",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ciberataques-notificados-bce-bancos-duplican-2026-20261221170902.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T16:09:02+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221170902_120.jpg"
   },
   {
    "titulo": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
@@ -477,69 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://imagenes.elpais.com/resizer/v2/NRHBYKLY3JG4LNL2WCUGRB7N6M.jpg?auth=a5378b4f0d1fdc1d28c099f1c62bd20f34e91036c34c3333222b883d2526b8bc"
-  },
-  {
-   "titulo": "La multinacional gallega Cortizo invertirá más de 40 millones en una fábrica de PVC en Rumanía",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/la-multinacional-gallega-cortizo-invertira-mas-de-40-millones-en-una-fabrica-de-pvc-en-rumania.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T12:05:29+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MIKMEBMNVNDVTD6WM4J7NPANXE.jpg?auth=00bd901c79da60b8969bf793b6a4e0676ddd9a527adbfe3675435183e226d42b"
-  },
-  {
-   "titulo": "El Gobierno prorroga hasta el 31 de diciembre de 2027 el 'escudo antiopas'",
-   "enlace": "https://www.europapress.es/economia/noticia-gobierno-prorroga-31-diciembre-2027-escudo-antiopas-20261221125104.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T11:51:04+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221125104_120.jpg"
-  },
-  {
-   "titulo": "El portugués Caixa Geral de Depósitos sufre un ciberataque",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/portugues-caixa-geral-depositos-sufre-ciberataque.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T11:50:24+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978538164789.jpg"
-  },
-  {
-   "titulo": "El Gobierno prorroga en enero los descuentos a carburantes y al bono social ante la subida de precios",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T11:48:35+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221124835_120.jpg"
-  },
-  {
-   "titulo": "Botín aprovecha la volatilidad del sector bancario en Bolsa y compra 200.000 acciones más de Santander",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ana-botin-aprovecha-caida-santander-bolsa-ciberataque-redsys-compra-200000-acciones-mas-20261221124605.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T11:46:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221124605_120.jpg"
-  },
-  {
-   "titulo": "Sánchez renueva un mes las ayudas por la guerra, amplía el escudo antiopas e indulta al ex fiscal general en su último Consejo de Ministros",
-   "enlace": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T11:34:23+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978528557194.jpg"
-  },
-  {
-   "titulo": "El cantante Luis Miguel entra en el capital de la firma de lujo textil MR. AB",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/21/cantante-luis-miguel-entra-capital-firma-lujo-textil-mr-ab.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T11:29:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978525797247.jpg"
   }
  ],
  "cambio": {
