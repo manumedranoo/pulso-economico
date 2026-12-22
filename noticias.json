@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-21T23:43:22+00:00",
+ "actualizado": "2026-12-22T01:09:56+00:00",
  "noticias": [
+  {
+   "titulo": "¿Adiós al rally de Navidad? Los datos ya lo cuestionan",
+   "enlace": "https://www.expansion.com/mercados/2026/12/22/adios-rally-navidad-datos-cuestionan.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T23:38:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978963288429.jpg"
+  },
+  {
+   "titulo": "El gigante del Ibex que gusta a todos y puede subir un 31% en 2027",
+   "enlace": "https://www.expansion.com/inversion/2026/12/22/gigante-ibex-gusta-todos-subir-31-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T23:38:46+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978963126071.jpg"
+  },
+  {
+   "titulo": "El valor que pisa el acelerador este mes y adelanta al segundo puesto del año",
+   "enlace": "https://www.expansion.com/inversion/2026/12/22/valor-pisa-acelerador-mes-adelanta-segundo-puesto-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-21T23:38:30+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978962992586.jpg"
+  },
   {
    "titulo": "El fondo agrícola vinculado a Harvard se asocia con Atitlan y Santander en la compra de Projar",
    "enlace": "https://www.expansion.com/empresas/2026/12/22/fondo-agricola-vinculado-harvard-asocia-atitlan-santander-compra-projar.html",
@@ -513,33 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978473156785.jpg"
-  },
-  {
-   "titulo": "Botín invierte otros dos millones en acciones de Santander tras la corrección en Bolsa",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/21/botin-invierte-otros-dos-millones-acciones-santander-correccion-bolsa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T09:53:37+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978468069076.jpg"
-  },
-  {
-   "titulo": "¿Ha terminado la caída del sector tecnológico?",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/21/terminado-caida-sector-tecnologico.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T09:48:06+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978464772872.jpg"
-  },
-  {
-   "titulo": "Altria descarta una opa sobre Logista, que cae con fuerza en Bolsa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-21/altria-descarta-una-opa-sobre-logista-que-cae-con-fuerza-en-bolsa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-21T09:39:12+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UU6ZVVXO5VBVHHCMWHKDUJQU6Y.jpg?auth=4923a675c70e3a15d8ac248d4a53c1ace6fb55c33dec97ddc9e17e2628d4942e"
   }
  ],
  "cambio": {
