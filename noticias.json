@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-22T19:55:20+00:00",
+ "actualizado": "2026-12-22T20:52:32+00:00",
  "noticias": [
+  {
+   "titulo": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
+   "enlace": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T20:38:56+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581"
+  },
+  {
+   "titulo": "El PP pide al Gobierno más información sobre las cuentas del Estado, el acuerdo con Gibraltar y el Sáhara para el traspaso de poderes",
+   "enlace": "https://www.expansion.com/economia/politica/2026/12/22/pp-pide-gobierno-informacion-sobre-cuentas-acuerdo-gibraltar-sahara-traspaso-poderes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T20:06:45+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979699966329.jpg"
+  },
   {
    "titulo": "El Racc se refuerza en asistencia en carretera con la compra de Marthe",
    "enlace": "https://www.expansion.com/catalunya/2026/12/22/racc-refuerza-asistencia-carretera-compra-marthe.html",
@@ -45,15 +63,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977678556785.jpg"
-  },
-  {
-   "titulo": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
-   "enlace": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T17:40:39+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581"
   },
   {
    "titulo": "El euro se encamina hacia su mayor caída anual en más de una década",
@@ -234,6 +243,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979478047824.jpg"
+  },
+  {
+   "titulo": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
+   "enlace": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T13:15:06+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VEB7CNOPIBOO7C5PVRSTFVLU3I.jpg?auth=43509b2c65cb5d4e5890d6f274351b7463b232eab1e995c23acf7da24a1b69fc"
   },
   {
    "titulo": "Huertas asciende al director financiero de Mapfre y le sitúa como su número dos",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48"
-  },
-  {
-   "titulo": "¿Adiós al rally de Navidad? Los datos ya lo cuestionan",
-   "enlace": "https://www.expansion.com/mercados/2026/12/22/adios-rally-navidad-datos-cuestionan.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:38:50+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978963288429.jpg"
-  },
-  {
-   "titulo": "El gigante del Ibex que gusta a todos y puede subir un 31% en 2027",
-   "enlace": "https://www.expansion.com/inversion/2026/12/22/gigante-ibex-gusta-todos-subir-31-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:38:46+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978963126071.jpg"
   }
  ],
  "cambio": {
