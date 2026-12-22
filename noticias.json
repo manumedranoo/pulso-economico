@@ -1,14 +1,59 @@
 {
- "actualizado": "2026-12-22T16:57:28+00:00",
+ "actualizado": "2026-12-22T17:51:00+00:00",
  "noticias": [
   {
-   "titulo": "Jensen Huang confirma que Nvidia ha creado un plan de sucesión para situaciones de emergencia",
+   "titulo": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
    "enlace": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-22T16:50:42+00:00",
+   "fecha": "2026-12-22T17:40:39+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581"
+  },
+  {
+   "titulo": "El euro se encamina hacia su mayor caída anual en más de una década",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/euro-encamina-mayor-caida-anual-decada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T17:38:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979610621420.jpg"
+  },
+  {
+   "titulo": "El ERE de Plus Ultra afectará a 648 trabajadores tras 15 bajas voluntarias",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/22/ere-plus-ultra-afectara-648-trabajadores-15-bajas-voluntarias.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T17:34:30+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581"
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979608587367.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 sube un 0,84% al cierre y firma los 19.300 puntos",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sube-084-cierre-firma-19300-puntos-20261222181210.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T17:12:10+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222181210_120.jpg"
+  },
+  {
+   "titulo": "Amper se adjudica contratos por 10,5 millones para el Eurofighter y acelera la recuperación en Bolsa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T17:10:55+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/V4GR2E3L5VJSDBQR76H4GQMCFI.jpg?auth=35c1184f5cfe7242b2b5cdc02801a0dc2897bbf78ba979a935c107f635729692"
+  },
+  {
+   "titulo": "SAP negocia la compra de Pigment por 2.800 millones para hacer frente al riesgo de la IA",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/sap-negocia-la-compra-de-pigment-por-2800-millones-para-hacer-frente-al-riesgo-de-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-22T17:07:37+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/J4B46HBYKZKWZNFEPZTPB2STAU.jpg?auth=a325d63939804479a823c681f38c968db89db4706d565a4163a9ae403b05a018"
   },
   {
    "titulo": "Aena licita obras por 1.000 millones para la ampliación de Barajas",
@@ -18,6 +63,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979578624769.jpg"
+  },
+  {
+   "titulo": "Ana Botín compra otras 100.000 acciones de Banco Santander",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ana-botin-compra-otras-100000-acciones-banco-santander-20261222173438.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T16:34:38+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222173438_120.jpg"
   },
   {
    "titulo": "¿Qué implicarán para Nvidia y el mundo los controles estadounidenses a la exportación de chips?",
@@ -45,6 +99,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/NFINBSNBKFERDBAGSBM742E66M.jpg?auth=232a5a4cba757224729ad1b86fd9d8f538de3ac47fbf85811fc6e41d594bda16"
+  },
+  {
+   "titulo": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica SGTO",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-santander-cierra-ccoo-fitc-1730-afectados-ere-filial-tecnologica-20261222163253.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T15:32:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222163253_120.jpg"
   },
   {
    "titulo": "La gestora de los exsocios españoles de Trilantic se estrena en defensa con la entrada en Aicox y un vehículo de 250 millones",
@@ -126,15 +189,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979478047824.jpg"
-  },
-  {
-   "titulo": "Amper se adjudica contratos por 10,5 millones para el Eurofighter y acelera la recuperación en Bolsa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T12:59:17+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/V4GR2E3L5VJSDBQR76H4GQMCFI.jpg?auth=35c1184f5cfe7242b2b5cdc02801a0dc2897bbf78ba979a935c107f635729692"
   },
   {
    "titulo": "Huertas asciende al director financiero de Mapfre y le sitúa como su número dos",
@@ -254,15 +308,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/YT6VXJEXJNDCBDQQHW7WI2OOFE.jpg?auth=a8bc1e1c59c9d700515ca1c913fc1114b18f0b30c2b65f1d9aba58a19e738ab7"
   },
   {
-   "titulo": "SAP negocia la compra de Pigment por 2.800 millones para hacer frente al riesgo de la IA",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/sap-negocia-la-compra-de-pigment-por-2800-millones-para-hacer-frente-al-riesgo-de-la-ia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T11:29:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/J4B46HBYKZKWZNFEPZTPB2STAU.jpg?auth=a325d63939804479a823c681f38c968db89db4706d565a4163a9ae403b05a018"
-  },
-  {
    "titulo": "El 'private equity' en Europa excluye empresas de Bolsa por un valor mayor al de las que incorpora",
    "enlace": "https://www.expansion.com/empresas/2026/12/22/private-equity-europa-excluye-empresas-bolsa-valor-mayor-incorpora.html",
    "fuente": "Expansión",
@@ -288,15 +333,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222121745_120_v2.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 lucha por retomar los 19.300 puntos en la media sesión con un alza del 0,71%",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-lucha-retomar-19300-puntos-media-sesion-alza-071-20261222120810.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T11:08:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222120810_120.jpg"
   },
   {
    "titulo": "Patricia Riberas toma las riendas del gigante industrial español Gestamp",
@@ -342,15 +378,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979326726071.jpg"
-  },
-  {
-   "titulo": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
-   "enlace": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T09:36:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222103606_120.jpg"
   },
   {
    "titulo": "Santander acelera el relevo de los jefes de banca comercial en los países",
@@ -513,33 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978950134805.jpg"
-  },
-  {
-   "titulo": "La Diputación Permanente vota hoy la subida de pensiones, el impuesto a la banca, los nuevos permisos y el paquete fiscal para autónomos",
-   "enlace": "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:16:56+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978950028614.jpg"
-  },
-  {
-   "titulo": "La inversión inmobiliaria crecerá en 2027 pese al incremento de tipos",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/22/inversion-inmobiliaria-crecera-2027-pese-incremento-tipos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:16:50+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969499156000.jpg"
-  },
-  {
-   "titulo": "Inveready ultima un acuerdo para sustituir a Carlyle en el capital de Jeanologia",
-   "enlace": "https://www.expansion.com/empresas/2026/12/22/inveready-ultima-acuerdo-sustituir-carlyle-capital-jeanologia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-21T23:16:46+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978949941376.jpg"
   }
  ],
  "cambio": {
