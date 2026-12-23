@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-23T05:55:24+00:00",
+ "actualizado": "2026-12-23T07:14:54+00:00",
  "noticias": [
+  {
+   "titulo": "La Navidad pasa factura antes de enero: cuánto gastamos realmente en diciembre",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/navidad-pasa-factura-enero-cuanto-gastamos-realmente-diciembre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T07:02:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980093055935.jpg"
+  },
   {
    "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
    "enlace": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979404499047.jpg"
-  },
-  {
-   "titulo": "Gestamp afronta la sucesión y nombra a Patricia Riberas primera ejecutiva del grupo industrial",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/gestamp-afronta-la-sucesion-y-nombra-a-patricia-riberas-primera-ejecutiva-del-grupo-industrial.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T11:48:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DETAGCF5WVH67OVQASQROROJX4.jpg?auth=45c9373a45f42d2620448ba542f690b098be4a084700fb13836f457528b44857"
   }
  ],
  "cambio": {
