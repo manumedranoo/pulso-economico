@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-22T23:43:43+00:00",
+ "actualizado": "2026-12-23T01:12:21+00:00",
  "noticias": [
+  {
+   "titulo": "La regulación de EEUU amenaza en Bolsa a los chips europeos",
+   "enlace": "https://www.expansion.com/mercados/2026/12/23/regulacion-eeuu-amenaza-bolsa-chips-europeos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:09:03+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979881361729.jpg"
+  },
+  {
+   "titulo": "Trump analiza si firmará los controles a la exportación de chips avalados por el Congreso",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/trump-analiza-firmara-controles-exportacion-chips-avalados-congreso.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T00:49:22+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979869521420.jpg"
+  },
+  {
+   "titulo": "SAP ultima la compra de la IA Pigment por 2.150 millones",
+   "enlace": "https://www.expansion.com/empresas/2026/12/23/sap-ultima-compra-ia-pigment-2-150-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-22T23:50:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979834466329.jpg"
+  },
   {
    "titulo": "Areas, Celsa y Moeve anticipan más de 20.000 millones en operaciones de ‘M&A’ en 2027",
    "enlace": "https://www.expansion.com/empresas/2026/12/23/areas-celsa-moeve-anticipan-20-000-millones-operaciones-m-2027.html",
@@ -513,33 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222083841_120.jpg"
-  },
-  {
-   "titulo": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
-   "enlace": "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T07:28:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979245173612.jpg"
-  },
-  {
-   "titulo": "El BOE publica la prórroga del escudo anticrisis, que incluye más tiempo para justificar ayudas del Moves III",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-boe-publica-prorroga-escudo-anticrisis-incluye-mas-tiempo-justificar-ayudas-moves-iii-20261222082406.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T07:24:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222082406_120.jpg"
-  },
-  {
-   "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
-   "enlace": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/T2I5T5AMOH3OZRYJLI6M6ECLQ4.jpg?auth=abbf6a9e973cb21cc098515bce49352c705208f548b3df7b110f63226ff59d4f"
   }
  ],
  "cambio": {
