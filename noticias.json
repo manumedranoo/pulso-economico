@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:47:19+00:00",
+ "actualizado": "2026-12-23T22:47:52+00:00",
  "noticias": [
   {
    "titulo": "EEUU y China acuerdan extender seis meses la tregua comercial",
@@ -9,6 +9,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980612051083.jpg"
+  },
+  {
+   "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+   "enlace": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T21:22:24+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LXWR4VR4TNMHDMXEXFCUHN7EZQ.jpg?auth=9c4cbf138d926b11b82f7fd0f8b1e8d47b88f15f77d0bf5274e322c42370a96e"
   },
   {
    "titulo": "Indra y Amper firman un pacto para desarrollar un sistema español contra aeronaves no tripuladas",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882237187.jpg"
-  },
-  {
-   "titulo": "Gestamp: \"Debemos ser capaces de llenar nuestras fábricas\"",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/23/gestamp-debemos-capaces-llenar-fabricas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:10:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882118386.jpg"
   }
  ],
  "cambio": {
