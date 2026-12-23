@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-23T15:55:24+00:00",
+ "actualizado": "2026-12-23T16:56:52+00:00",
  "noticias": [
+  {
+   "titulo": "Entrepinares prevé crecer un 4% este año y superar los 750 millones",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/23/entrepinares-preve-crecer-4-ano-superar-750-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T16:52:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980447284486.jpg"
+  },
+  {
+   "titulo": "Una ‘start up’ de IA de Abu Dabi busca una valoración de 3.000 millones de dólares",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/start-up-ia-abu-dabi-busca-valoracion-3-000-millones-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T16:45:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980442921020.jpg"
+  },
+  {
+   "titulo": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T16:11:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980422430889.jpg"
+  },
+  {
+   "titulo": "Banca March compra a Colonial SFL el edificio sede de Vocento en Madrid",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/banca-march-compra-a-colonial-sfl-el-edificio-sede-de-vocento-en-madrid.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T16:06:48+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JOKSI2PFVZDMVGQQHC2TC37QLA.jpg?auth=dd60f2f6222184e3ce9aadc4f613d16daaf3e7d8f96c9e95c11cd3e893715a07"
+  },
+  {
+   "titulo": "Indra y Amper se alían para desarrollar el sistema contra drones de Defensa",
+   "enlace": "https://www.expansion.com/empresas/industria/2026/12/23/indra-amper-alian-desarrollar-sistema-drones-defensa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T16:01:12+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980416695763.jpg"
+  },
   {
    "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
    "enlace": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979823624230.jpg"
-  },
-  {
-   "titulo": "Créditos al consumo: así queda la nueva protección al usuario aprobada por el Gobierno",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/creditos-consumo-asi-queda-nueva-proteccion-usuario-aprobada-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T23:19:16+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979815431814.jpg"
-  },
-  {
-   "titulo": "Miura Partners toma la mayoría de Grupo Cerama",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/22/miura-partners-toma-mayoria-grupo-cerama.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T22:59:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979803583155.jpg"
-  },
-  {
-   "titulo": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
-   "enlace": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T20:38:56+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581"
-  },
-  {
-   "titulo": "El PP pide al Gobierno más información sobre las cuentas del Estado, el acuerdo con Gibraltar y el Sáhara para el traspaso de poderes",
-   "enlace": "https://www.expansion.com/economia/politica/2026/12/22/pp-pide-gobierno-informacion-sobre-cuentas-acuerdo-gibraltar-sahara-traspaso-poderes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T20:06:45+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979699966329.jpg"
-  },
-  {
-   "titulo": "El Racc se refuerza en asistencia en carretera con la compra de Marthe",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/22/racc-refuerza-asistencia-carretera-compra-marthe.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T19:31:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979678582344.jpg"
   }
  ],
  "cambio": {
