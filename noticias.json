@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-23T20:50:05+00:00",
+ "actualizado": "2026-12-23T21:47:19+00:00",
  "noticias": [
+  {
+   "titulo": "EEUU y China acuerdan extender seis meses la tregua comercial",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/eeuu-china-acuerdan-extender-seis-meses-tregua-comercial.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T21:27:01+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980612051083.jpg"
+  },
   {
    "titulo": "Indra y Amper firman un pacto para desarrollar un sistema español contra aeronaves no tripuladas",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-23/indra-y-amper-firman-un-pacto-para-desarrollar-un-sistema-espanol-contra-aeronaves-no-tripuladas.html",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882118386.jpg"
-  },
-  {
-   "titulo": "Grifols inicia el rebote en Bolsa con la banca americana comprando",
-   "enlace": "https://www.expansion.com/mercados/2026/12/23/grifols-inicia-rebote-bolsa-banca-americana-comprando.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:10:16+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882084486.jpg"
   }
  ],
  "cambio": {
