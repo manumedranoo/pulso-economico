@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-23T14:07:27+00:00",
+ "actualizado": "2026-12-23T14:59:29+00:00",
  "noticias": [
+  {
+   "titulo": "Horario de los supermercados el 24 de diciembre: a qué hora cierran Mercadona, Carrefour y Lidl en Nochebuena",
+   "enlace": "https://www.europapress.es/economia/noticia-horario-supermercados-24-diciembre-hora-cierran-mercadona-carrefour-lidl-nochebuena-20261223153924.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T14:39:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223153924_120.jpg"
+  },
+  {
+   "titulo": "El Supremo multa a litigantes del cártel de camiones ante su inacción para llegar a acuerdos extrajudiciales",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-supremo-multa-a-litigantes-del-cartel-de-camiones-ante-su-inaccion-para-llegar-a-acuerdos-extrajudiciales.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T14:36:37+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WFBPIL4EHZOUNEPCEZH4CLJLUY.jpg?auth=cae768caa7cbda4ab343aead5788fceb83fb7e4a8911e01b96a98b5cf0bc8446"
+  },
+  {
+   "titulo": "Santander inicia la opa por el 10% que no controla de su filial en Brasil",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/23/santander-inicia-opa-10-controla-filial-brasil.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T14:35:45+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980365337187.jpg"
+  },
+  {
+   "titulo": "La economía de EEUU crece un 1% en el tercer trimestre",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/economia-eeuu-crece-1-tercer-trimestre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T14:35:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980364997190.jpg"
+  },
+  {
+   "titulo": "El juez desestima la demanda de la SEPI para mejorar la calidad de la deuda con Tubos Reunidos",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-juez-desestima-la-demanda-de-la-sepi-para-mejorar-la-calidad-de-la-deuda-con-tubos-reunidos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T14:33:58+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TPMB22LLXZIXZH3F2ZRUZN3VGI.jpg?auth=609bd7d21f3e23f47b65afff6561f980a32a3f5b919ae13c3750d0099d679b40"
+  },
+  {
+   "titulo": "El déficit público se eleva al 0,77 del PIB hasta octubre y el del Estado crece al 2,27% hasta noviembre",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-deficit-publico-eleva-077-pib-octubre-estado-crece-227-noviembre-20261223140556.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T13:05:56+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223140556_120.jpg"
+  },
   {
    "titulo": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
@@ -191,15 +245,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223090021_120_v2.jpg"
   },
   {
-   "titulo": "Tess Defence entrega 16 nuevos vehículos 8x8 VCR al Ministerio de Defensa y llega a las 145 unidades",
-   "enlace": "https://www.europapress.es/economia/noticia-tess-defence-entrega-16-nuevos-vehiculos-8x8-vcr-ministerio-defensa-llega-145-unidades-20261223085559.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T07:55:59+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223085559_120.jpg"
-  },
-  {
    "titulo": "La Navidad pasa factura antes de enero: cuánto gastamos realmente en diciembre",
    "enlace": "https://www.expansion.com/economia/2026/12/23/navidad-pasa-factura-enero-cuanto-gastamos-realmente-diciembre.html",
    "fuente": "Expansión",
@@ -207,15 +252,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980093055935.jpg"
-  },
-  {
-   "titulo": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
-   "enlace": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T06:31:09+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223073109_120.jpg"
   },
   {
    "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
@@ -504,71 +540,35 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979610621420.jpg"
-  },
-  {
-   "titulo": "El ERE de Plus Ultra afectará a 648 trabajadores tras 15 bajas voluntarias",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/22/ere-plus-ultra-afectara-648-trabajadores-15-bajas-voluntarias.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T17:34:30+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979608587367.jpg"
-  },
-  {
-   "titulo": "Amper se adjudica contratos por 10,5 millones para el Eurofighter y acelera la recuperación en Bolsa",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T17:10:55+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/V4GR2E3L5VJSDBQR76H4GQMCFI.jpg?auth=35c1184f5cfe7242b2b5cdc02801a0dc2897bbf78ba979a935c107f635729692"
-  },
-  {
-   "titulo": "SAP negocia la compra de Pigment por 2.800 millones para hacer frente al riesgo de la IA",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/sap-negocia-la-compra-de-pigment-por-2800-millones-para-hacer-frente-al-riesgo-de-la-ia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T17:07:37+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/J4B46HBYKZKWZNFEPZTPB2STAU.jpg?auth=a325d63939804479a823c681f38c968db89db4706d565a4163a9ae403b05a018"
-  },
-  {
-   "titulo": "Aena licita obras por 1.000 millones para la ampliación de Barajas",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/22/aena-licita-obras-1-000-millones-ampliacion-barajas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T16:44:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979578624769.jpg"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.069,
-    "variacion": -0.16
+    "valor": 1.0678,
+    "variacion": -0.11
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83609,
-    "variacion": -0.16
+    "valor": 0.8367,
+    "variacion": 0.07
    },
    {
     "par": "EUR/JPY",
-    "valor": 172.84,
-    "variacion": -0.12
+    "valor": 172.73,
+    "variacion": -0.06
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9247,
-    "variacion": -0.32
+    "valor": 0.9249,
+    "variacion": 0.02
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1692,
-    "variacion": -0.13
+    "valor": 7.1575,
+    "variacion": -0.16
    }
   ]
  }
