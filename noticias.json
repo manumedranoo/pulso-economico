@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-23T01:12:21+00:00",
+ "actualizado": "2026-12-23T02:09:05+00:00",
  "noticias": [
+  {
+   "titulo": "Arranca la XVI legislatura de la democracia con la constitución de las Cortes que presidirán Cayetana Álvarez de Toledo y Pedro Rollán",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/arranca-xvi-legislatura-democracia-constitucion-cortes-presidiran-cayetana-alvarez-toledo-pedro-rollan.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:21:07+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979888570451.jpg"
+  },
+  {
+   "titulo": "Las divisas latinoamericanas con mejores perspectivas para 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/23/divisas-latinoamericanas-mejores-perspectivas-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:17:48+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979886530855.jpg"
+  },
+  {
+   "titulo": "La IA puede alterar hasta 200 puntos básicos los tipos de interés en 2027",
+   "enlace": "https://www.expansion.com/mercados/2026/12/23/ia-alterar-200-puntos-basicos-tipos-interes-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:11:08+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962594238723.jpg"
+  },
+  {
+   "titulo": "Cómo jugar en Bolsa en 2027 ante el giro político de Europa a la derecha",
+   "enlace": "https://www.expansion.com/mercados/2026/12/23/jugar-bolsa-2027-giro-politico-europa-derecha.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:11:01+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882543996.jpg"
+  },
+  {
+   "titulo": "Iberdrola: el ‘blue chip’ español que más brilla en Europa",
+   "enlace": "https://www.expansion.com/mercados/2026/12/23/iberdrola-blue-chip-espanol-brilla-europa.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:10:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/31/17934422271705.jpg"
+  },
+  {
+   "titulo": "Admara entra en hotelero con una compra en Granada",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/23/admara-entra-hotelero-compra-granada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:10:31+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882237187.jpg"
+  },
+  {
+   "titulo": "Gestamp: \"Debemos ser capaces de llenar nuestras fábricas\"",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/23/gestamp-debemos-capaces-llenar-fabricas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:10:23+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882118386.jpg"
+  },
+  {
+   "titulo": "Grifols inicia el rebote en Bolsa con la banca americana comprando",
+   "enlace": "https://www.expansion.com/mercados/2026/12/23/grifols-inicia-rebote-bolsa-banca-americana-comprando.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:10:16+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882084486.jpg"
+  },
+  {
+   "titulo": "China consolida el 'sorpasso' a Alemania como primer proveedor de España y agrava el déficit comercial",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/china-consolida-sorpasso-alemania-primer-proveedor-espana-agrava-deficit-comercial.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:10:09+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882083155.jpg"
+  },
+  {
+   "titulo": "CaixaBank evita la batalla por los depósitos más caros y apuesta por el ahorro no remunerado",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/23/caixabank-evita-batalla-depositos-caros-apuesta-ahorro-remunerado.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T01:09:52+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979881721020.jpg"
+  },
   {
    "titulo": "La regulación de EEUU amenaza en Bolsa a los chips europeos",
    "enlace": "https://www.expansion.com/mercados/2026/12/23/regulacion-eeuu-amenaza-bolsa-chips-europeos.html",
@@ -450,96 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979388134730.jpg"
-  },
-  {
-   "titulo": "Santander supera los 100.000 millones de euros bajo gestión en el segmento de grandes patrimonios en España",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-supera-100000-millones-euros-gestion-segmento-grandes-patrimonios-espana-20261222121745.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T11:17:45+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222121745_120_v2.jpg"
-  },
-  {
-   "titulo": "Patricia Riberas toma las riendas del gigante industrial español Gestamp",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/22/patricia-riberas-toma-riendas-gigante-industrial-espanol-gestamp.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T10:59:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979371388014.png"
-  },
-  {
-   "titulo": "Si toca el Gordo de la Lotería de Navidad, ¿puede perder la pensión o el Ingreso Mínimo Vital?",
-   "enlace": "https://www.expansion.com/economia/2026/12/22/toca-gordo-loteria-navidad-perder-pension-ingreso-minimo-vital.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T10:53:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979368246573.jpg"
-  },
-  {
-   "titulo": "Botín invierte otro millón en acciones de Santander en su cuarta compra en mes y medio",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/22/botin-invierte-millon-acciones-santander-cuarta-compra-mes-medio.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T10:53:21+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/06/17939225166016.jpg"
-  },
-  {
-   "titulo": "El imperio de Carl Icahn se reduce en miles de millones por culpa de una mala apuesta",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/imperio-carl-icahn-reduce-miles-millones-culpa-mala-apuesta.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T10:25:45+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979351339867.jpg"
-  },
-  {
-   "titulo": "Amper cierra nuevos contratos para fabricar equipos eléctricos críticos del Eurofighter",
-   "enlace": "https://www.expansion.com/empresas/2026/12/22/amper-cierra-nuevos-contratos-fabricar-equipos-electricos-criticos-eurofighter.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T09:44:50+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979326726071.jpg"
-  },
-  {
-   "titulo": "Santander acelera el relevo de los jefes de banca comercial en los países",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/22/santander-acelera-relevo-jefes-banca-comercial-paises.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T09:30:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979318183155.jpg"
-  },
-  {
-   "titulo": "MyInvestor mejora su cuenta hasta el 2,75%",
-   "enlace": "https://www.expansion.com/inversion/2026/12/22/myinvestor-mejora-cuenta-2-75.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T09:12:32+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979307438397.jpg"
-  },
-  {
-   "titulo": "Anthropic reabre temores: ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
-   "enlace": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-preve-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T08:13:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3"
-  },
-  {
-   "titulo": "El BOE publica la prórroga del 'escudo antiopas' hasta el 31 de diciembre de 2027",
-   "enlace": "https://www.europapress.es/economia/noticia-boe-publica-prorroga-escudo-antiopas-31-diciembre-2027-20261222083841.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T07:38:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222083841_120.jpg"
   }
  ],
  "cambio": {
