@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-23T08:20:37+00:00",
+ "actualizado": "2026-12-23T09:56:28+00:00",
  "noticias": [
+  {
+   "titulo": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T09:53:39+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980196019691.jpg"
+  },
+  {
+   "titulo": "Qué supermercados venden los mejores roscones de Reyes y cuánto se encarecen este año",
+   "enlace": "https://www.europapress.es/economia/noticia-supermercados-venden-mejores-roscones-reyes-cuanto-encarecen-ano-20261223104046.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T09:40:46+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223104046_120.jpg"
+  },
+  {
+   "titulo": "Las 9 medidas que INCIBE recomienda a las empresas ante la ola de ciberataques: \"Pueden suponer un ahorro y garantizar la reputación\"",
+   "enlace": "https://www.expansion.com/empresas/2026/12/23/9-medidas-incibe-recomienda-empresas-ola-ciberataques-suponer-ahorro-garantizar-reputacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T09:34:03+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980184384486.jpg"
+  },
+  {
+   "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+   "enlace": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T09:30:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac"
+  },
+  {
+   "titulo": "Ganadores y perdedores en el mercado bursátil de 2026",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/ganadores-perdedores-mercado-bursatil-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T09:20:35+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980176268292.jpg"
+  },
+  {
+   "titulo": "La justicia anula un contrato de multipropiedad firmado hace veinticuatro años",
+   "enlace": "https://elpais.com/economia/mis-derechos/2026-12-23/la-justicia-anula-un-contrato-de-multipropiedad-firmado-hace-veinticuatro-anos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T09:00:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/U4PKFVINMZEKTMTTBRWAWPOI6E.jpg?auth=55848a7c648acf85091479dc5a5dc84431b7fa34dbca5716fc9ed5979e00dc08"
+  },
+  {
+   "titulo": "Jensen Huang, CEO de Nvidia: “Vamos a construir una de las mayores empresas del mundo por ingresos”",
+   "enlace": "https://elpais.com/economia/2026-12-23/jensen-huang-ceo-de-nvidia-vamos-a-construir-una-de-las-mayores-empresas-del-mundo-por-ingresos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T08:53:19+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PIU7OLINLNFMLN5XGGYGSNGI24.jpg?auth=63694f8a0bdddbd59f8d8b55b8eb64a6c4e1c0d90e4b32a6cd43feac8b16d701"
+  },
+  {
+   "titulo": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T08:32:32+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980147383716.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 abre con una subida del 0,7% y supera los 19.400 puntos, con el crudo a la baja",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-subida-07-supera-19400-puntos-crudo-baja-20261223091511.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T08:15:11+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223091511_120.jpg"
+  },
+  {
+   "titulo": "S&P 'pone nota' por primera vez a Aena y le asigna una calificación de 'AA-' con perspectiva estable",
+   "enlace": "https://www.europapress.es/economia/noticia-sp-pone-nota-primera-vez-aena-le-asigna-calificacion-aa-perspectiva-estable-20261223091203.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T08:12:03+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223091203_120.jpg"
+  },
   {
    "titulo": "El PIB crece un 0,7% en el tercer trimestre apoyado por el consumo y en las exportaciones",
    "enlace": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html",
@@ -9,15 +99,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980129455935.jpg"
-  },
-  {
-   "titulo": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-inflacion-industrial-modera-196-noviembre-abaratamiento-refino-petroleo-20261223090031.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T08:00:31+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223090031_120.jpg"
   },
   {
    "titulo": "El PIB creció un 0,7% en verano, una décima más de lo esperado, tras acelerarse el gasto público",
@@ -29,13 +110,13 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223090021_120_v2.jpg"
   },
   {
-   "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-   "enlace": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T08:00:09+00:00",
+   "titulo": "Tess Defence entrega 16 nuevos vehículos 8x8 VCR al Ministerio de Defensa y llega a las 145 unidades",
+   "enlace": "https://www.europapress.es/economia/noticia-tess-defence-entrega-16-nuevos-vehiculos-8x8-vcr-ministerio-defensa-llega-145-unidades-20261223085559.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T07:55:59+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223085559_120.jpg"
   },
   {
    "titulo": "La Navidad pasa factura antes de enero: cuánto gastamos realmente en diciembre",
@@ -45,6 +126,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980093055935.jpg"
+  },
+  {
+   "titulo": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
+   "enlace": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T06:31:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223073109_120.jpg"
   },
   {
    "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
@@ -99,6 +189,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/JIQ6264QN5BY7GF5MMEW3VDEFM.jpg?auth=f241f2f6e59b9c3eb42cc9f7b7d505dc17a6e1ef8b313ca3e610f5413040b068"
+  },
+  {
+   "titulo": "SpaceX logra recuperar ambas fases del cohete Starship por primera vez tras un vuelo de prueba",
+   "enlace": "https://www.europapress.es/internacional/noticia-spacex-logra-recuperar-ambas-fases-cohete-starship-primera-vez-vuelo-prueba-20261223042112.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T03:21:12+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223042112_120.jpg"
   },
   {
    "titulo": "Arranca la XVI legislatura de la democracia con la constitución de las Cortes que presidirán Cayetana Álvarez de Toledo y Pedro Rollán",
@@ -272,6 +371,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979699966329.jpg"
   },
   {
+   "titulo": "Las restricciones de Washington a los chips de IA golpean al sector en los mercados",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-restricciones-washington-chips-ia-golpean-sector-mercados-20261222205146.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T19:51:46+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222205146_120.jpg"
+  },
+  {
    "titulo": "El Racc se refuerza en asistencia en carretera con la compra de Marthe",
    "enlace": "https://www.expansion.com/catalunya/2026/12/22/racc-refuerza-asistencia-carretera-compra-marthe.html",
    "fuente": "Expansión",
@@ -335,15 +443,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979608587367.jpg"
   },
   {
-   "titulo": "El Ibex 35 sube un 0,84% al cierre y firma los 19.300 puntos",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sube-084-cierre-firma-19300-puntos-20261222181210.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T17:12:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222181210_120.jpg"
-  },
-  {
    "titulo": "Amper se adjudica contratos por 10,5 millones para el Eurofighter y acelera la recuperación en Bolsa",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
    "fuente": "Cinco Días",
@@ -371,15 +470,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979578624769.jpg"
   },
   {
-   "titulo": "Ana Botín compra otras 100.000 acciones de Banco Santander",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ana-botin-compra-otras-100000-acciones-banco-santander-20261222173438.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T16:34:38+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222173438_120.jpg"
-  },
-  {
    "titulo": "¿Qué implicarán para Nvidia y el mundo los controles estadounidenses a la exportación de chips?",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/implicaran-nvidia-mundo-controles-estadounidenses-exportacion-chips.html",
    "fuente": "Expansión",
@@ -405,15 +495,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/NFINBSNBKFERDBAGSBM742E66M.jpg?auth=232a5a4cba757224729ad1b86fd9d8f538de3ac47fbf85811fc6e41d594bda16"
-  },
-  {
-   "titulo": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica SGTO",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-santander-cierra-ccoo-fitc-1730-afectados-ere-filial-tecnologica-20261222163253.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T15:32:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222163253_120.jpg"
   },
   {
    "titulo": "La gestora de los exsocios españoles de Trilantic se estrena en defensa con la entrada en Aicox y un vehículo de 250 millones",
@@ -459,87 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979485663758.jpg"
-  },
-  {
-   "titulo": "La Diputación Permanente del Congreso convalida el decreto de ampliación de permisos sin el PP",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-diputacion-permanente-congreso-convalida-decreto-ampliacion-permisos-pp-20261222150915.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T14:09:15+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222150915_120.jpg"
-  },
-  {
-   "titulo": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
-   "enlace": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T14:06:42+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MFBOIAD47NGOVLG75BYVSCORFI.jpg?auth=43a75a69da7d6522b292057eadbc9db7c44c03141c8fbabe78224825ffccb85f"
-  },
-  {
-   "titulo": "CAF aspira a crecer más de un 49% en ventas de cara a 2030",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/caf-aspira-a-crecer-mas-de-un-49-en-ventas-de-cara-a-2030.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T13:57:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KVTXHQQAVBFN5MFH2BRD6HIIWA.JPG?auth=10d224c02513d78d4627f833cb5f0bf41878a03f83e5d578b8e79fb7f42fcdf1"
-  },
-  {
-   "titulo": "¿Será ‘Doomsday’ un éxito lo suficientemente grande como para salvar a los Vengadores?",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/sera-doomsday-exito-suficientemente-grande-salvar-vengadores.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T13:56:49+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979478047824.jpg"
-  },
-  {
-   "titulo": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
-   "enlace": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T13:15:06+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VEB7CNOPIBOO7C5PVRSTFVLU3I.jpg?auth=43509b2c65cb5d4e5890d6f274351b7463b232eab1e995c23acf7da24a1b69fc"
-  },
-  {
-   "titulo": "Huertas asciende al director financiero de Mapfre y le sitúa como su número dos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/huertas-asciende-al-director-financiero-de-mapfre-y-le-situa-como-su-numero-dos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T12:51:15+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/L542LMA7ANEI3JBLXDO4GNLWZ4.jpg?auth=2ca3b709860cbaff2b4420d257785b599db3a0b4efb04f23dfba7c0641e9decd"
-  },
-  {
-   "titulo": "El Supremo rebaja la indemnización de Santander a Orcel a 41,4 millones al no ver daño moral",
-   "enlace": "https://www.europapress.es/economia/legal-00345/noticia-supremo-rebaja-indemnizacion-santander-andrea-orcel-414-millones-no-ver-dano-moral-20261222134329.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T12:43:29+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222134329_120.jpg"
-  },
-  {
-   "titulo": "El Supremo rebaja a 41 millones la indemnización de Orcel por el fichaje frustrado por el Santander",
-   "enlace": "https://elpais.com/economia/2026-12-22/el-supremo-rebaja-a-41-millones-a-indemnizacion-de-orcel-por-el-fichaje-frustrado-por-el-santander.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T12:42:06+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/65Z5SCDBUX4ATWQ554TMXCNHA4.jpg?auth=d2ce954232a2a592eb91db98f8fd1f8d9037f6248c87de9099f05b3b5ff847ef"
-  },
-  {
-   "titulo": "Plus Ultra despide a toda la plantilla y deja un retén para preservar las licencias de vuelo y buscar una venta",
-   "enlace": "https://elpais.com/economia/2026-12-22/plus-ultra-despide-a-toda-la-plantilla-y-deja-un-reten-para-preservar-las-licencias-de-vuelo-y-buscar-una-venta.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T12:39:26+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7P4WHXPTM5FVNIKMPNJ3YBXL7M.JPG?auth=2e1c02e647d6537166865d1555a5b75758f0416551afecd51e3dcbf4bc736201"
   }
  ],
  "cambio": {
