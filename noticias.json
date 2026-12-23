@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-23T14:59:29+00:00",
+ "actualizado": "2026-12-23T15:55:24+00:00",
  "noticias": [
+  {
+   "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
+   "enlace": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T15:49:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KECC4276VVF5DO3ZXSJXNIXJLY.jpg?auth=b71b57f9b746a7a4c2cb247611f4f18021f6e99d861126c02a0e82e11886afee"
+  },
+  {
+   "titulo": "Las acciones donadas por Elon Musk y SpaceX a los niños estadounidenses podrían superar los 20.000 millones de dólares",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/acciones-donadas-elon-musk-spacex-ninos-estadounidenses-podrian-superar-20-000-millones-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T15:34:45+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980400787367.jpg"
+  },
+  {
+   "titulo": "El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T15:16:40+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980389828614.jpg"
+  },
+  {
+   "titulo": "Las fábricas con las que China construye un nuevo orden mundial",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/fabricas-china-construye-nuevo-orden-mundial.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T15:15:10+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980389039867.jpg"
+  },
+  {
+   "titulo": "El Banco Santander lanza una oferta de hasta 1.700 millones de euros para comprar el 10% de Santander Brasil que aún no tiene",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-banco-santander-lanza-una-oferta-de-hasta-1700-millones-de-euros-para-comprar-el-10-de-santander-brasil-que-aun-no-tiene.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T15:11:41+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
+  },
   {
    "titulo": "Horario de los supermercados el 24 de diciembre: a qué hora cierran Mercadona, Carrefour y Lidl en Nochebuena",
    "enlace": "https://www.europapress.es/economia/noticia-horario-supermercados-24-diciembre-hora-cierran-mercadona-carrefour-lidl-nochebuena-20261223153924.html",
@@ -495,51 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979678582344.jpg"
-  },
-  {
-   "titulo": "Aena licita 1.000 millones en obras para la ampliación de Barajas",
-   "enlace": "https://www.expansion.com/empresas/2026/12/22/aena-licita-1-000-millones-obras-ampliacion-barajas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T18:48:53+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979653230855.jpg"
-  },
-  {
-   "titulo": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T18:31:50+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972691142247.jpg"
-  },
-  {
-   "titulo": "FGC invertirá casi 2.000 millones de euros en cinco años",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/22/fgc-invertira-2-000-millones-euros-cinco-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T18:17:40+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979634583155.jpg"
-  },
-  {
-   "titulo": "Las exportaciones catalanas suben un 2% hasta octubre",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/22/exportaciones-catalanas-suben-2-octubre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T18:12:28+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977678556785.jpg"
-  },
-  {
-   "titulo": "El euro se encamina hacia su mayor caída anual en más de una década",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/euro-encamina-mayor-caida-anual-decada.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T17:38:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979610621420.jpg"
   }
  ],
  "cambio": {
