@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-23T17:52:48+00:00",
+ "actualizado": "2026-12-23T18:58:30+00:00",
  "noticias": [
+  {
+   "titulo": "Indra y Amper firman un pacto para desarrollar un sistema español contra aeronaves no tripuladas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/indra-y-amper-firman-un-pacto-para-desarrollar-un-sistema-espanol-contra-aeronaves-no-tripuladas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T18:03:06+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CW25RCFHKJA2HCNTHXFG4IWX3U.jpeg?auth=3090012dc126fe408a28ee935cce06dad56b31d82732d4d33f160690670852a0"
+  },
+  {
+   "titulo": "Su consumo compulsivo de contenidos es el arma secreta de las grandes tecnológicas para maximizar sus beneficios",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/consumo-compulsivo-contenidos-arma-secreta-grandes-tecnologicas-maximizar-beneficios.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T17:55:52+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980485418386.jpg"
+  },
   {
    "titulo": "Atrys refinancia 69 millones de euros en deuda y bonos",
    "enlace": "https://www.expansion.com/catalunya/2026/12/23/atrys-refinancia-69-millones-euros-deuda-bonos.html",
@@ -522,24 +540,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882083155.jpg"
-  },
-  {
-   "titulo": "CaixaBank evita la batalla por los depósitos más caros y apuesta por el ahorro no remunerado",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/23/caixabank-evita-batalla-depositos-caros-apuesta-ahorro-remunerado.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:09:52+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979881721020.jpg"
-  },
-  {
-   "titulo": "La regulación de EEUU amenaza en Bolsa a los chips europeos",
-   "enlace": "https://www.expansion.com/mercados/2026/12/23/regulacion-eeuu-amenaza-bolsa-chips-europeos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:09:03+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979881361729.jpg"
   }
  ],
  "cambio": {
