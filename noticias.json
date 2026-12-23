@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-23T07:14:54+00:00",
+ "actualizado": "2026-12-23T08:20:37+00:00",
  "noticias": [
+  {
+   "titulo": "El PIB crece un 0,7% en el tercer trimestre apoyado por el consumo y en las exportaciones",
+   "enlace": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T08:02:38+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980129455935.jpg"
+  },
+  {
+   "titulo": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-inflacion-industrial-modera-196-noviembre-abaratamiento-refino-petroleo-20261223090031.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T08:00:31+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223090031_120.jpg"
+  },
+  {
+   "titulo": "El PIB creció un 0,7% en verano, una décima más de lo esperado, tras acelerarse el gasto público",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T08:00:21+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223090021_120_v2.jpg"
+  },
+  {
+   "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+   "enlace": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T08:00:09+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac"
+  },
   {
    "titulo": "La Navidad pasa factura antes de enero: cuánto gastamos realmente en diciembre",
    "enlace": "https://www.expansion.com/economia/2026/12/23/navidad-pasa-factura-enero-cuanto-gastamos-realmente-diciembre.html",
@@ -504,42 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/7P4WHXPTM5FVNIKMPNJ3YBXL7M.JPG?auth=2e1c02e647d6537166865d1555a5b75758f0416551afecd51e3dcbf4bc736201"
-  },
-  {
-   "titulo": "¿Comprar una vivienda o invertir el Gordo de Navidad en Bolsa? Esta fue la opción más rentable en los últimos 24 años",
-   "enlace": "https://www.europapress.es/economia/noticia-comprar-vivienda-invertir-gordo-navidad-bolsa-fue-opcion-mas-rentable-ultimos-24-anos-20261222132407.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T12:24:07+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222132407_120_v2.jpg"
-  },
-  {
-   "titulo": "Orange encarece un 129% sus conductos en Francia mientras pide congelar las tarifas en España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/orange-encarece-un-129-sus-conductos-en-francia-mientras-pide-congelar-las-tarifas-en-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T12:19:58+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/X5Q3HKRIQBBHZDQHSPO4IWTBZA.png?auth=9a7381b9acaea8cc742604e93931f9ec60f51182f5107591d9ba88931aaa6954"
-  },
-  {
-   "titulo": "Kintai cierra una financiación de 250 millones con el fondo británico Pollen Street Capital",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/22/kintai-cierra-financiacion-250-millones-fondo-britanico-pollen-street-capital.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T12:13:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979415821020.jpg"
-  },
-  {
-   "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
-   "enlace": "https://www.expansion.com/economia/2026/12/22/cayetana-alvarez-toledo-presidira-congreso-pedro-rollan-senado.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T11:54:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979404499047.jpg"
   }
  ],
  "cambio": {
