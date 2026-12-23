@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-23T10:54:06+00:00",
+ "actualizado": "2026-12-23T11:50:32+00:00",
  "noticias": [
+  {
+   "titulo": "BestPrice debuta en el BME Growth con una subida del 7,4% y prevé doblar ventas en 4 años",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/23/bestprice-debuta-bme-growth-subida-7-4-preve-doblar-ventas-4-anos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T11:28:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980252750079.jpg"
+  },
+  {
+   "titulo": "Estos son los horarios de los supermercados el 24 de diciembre (Nochebuena)",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/23/son-horarios-supermercados-24-diciembre-nochebuena.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T11:02:23+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/10/17942663175584.jpg"
+  },
+  {
+   "titulo": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
+   "enlace": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T10:59:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/4MDS2MZNNZDILCN4G4K6AGOYDY.jpg?auth=46e936b367f9c5939bcdc5367b1e5845f77762ccba6e066ff3c7d68690570c71"
+  },
+  {
+   "titulo": "Nervios ante el choque legislativo por los chips",
+   "enlace": "https://www.expansion.com/opinion/2026/12/23/nervios-choque-legislativo-chips.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T10:59:16+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980235468292.jpg"
+  },
+  {
+   "titulo": "El precio del Bitcoin hoy, 23 de diciembre: el Bitcoin desciende de los 48.000 dólares",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/23/precio-bitcoin-hoy-23-diciembre-bitcoin-desciende-48-000-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T10:53:31+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17966892479213.jpg"
+  },
   {
    "titulo": "Un récord exportador que empaña la energía",
    "enlace": "https://www.expansion.com/opinion/2026/12/23/record-exportador-empana-energia.html",
@@ -495,51 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/23/17954680133218.jpg"
-  },
-  {
-   "titulo": "Acciona logra un préstamo de 1.130 millones de euros",
-   "enlace": "https://www.expansion.com/empresas/2026/12/22/acciona-logra-prestamo-1-130-millones-euros.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T16:02:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/13/17945269417737.jpg"
-  },
-  {
-   "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
-   "enlace": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T15:35:47+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NFINBSNBKFERDBAGSBM742E66M.jpg?auth=232a5a4cba757224729ad1b86fd9d8f538de3ac47fbf85811fc6e41d594bda16"
-  },
-  {
-   "titulo": "La gestora de los exsocios españoles de Trilantic se estrena en defensa con la entrada en Aicox y un vehículo de 250 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/la-gestora-de-los-exsocios-espanoles-de-trilantic-se-estrena-en-defensa-con-la-entrada-en-aicox-y-un-vehiculo-de-250-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T15:00:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SO7N55OPU5GLNPAE7QRZUD6DX4.jpg?auth=d7a409f4fae1411daa6dddf14d7a0084884cd2d2d5597295e838079bb7f32b5c"
-  },
-  {
-   "titulo": "El ERE en la filial tecnológica de Santander afectará a 1.730 empleados, el 26% de la plantilla",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/22/ere-filial-tecnologica-santander-afectara-1-730-empleados-26-plantilla.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T14:37:32+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979502484486.jpg"
-  },
-  {
-   "titulo": "El Santander pacta con los sindicatos el ERE para 1.730 empleados de sus filiales tecnológicas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-22/el-santander-pacta-con-los-sindicatos-el-ere-para-1730-empleados-de-sus-filiales-tecnologicas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-22T14:20:39+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SJVLMA5VCZN3TID6I5FMUTAU24.jpg?auth=59cb418e7eced5d3aea73b068b81790a9f73f5eaee0eac058013c5e736c71c57"
   }
  ],
  "cambio": {
