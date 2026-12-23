@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-23T11:50:32+00:00",
+ "actualizado": "2026-12-23T13:05:27+00:00",
  "noticias": [
+  {
+   "titulo": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T12:34:45+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/J37IPN77YTLM5ION3IRGCYR2QU.jpg?auth=ff41406ad06dfc141a0a257145f8d6411ade8de07c1918ad09a8ff8265f49e6c"
+  },
+  {
+   "titulo": "El precio de la vivienda en Alemania baja por primera vez en dos años",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-vivienda-alemania-baja-primera-vez-dos-anos-20261223131620.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T12:16:20+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223131620_120.jpg"
+  },
+  {
+   "titulo": "Comercios y supermercados pierden 938 millones por hurtos en Navidad",
+   "enlace": "https://www.europapress.es/economia/noticia-comercios-supermercados-pierden-938-millones-hurtos-navidad-20261223130033.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T12:00:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223130033_120.jpg"
+  },
+  {
+   "titulo": "La AIReF prevé que la deuda pública baje al 95,4% del PIB en 2031, aunque a un ritmo cada vez menor",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-airef-preve-deuda-publica-baje-954-pib-2031-ritmo-cada-vez-menor-20261223124322.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T11:43:22+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223124322_120.jpg"
+  },
   {
    "titulo": "BestPrice debuta en el BME Growth con una subida del 7,4% y prevé doblar ventas en 4 años",
    "enlace": "https://www.expansion.com/catalunya/2026/12/23/bestprice-debuta-bme-growth-subida-7-4-preve-doblar-ventas-4-anos.html",
@@ -9,6 +45,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980252750079.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 mantiene su 'rally' prenavideño en la media sesión y busca recuperar los 19.500 puntos",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-mantiene-rally-prenavideno-media-sesion-busca-recuperar-19500-puntos-20261223122220.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T11:22:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223122220_120.jpg"
   },
   {
    "titulo": "Estos son los horarios de los supermercados el 24 de diciembre (Nochebuena)",
@@ -56,15 +101,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980229261735.jpg"
   },
   {
-   "titulo": "El 3,2% de los trabajadores secundó la huelga general del 11N, un total de 619.000",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-32-trabajadores-secundo-huelga-general-11n-total-619000-20261223105747.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T09:57:47+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223105747_120.jpg"
-  },
-  {
    "titulo": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
    "enlace": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
    "fuente": "Expansión",
@@ -72,15 +108,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980196019691.jpg"
-  },
-  {
-   "titulo": "Qué supermercados venden los mejores roscones de Reyes y cuánto se encarecen este año",
-   "enlace": "https://www.europapress.es/economia/noticia-supermercados-venden-mejores-roscones-reyes-cuanto-encarecen-ano-20261223104046.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T09:40:46+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223104046_120.jpg"
   },
   {
    "titulo": "Las 9 medidas que INCIBE recomienda a las empresas ante la ola de ciberataques: \"Pueden suponer un ahorro y garantizar la reputación\"",
@@ -135,15 +162,6 @@
    "seccion": "Mercados",
    "subseccion": "Materias primas",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980147383716.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 abre con una subida del 0,7% y supera los 19.400 puntos, con el crudo a la baja",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-subida-07-supera-19400-puntos-crudo-baja-20261223091511.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T08:15:11+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223091511_120.jpg"
   },
   {
    "titulo": "S&P 'pone nota' por primera vez a Aena y le asigna una calificación de 'AA-' con perspectiva estable",
@@ -434,15 +452,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979699966329.jpg"
   },
   {
-   "titulo": "Las restricciones de Washington a los chips de IA golpean al sector en los mercados",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-restricciones-washington-chips-ia-golpean-sector-mercados-20261222205146.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T19:51:46+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261222205146_120.jpg"
-  },
-  {
    "titulo": "El Racc se refuerza en asistencia en carretera con la compra de Marthe",
    "enlace": "https://www.expansion.com/catalunya/2026/12/22/racc-refuerza-asistencia-carretera-compra-marthe.html",
    "fuente": "Expansión",
@@ -531,15 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979578624769.jpg"
-  },
-  {
-   "titulo": "¿Qué implicarán para Nvidia y el mundo los controles estadounidenses a la exportación de chips?",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/implicaran-nvidia-mundo-controles-estadounidenses-exportacion-chips.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-22T16:06:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/23/17954680133218.jpg"
   }
  ],
  "cambio": {
