@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-23T22:47:52+00:00",
+ "actualizado": "2026-12-23T23:45:22+00:00",
  "noticias": [
+  {
+   "titulo": "Las herederas de Gestamp y Antolin pilotarán dos imperios de 15.000 millones",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/24/herederas-gestamp-antolin-pilotaran-dos-imperios-15-000-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T23:21:11+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980680637187.jpg"
+  },
+  {
+   "titulo": "Indra capta programas de Defensa por 3.750 millones",
+   "enlace": "https://www.expansion.com/empresas/industria/2026/12/24/indra-capta-programas-defensa-3-750-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T23:20:48+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980680479540.jpg"
+  },
+  {
+   "titulo": "El mensaje navideño de la Corona",
+   "enlace": "https://www.expansion.com/opinion/2026/12/24/mensaje-navideno-corona.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T23:08:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980673262507.jpg"
+  },
+  {
+   "titulo": "EEUU y China acuerdan extender por otros seis meses su tregua comercial, hasta julio de 2027",
+   "enlace": "https://www.europapress.es/internacional/noticia-eeuu-china-acuerdan-extender-otros-seis-meses-tregua-comercial-julio-2027-20261223233431.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T22:34:31+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223233431_120.jpg"
+  },
   {
    "titulo": "EEUU y China acuerdan extender seis meses la tregua comercial",
    "enlace": "https://www.expansion.com/economia/2026/12/23/eeuu-china-acuerdan-extender-seis-meses-tregua-comercial.html",
@@ -180,15 +216,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
-  },
-  {
-   "titulo": "Horario de los supermercados el 24 de diciembre: a qué hora cierran Mercadona, Carrefour y Lidl en Nochebuena",
-   "enlace": "https://www.europapress.es/economia/noticia-horario-supermercados-24-diciembre-hora-cierran-mercadona-carrefour-lidl-nochebuena-20261223153924.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T14:39:24+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223153924_120.jpg"
   },
   {
    "titulo": "El Supremo multa a litigantes del cártel de camiones ante su inacción para llegar a acuerdos extrajudiciales",
@@ -513,33 +540,6 @@
    "seccion": "Bancos centrales",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962594238723.jpg"
-  },
-  {
-   "titulo": "Cómo jugar en Bolsa en 2027 ante el giro político de Europa a la derecha",
-   "enlace": "https://www.expansion.com/mercados/2026/12/23/jugar-bolsa-2027-giro-politico-europa-derecha.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:11:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882543996.jpg"
-  },
-  {
-   "titulo": "Iberdrola: el ‘blue chip’ español que más brilla en Europa",
-   "enlace": "https://www.expansion.com/mercados/2026/12/23/iberdrola-blue-chip-espanol-brilla-europa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:10:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/10/31/17934422271705.jpg"
-  },
-  {
-   "titulo": "Admara entra en hotelero con una compra en Granada",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/23/admara-entra-hotelero-compra-granada.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:10:31+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882237187.jpg"
   }
  ],
  "cambio": {
