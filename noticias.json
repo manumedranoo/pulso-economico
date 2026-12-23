@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:52:03+00:00",
+ "actualizado": "2026-12-23T20:50:05+00:00",
  "noticias": [
   {
    "titulo": "Indra y Amper firman un pacto para desarrollar un sistema español contra aeronaves no tripuladas",
@@ -117,6 +117,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/KECC4276VVF5DO3ZXSJXNIXJLY.jpg?auth=b71b57f9b746a7a4c2cb247611f4f18021f6e99d861126c02a0e82e11886afee"
+  },
+  {
+   "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
+   "enlace": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T15:37:35+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/J5X36KZH4ZETLCJLJIPVWI6WKM.JPG?auth=9e2892afc13334c9c0887748da90fb0925d0e25cad04234ee69f1a9a21bd9de3"
   },
   {
    "titulo": "Las acciones donadas por Elon Musk y SpaceX a los niños estadounidenses podrían superar los 20.000 millones de dólares",
@@ -531,15 +540,6 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882084486.jpg"
-  },
-  {
-   "titulo": "China consolida el 'sorpasso' a Alemania como primer proveedor de España y agrava el déficit comercial",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/china-consolida-sorpasso-alemania-primer-proveedor-espana-agrava-deficit-comercial.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:10:09+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979882083155.jpg"
   }
  ],
  "cambio": {
