@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-24T11:52:33+00:00",
+ "actualizado": "2026-12-24T13:04:37+00:00",
  "noticias": [
+  {
+   "titulo": "Cabify ingresa un 1,7% menos en España mientras negocia un ERE para hasta 130 empleados",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/cabify-ingresa-un-17-menos-en-espana-mientras-negocia-un-ere-para-hasta-130-empleados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T12:46:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GYN6QHZXEBGDXJHOMBEPSVCAU4.jpg?auth=dbfba67ff8742ad7bcc61eb0836666fd610cab72c690a3f07b9f908e85d53d86"
+  },
+  {
+   "titulo": "Santalucía negocia la compra de la aseguradora Medvida al fondo Elliott",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/santalucia-negocia-la-compra-de-la-aseguradora-medvida-al-fondo-elliott.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T12:33:39+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CG3CSPVKCZNTNBJFAM76UTQTZI.jpg?auth=b1b8bff4edfaa9a1b55e523939fe2205485afdfdd0246792f134e91ee1d79f66"
+  },
   {
    "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
    "enlace": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html",
@@ -522,24 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/TPMB22LLXZIXZH3F2ZRUZN3VGI.jpg?auth=609bd7d21f3e23f47b65afff6561f980a32a3f5b919ae13c3750d0099d679b40"
-  },
-  {
-   "titulo": "El 83% de las grandes empresas españolas detecta más ciberataques con IA, pero solo el 17% ha adaptado sus defensas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-83-de-las-grandes-empresas-espanolas-detecta-mas-ciberataques-con-ia-pero-solo-el-17-ha-adaptado-sus-defensas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T12:34:45+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/J37IPN77YTLM5ION3IRGCYR2QU.jpg?auth=ff41406ad06dfc141a0a257145f8d6411ade8de07c1918ad09a8ff8265f49e6c"
-  },
-  {
-   "titulo": "El precio de la vivienda en Alemania baja por primera vez en dos años",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-vivienda-alemania-baja-primera-vez-dos-anos-20261223131620.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T12:16:20+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223131620_120.jpg"
   }
  ],
  "cambio": {
