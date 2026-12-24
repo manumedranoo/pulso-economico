@@ -1,6 +1,87 @@
 {
- "actualizado": "2026-12-24T03:57:16+00:00",
+ "actualizado": "2026-12-24T04:59:29+00:00",
  "noticias": [
+  {
+   "titulo": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
+   "enlace": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:45:01+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Q6W5IP3X2RPR7IWCGI2WUITM2E.jpg?auth=98d9e7782b6af6e5c93c1ffd346a49e2d8a2aa7db3f4c8bf59f80eb528fdf177"
+  },
+  {
+   "titulo": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
+   "enlace": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
+  },
+  {
+   "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
+  },
+  {
+   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
+  },
+  {
+   "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:15:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/HEB66S7EPZG7DGPNDQ5JIHXQS4.jpg?auth=ccbaef6e3a74d97643fd441d5814deb536c15416a0f8e5f9b84a3058279ac323"
+  },
+  {
+   "titulo": "Reino Unido no deja de pasar factura a Telefónica",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:15:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/J3MPILKI7REVLBKTJUIRZCYPQI.png?auth=1604ca114a63635f9fbab19a2f3e512e516202f3fa02ee4ddf03cfa190cd13bb"
+  },
+  {
+   "titulo": "Elon Musk se arroga el dominio del espacio tras el retorno completo de su nuevo Starship con el respaldo del mercado",
+   "enlace": "https://elpais.com/economia/2026-12-24/elon-musk-se-arroga-el-dominio-del-espacio-tras-el-retorno-completo-de-su-nuevo-starship-con-el-respaldo-del-mercado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WFSZ626CZFOPLBX7UAUPC2LZ2A.jpg?auth=06618044c438d2781ed6a31f580ecb10292ef9d2297e3445a855189fb0f3c521"
+  },
+  {
+   "titulo": "Naturgy adapta su estructura financiera para una gran operación corporativa",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/naturgy-adapta-su-estructura-financiera-para-una-gran-operacion-corporativa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WYI3EACV7NA67AOC4G4DZP6USU.jpg?auth=640c0bdd803fa87a0c250f1ecfc9ad52c1a6c01e0155a5a46c0f47c5970c3a21"
+  },
+  {
+   "titulo": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:15:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5QWNCA6FWVHRDJEMJ3MABPWSHY.jpg?auth=7d44b08653eb082104a361b26209bb93fe6c0f27344554ea2922b42a8bfac936"
+  },
   {
    "titulo": "Pollard promete estabilidad y continuidad al frente de la ONU durante su mandato interino",
    "enlace": "https://www.expansion.com/economia/2026/12/24/pollard-promete-estabilidad-continuidad-frente-onu-durante-mandato-interino.html",
@@ -459,87 +540,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980176268292.jpg"
-  },
-  {
-   "titulo": "La justicia anula un contrato de multipropiedad firmado hace veinticuatro años",
-   "enlace": "https://elpais.com/economia/mis-derechos/2026-12-23/la-justicia-anula-un-contrato-de-multipropiedad-firmado-hace-veinticuatro-anos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T09:00:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/U4PKFVINMZEKTMTTBRWAWPOI6E.jpg?auth=55848a7c648acf85091479dc5a5dc84431b7fa34dbca5716fc9ed5979e00dc08"
-  },
-  {
-   "titulo": "Jensen Huang, CEO de Nvidia: “Vamos a construir una de las mayores empresas del mundo por ingresos”",
-   "enlace": "https://elpais.com/economia/2026-12-23/jensen-huang-ceo-de-nvidia-vamos-a-construir-una-de-las-mayores-empresas-del-mundo-por-ingresos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T08:53:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/PIU7OLINLNFMLN5XGGYGSNGI24.jpg?auth=63694f8a0bdddbd59f8d8b55b8eb64a6c4e1c0d90e4b32a6cd43feac8b16d701"
-  },
-  {
-   "titulo": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T08:32:32+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980147383716.jpg"
-  },
-  {
-   "titulo": "S&P 'pone nota' por primera vez a Aena y le asigna una calificación de 'AA-' con perspectiva estable",
-   "enlace": "https://www.europapress.es/economia/noticia-sp-pone-nota-primera-vez-aena-le-asigna-calificacion-aa-perspectiva-estable-20261223091203.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T08:12:03+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223091203_120.jpg"
-  },
-  {
-   "titulo": "El PIB crece un 0,7% en el tercer trimestre apoyado por el consumo y en las exportaciones",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/pib-crece-0-7-tercer-trimestre-apoyado-consumo-exportaciones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T08:02:38+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980129455935.jpg"
-  },
-  {
-   "titulo": "El PIB creció un 0,7% en verano, una décima más de lo esperado, tras acelerarse el gasto público",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T08:00:21+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223090021_120_v2.jpg"
-  },
-  {
-   "titulo": "La Navidad pasa factura antes de enero: cuánto gastamos realmente en diciembre",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/navidad-pasa-factura-enero-cuanto-gastamos-realmente-diciembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T07:02:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980093055935.jpg"
-  },
-  {
-   "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
-   "enlace": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/Z5MFBGE7WNG4TJMWERX5AXPUKE.jpg?auth=8558e2ec70f51f1ad7e16181df26f6cd87335ab994eff5b6f0729b8010d7cdb7"
-  },
-  {
-   "titulo": "La gestora española Miura toma el control del grupo de salud y nutrición animal Cerama",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/la-gestora-espanola-miura-toma-el-control-del-grupo-de-salud-y-nutricion-animal-cerama.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T04:30:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/HWJ4AL7NY5DEFNYDSFB5EU3BM4.jpg?auth=247fef73f2568121991924f6179e21a62dbb1b5264febdd869e9d7efb99ca3e2"
   }
  ],
  "cambio": {
