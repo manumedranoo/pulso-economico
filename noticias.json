@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-24T13:04:37+00:00",
+ "actualizado": "2026-12-24T14:06:39+00:00",
  "noticias": [
+  {
+   "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/24/endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T13:52:08+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981203124230.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 prolonga el 'rally navideño' y despide la semana por encima de 19.500 puntos",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-anota-subida-035-sesion-consolida-encima-19500-puntos-20261224143058.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-24T13:30:58+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261224143058_120.jpg"
+  },
   {
    "titulo": "Cabify ingresa un 1,7% menos en España mientras negocia un ERE para hasta 130 empleados",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-24/cabify-ingresa-un-17-menos-en-espana-mientras-negocia-un-ere-para-hasta-130-empleados.html",
@@ -18,15 +36,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/CG3CSPVKCZNTNBJFAM76UTQTZI.jpg?auth=b1b8bff4edfaa9a1b55e523939fe2205485afdfdd0246792f134e91ee1d79f66"
-  },
-  {
-   "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-24T11:33:42+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261224123342_120.jpg"
   },
   {
    "titulo": "Nissan se dispara en Bolsa casi un 13% por sus posibles alianzas con Honda y Toyota",
@@ -531,15 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980364997190.jpg"
-  },
-  {
-   "titulo": "El juez desestima la demanda de la SEPI para mejorar la calidad de la deuda con Tubos Reunidos",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-juez-desestima-la-demanda-de-la-sepi-para-mejorar-la-calidad-de-la-deuda-con-tubos-reunidos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T14:33:58+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TPMB22LLXZIXZH3F2ZRUZN3VGI.jpg?auth=609bd7d21f3e23f47b65afff6561f980a32a3f5b919ae13c3750d0099d679b40"
   }
  ],
  "cambio": {
