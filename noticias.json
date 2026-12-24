@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-24T05:56:44+00:00",
+ "actualizado": "2026-12-24T07:13:45+00:00",
  "noticias": [
+  {
+   "titulo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "fuente": "BCE",
+   "fecha": "2026-12-24T07:00:00+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Mercadona modifica el horario de sus supermercados en Nochebuena en toda España",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/24/mercadona-modifica-horario-supermercados-nochebuena-toda-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T06:26:21+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980935718114.jpg"
+  },
   {
    "titulo": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
    "enlace": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
@@ -27,15 +45,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
-  },
-  {
-   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
   },
   {
    "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
@@ -531,15 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac"
-  },
-  {
-   "titulo": "Ganadores y perdedores en el mercado bursátil de 2026",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/ganadores-perdedores-mercado-bursatil-2026.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T09:20:35+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980176268292.jpg"
   }
  ],
  "cambio": {
