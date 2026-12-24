@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-23T23:45:22+00:00",
+ "actualizado": "2026-12-24T01:09:35+00:00",
  "noticias": [
+  {
+   "titulo": "Pollard promete estabilidad y continuidad al frente de la ONU durante su mandato interino",
+   "enlace": "https://www.expansion.com/economia/2026/12/24/pollard-promete-estabilidad-continuidad-frente-onu-durante-mandato-interino.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T00:43:05+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980729712358.png"
+  },
+  {
+   "titulo": "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
+   "enlace": "https://www.expansion.com/mercados/2026/12/24/son-valores-espanoles-bolsa-baten-multinacionales-ibex.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T00:40:05+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727977487.jpg"
+  },
+  {
+   "titulo": "Pontegadea acelera su actividad con 4.500 millones en operaciones",
+   "enlace": "https://www.expansion.com/inmobiliario/2026/12/24/pontegadea-acelera-actividad-4-500-millones-operaciones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T00:39:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727692330.jpg"
+  },
+  {
+   "titulo": "Los bajistas dan un respiro a Enagás tras la gran caída del 7%",
+   "enlace": "https://www.expansion.com/mercados/2026/12/24/bajistas-dan-respiro-enagas-gran-caida-7.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T00:39:23+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978484616886.jpg"
+  },
+  {
+   "titulo": "Hachazo a los sueldos altos: más de 1.100 euros extra en cotizaciones para pagar pensiones",
+   "enlace": "https://www.expansion.com/economia/2026/12/24/hachazo-sueldos-altos-1-100-euros-extra-cotizaciones-pagar-pensiones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T00:39:16+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727454212.jpg"
+  },
+  {
+   "titulo": "La recaudación fiscal crece un 8,7% hasta noviembre y supera los 257.000 millones",
+   "enlace": "https://www.expansion.com/economia/2026/12/24/recaudacion-fiscal-crece-8-7-noviembre-supera-257-000-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T00:39:03+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727382221.png"
+  },
+  {
+   "titulo": "Comienza la legislatura con ideas de regeneración y bandos encontrados",
+   "enlace": "https://www.expansion.com/opinion/2026/12/24/comienza-legislatura-ideas-regeneracion-bandos-encontrados.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T00:38:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727230855.jpg"
+  },
+  {
+   "titulo": "Barcelona dispara la fiscalidad a cruceros y pisos turísticos",
+   "enlace": "https://www.expansion.com/economia/2026/12/24/barcelona-dispara-fiscalidad-cruceros-pisos-turisticos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-23T23:56:51+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980702032816.jpg"
+  },
   {
    "titulo": "Las herederas de Gestamp y Antolin pilotarán dos imperios de 15.000 millones",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/24/herederas-gestamp-antolin-pilotaran-dos-imperios-15-000-millones.html",
@@ -468,78 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/HWJ4AL7NY5DEFNYDSFB5EU3BM4.jpg?auth=247fef73f2568121991924f6179e21a62dbb1b5264febdd869e9d7efb99ca3e2"
-  },
-  {
-   "titulo": "El dueño de Primark quiere dejarla volar sola en Bolsa en un momento de incertidumbre para la compañía",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-23/el-dueno-de-primark-quiere-dejarla-volar-sola-en-bolsa-en-un-momento-de-incertidumbre-para-la-compania.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T04:30:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EMSJOECCTZFCRAAQK7G7TLJHWQ.jpg?auth=ce16c2f59d8c659389e3e1da2684d24a9cf859767a59a5d63e2a82aba0ee09dd"
-  },
-  {
-   "titulo": "Stoneweg y Mutua Madrileña estrenan su programa hotelero con el primer Moxy de Andalucía",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/stoneweg-y-mutua-madrilena-estrenan-su-programa-hotelero-con-el-primer-moxy-de-andalucia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5R4UIRMAFZDOLG2JDWXHZJHGRE.jpg?auth=1c88bf94c83a106563bb0f6499ef9d00bb10bea4d24cccc56ec8430fad4a8333"
-  },
-  {
-   "titulo": "Patricia Riberas: “En India hay unas oportunidades tremendas para la automoción”",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/patricia-riberas-en-india-hay-unas-oportunidades-tremendas-para-la-automocion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JMWBUBJVRJFLDJMNJNXNOR4ZYA.JPG?auth=83ef1729d0dc9f434b8fb107a125b8d4fe51a513269cbd63bd57a6351288a923"
-  },
-  {
-   "titulo": "Transición da el último paso para compensar a las centrales que den respaldo al sistema eléctrico",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/transicion-da-el-ultimo-paso-para-compensar-a-las-centrales-que-den-respaldo-al-sistema-electrico.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JIQ6264QN5BY7GF5MMEW3VDEFM.jpg?auth=f241f2f6e59b9c3eb42cc9f7b7d505dc17a6e1ef8b313ca3e610f5413040b068"
-  },
-  {
-   "titulo": "SpaceX logra recuperar ambas fases del cohete Starship por primera vez tras un vuelo de prueba",
-   "enlace": "https://www.europapress.es/internacional/noticia-spacex-logra-recuperar-ambas-fases-cohete-starship-primera-vez-vuelo-prueba-20261223042112.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T03:21:12+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223042112_120.jpg"
-  },
-  {
-   "titulo": "Arranca la XVI legislatura de la democracia con la constitución de las Cortes que presidirán Cayetana Álvarez de Toledo y Pedro Rollán",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/arranca-xvi-legislatura-democracia-constitucion-cortes-presidiran-cayetana-alvarez-toledo-pedro-rollan.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:21:07+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979888570451.jpg"
-  },
-  {
-   "titulo": "Las divisas latinoamericanas con mejores perspectivas para 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/23/divisas-latinoamericanas-mejores-perspectivas-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:17:48+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979886530855.jpg"
-  },
-  {
-   "titulo": "La IA puede alterar hasta 200 puntos básicos los tipos de interés en 2027",
-   "enlace": "https://www.expansion.com/mercados/2026/12/23/ia-alterar-200-puntos-basicos-tipos-interes-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T01:11:08+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962594238723.jpg"
   }
  ],
  "cambio": {
