@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-24T08:21:16+00:00",
+ "actualizado": "2026-12-24T09:56:59+00:00",
  "noticias": [
+  {
+   "titulo": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
+   "enlace": "https://www.expansion.com/economia/2026/12/24/seguridad-social-paga-ayuda-familia-gastos-entierro-asi-auxilio-defuncion-pedirlo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T08:31:45+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981010991407.jpg"
+  },
   {
    "titulo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
    "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
@@ -531,15 +540,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980184384486.jpg"
-  },
-  {
-   "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-   "enlace": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T09:30:18+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac"
   }
  ],
  "cambio": {
