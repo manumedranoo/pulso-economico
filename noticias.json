@@ -1,14 +1,23 @@
 {
- "actualizado": "2026-12-24T19:50:24+00:00",
+ "actualizado": "2026-12-24T20:49:20+00:00",
  "noticias": [
   {
-   "titulo": "El mensaje de Navidad del Rey Felipe VI, en directo",
+   "titulo": "Así ha sido el mensaje de Navidad del Rey Felipe VI",
    "enlace": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-24T19:40:46+00:00",
+   "fecha": "2026-12-24T20:34:34+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WTOI7U47TNCS7OYZJGS4ZZOD2A.jpeg?auth=cd53ee7fff6f140525764c0e57b14a54b9e9a729bf0b3119985a1e90bf14f84c"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OI5EDCEGZBA6DDEBFNIH3UQ5SE.jpg?auth=7630d9d46af1ad280cae053b633e9434ed3a27275d0e4e380407e2eb29992e22"
+  },
+  {
+   "titulo": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
+   "enlace": "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T20:11:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981431026071.png"
   },
   {
    "titulo": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
@@ -198,6 +207,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
+  },
+  {
+   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
   },
   {
    "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
@@ -522,24 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980389039867.jpg"
-  },
-  {
-   "titulo": "El Banco Santander lanza una oferta de hasta 1.700 millones de euros para comprar el 10% de Santander Brasil que aún no tiene",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-banco-santander-lanza-una-oferta-de-hasta-1700-millones-de-euros-para-comprar-el-10-de-santander-brasil-que-aun-no-tiene.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T15:11:41+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
-  },
-  {
-   "titulo": "El Supremo multa a litigantes del cártel de camiones ante su inacción para llegar a acuerdos extrajudiciales",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-supremo-multa-a-litigantes-del-cartel-de-camiones-ante-su-inaccion-para-llegar-a-acuerdos-extrajudiciales.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T14:36:37+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WFBPIL4EHZOUNEPCEZH4CLJLUY.jpg?auth=cae768caa7cbda4ab343aead5788fceb83fb7e4a8911e01b96a98b5cf0bc8446"
   }
  ],
  "cambio": {
