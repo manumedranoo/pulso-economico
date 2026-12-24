@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-24T18:55:15+00:00",
+ "actualizado": "2026-12-24T19:50:24+00:00",
  "noticias": [
   {
-   "titulo": "El mensaje de Navidad del rey Felipe VI",
+   "titulo": "El mensaje de Navidad del Rey Felipe VI, en directo",
    "enlace": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html",
    "fuente": "Cinco Días",
-   "fecha": "2026-12-24T18:48:49+00:00",
+   "fecha": "2026-12-24T19:40:46+00:00",
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WTOI7U47TNCS7OYZJGS4ZZOD2A.jpeg?auth=cd53ee7fff6f140525764c0e57b14a54b9e9a729bf0b3119985a1e90bf14f84c"
@@ -207,15 +207,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
-  },
-  {
-   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
   },
   {
    "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
@@ -540,6 +531,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
+  },
+  {
+   "titulo": "El Supremo multa a litigantes del cártel de camiones ante su inacción para llegar a acuerdos extrajudiciales",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-supremo-multa-a-litigantes-del-cartel-de-camiones-ante-su-inaccion-para-llegar-a-acuerdos-extrajudiciales.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T14:36:37+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WFBPIL4EHZOUNEPCEZH4CLJLUY.jpg?auth=cae768caa7cbda4ab343aead5788fceb83fb7e4a8911e01b96a98b5cf0bc8446"
   }
  ],
  "cambio": {
