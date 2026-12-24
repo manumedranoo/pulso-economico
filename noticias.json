@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-24T10:57:42+00:00",
+ "actualizado": "2026-12-24T11:52:33+00:00",
  "noticias": [
+  {
+   "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-24T11:33:42+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261224123342_120.jpg"
+  },
+  {
+   "titulo": "Nissan se dispara en Bolsa casi un 13% por sus posibles alianzas con Honda y Toyota",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/nissan-se-dispara-en-bolsa-casi-un-13-por-sus-posibles-alianzas-con-honda-y-toyota.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T11:08:51+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VGHNFHZK6ROBTGLF3Y33KJ6MHY.jpg?auth=4eef7b8eae86bd22947bf94e9d973c42826aabad89d2ebfd36e9dfccfc8d09f6"
+  },
+  {
+   "titulo": "El BOE activa los últimos decretos de protección social",
+   "enlace": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T11:02:59+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TICKNIMF2BNVXAGLTP7C4TDQI4.jpg?auth=5481ae8a601487f62457813d9e7f788e92f4d80ec34c62624f9d897e2044b7ff"
+  },
+  {
+   "titulo": "El BOE publica los reales decretos para subir las pensiones y prorrogar el impuesto a la banca",
+   "enlace": "https://www.expansion.com/economia/2026/12/24/boe-publica-reales-decretos-subir-pensiones-prorrogar-impuesto-banca.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-24T10:59:37+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981099641573.jpg"
+  },
   {
    "titulo": "Endesa se suma a la lista de empresas ciberatacadas este diciembre",
    "enlace": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
@@ -110,15 +146,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
   },
   {
-   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
-  },
-  {
    "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
    "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
    "fuente": "Cinco Días",
@@ -126,6 +153,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
+  },
+  {
+   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
   },
   {
    "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
@@ -335,15 +371,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/QLU3Z5EN4BLZVDX3KWSN66WHJQ.jpg?auth=2e0e8f49df620ad3d1dd6454081ee2c6af9b21d4d45718631a4f9ca213265e77"
   },
   {
-   "titulo": "El Ibex 35 choca contra los 19.500 puntos, pero mantiene su 'rally' prenavideño (+0,85%)",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ibex-35-choca-contra-19500-puntos-mantiene-rally-prenavideno-085-20261223180859.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T17:08:59+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223180859_120.jpg"
-  },
-  {
    "titulo": "Oesía adquiere SOC-E, proveedor tecnológico de redes de comunicación para Defensa",
    "enlace": "https://www.expansion.com/empresas/2026/12/23/oesia-adquiere-soc-e-proveedor-tecnologico-redes-comunicacion-defensa.html",
    "fuente": "Expansión",
@@ -513,33 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261223131620_120.jpg"
-  },
-  {
-   "titulo": "BestPrice debuta en el BME Growth con una subida del 7,4% y prevé doblar ventas en 4 años",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/23/bestprice-debuta-bme-growth-subida-7-4-preve-doblar-ventas-4-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T11:28:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980252750079.jpg"
-  },
-  {
-   "titulo": "Estos son los horarios de los supermercados el 24 de diciembre (Nochebuena)",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/23/son-horarios-supermercados-24-diciembre-nochebuena.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T11:02:23+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/10/17942663175584.jpg"
-  },
-  {
-   "titulo": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
-   "enlace": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T10:59:17+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4MDS2MZNNZDILCN4G4K6AGOYDY.jpg?auth=46e936b367f9c5939bcdc5367b1e5845f77762ccba6e066ff3c7d68690570c71"
   }
  ],
  "cambio": {
