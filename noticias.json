@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-24T17:49:18+00:00",
+ "actualizado": "2026-12-24T18:55:15+00:00",
  "noticias": [
+  {
+   "titulo": "El mensaje de Navidad del rey Felipe VI",
+   "enlace": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T18:48:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WTOI7U47TNCS7OYZJGS4ZZOD2A.jpeg?auth=cd53ee7fff6f140525764c0e57b14a54b9e9a729bf0b3119985a1e90bf14f84c"
+  },
   {
    "titulo": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
    "enlace": "https://www.europapress.es/economia/noticia-paises-bajos-prohibe-meta-vender-gafas-inteligentes-pais-20261224162120.html",
@@ -191,15 +200,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
   },
   {
-   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
-  },
-  {
    "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
    "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
    "fuente": "Cinco Días",
@@ -207,6 +207,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
+  },
+  {
+   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
   },
   {
    "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
@@ -531,15 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
-  },
-  {
-   "titulo": "El Supremo multa a litigantes del cártel de camiones ante su inacción para llegar a acuerdos extrajudiciales",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-supremo-multa-a-litigantes-del-cartel-de-camiones-ante-su-inaccion-para-llegar-a-acuerdos-extrajudiciales.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T14:36:37+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WFBPIL4EHZOUNEPCEZH4CLJLUY.jpg?auth=cae768caa7cbda4ab343aead5788fceb83fb7e4a8911e01b96a98b5cf0bc8446"
   }
  ],
  "cambio": {
