@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T22:50:20+00:00",
+ "actualizado": "2026-12-24T23:45:20+00:00",
  "noticias": [
   {
    "titulo": "Así ha sido el mensaje de Navidad del Rey Felipe VI",
@@ -207,6 +207,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
+  },
+  {
+   "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
   },
   {
    "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
@@ -531,15 +540,6 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980389039867.jpg"
-  },
-  {
-   "titulo": "El Banco Santander lanza una oferta de hasta 1.700 millones de euros para comprar el 10% de Santander Brasil que aún no tiene",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-banco-santander-lanza-una-oferta-de-hasta-1700-millones-de-euros-para-comprar-el-10-de-santander-brasil-que-aun-no-tiene.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T15:11:41+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
   }
  ],
  "cambio": {
