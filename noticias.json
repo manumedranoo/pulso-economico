@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T07:13:45+00:00",
+ "actualizado": "2026-12-24T08:21:16+00:00",
  "noticias": [
   {
    "titulo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -38,13 +38,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
   },
   {
-   "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
+   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-24T04:30:00+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
   },
   {
    "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
@@ -65,15 +65,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/J3MPILKI7REVLBKTJUIRZCYPQI.png?auth=1604ca114a63635f9fbab19a2f3e512e516202f3fa02ee4ddf03cfa190cd13bb"
   },
   {
-   "titulo": "Elon Musk se arroga el dominio del espacio tras el retorno completo de su nuevo Starship con el respaldo del mercado",
-   "enlace": "https://elpais.com/economia/2026-12-24/elon-musk-se-arroga-el-dominio-del-espacio-tras-el-retorno-completo-de-su-nuevo-starship-con-el-respaldo-del-mercado.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WFSZ626CZFOPLBX7UAUPC2LZ2A.jpg?auth=06618044c438d2781ed6a31f580ecb10292ef9d2297e3445a855189fb0f3c521"
-  },
-  {
    "titulo": "Naturgy adapta su estructura financiera para una gran operación corporativa",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-24/naturgy-adapta-su-estructura-financiera-para-una-gran-operacion-corporativa.html",
    "fuente": "Cinco Días",
@@ -81,6 +72,15 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WYI3EACV7NA67AOC4G4DZP6USU.jpg?auth=640c0bdd803fa87a0c250f1ecfc9ad52c1a6c01e0155a5a46c0f47c5970c3a21"
+  },
+  {
+   "titulo": "Elon Musk se arroga el dominio del espacio tras el retorno completo de su nuevo Starship con el respaldo del mercado",
+   "enlace": "https://elpais.com/economia/2026-12-24/elon-musk-se-arroga-el-dominio-del-espacio-tras-el-retorno-completo-de-su-nuevo-starship-con-el-respaldo-del-mercado.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/U6WEMWOJVBFCRG7MQQMAABLQKU.JPG?auth=6416c23c73d658857c3dd0ba3b7e8c948dba0bc8e4715196c9725e63f017bc3e"
   },
   {
    "titulo": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
@@ -215,7 +215,7 @@
    "fecha": "2026-12-23T21:22:24+00:00",
    "seccion": "Internacional",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LXWR4VR4TNMHDMXEXFCUHN7EZQ.jpg?auth=9c4cbf138d926b11b82f7fd0f8b1e8d47b88f15f77d0bf5274e322c42370a96e"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3S2UBJMTLBE2NDK6KOVLX7DKUY.jpg?auth=03a11b415da759dc58c6f3f005730eec6f76f1d89f886eea891511235908db69"
   },
   {
    "titulo": "Indra y Amper firman un pacto para desarrollar un sistema español contra aeronaves no tripuladas",
