@@ -1,17 +1,8 @@
 {
- "actualizado": "2026-12-25T15:50:31+00:00",
+ "actualizado": "2026-12-25T16:49:54+00:00",
  "noticias": [
   {
-   "titulo": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-ccoo-celebra-amplio-seguimiento-primera-jornada-huelga-riders-20261225140801.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-25T13:08:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261225140801_120.jpg"
-  },
-  {
-   "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+   "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
    "enlace": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-25T11:05:43+00:00",
@@ -540,6 +531,15 @@
    "seccion": "Mercados",
    "subseccion": "Renta fija",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980470038397.jpg"
+  },
+  {
+   "titulo": "Volotea prorroga tres meses su preconcurso tras pactar con la SEPI, Santander y CaixaBank",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/volotea-prorroga-tres-meses-su-preconcurso-tras-pactar-con-la-sepi-santander-y-caixabank.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-23T17:28:04+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QLU3Z5EN4BLZVDX3KWSN66WHJQ.jpg?auth=2e0e8f49df620ad3d1dd6454081ee2c6af9b21d4d45718631a4f9ca213265e77"
   }
  ],
  "cambio": {
