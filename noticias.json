@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T20:45:01+00:00",
+ "actualizado": "2026-12-25T21:43:42+00:00",
  "noticias": [
   {
    "titulo": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
@@ -335,15 +335,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
   },
   {
-   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
-  },
-  {
    "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
    "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
    "fuente": "Cinco Días",
@@ -351,6 +342,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
+  },
+  {
+   "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
   },
   {
    "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
@@ -495,24 +495,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980673262507.jpg"
-  },
-  {
-   "titulo": "EEUU y China acuerdan extender seis meses la tregua comercial",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/eeuu-china-acuerdan-extender-seis-meses-tregua-comercial.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T21:27:01+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980612051083.jpg"
-  },
-  {
-   "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
-   "enlace": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T21:22:24+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3S2UBJMTLBE2NDK6KOVLX7DKUY.jpg?auth=03a11b415da759dc58c6f3f005730eec6f76f1d89f886eea891511235908db69"
   }
  ],
  "cambio": {
