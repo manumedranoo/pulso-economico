@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-25T22:45:18+00:00",
+ "actualizado": "2026-12-25T23:40:50+00:00",
  "noticias": [
+  {
+   "titulo": "Silbon busca duplicar tamaño y ganar rentabilidad junto a Tendam",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/26/silbon-busca-duplicar-tamano-ganar-rentabilidad-tendam.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:26:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982411583716.jpg"
+  },
+  {
+   "titulo": "Defensa rastrea el mercado para fabricar los drones del futuro",
+   "enlace": "https://www.expansion.com/empresas/industria/2026/12/26/defensa-rastrea-mercado-fabricar-drones-futuro.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:17:04+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982406134805.jpg"
+  },
+  {
+   "titulo": "Vivienda 2027: Bajará el ritmo por el freno del crédito y la incertidumbre regulatoria",
+   "enlace": "https://www.expansion.com/economia/2026/12/26/vivienda-2027-bajara-ritmo-freno-credito-incertidumbre-regulatoria.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:15:25+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982405137024.jpg"
+  },
+  {
+   "titulo": "Aggity compra el operador que controla el puerto de Barcelona",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/26/aggity-compra-operador-controla-puerto-barcelona.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:08:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982400885057.jpg"
+  },
+  {
+   "titulo": "Grant Thornton factura 8.805 millones, un 11% más",
+   "enlace": "https://www.expansion.com/empresas/2026/12/26/grant-thornton-factura-8-805-millones-11.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:07:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982400254212.jpg"
+  },
+  {
+   "titulo": "El mercado hipotecario encara un 2027 de mucha incertidumbre",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/26/mercado-hipotecario-encara-2027-incertidumbre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:06:26+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982399726071.jpg"
+  },
+  {
+   "titulo": "La banca renuncia al mandato de competitividad del BCE",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/26/banca-renuncia-mandato-competitividad-bce.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:04:24+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949121853110.jpg"
+  },
+  {
+   "titulo": "La Bolsa de Londres pierde 166 valores desde 2023",
+   "enlace": "https://www.expansion.com/mercados/2026/12/26/bolsa-londres-pierde-166-valores-2023.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:02:22+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982397397190.jpg"
+  },
+  {
+   "titulo": "Eric Sánchez, CEO de Reental: \"Cualquier activo financiero va a estar tokenizado en tres años\"",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/26/eric-sanchez-ceo-reental-activo-financiero-tokenizado-tres-anos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:01:26+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982396724769.jpg"
+  },
+  {
+   "titulo": "Luz al final del chip",
+   "enlace": "https://www.expansion.com/mercados/2026/12/26/luz-final-chip.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:01:25+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982396746573.jpg"
+  },
   {
    "titulo": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
    "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-ccoo-celebra-amplio-seguimiento-primera-jornada-huelga-riders-20261225140801.html",
@@ -335,15 +425,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
   },
   {
-   "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
-  },
-  {
    "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
    "enlace": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
    "fuente": "Cinco Días",
@@ -351,6 +432,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/SC5DUB4SIVDWHNKY7TCETI4OX4.jpg?auth=c1d5165ff9e52714415ad441ff534157ad12dc9b02d858bd6875a7c517401353"
+  },
+  {
+   "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
   },
   {
    "titulo": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
@@ -450,51 +540,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727382221.png"
-  },
-  {
-   "titulo": "Comienza la legislatura con ideas de regeneración y bandos encontrados",
-   "enlace": "https://www.expansion.com/opinion/2026/12/24/comienza-legislatura-ideas-regeneracion-bandos-encontrados.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T00:38:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727230855.jpg"
-  },
-  {
-   "titulo": "Barcelona dispara la fiscalidad a cruceros y pisos turísticos",
-   "enlace": "https://www.expansion.com/economia/2026/12/24/barcelona-dispara-fiscalidad-cruceros-pisos-turisticos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T23:56:51+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980702032816.jpg"
-  },
-  {
-   "titulo": "Las herederas de Gestamp y Antolin pilotarán dos imperios de 15.000 millones",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/24/herederas-gestamp-antolin-pilotaran-dos-imperios-15-000-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T23:21:11+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980680637187.jpg"
-  },
-  {
-   "titulo": "Indra capta programas de Defensa por 3.750 millones",
-   "enlace": "https://www.expansion.com/empresas/industria/2026/12/24/indra-capta-programas-defensa-3-750-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T23:20:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980680479540.jpg"
-  },
-  {
-   "titulo": "El mensaje navideño de la Corona",
-   "enlace": "https://www.expansion.com/opinion/2026/12/24/mensaje-navideno-corona.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T23:08:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980673262507.jpg"
   }
  ],
  "cambio": {
