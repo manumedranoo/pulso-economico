@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-25T19:48:07+00:00",
+ "actualizado": "2026-12-25T20:45:01+00:00",
  "noticias": [
+  {
+   "titulo": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-ccoo-celebra-amplio-seguimiento-primera-jornada-huelga-riders-20261225140801.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-25T13:08:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261225140801_120.jpg"
+  },
   {
    "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
    "enlace": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
@@ -143,7 +152,7 @@
    "fecha": "2026-12-24T15:21:20+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261224162120_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Sam Altman, CEO de OpenAI, pide a Washington crear una agencia que vele por la seguridad de la IA",
@@ -152,7 +161,7 @@
    "fecha": "2026-12-24T14:11:20+00:00",
    "seccion": "Internacional",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261224151120_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
@@ -170,7 +179,7 @@
    "fecha": "2026-12-24T13:30:58+00:00",
    "seccion": "Mercados",
    "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261224143058_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Cabify ingresa un 1,7% menos en España mientras negocia un ERE para hasta 130 empleados",
