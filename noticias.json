@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-25T03:58:22+00:00",
+ "actualizado": "2026-12-25T05:01:46+00:00",
  "noticias": [
+  {
+   "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+   "enlace": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-25T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/CCCASI5MHVBW5GLUQAACK6E6TQ.jpg?auth=c9f891604e848b4148f96c61820a9aa67ab8360d104c51606182bc1ac8661936"
+  },
+  {
+   "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-25T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G3Q3W5NTCFLU3HJA2Z6ALQO7SU.jpg?auth=0f400a6624477e058d58c06fbe5cd12dca342b2539385423219547ad44264382"
+  },
+  {
+   "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-25T04:45:01+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/25RIHUC525ET7HDB2F2LTAWBLM.png?auth=3830008437733e5c682a8e81a561d8f9053112a7764cc8c6b1431229be125460"
+  },
+  {
+   "titulo": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-25T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BTDRRZ6MFZAAHM6CIENTX26RBM.jpg?auth=b65b690709fcccb4ae909e8152de56507e9dc3e5568ee4ef07699636e0948fee"
+  },
+  {
+   "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
+   "enlace": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-25T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/VBJRUDUUNBE7NIEHHUJIJDBOGQ.jpg?auth=71c6ca957e0a1513beecd74999a8cb29be50d2ecd88471bf340cb725c393b55d"
+  },
   {
    "titulo": "Así ha sido el mensaje de Navidad del Rey Felipe VI",
    "enlace": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html",
@@ -207,6 +252,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
+  },
+  {
+   "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-24T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UG3NA3H3DFCCNHZYQGS3FJHFUM.jpeg?auth=ac9341a234a3ff89c2c9602b6f734afc1ff8dc98bb928d6ba1096af97b1c95c4"
   },
   {
    "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
@@ -486,60 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980416695763.jpg"
-  },
-  {
-   "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-   "enlace": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T15:49:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KECC4276VVF5DO3ZXSJXNIXJLY.jpg?auth=b71b57f9b746a7a4c2cb247611f4f18021f6e99d861126c02a0e82e11886afee"
-  },
-  {
-   "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
-   "enlace": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T15:37:35+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/J5X36KZH4ZETLCJLJIPVWI6WKM.JPG?auth=9e2892afc13334c9c0887748da90fb0925d0e25cad04234ee69f1a9a21bd9de3"
-  },
-  {
-   "titulo": "Las acciones donadas por Elon Musk y SpaceX a los niños estadounidenses podrían superar los 20.000 millones de dólares",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/acciones-donadas-elon-musk-spacex-ninos-estadounidenses-podrian-superar-20-000-millones-dolares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T15:34:45+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980400787367.jpg"
-  },
-  {
-   "titulo": "El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T15:16:40+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980389828614.jpg"
-  },
-  {
-   "titulo": "Las fábricas con las que China construye un nuevo orden mundial",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/fabricas-china-construye-nuevo-orden-mundial.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T15:15:10+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980389039867.jpg"
-  },
-  {
-   "titulo": "El Banco Santander lanza una oferta de hasta 1.700 millones de euros para comprar el 10% de Santander Brasil que aún no tiene",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/el-banco-santander-lanza-una-oferta-de-hasta-1700-millones-de-euros-para-comprar-el-10-de-santander-brasil-que-aun-no-tiene.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T15:11:41+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BQ353I5I7RHO7PW7FNKDYQ4JH4.jpg?auth=eb87dacee8137b6164dafb8365d32268bb7215f8fd51e95838d849606d028401"
   }
  ],
  "cambio": {
