@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-25T08:19:17+00:00",
+ "actualizado": "2026-12-25T09:53:47+00:00",
  "noticias": [
+  {
+   "titulo": "El negocio de las tarjetas regalo en Navidad o por qué a las tiendas les interesa vender saldo",
+   "enlace": "https://www.expansion.com/economia/2026/12/25/negocio-tarjetas-regalo-navidad-tiendas-les-interesa-vender-saldo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T09:37:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981914341481.jpg"
+  },
+  {
+   "titulo": "Grupo El Portal: cestas mañas hacia la tercera generación",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/25/grupo-portal-cestas-manas-tercera-generacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T09:16:36+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981901887367.jpg"
+  },
+  {
+   "titulo": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
+   "enlace": "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T08:31:32+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981874741376.png"
+  },
   {
    "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
    "enlace": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
@@ -513,33 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980442921020.jpg"
-  },
-  {
-   "titulo": "Álvarez de Toledo arranca sus reformas \"vigorosas\" en el Congreso y plantea reducir a la mitad la asignación económica a los grupos",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T16:11:02+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980422430889.jpg"
-  },
-  {
-   "titulo": "Banca March compra a Colonial SFL el edificio sede de Vocento en Madrid",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-23/banca-march-compra-a-colonial-sfl-el-edificio-sede-de-vocento-en-madrid.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-23T16:06:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JOKSI2PFVZDMVGQQHC2TC37QLA.jpg?auth=dd60f2f6222184e3ce9aadc4f613d16daaf3e7d8f96c9e95c11cd3e893715a07"
-  },
-  {
-   "titulo": "Indra y Amper se alían para desarrollar el sistema contra drones de Defensa",
-   "enlace": "https://www.expansion.com/empresas/industria/2026/12/23/indra-amper-alian-desarrollar-sistema-drones-defensa.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T16:01:12+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980416695763.jpg"
   }
  ],
  "cambio": {
