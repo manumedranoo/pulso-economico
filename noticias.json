@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-26T05:48:27+00:00",
+ "actualizado": "2026-12-26T07:03:36+00:00",
  "noticias": [
+  {
+   "titulo": "Los regalos que nadie quiere",
+   "enlace": "https://www.expansion.com/economia/2026/12/26/regalos-nadie-quiere.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-26T06:15:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982657184073.jpg"
+  },
   {
    "titulo": "Gobiernos ultras, recesión económica",
    "enlace": "https://elpais.com/economia/2026-12-26/gobiernos-ultras-recesion-economica.html",
@@ -450,24 +459,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981010991407.jpg"
-  },
-  {
-   "titulo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-   "fuente": "BCE",
-   "fecha": "2026-12-24T07:00:00+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Mercadona modifica el horario de sus supermercados en Nochebuena en toda España",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/24/mercadona-modifica-horario-supermercados-nochebuena-toda-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T06:26:21+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980935718114.jpg"
   }
  ],
  "cambio": {
