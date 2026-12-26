@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:44:50+00:00",
+ "actualizado": "2026-12-26T10:41:38+00:00",
  "noticias": [
   {
    "titulo": "Los regalos que nadie quiere",
@@ -215,7 +215,7 @@
    "fecha": "2026-12-25T09:18:46+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261225101846_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Grupo El Portal: cestas mañas hacia la tercera generación",
@@ -387,69 +387,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981099641573.jpg"
-  },
-  {
-   "titulo": "Endesa se suma a la lista de empresas ciberatacadas este diciembre",
-   "enlace": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T10:37:50+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GSJG2IAXIVB4FPGM5SZYJY727U.jpg?auth=26ed4f3f3e3c6edaf20eb8b124851da62ed02180327b9fb5f5249fc14ce0602c"
-  },
-  {
-   "titulo": "El consejo de Imperial Brands, dispuesto a recomendar la última oferta de Altria y Japan Tobacco",
-   "enlace": "https://www.expansion.com/mercados/2026/12/24/consejo-imperial-brands-dispuesto-recomendar-ultima-oferta-altria-japan-tobacco.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T10:24:45+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/30/17960620641988.jpg"
-  },
-  {
-   "titulo": "El precio de la gasolina y del diésel siguen su tendencia a la baja en plena temporada de fiestas",
-   "enlace": "https://elpais.com/economia/2026-12-24/el-precio-de-la-gasolina-y-del-diesel-siguen-su-tendencia-a-la-baja-en-plena-temporada-de-fiestas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T10:09:40+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IRXYAPTPVJI7BB7ZSKAZH7CIUU.jpg?auth=b788ae1ea0d9cad0158870b5fde7505277752fd1aa35846c859624cc172c6d2f"
-  },
-  {
-   "titulo": "El BOE publica la convalidación del decreto ley para ampliar el permiso por fallecimiento",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-convalidacion-decreto-ley-ampliar-permiso-fallecimiento-20261224110754.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-24T10:07:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La dueña de la española Altadis abre la puerta a la opa de 36.000 millones de Altria y Japan Tobacco",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/la-duena-de-la-espanola-altadis-abre-la-puerta-a-la-opa-de-36000-millones-de-altria-y-japan-tobacco.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T10:02:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/INLHRQCH35NW7A6P26EG7UEYKU.jpg?auth=f51edb5fbffadc233df06abffbb1bb57701babf3ba6232b9f3530a3da20d9a43"
-  },
-  {
-   "titulo": "El BOE publica la convalidación del decreto que extiende las bonificaciones al transporte para 2027",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-boe-publica-convalidacion-decreto-extiende-bonificaciones-transporte-2027-20261224110141.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-24T10:01:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "El BOE publica la convalidación del decreto ley para la subida de las pensiones",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-convalidacion-decreto-ley-subida-pensiones-20261224105323.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-24T09:53:23+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
