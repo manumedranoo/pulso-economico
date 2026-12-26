@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-26T10:41:38+00:00",
+ "actualizado": "2026-12-26T11:40:18+00:00",
  "noticias": [
+  {
+   "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-26T11:26:25+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RJJS2LGRZNF4JKSXY6GN2AWZ6A.png?auth=48d8155e52a69ffcc9703b0ae8af29f650a850f2f20a08756176ad2669d44b21"
+  },
+  {
+   "titulo": "Ryanair lanza una oferta de más de 20 millones de asientos para 2027 desde 39,99 euros",
+   "enlace": "https://www.europapress.es/economia/noticia-ryanair-lanza-oferta-mas-20-millones-asientos-2027-3999-euros-20261226114102.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-26T10:41:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261226114102_120.jpg"
+  },
   {
    "titulo": "Los regalos que nadie quiere",
    "enlace": "https://www.expansion.com/economia/2026/12/26/regalos-nadie-quiere.html",
@@ -182,7 +200,7 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376"
   },
   {
-   "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
+   "titulo": "El fundador José María Pacheco toma el control de Konecta, tras la reestructuración total de la deuda",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-25T10:17:37+00:00",
@@ -360,33 +378,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/CG3CSPVKCZNTNBJFAM76UTQTZI.jpg?auth=b1b8bff4edfaa9a1b55e523939fe2205485afdfdd0246792f134e91ee1d79f66"
-  },
-  {
-   "titulo": "Nissan se dispara en Bolsa casi un 13% por sus posibles alianzas con Honda y Toyota",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-24/nissan-se-dispara-en-bolsa-casi-un-13-por-sus-posibles-alianzas-con-honda-y-toyota.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T11:08:51+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VGHNFHZK6ROBTGLF3Y33KJ6MHY.jpg?auth=4eef7b8eae86bd22947bf94e9d973c42826aabad89d2ebfd36e9dfccfc8d09f6"
-  },
-  {
-   "titulo": "El BOE activa los últimos decretos de protección social",
-   "enlace": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-24T11:02:59+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TICKNIMF2BNVXAGLTP7C4TDQI4.jpg?auth=5481ae8a601487f62457813d9e7f788e92f4d80ec34c62624f9d897e2044b7ff"
-  },
-  {
-   "titulo": "El BOE publica los reales decretos para subir las pensiones y prorrogar el impuesto a la banca",
-   "enlace": "https://www.expansion.com/economia/2026/12/24/boe-publica-reales-decretos-subir-pensiones-prorrogar-impuesto-banca.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T10:59:37+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981099641573.jpg"
   }
  ],
  "cambio": {
