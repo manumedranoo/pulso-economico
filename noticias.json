@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T07:59:29+00:00",
+ "actualizado": "2026-12-26T08:50:46+00:00",
  "noticias": [
   {
    "titulo": "Los regalos que nadie quiere",
@@ -242,7 +242,7 @@
    "fecha": "2026-12-25T05:58:18+00:00",
    "seccion": "Internacional",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261225065818_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
@@ -450,15 +450,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "La Seguridad Social paga una ayuda a la familia para los gastos del entierro: así es el auxilio por defunción y quién puede pedirlo",
-   "enlace": "https://www.expansion.com/economia/2026/12/24/seguridad-social-paga-ayuda-familia-gastos-entierro-asi-auxilio-defuncion-pedirlo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T08:31:45+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981010991407.jpg"
   }
  ],
  "cambio": {
