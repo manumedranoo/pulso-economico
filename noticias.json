@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-26T14:42:08+00:00",
+ "actualizado": "2026-12-26T15:40:33+00:00",
  "noticias": [
+  {
+   "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+   "enlace": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-26T15:19:50+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734"
+  },
   {
    "titulo": "Konecta oficializa el acuerdo con sus acreedores para devolver el control a sus fundadores",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-26/konecta-oficializa-el-acuerdo-con-sus-acreedores-para-devolver-el-control-a-sus-fundadores.html",
@@ -333,15 +342,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981431026071.png"
-  },
-  {
-   "titulo": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
-   "enlace": "https://www.europapress.es/economia/noticia-paises-bajos-prohibe-meta-vender-gafas-inteligentes-pais-20261224162120.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-24T15:21:20+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
   }
  ],
  "cambio": {
