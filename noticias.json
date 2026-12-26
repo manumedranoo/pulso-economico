@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-26T13:49:27+00:00",
+ "actualizado": "2026-12-26T14:42:08+00:00",
  "noticias": [
+  {
+   "titulo": "Konecta oficializa el acuerdo con sus acreedores para devolver el control a sus fundadores",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-26/konecta-oficializa-el-acuerdo-con-sus-acreedores-para-devolver-el-control-a-sus-fundadores.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-26T13:56:11+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Y5737NCN7RFYLAQNNYTMTV6IF4.png?auth=83ca0df2e0e406ce6a08c502a54266f0a38b1f0e96af8b5e3beaef3fb795bdb2"
+  },
   {
    "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
@@ -333,24 +342,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": null
-  },
-  {
-   "titulo": "Sam Altman, CEO de OpenAI, pide a Washington crear una agencia que vele por la seguridad de la IA",
-   "enlace": "https://www.europapress.es/economia/noticia-sam-altman-ceo-openai-pide-washington-crear-agencia-vele-seguridad-ia-20261224151120.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-24T14:11:20+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/24/endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T13:52:08+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981203124230.jpg"
   }
  ],
  "cambio": {
