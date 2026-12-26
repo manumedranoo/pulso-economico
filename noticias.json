@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-25T23:40:50+00:00",
+ "actualizado": "2026-12-26T01:07:50+00:00",
  "noticias": [
+  {
+   "titulo": "Fondos para ganar con el auge de los dividendos",
+   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/26/fondos-ganar-auge-dividendos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:45:39+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982423368156.jpg"
+  },
+  {
+   "titulo": "El muro a Marruecos y Turquía aúpa a las plantas españolas de coches",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/26/muro-marruecos-turquia-aupa-plantas-espanolas-coches.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:40:57+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982420430855.jpg"
+  },
   {
    "titulo": "Silbon busca duplicar tamaño y ganar rentabilidad junto a Tendam",
    "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/26/silbon-busca-duplicar-tamano-ganar-rentabilidad-tendam.html",
@@ -486,60 +504,6 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/5QWNCA6FWVHRDJEMJ3MABPWSHY.jpg?auth=7d44b08653eb082104a361b26209bb93fe6c0f27344554ea2922b42a8bfac936"
-  },
-  {
-   "titulo": "Pollard promete estabilidad y continuidad al frente de la ONU durante su mandato interino",
-   "enlace": "https://www.expansion.com/economia/2026/12/24/pollard-promete-estabilidad-continuidad-frente-onu-durante-mandato-interino.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T00:43:05+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980729712358.png"
-  },
-  {
-   "titulo": "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
-   "enlace": "https://www.expansion.com/mercados/2026/12/24/son-valores-espanoles-bolsa-baten-multinacionales-ibex.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T00:40:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727977487.jpg"
-  },
-  {
-   "titulo": "Pontegadea acelera su actividad con 4.500 millones en operaciones",
-   "enlace": "https://www.expansion.com/inmobiliario/2026/12/24/pontegadea-acelera-actividad-4-500-millones-operaciones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T00:39:34+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727692330.jpg"
-  },
-  {
-   "titulo": "Los bajistas dan un respiro a Enagás tras la gran caída del 7%",
-   "enlace": "https://www.expansion.com/mercados/2026/12/24/bajistas-dan-respiro-enagas-gran-caida-7.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T00:39:23+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978484616886.jpg"
-  },
-  {
-   "titulo": "Hachazo a los sueldos altos: más de 1.100 euros extra en cotizaciones para pagar pensiones",
-   "enlace": "https://www.expansion.com/economia/2026/12/24/hachazo-sueldos-altos-1-100-euros-extra-cotizaciones-pagar-pensiones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T00:39:16+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727454212.jpg"
-  },
-  {
-   "titulo": "La recaudación fiscal crece un 8,7% hasta noviembre y supera los 257.000 millones",
-   "enlace": "https://www.expansion.com/economia/2026/12/24/recaudacion-fiscal-crece-8-7-noviembre-supera-257-000-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-24T00:39:03+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727382221.png"
   }
  ],
  "cambio": {
