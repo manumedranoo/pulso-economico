@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-27T02:33:06+00:00",
+ "actualizado": "2026-12-27T10:13:44+00:00",
  "noticias": [
+  {
+   "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T04:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
+  },
+  {
+   "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+   "enlace": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T04:45:00+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2LPSUZOI5VKSJPIJ3UVMHV3KHA.jpg?auth=3b78a1de865ded0aab2d69f44ac20250b152eb078d6e1db7764b2b4d9270d9bd"
+  },
+  {
+   "titulo": "Ifema pondrá a prueba sus límites",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-27/ifema-pondra-a-prueba-sus-limites.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O6OC5FZLQVFBPKNO6H7Z5C3CBM.jpg?auth=45d793b563bcb8ca45dc309a799b9966aeea3b68763e3a433936b48654e34771"
+  },
+  {
+   "titulo": "El poder de la deuda",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-27/el-poder-de-la-deuda.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/EBL36LIUOZH55AAVFEBWQGBYJE.jpg?auth=b2b7a99ca8aa3bbe220f4be310d3bfbb7ee87bf5cf061a50c9a431183f42451b"
+  },
+  {
+   "titulo": "Un trilema para el nuevo Gobierno",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RXZLAIZC55G7TAHIYQLX3VR5VM.jpg?auth=50bf630a9162c6c2b24f50b0e0df66cdc8c2ec4829add9cc9ea47185b6e14bd8"
+  },
+  {
+   "titulo": "Un curso de altibajos para el petróleo y el gas",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-27/un-curso-de-altibajos-para-el-petroleo-y-el-gas.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T04:30:00+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6G4DJQC6ZZMSBKQ7TJHD7I52N4.jpg?auth=06ce8e3df928d4b299232e35e9d4aadf4ea3ff58de9ca7c384edd8655a48109f"
+  },
+  {
+   "titulo": "¿Cuánto vale el sufrimiento?",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LAIDYS2DE5CHRIZGM6FCXEVGXA.jpg?auth=9babd50e41afc34691dbd4b6913edb0c22bb2512a13fae111f110e5111c4efa8"
+  },
   {
    "titulo": "Fondos de renta fija para ganar un extra sin asumir riesgo",
    "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/26/fondos-renta-fija-ganar-extra-asumir-riesgo.html",
@@ -261,105 +324,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/DNLB5WTESNHTNBPSAOS7TPWYSI.png?auth=7f3ec0acd5959a42b21764310c4e46fe4fa225eb26c3d0a056b0247ce37225f0"
-  },
-  {
-   "titulo": "Por qué vender mucho en Navidad no garantiza a las empresas un buen arranque de año",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/25/vender-navidad-garantiza-empresas-buen-arranque-ano.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T09:54:24+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981924541376.jpg"
-  },
-  {
-   "titulo": "El negocio de las tarjetas regalo en Navidad o por qué a las tiendas les interesa vender saldo",
-   "enlace": "https://www.expansion.com/economia/2026/12/25/negocio-tarjetas-regalo-navidad-tiendas-les-interesa-vender-saldo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T09:37:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981914341481.jpg"
-  },
-  {
-   "titulo": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
-   "enlace": "https://www.europapress.es/economia/noticia-ikea-informa-incidente-ciberseguridad-expone-nombres-correos-electronicos-clientes-20261225101846.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-25T09:18:46+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Grupo El Portal: cestas mañas hacia la tercera generación",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/25/grupo-portal-cestas-manas-tercera-generacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T09:16:36+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981901887367.jpg"
-  },
-  {
-   "titulo": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
-   "enlace": "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T08:31:32+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981874741376.png"
-  },
-  {
-   "titulo": "Trump asegura que firmará la ley para restringir la exportación de chips avanzados de IA",
-   "enlace": "https://www.europapress.es/internacional/noticia-trump-asegura-firmara-ley-restringir-exportacion-chips-avanzados-ia-20261225065818.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-25T05:58:18+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
-   "enlace": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-25T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DHUSM3GYQRA4HDZAVFGO2VJCTY.jpg?auth=84475ca40934e84e6adc65c74f4fdfe7fd6b0c025dcc31106c3569db2a0854d4"
-  },
-  {
-   "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-25T04:45:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/G3Q3W5NTCFLU3HJA2Z6ALQO7SU.jpg?auth=0f400a6624477e058d58c06fbe5cd12dca342b2539385423219547ad44264382"
-  },
-  {
-   "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-25T04:45:01+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/25RIHUC525ET7HDB2F2LTAWBLM.png?auth=3830008437733e5c682a8e81a561d8f9053112a7764cc8c6b1431229be125460"
-  },
-  {
-   "titulo": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-25T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BTDRRZ6MFZAAHM6CIENTX26RBM.jpg?auth=b65b690709fcccb4ae909e8152de56507e9dc3e5568ee4ef07699636e0948fee"
-  },
-  {
-   "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
-   "enlace": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-25T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/VBJRUDUUNBE7NIEHHUJIJDBOGQ.jpg?auth=71c6ca957e0a1513beecd74999a8cb29be50d2ecd88471bf340cb725c393b55d"
   }
  ],
  "cambio": {
