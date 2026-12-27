@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-27T10:13:44+00:00",
+ "actualizado": "2026-12-27T16:58:06+00:00",
  "noticias": [
+  {
+   "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-27T14:10:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YRAKK2OYD5CA3OYMA2JEMLYQ3Q.png?auth=798cb062d80707dab62987e91449ea5f58c2193123eb51200d6e6fc13bdd54e8"
+  },
+  {
+   "titulo": "BSG crece en software de salud con la compra de Alma Medical Imaging",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/27/bsg-crece-software-salud-compra-alma-medical-imaging.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T13:48:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983792827310.png"
+  },
+  {
+   "titulo": "Scope ve menor margen para fusiones en el sector de las telecos a corto plazo en España",
+   "enlace": "https://www.europapress.es/economia/noticia-scope-ve-menor-margen-fusiones-sector-telecos-corto-plazo-espana-20261227120150.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T11:01:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261227120150_120.jpg"
+  },
+  {
+   "titulo": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T10:00:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261227110050_120.jpg"
+  },
+  {
+   "titulo": "Urbar celebra junta extraordinaria para aprobar OPA por exclusión presentada por dos principales accionistas",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-urbar-celebra-junta-extraordinaria-aprobar-opa-exclusion-presentada-dos-principales-accionistas-20261227105650.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T09:56:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261227105650_120.jpg"
+  },
   {
    "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
    "enlace": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
@@ -134,7 +179,7 @@
    "fecha": "2026-12-26T10:41:02+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261226114102_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "Los regalos que nadie quiere",
@@ -297,33 +342,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982396746573.jpg"
-  },
-  {
-   "titulo": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-ccoo-celebra-amplio-seguimiento-primera-jornada-huelga-riders-20261225140801.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-25T13:08:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
-   "enlace": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-25T11:05:43+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376"
-  },
-  {
-   "titulo": "El fundador José María Pacheco toma el control de Konecta, tras la reestructuración total de la deuda",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-25T10:17:37+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DNLB5WTESNHTNBPSAOS7TPWYSI.png?auth=7f3ec0acd5959a42b21764310c4e46fe4fa225eb26c3d0a056b0247ce37225f0"
   }
  ],
  "cambio": {
