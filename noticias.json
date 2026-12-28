@@ -1,6 +1,330 @@
 {
- "actualizado": "2026-12-28T09:46:12+00:00",
+ "actualizado": "2026-12-28T20:48:30+00:00",
  "noticias": [
+  {
+   "titulo": "Orizon prevé alcanzar los 12 millones de ingresos en 2030",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/orizon-preve-alcanzar-los-12-millones-de-ingresos-en-2030.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T20:29:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5JSLP7O36JFTLMCNQ2EMD62B3Q.jpg?auth=5a5ff7079314f4c38feb7f7282d878303ffc12d65d94cd517b39a570aa4ab5de"
+  },
+  {
+   "titulo": "Cellnex finaliza anticipadamente su programa de recompra de acciones tras adquirir 500.000",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/cellnex-finaliza-anticipadamente-su-programa-de-recompra-de-acciones-tras-adquirir-500000.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T20:17:04+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LD7DP7G6XFCQNHOVBQUQN4N2TM.png?auth=7bf3c5a087499c323261542044b111fdd5afe6871baea5010bed1d646c43f9d2"
+  },
+  {
+   "titulo": "La CNMC autoriza la adquisición de Eurofragance por el grupo suizo Givaudan",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/28/cnmc-autoriza-adquisicion-eurofragance-grupo-suizo-givaudan.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T19:25:44+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984859345425.jpg"
+  },
+  {
+   "titulo": "UBS eleva su participación en Indra al 4,5% con un paquete valorado en 570 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/ubs-eleva-su-participacion-en-indra-al-45-con-un-paquete-valorado-en-570-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T18:31:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MDUXDG5JGBIBJJRIXW7A2S4SI4.jpg?auth=e21427bee9f2331b0aa925ca74043456b70f13257c75dc70281f11b5847599f4"
+  },
+  {
+   "titulo": "Amper acelera en su avance en defensa con dos nuevos contratos con Navantia",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/amper-acelera-en-su-avance-en-defensa-con-dos-nuevos-contratos-con-navantia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T17:44:42+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AYFEMBQ3PJH2BFHW5KOZBJYHSM.jpg?auth=a66167e597dea60ce5fee7dbbad2ba39bcbfa01800ddc99aaa56b51c32100ace"
+  },
+  {
+   "titulo": "Cuba admite que la producción de alimentos en 2027 será \"insuficiente\" para colmar la demanda interna",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuba-admite-produccion-alimentos-2027-sera-insuficiente-colmar-demanda-interna-20261228181348.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T17:13:48+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228181348_120.jpg"
+  },
+  {
+   "titulo": "Opinión | Un viaje por el país que hay detrás de nuestras marcas",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/28/opinion-viaje-pais-hay-detras-marcas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T17:09:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984777472167.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 cierra plano y salva los 19.500 puntos tras el ataque de EEUU a Cuba",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-plano-salva-19500-puntos-ataque-eeuu-cuba-20261228180839.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T17:08:39+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228180839_120.jpg"
+  },
+  {
+   "titulo": "Acerinox abonará un dividendo a cuenta de 2026 de 0,31 euros brutos por acción el 22 de enero",
+   "enlace": "https://www.europapress.es/economia/noticia-acerinox-abonara-dividendo-cuenta-2026-031-euros-brutos-accion-22-enero-20261228180318.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T17:03:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228180318_120.jpg"
+  },
+  {
+   "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
+   "enlace": "https://www.expansion.com/mercados/divisas/2026/12/28/dolar-roza-maximos-ano-ataque-cuba.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T16:51:01+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/04/17938159979558.jpg"
+  },
+  {
+   "titulo": "El precio del petróleo cae a mínimos de dos semanas ante el optimismo de Trump sobre Irán",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-precio-petroleo-cae-minimos-dos-semanas-optimismo-trump-iran-20261228173918.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T16:39:18+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228173918_120.jpg"
+  },
+  {
+   "titulo": "Cuba rompe relaciones diplomáticas con EEUU y Trump habla de \"ir hasta el final\"",
+   "enlace": "https://www.expansion.com/economia/politica/2026/12/28/cuba-rompe-relaciones-diplomaticas-eeuu-trump-habla-final.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T16:20:37+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980364997190.jpg"
+  },
+  {
+   "titulo": "Wall Street arranca en rojo la sesión tras el ataque de EEUU a Cuba",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-wall-street-arranca-rojo-sesion-ataque-eeuu-cuba-20261228154748.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T14:47:48+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228154748_120.jpg"
+  },
+  {
+   "titulo": "Jainaga y dos directivos de su grupo Mirai entran en el consejo de Azkoyen",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/jainaga-y-dos-directivos-de-su-grupo-mirai-entran-en-el-consejo-de-azkoyen.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T14:33:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UM3UA4PHFMJNSQRGHFENRKFIDI.jpg?auth=26063c33e886ac5710913446f5854805b97630b6b5e4040ab9ada466e361dafe"
+  },
+  {
+   "titulo": "Azkoyen nombra Manuel Núñez presidente no ejecutivo a designa a seis nuevos consejeros",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/azkoyen-nombra-manuel-nunez-presidente-ejecutivo-designa-seis-nuevos-consejeros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T14:10:33+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984670281825.png"
+  },
+  {
+   "titulo": "El Supremo ordena a Telefónica y Yoigo a enviar las facturas en papel si los clientes no han autorizado el formato electrónico",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/el-supremo-ordena-a-telefonica-y-yoigo-a-enviar-las-facturas-en-papel-si-los-clientes-no-han-autorizado-el-formato-electronico.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T13:34:07+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/SWXH7ZK44FCNJLN2QPL4T5SOOY.jpg?auth=8a2e7ee813478eb8e9b09168e17112ea40379dbf269405460998ffc6daf7dddb"
+  },
+  {
+   "titulo": "La Seguridad Social confirma que los padres pueden cobrar el complemento de la pensión por cada hijo sin demostrar que su carrera laboral se resintió",
+   "enlace": "https://www.expansion.com/economia/2026/12/28/seguridad-social-confirma-padres-cobrar-complemento-pension-hijo-demostrar-carrera-laboral-resintio.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T13:21:46+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984640982221.jpg"
+  },
+  {
+   "titulo": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
+   "enlace": "https://elpais.com/economia/2026-12-28/el-ataque-de-estados-unidos-a-cuba-llega-con-las-empresas-espanolas-en-retirada-de-la-isla.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T13:17:01+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WY6LPIHEOFA4JEKGI3H3TAULQ4.jpg?auth=af180b162f57956b31ddf6532b15dcae3507bc074841bc95598c0404320beaa2"
+  },
+  {
+   "titulo": "Air Europa cancela el vuelo Madrid-La Habana de hoy tras el ataque de Estados Unidos a Cuba",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/28/air-europa-cancela-vuelo-madrid-habana-hoy-ataque-estados-unidos-cuba.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T12:43:58+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984618216103.jpg"
+  },
+  {
+   "titulo": "Air Europa y Sabadell, a la expectativa del ataque de EEUU en Cuba",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/air-europa-sabadell-expectativa-ataque-eeuu-cuba.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T12:40:35+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984616220457.png"
+  },
+  {
+   "titulo": "Air Europa, American Airlines y Lufthansa cancelan vuelos a Cuba tras el ataque de Estados Unidos",
+   "enlace": "https://www.europapress.es/economia/noticia-air-europa-cancela-vuelo-madrid-habana-lunes-ataque-estados-unidos-cuba-20261228133213.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T12:32:13+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228133213_120.jpg"
+  },
+  {
+   "titulo": "Ocho de cada 10 euros del turismo español en el extranjero se quedan en Europa",
+   "enlace": "https://elpais.com/economia/2026-12-28/ocho-de-cada-10-euros-del-turismo-espanol-en-el-extranjero-se-quedan-en-europa.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T12:28:47+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RT6DCVWBTJARBN5PUGUKTJ7SUE.jpg?auth=85615e1ebc7c4c56cb3bcbe74014730d06499c055050f81c8ed09f249d1fa7a2"
+  },
+  {
+   "titulo": "Navantia contrata a Amper para los sistemas eléctricos de los Buques de Acción Marítima de la Armada",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/navantia-contrata-amper-sistemas-electricos-buques-accion-maritima-armada.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T11:54:52+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962885544340.jpg"
+  },
+  {
+   "titulo": "La Ley de Servicio de Atención a la Clientela exige desde hoy atención humana en menos de tres minutos",
+   "enlace": "https://www.europapress.es/economia/noticia-ley-servicio-atencion-clientela-exige-hoy-atencion-humana-menos-tres-minutos-20261228125249.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T11:52:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228125249_120.jpg"
+  },
+  {
+   "titulo": "Santander AM anuncia su entrada en el mercado de ETF",
+   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/28/santander-am-anuncia-entrada-mercado-etf.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T11:39:19+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984579446620.jpg"
+  },
+  {
+   "titulo": "Disparidad judicial sobre los desahucios",
+   "enlace": "https://www.expansion.com/opinion/2026/12/28/disparidad-judicial-sobre-desahucios.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T11:33:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984575666711.jpg"
+  },
+  {
+   "titulo": "Valores disparados en Bolsa con Cuba en el radar",
+   "enlace": "https://www.expansion.com/mercados/2026/12/28/valores-disparados-bolsa-cuba-radar.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T11:26:37+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984571829781.jpg"
+  },
+  {
+   "titulo": "El precio del Bitcoin hoy, 28 de diciembre: el Bitcoin desciende de los 48.000 dólares",
+   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/28/precio-bitcoin-hoy-28-diciembre-bitcoin-desciende-48-000-dolares.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T11:25:51+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973813361009.jpg"
+  },
+  {
+   "titulo": "Las exportaciones de España a Cuba se desplomaron un 39% hasta octubre",
+   "enlace": "https://www.expansion.com/economia/2026/12/28/exportaciones-espana-cuba-desplomaron-39-octubre.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T11:05:32+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984559231944.png"
+  },
+  {
+   "titulo": "Indra compra la tecnología de análisis y visualización de datos de la española Graphext",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/indra-compra-tecnologia-analisis-visualizacion-datos-espanola-graphext.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T10:52:37+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973350357776.jpg"
+  },
+  {
+   "titulo": "La planta de Sargadelos en Cervo, cerrada por la 'imposibilidad' de cumplir las 'ocurrencias' de la inspección de Trabajo",
+   "enlace": "https://www.expansion.com/galicia/2026/12/28/planta-sargadelos-cervo-cerrada-imposibilidad-cumplir-ocurrencias-inspeccion-trabajo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T10:47:39+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984548472167.jpg"
+  },
+  {
+   "titulo": "Retrasos en la alta velocidad entre Madrid y Andalucía por una “incidencia en la infraestructura” ya solucionada",
+   "enlace": "https://elpais.com/economia/2026-12-28/retrasos-en-la-alta-velocidad-entre-madrid-y-andalucia-por-una-incidencia-en-la-infraestructura-ya-solucionada.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T10:37:18+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O7ZSK57BGJPVDHVNN7B7AKHBDI.jpg?auth=22773499e0fcc5158e05e8fde3cd38f1b79a51dc5df8f49fe5b84f34859cc639"
+  },
+  {
+   "titulo": "¿Hasta cuándo se mantienen los descuentos en la gasolina y diésel?",
+   "enlace": "https://www.expansion.com/economia/2026/12/28/mantienen-descuentos-gasolina-diesel.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-28T10:16:02+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984529481825.png"
+  },
+  {
+   "titulo": "Konecta pacta una recapitalización con quita de 1.145 millones y el regreso de los fundadores al control",
+   "enlace": "https://www.europapress.es/economia/noticia-konecta-pacta-recapitalizacion-quita-1145-millones-regreso-fundadores-control-20261228105841.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T09:58:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": null
+  },
+  {
+   "titulo": "Trump señala a la Fed como el mayor enemigo de EEUU",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-trump-senala-fed-mayor-enemigo-eeuu-20261228104816.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T09:48:16+00:00",
+   "seccion": "Bancos centrales",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228104816_120.jpg"
+  },
+  {
+   "titulo": "CIE acelera en su estrategia inorgánica y compra Zanini por 230 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/cie-acelera-en-su-estrategia-inorganica-y-compra-zanini-por-230-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-28T09:44:34+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DBZJOXVMHJPRBLB7TPINWOXD6E.jpg?auth=fb78b815a695c3fbc73affe8330599de6203aa62f1ebefc254b93be143c1e526"
+  },
   {
    "titulo": "Cómo puede afectar a los mercados el ataque de EEUU contra Cuba",
    "enlace": "https://www.expansion.com/mercados/2026/12/28/afectar-mercados-ataque-eeuu-cuba.html",
@@ -11,7 +335,7 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984503825851.jpg"
   },
   {
-   "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia",
+   "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
    "enlace": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-28T09:32:33+00:00",
@@ -20,85 +344,13 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/GYWGXFUZGRKIHI3273VOZH43BI.jpg?auth=2f5e430179eabc87982cde3246191acc111d1c9e0e3140741a5805da93fb2619"
   },
   {
-   "titulo": "BBVA amplía su oferta para nuevos clientes extranjeros con transferencias internacionales sin comisión",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-amplia-oferta-nuevos-clientes-extranjeros-transferencias-internacionales-comision-20261228102621.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T09:26:21+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228102621_120.jpg"
-  },
-  {
-   "titulo": "El sector de las empresas de gestión de impagados facturó 1.850 millones en 2025, un 5,7% más, según Informa",
-   "enlace": "https://www.europapress.es/economia/noticia-sector-empresas-gestion-impagados-facturo-1850-millones-2025-57-mas-informa-20261228102431.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T09:24:31+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228102431_120.jpg"
-  },
-  {
-   "titulo": "COAG insta al nuevo Gobierno a tomar \"medidas urgentes\" para paliar la crisis que sufre el campo",
-   "enlace": "https://www.europapress.es/asturias/asturias-rural-00671/noticia-coag-insta-nuevo-gobierno-tomar-medidas-urgentes-paliar-crisis-sufre-campo-20261228104518.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T09:22:40+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228102240_120.jpg"
-  },
-  {
-   "titulo": "El precio medio del pool eléctrico se situará en los 78 euros/MWh en 2027 pese a un arranque caro, según Tempos Energía",
-   "enlace": "https://www.europapress.es/andalucia/noticia-precio-medio-pool-electrico-situara-78-euros-mwh-2027-pese-arranque-caro-tempos-energia-20261228102156.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T09:21:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228102156_120.jpg"
-  },
-  {
-   "titulo": "Ballenoil alcanza las 450 gasolineras en España tras abrir 86 en 2026 y apunta a las 500 el próximo año",
-   "enlace": "https://www.europapress.es/economia/noticia-ballenoil-alcanza-450-gasolineras-espana-abrir-86-2026-apunta-500-proximo-ano-20261228100956.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T09:09:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228100956_120.jpg"
-  },
-  {
-   "titulo": "Afianza se incorpora a la CEOE para reforzar su compromiso con el tejido empresarial español",
-   "enlace": "https://www.europapress.es/economia/noticia-afianza-incorpora-ceoe-reforzar-compromiso-tejido-empresarial-espanol-20261228100800.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T09:08:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228100800_120.jpg"
-  },
-  {
-   "titulo": "CIE Automotive adquiere el 100% del grupo catalán Zanini por 230 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/cie-automotive-adquiere-el-100-del-grupo-catalan-zanini-por-230-millones.html",
+   "titulo": "El renting cierra 2026 con cuota mensual de 497 euros, un 7,8% más",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/el-renting-cierra-2026-con-cuota-mensual-de-497-euros-un-78-mas.html",
    "fuente": "Cinco Días",
    "fecha": "2026-12-28T08:57:34+00:00",
    "seccion": "Empresas",
    "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2YDQ6XVOGZEUZG2E2QFT4CSUF4.png?auth=c65dd61d37a660855ab9c5263dabd98db2fd885256ce754f147ea370a2f79df9"
-  },
-  {
-   "titulo": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-sube-01-apertura-situa-19546-puntos-ataque-eeuu-cuba-20261228091225.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T08:12:25+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228091225_120.jpg"
-  },
-  {
-   "titulo": "La vasca CIE Automotive adquiere el 100% del grupo catalán Zanini por 230 millones de euros",
-   "enlace": "https://www.europapress.es/motor/sector-00644/noticia-vasca-cie-automotive-adquiere-100-grupo-catalan-zanini-230-millones-euros-20261228083954.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T07:39:54+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261228083954_120.jpg"
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QHEKWGF3HNNWRMATMN753CWXIY.jpg?auth=5cc39c4197751c796121627380f350cb4df74faaea473f6827cf259032ce8b28"
   },
   {
    "titulo": "Desde hoy, si llama a atención al cliente deberán atenderle en 3 minutos (y siempre podrá pedir hablar con una persona)",
@@ -288,206 +540,35 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984100084486.jpg"
-  },
-  {
-   "titulo": "Visalia vende 179 comunidades solares al fondo británico SDCL",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/27/visalia-vende-179-comunidades-solares-fondo-britanico-sdcl.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-27T19:53:51+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984012146620.jpg"
-  },
-  {
-   "titulo": "Catalonia Hotels reduce un 43% el beneficio por la falta de atípicos",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/27/catalonia-hotels-reduce-43-beneficio-falta-atipicos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-27T19:48:32+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984009027310.jpg"
-  },
-  {
-   "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T14:10:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YRAKK2OYD5CA3OYMA2JEMLYQ3Q.png?auth=798cb062d80707dab62987e91449ea5f58c2193123eb51200d6e6fc13bdd54e8"
-  },
-  {
-   "titulo": "BSG crece en software de salud con la compra de Alma Medical Imaging",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/27/bsg-crece-software-salud-compra-alma-medical-imaging.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-27T13:48:15+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983792827310.png"
-  },
-  {
-   "titulo": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-27T10:00:50+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261227110050_120.jpg"
-  },
-  {
-   "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T04:45:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
-  },
-  {
-   "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
-   "enlace": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T04:45:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2LPSUZOI5VKSJPIJ3UVMHV3KHA.jpg?auth=3b78a1de865ded0aab2d69f44ac20250b152eb078d6e1db7764b2b4d9270d9bd"
-  },
-  {
-   "titulo": "Ifema pondrá a prueba sus límites",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-27/ifema-pondra-a-prueba-sus-limites.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/O6OC5FZLQVFBPKNO6H7Z5C3CBM.jpg?auth=45d793b563bcb8ca45dc309a799b9966aeea3b68763e3a433936b48654e34771"
-  },
-  {
-   "titulo": "El poder de la deuda",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-27/el-poder-de-la-deuda.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/EBL36LIUOZH55AAVFEBWQGBYJE.jpg?auth=b2b7a99ca8aa3bbe220f4be310d3bfbb7ee87bf5cf061a50c9a431183f42451b"
-  },
-  {
-   "titulo": "Un trilema para el nuevo Gobierno",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RXZLAIZC55G7TAHIYQLX3VR5VM.jpg?auth=50bf630a9162c6c2b24f50b0e0df66cdc8c2ec4829add9cc9ea47185b6e14bd8"
-  },
-  {
-   "titulo": "Un curso de altibajos para el petróleo y el gas",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-27/un-curso-de-altibajos-para-el-petroleo-y-el-gas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T04:30:00+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/6G4DJQC6ZZMSBKQ7TJHD7I52N4.jpg?auth=06ce8e3df928d4b299232e35e9d4aadf4ea3ff58de9ca7c384edd8655a48109f"
-  },
-  {
-   "titulo": "¿Cuánto vale el sufrimiento?",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-27T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LAIDYS2DE5CHRIZGM6FCXEVGXA.jpg?auth=9babd50e41afc34691dbd4b6913edb0c22bb2512a13fae111f110e5111c4efa8"
-  },
-  {
-   "titulo": "Fondos de renta fija para ganar un extra sin asumir riesgo",
-   "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/26/fondos-renta-fija-ganar-extra-asumir-riesgo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-26T19:02:36+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/02/17961959135068.jpg"
-  },
-  {
-   "titulo": "2027: el año en el que viviremos intranquilamente",
-   "enlace": "https://www.expansion.com/mercados/2026/12/26/2027-ano-viviremos-intranquilamente.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-26T19:02:10+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983117135853.jpg"
-  },
-  {
-   "titulo": "La saga que se hizo de oro alquilando trasteros en EEUU",
-   "enlace": "https://www.expansion.com/inversion/2026/12/26/saga-hizo-oro-alquilando-trasteros-eeuu.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-26T19:01:35+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983116894229.jpg"
-  },
-  {
-   "titulo": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-26T16:45:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IK5LWRA4PZA6FPMZSGMSS56BLQ.jpg?auth=08387304af216f25bf66c735d02ffb038c7cc048a3c480e0b211a1384469e9a2"
-  },
-  {
-   "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-   "enlace": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-26T15:19:50+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734"
-  },
-  {
-   "titulo": "Konecta oficializa el acuerdo con sus acreedores para devolver el control a sus fundadores",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-26/konecta-oficializa-el-acuerdo-con-sus-acreedores-para-devolver-el-control-a-sus-fundadores.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-26T13:56:11+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/Y5737NCN7RFYLAQNNYTMTV6IF4.png?auth=83ca0df2e0e406ce6a08c502a54266f0a38b1f0e96af8b5e3beaef3fb795bdb2"
-  },
-  {
-   "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-26T11:26:25+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/RJJS2LGRZNF4JKSXY6GN2AWZ6A.png?auth=48d8155e52a69ffcc9703b0ae8af29f650a850f2f20a08756176ad2669d44b21"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-28",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0695,
-    "variacion": 0.16
+    "valor": 1.0677,
+    "variacion": -0.17
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83718,
-    "variacion": 0.06
+    "valor": 0.83538,
+    "variacion": -0.22
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.21,
-    "variacion": 0.28
+    "valor": 173.58,
+    "variacion": 0.21
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9249,
-    "variacion": 0.0
+    "valor": 0.9237,
+    "variacion": -0.13
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1433,
-    "variacion": -0.2
+    "valor": 7.1355,
+    "variacion": -0.11
    }
   ]
  }
