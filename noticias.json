@@ -1,6 +1,114 @@
 {
- "actualizado": "2026-12-27T21:26:55+00:00",
+ "actualizado": "2026-12-28T02:07:54+00:00",
  "noticias": [
+  {
+   "titulo": "La EBA renuncia a pedir más capital a la banca por los riesgos climáticos",
+   "enlace": "https://www.expansion.com/empresas/banca/2026/12/28/eba-renuncia-pedir-capital-banca-riesgos-climaticos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:14:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984132766711.jpg"
+  },
+  {
+   "titulo": "Eulen impulsa un 10% su negocio de seguridad en España",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/eulen-impulsa-10-negocio-seguridad-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:14:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984132461735.jpg"
+  },
+  {
+   "titulo": "Lidl supera los 730 supermercados en España tras abrir 29 más desde enero",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/28/lidl-supera-730-supermercados-espana-abrir-29-enero.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:13:16+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984131845745.jpg"
+  },
+  {
+   "titulo": "Natalia Aguirre (Renta 4): “Somos positivos con Santander, Bankinter y BBVA”",
+   "enlace": "https://www.expansion.com/podcasts/en-accion/2026/12/28/natalia-aguirre-renta-4-positivos-santander-bankinter-bbva.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:06:32+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984127796316.jpg"
+  },
+  {
+   "titulo": "Russell Bedford crece en auditoría con un equipo en Madrid",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/russell-bedford-crece-auditoria-equipo-madrid.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:01:23+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984124798857.png"
+  },
+  {
+   "titulo": "Grandes grupos mundiales duplican los despidos hasta 600.000 en un año",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/grandes-grupos-mundiales-duplican-despidos-600-000-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:00:51+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984124416103.jpg"
+  },
+  {
+   "titulo": "Ferrovial agita Wall Street al relevar a Goldman Sachs por BofA como bróker",
+   "enlace": "https://www.expansion.com/empresas/2026/12/28/ferrovial-agita-wall-street-relevar-goldman-sachs-bofa-broker.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:00:49+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984124346620.jpg"
+  },
+  {
+   "titulo": "Este fin de semana, gratis con EXPANSIÓN, Los Valores de la Bolsa y los Fondos a cierre de 2026",
+   "enlace": "https://www.expansion.com/mercados/2026/12/28/semana-gratis-expansion-valores-bolsa-fondos-cierre-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:00:25+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984124199831.jpg"
+  },
+  {
+   "titulo": "Los mejores gestores de fondos españoles ganan hasta un 40%",
+   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/27/mejores-gestores-fondos-espanoles-ganan-40.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T23:00:08+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984123997858.jpg"
+  },
+  {
+   "titulo": "La inteligencia de los inocentes",
+   "enlace": "https://www.expansion.com/opinion/2026/12/27/inteligencia-inocentes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T22:59:51+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/02/17936333169522.jpg"
+  },
+  {
+   "titulo": "Crece la tensión por la posible intervención de EEUU en Cuba",
+   "enlace": "https://www.expansion.com/economia/2026/12/27/crece-tension-posible-intervencion-eeuu-cuba.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T22:30:30+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984106270451.jpg"
+  },
+  {
+   "titulo": "Trump cambia de opinión y no firmará la ley de control de chips que rechaza China",
+   "enlace": "https://www.expansion.com/economia/2026/12/27/trump-cambia-opinion-firmara-ley-control-chips-rechaza-china.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-27T22:20:15+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984100084486.jpg"
+  },
   {
    "titulo": "Visalia vende 179 comunidades solares al fondo británico SDCL",
    "enlace": "https://www.expansion.com/catalunya/2026/12/27/visalia-vende-179-comunidades-solares-fondo-britanico-sdcl.html",
@@ -38,6 +146,15 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983792827310.png"
   },
   {
+   "titulo": "Scope ve menor margen para fusiones en el sector de las telecos a corto plazo en España",
+   "enlace": "https://www.europapress.es/economia/noticia-scope-ve-menor-margen-fusiones-sector-telecos-corto-plazo-espana-20261227120150.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T11:01:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261227120150_120.jpg"
+  },
+  {
    "titulo": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
    "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
    "fuente": "Europa Press",
@@ -45,6 +162,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261227110050_120.jpg"
+  },
+  {
+   "titulo": "Urbar celebra junta extraordinaria para aprobar OPA por exclusión presentada por dos principales accionistas",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-urbar-celebra-junta-extraordinaria-aprobar-opa-exclusion-presentada-dos-principales-accionistas-20261227105650.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T09:56:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261227105650_120.jpg"
   },
   {
    "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
@@ -234,114 +360,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/HG62J3ABQJBNNJWYZWN4QLE6HQ.jpg?auth=b601566098bdd75ce030a88a62013cc19154e56d945e227c76485469cb7d0a42"
-  },
-  {
-   "titulo": "Fondos para ganar con el auge de los dividendos",
-   "enlace": "https://www.expansion.com/mercados/fondos/2026/12/26/fondos-ganar-auge-dividendos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:45:39+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982423368156.jpg"
-  },
-  {
-   "titulo": "El muro a Marruecos y Turquía aúpa a las plantas españolas de coches",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/26/muro-marruecos-turquia-aupa-plantas-espanolas-coches.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:40:57+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982420430855.jpg"
-  },
-  {
-   "titulo": "Silbon busca duplicar tamaño y ganar rentabilidad junto a Tendam",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/26/silbon-busca-duplicar-tamano-ganar-rentabilidad-tendam.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:26:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982411583716.jpg"
-  },
-  {
-   "titulo": "Defensa rastrea el mercado para fabricar los drones del futuro",
-   "enlace": "https://www.expansion.com/empresas/industria/2026/12/26/defensa-rastrea-mercado-fabricar-drones-futuro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:17:04+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982406134805.jpg"
-  },
-  {
-   "titulo": "Vivienda 2027: Bajará el ritmo por el freno del crédito y la incertidumbre regulatoria",
-   "enlace": "https://www.expansion.com/economia/2026/12/26/vivienda-2027-bajara-ritmo-freno-credito-incertidumbre-regulatoria.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:15:25+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982405137024.jpg"
-  },
-  {
-   "titulo": "Aggity compra el operador que controla el puerto de Barcelona",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/26/aggity-compra-operador-controla-puerto-barcelona.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:08:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982400885057.jpg"
-  },
-  {
-   "titulo": "Grant Thornton factura 8.805 millones, un 11% más",
-   "enlace": "https://www.expansion.com/empresas/2026/12/26/grant-thornton-factura-8-805-millones-11.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:07:15+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982400254212.jpg"
-  },
-  {
-   "titulo": "El mercado hipotecario encara un 2027 de mucha incertidumbre",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/26/mercado-hipotecario-encara-2027-incertidumbre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:06:26+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982399726071.jpg"
-  },
-  {
-   "titulo": "La banca renuncia al mandato de competitividad del BCE",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/26/banca-renuncia-mandato-competitividad-bce.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:04:24+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/17/17949121853110.jpg"
-  },
-  {
-   "titulo": "La Bolsa de Londres pierde 166 valores desde 2023",
-   "enlace": "https://www.expansion.com/mercados/2026/12/26/bolsa-londres-pierde-166-valores-2023.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:02:22+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982397397190.jpg"
-  },
-  {
-   "titulo": "Eric Sánchez, CEO de Reental: \"Cualquier activo financiero va a estar tokenizado en tres años\"",
-   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/26/eric-sanchez-ceo-reental-activo-financiero-tokenizado-tres-anos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:01:26+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982396724769.jpg"
-  },
-  {
-   "titulo": "Luz al final del chip",
-   "enlace": "https://www.expansion.com/mercados/2026/12/26/luz-final-chip.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-25T23:01:25+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982396746573.jpg"
   }
  ],
  "cambio": {
