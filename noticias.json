@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-29T20:46:15+00:00",
+ "actualizado": "2026-12-30T01:51:49+00:00",
  "noticias": [
+  {
+   "titulo": "Pimco aconseja bonos de firmas sólidas para 2027",
+   "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/29/pimco-aconseja-bonos-firmas-solidas-2027.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T22:03:20+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/14/17946164581710.jpg"
+  },
+  {
+   "titulo": "Tres detonantes de los tres meses fatídicos del bitcoin",
+   "enlace": "https://www.expansion.com/mercados/criptomonedas/2026/12/29/tres-detonantes-tres-meses-fatidicos-bitcoin.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T22:02:58+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Divisas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963251844340.jpg"
+  },
+  {
+   "titulo": "Barclays: “El sentimiento sobre España es constructivo”",
+   "enlace": "https://www.expansion.com/inversion/2026/12/29/barclays-sentimiento-sobre-espana-constructivo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T22:02:30+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985817386356.jpg"
+  },
+  {
+   "titulo": "El índice de sorpresas económicas se desfonda al cierre del año",
+   "enlace": "https://www.expansion.com/mercados/2026/12/29/indice-sorpresas-economicas-desfonda-cierre-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T22:01:45+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985816946371.jpg"
+  },
+  {
+   "titulo": "La factura de las pensiones: el gasto aumenta un 58% en los últimos ocho años",
+   "enlace": "https://www.expansion.com/economia/2026/12/29/factura-pensiones-gasto-aumenta-58-ultimos-ocho-anos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T22:01:20+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985816798857.jpg"
+  },
+  {
+   "titulo": "Galp ficha a Morgan Stanley para una fusión de su negocio renovable",
+   "enlace": "https://www.expansion.com/empresas/2026/12/29/galp-ficha-morgan-stanley-fusion-negocio-renovable.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T21:17:21+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985790330559.jpg"
+  },
+  {
+   "titulo": "Avançsa invierte un millón de euros en Macsa ID",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/29/avancsa-invierte-millon-euros-macsa-id.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T20:58:55+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985779245425.jpg"
+  },
+  {
+   "titulo": "Barcelona rebasa los 1.000 millones en megaoperaciones inmobiliarias durante 2026",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/29/barcelona-rebasa-1-000-millones-megaoperaciones-inmobiliarias-durante-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-29T20:53:40+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985776162660.jpg"
+  },
   {
    "titulo": "El hólding de los Andic reduce capital para amortizar autocartera",
    "enlace": "https://www.expansion.com/catalunya/2026/12/29/holding-andic-reduce-capital-amortizar-autocartera.html",
@@ -18,15 +90,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229205852_120.jpg"
-  },
-  {
-   "titulo": "Lula nombra a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-lula-nombra-rossano-maranho-nuevo-consejero-delegado-banco-do-brasil-20261229205130.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T19:51:30+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229205130_120.jpg"
   },
   {
    "titulo": "Indra y Airbus sostienen las cuentas de Sepi tras las pérdidas de Navantia",
@@ -225,6 +288,15 @@
    "seccion": "Internacional",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985433888401.jpg"
+  },
+  {
+   "titulo": "El turismo afronta 2027 ante el reto de crecer más en valor y aliviar la presión sobre los destinos",
+   "enlace": "https://www.europapress.es/economia/noticia-turismo-afronta-2027-reto-crecer-mas-valor-aliviar-presion-destinos-20261229121849.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T11:18:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229121849_120.jpg"
   },
   {
    "titulo": "Euríbor hoy, 29 de diciembre | El euríbor diario sube al 3,380% y confirma la tendencia al alza del mes",
@@ -468,78 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984939883984.jpg"
-  },
-  {
-   "titulo": "Orizon prevé alcanzar los 12 millones de ingresos en 2030",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/orizon-preve-alcanzar-los-12-millones-de-ingresos-en-2030.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-28T20:29:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5JSLP7O36JFTLMCNQ2EMD62B3Q.jpg?auth=5a5ff7079314f4c38feb7f7282d878303ffc12d65d94cd517b39a570aa4ab5de"
-  },
-  {
-   "titulo": "Cellnex finaliza anticipadamente su programa de recompra de acciones tras adquirir 500.000",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/cellnex-finaliza-anticipadamente-su-programa-de-recompra-de-acciones-tras-adquirir-500000.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-28T20:17:04+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LD7DP7G6XFCQNHOVBQUQN4N2TM.png?auth=7bf3c5a087499c323261542044b111fdd5afe6871baea5010bed1d646c43f9d2"
-  },
-  {
-   "titulo": "La CNMC autoriza la adquisición de Eurofragance por el grupo suizo Givaudan",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/28/cnmc-autoriza-adquisicion-eurofragance-grupo-suizo-givaudan.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T19:25:44+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984859345425.jpg"
-  },
-  {
-   "titulo": "UBS eleva su participación en Indra al 4,5% con un paquete valorado en 570 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/ubs-eleva-su-participacion-en-indra-al-45-con-un-paquete-valorado-en-570-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-28T18:31:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MDUXDG5JGBIBJJRIXW7A2S4SI4.jpg?auth=e21427bee9f2331b0aa925ca74043456b70f13257c75dc70281f11b5847599f4"
-  },
-  {
-   "titulo": "Amper acelera en su avance en defensa con dos nuevos contratos con Navantia",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-28/amper-acelera-en-su-avance-en-defensa-con-dos-nuevos-contratos-con-navantia.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-28T17:44:42+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AYFEMBQ3PJH2BFHW5KOZBJYHSM.jpg?auth=a66167e597dea60ce5fee7dbbad2ba39bcbfa01800ddc99aaa56b51c32100ace"
-  },
-  {
-   "titulo": "Opinión | Un viaje por el país que hay detrás de nuestras marcas",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/28/opinion-viaje-pais-hay-detras-marcas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T17:09:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984777472167.jpg"
-  },
-  {
-   "titulo": "El dólar roza máximos del año tras el ataque a Cuba",
-   "enlace": "https://www.expansion.com/mercados/divisas/2026/12/28/dolar-roza-maximos-ano-ataque-cuba.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T16:51:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/04/17938159979558.jpg"
-  },
-  {
-   "titulo": "Cuba rompe relaciones diplomáticas con EEUU y Trump habla de \"ir hasta el final\"",
-   "enlace": "https://www.expansion.com/economia/politica/2026/12/28/cuba-rompe-relaciones-diplomaticas-eeuu-trump-habla-final.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T16:20:37+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980364997190.jpg"
   }
  ],
  "cambio": {
