@@ -1,6 +1,204 @@
 {
- "actualizado": "2026-12-30T09:17:35+00:00",
+ "actualizado": "2026-12-30T17:40:07+00:00",
  "noticias": [
+  {
+   "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
+   "enlace": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T17:09:42+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068"
+  },
+  {
+   "titulo": "El Ibex 35 fía los 19.600 puntos a la última jornada del año con el crudo en 87 dólares el barril",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-fia-19600-puntos-ultima-jornada-ano-crudo-87-dolares-barril-20261230180137.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T17:01:37+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230180137_120.jpg"
+  },
+  {
+   "titulo": "Air Europa cancela sus vuelos a Cuba hasta el 4 de enero",
+   "enlace": "https://elpais.com/economia/2026-12-30/air-europa-cancela-sus-vuelos-a-cuba-hasta-el-4-de-diciembre.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T14:58:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WMTUWOTNAFDDBF3GNUYTKMDYEM.jpg?auth=b08d6d226534eb77c1bfded670075a07e50c1b1972c89cc71ef7cc9670ef297d"
+  },
+  {
+   "titulo": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
+   "enlace": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T14:43:49+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DIR7TLHKXNB47L5IYFPVJKORTQ.JPG?auth=f4213fe710e7b3c9b62ed560d5942263670a2d5e9f9e57c07fd3ead906aca065"
+  },
+  {
+   "titulo": "Enagás alcanza el 49,5% de la francesa Teréga al comprar un 18% a EDF por 311 millones",
+   "enlace": "https://www.expansion.com/empresas/energia/2026/12/30/enagas-alcanza-49-5-francesa-terega-comprar-18-edf-311-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T13:17:43+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986366538583.jpg"
+  },
+  {
+   "titulo": "Aedas nombra a Jordi Argemí nuevo consejero delegado tras la salida de Borja García-Egotxeaga",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/aedas-nombra-a-jordi-argemi-nuevo-consejero-delegado-tras-la-salida-de-borja-garcia-egotxeaga.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T13:12:09+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/T3B7GJU6IRBE3OBAUKTWF67DJ4.jpg?auth=c3d4636d137b14afef94dd4cb610c48e751d5ddbfaf34ea854646cb0bab9928b"
+  },
+  {
+   "titulo": "Enagás completa la compra de otro 18% de la francesa Teréga por 311 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/enagas-completa-la-compra-de-otro-18-de-la-francesa-terega-por-311-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T13:08:54+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G4M4A5XSJBLLLLVMW2KRPTURCA.jpg?auth=a5ef2464c4ca4e5ad30c9911e0bc299120152486baad262bdcdc4057ded5a715"
+  },
+  {
+   "titulo": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
+   "enlace": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T12:56:48+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f"
+  },
+  {
+   "titulo": "El empleo en el sector público crece a 3,7 millones de personas en septiembre y la temporalidad cae al 30,6%",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-empleo-sector-publico-crece-37-millones-personas-septiembre-temporalidad-cae-306-20261230135634.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T12:56:34+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230135634_120.jpg"
+  },
+  {
+   "titulo": "Bankinter adquiere el Eurobuilding, el hotel que acoge a DiverXo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/la-banca-privada-de-bankinter-adquiere-el-eurobuilding-el-hotel-que-acoge-a-diverxo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T12:42:19+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FWFAJAZ65NGRVGXXENHO6TZKFU.jpg?auth=bb94a9a4526786de1482e1d2e84f58aae6f724b51fe175b04c24de7f8b0bcd5d"
+  },
+  {
+   "titulo": "El euro cumple 25 años y encara una nueva etapa marcada por los cambios tecnológicos",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-euro-cumple-25-anos-encara-nueva-etapa-marcada-cambios-tecnologicos-20261230131322.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T12:13:22+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230131322_120.jpg"
+  },
+  {
+   "titulo": "España oficializa su candidatura para acoger la gigafactoría de IA",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/30/espana-oficializa-candidatura-acoger-gigafactoria-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T11:43:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986309886356.jpg"
+  },
+  {
+   "titulo": "La demanda de gas natural aumenta un 0,7% en 2026, impulsada por la generación para electricidad",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-demanda-gas-natural-aumenta-07-2026-impulsada-generacion-electricidad-20261230122227.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T11:22:27+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230122227_120.jpg"
+  },
+  {
+   "titulo": "Madrid lidera saldo positivo en cambios de domicilio de firmas hasta septiembre y Cataluña se sitúa a la cola",
+   "enlace": "https://www.europapress.es/economia/noticia-madrid-lidera-saldo-positivo-cambios-domicilio-firmas-septiembre-cataluna-situa-cola-20261230122113.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T11:21:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230122113_120.jpg"
+  },
+  {
+   "titulo": "Las compraventas de vivienda caen un 16,9% en noviembre y el precio de pisos sube un 14,5%, según los notarios",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventas-vivienda-caen-169-noviembre-precio-pisos-sube-145-notarios-20261230120713.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T11:07:13+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230120713_120.jpg"
+  },
+  {
+   "titulo": "La vivienda no admite más experimentos",
+   "enlace": "https://www.expansion.com/opinion/2026/12/30/vivienda-admite-experimentos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T10:51:17+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986278661315.jpg"
+  },
+  {
+   "titulo": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
+   "enlace": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T10:47:20+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TQ7XMPTSMNPWVFCDXZWNZX4NSI.jpg?auth=c04c5ab9e3b575396d20ef067367a75ccc5b96748f1648bb8c25ca46ab9b7e0e"
+  },
+  {
+   "titulo": "El superávit por cuenta corriente se desploma en octubre casi un 85%, hasta 1.200 millones",
+   "enlace": "https://www.expansion.com/economia/2026/12/30/superavit-cuenta-corriente-desploma-octubre-85-1-200-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T10:06:56+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967377932346.jpg"
+  },
+  {
+   "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
+   "enlace": "https://www.expansion.com/mercados/2026/12/30/kering-agrava-desplome-bolsa-polemicos-comentarios-ceo.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T09:30:43+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986230283984.jpg"
+  },
+  {
+   "titulo": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia subirán un 4,5% en 2027",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-subiran-45-2027-20261230102753.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T09:27:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230102753_120.jpg"
+  },
+  {
+   "titulo": "El SMI sube un 5,3% a partir de este viernes, hasta los 1.286 euros mensuales",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T09:11:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230101149_120.jpg"
+  },
+  {
+   "titulo": "Saiz destaca la moderación del IPC al 3,5% en diciembre y asegura que el Gobierno deja los \"deberes hechos\"",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-saiz-destaca-moderacion-ipc-35-diciembre-asegura-gobierno-deja-deberes-hechos-20261230094958.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T08:49:58+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230094958_120.jpg"
+  },
   {
    "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
    "enlace": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
@@ -29,33 +227,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986195299831.jpg"
   },
   {
-   "titulo": "Los salarios subirán un 3,4% en 2027 y los trabajadores recuperarán un 1,2% de poder adquisitivo, según Adecco",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-salarios-subiran-34-2027-trabajadores-recuperaran-12-poder-adquisitivo-adecco-20261230092952.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T08:29:52+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230092952_120.jpg"
-  },
-  {
-   "titulo": "Reckitt pagará 400 millones para zanjar más del 80% de las demandas contra su filial Mead Johnson",
-   "enlace": "https://www.europapress.es/economia/noticia-reckitt-pagara-400-millones-zanjar-mas-80-demandas-contra-filial-mead-johnson-20261230092457.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T08:24:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230092457_120.jpg"
-  },
-  {
-   "titulo": "La tasa de ahorro de los hogares cae al 9,9% en el tercer trimestre, su nivel más bajo en casi cuatro años",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tasa-ahorro-hogares-cae-99-tercer-trimestre-nivel-mas-casi-cuatro-anos-20261230092300.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T08:23:00+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230092300_120.jpg"
-  },
-  {
    "titulo": "Volkswagen encara su alianza con Gotion con un lastre de 90 millones",
    "enlace": "https://www.expansion.com/empresas/motor/2026/12/30/volkswagen-encara-alianza-gotion-lastre-90-millones.html",
    "fuente": "Expansión",
@@ -74,15 +245,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/Q6BO37V4LZBB7DNFEXTAHOKXWM.jpg?auth=a72af7bce7e66fb2b822af41329732928e3acab88aa38ae73b1ff135b056a35e"
   },
   {
-   "titulo": "El Ibex 35 abre con un alza del 0,2% y roza los 19.600 puntos, con el crudo cayendo por debajo de 90 dólares",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-02-roza-19600-puntos-crudo-cayendo-debajo-90-dolares-20261230091554.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T08:15:54+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230091554_120.jpg"
-  },
-  {
    "titulo": "El IPC se modera cinco décimas y cierra el año en el 3,5% por el descenso de los carburantes",
    "enlace": "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html",
    "fuente": "Expansión",
@@ -99,15 +261,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230090126_120_v2.jpg"
-  },
-  {
-   "titulo": "La tarifa del gas regulado individual sube un 8,5% y la vecinal, entre un 10,8% y un 14,5%, a partir de enero",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-tarifa-gas-regulado-individual-sube-85-vecinal-108-145-partir-enero-20261230085443.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T07:54:43+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230085443_120.jpg"
   },
   {
    "titulo": "Tierras raras, la 'cara B' de la geopolítica en Wall Street",
@@ -254,15 +407,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985757461702.jpg"
   },
   {
-   "titulo": "Lula nombra a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-lula-nombra-rossano-maranho-nuevo-consejero-delegado-banco-do-brasil-20261229205130.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T19:51:30+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229205130_120.jpg"
-  },
-  {
    "titulo": "Indra y Airbus sostienen las cuentas de Sepi tras las pérdidas de Navantia",
    "enlace": "https://www.expansion.com/empresas/2026/12/29/indra-airbus-sostienen-cuentas-sepi-perdidas-navantia.html",
    "fuente": "Expansión",
@@ -306,15 +450,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730"
-  },
-  {
-   "titulo": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
-   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-nuevos-accesos-no-autorizados-datos-personales-sede-electronica-20261229181521.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T17:15:21+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229181521_120.jpg"
   },
   {
    "titulo": "Amper gana un contrato de comunicaciones críticas en Omán y se dispara en Bolsa un 23% en una semana",
@@ -398,15 +533,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/3YAGGEGGMJETZMQACRQBFOBDUU.jpg?auth=0712ab84b5671bbc2a34b5aa7c5bd245408fa5a27e657f10ccde7729daf14c99"
   },
   {
-   "titulo": "Funcas prevé que España cierre 2026 con un récord de 101 millones de turistas, más del doble que en 2000",
-   "enlace": "https://www.europapress.es/economia/noticia-funcas-preve-espana-cierre-2026-record-101-millones-turistas-mas-doble-2000-20261229135019.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T12:50:19+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229135019_120.jpg"
-  },
-  {
    "titulo": "Amper sube en Bolsa al adjudicarse un contrato en Omán",
    "enlace": "https://www.expansion.com/mercados/2026/12/29/amper-sube-bolsa-adjudicarse-contrato-oman.html",
    "fuente": "Expansión",
@@ -414,161 +540,35 @@
    "seccion": "Mercados",
    "subseccion": "Renta variable",
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985444196316.jpg"
-  },
-  {
-   "titulo": "Trump hace el futuro de Cuba más incierto",
-   "enlace": "https://www.expansion.com/opinion/2026/12/29/trump-futuro-cuba-incierto.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T11:23:13+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985433888401.jpg"
-  },
-  {
-   "titulo": "Euríbor hoy, 29 de diciembre | El euríbor diario sube al 3,380% y confirma la tendencia al alza del mes",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/29/euribor-hoy-29-diciembre-euribor-diario-sube-3-380-confirma-tendencia-alza-mes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T11:18:06+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985430720457.png"
-  },
-  {
-   "titulo": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
-   "enlace": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T10:55:57+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3YJJ7BGSS5HMVJZ44ZJS4KPFGY.jpg?auth=8aa0b6e10dc0d248ac4e62ecb785e24e6ea2adc944ca37324f7f0a64578ce37d"
-  },
-  {
-   "titulo": "La patata caliente de la financiación regional",
-   "enlace": "https://www.expansion.com/opinion/2026/12/29/patata-caliente-financiacion-regional.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T10:54:10+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985416462660.jpg"
-  },
-  {
-   "titulo": "El precio del Bitcoin hoy, 29 de diciembre: el Bitcoin desciende hasta los 48.405,59 dólares",
-   "enlace": "https://www.expansion.com/mercados/bitcoin/2026/12/29/precio-bitcoin-hoy-29-diciembre-bitcoin-desciende-48-405-59-dolares.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T10:54:02+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969922162301.jpg"
-  },
-  {
-   "titulo": "El Tribunal Supremo cierra la vía a Telefónica en el litigio por los costes del fútbol",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-29/el-tribunal-supremo-cierra-la-via-a-telefonica-en-el-litigio-por-los-costes-del-futbol.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T10:45:51+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/STDT5RJJSZPBVOFDMSPQ27AEBQ.jpg?auth=1833aba80e5ff720e9f8ad41f987bf651c4d0172d8ea0941852f513df0da4a1d"
-  },
-  {
-   "titulo": "El Círculo de Economía pide \"moderación\" a PP y Vox y preservar la \"distensión\" en Cataluña",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/29/circulo-economia-pide-moderacion-pp-vox-preservar-distension-cataluna.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T09:46:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966370086857.jpg"
-  },
-  {
-   "titulo": "El gasto en pensiones sube un 6,26% en diciembre, hasta un máximo de 14.610,6 millones de euros",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gasto-pensiones-sube-626-diciembre-maximo-146106-millones-euros-20261229102532.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T09:25:32+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229102532_120.jpg"
-  },
-  {
-   "titulo": "Condenada una abogada a pagar 28.000 euros a un cliente por no comprobar si un piso podía alquilarse a turistas",
-   "enlace": "https://elpais.com/economia/mis-derechos/2026-12-29/condenada-una-abogada-a-pagar-28000-euros-a-un-cliente-por-no-comprobar-si-un-piso-podia-alquilarse-a-turistas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T09:00:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TGNRVDKXUVERFO5A6JARILPB4Q.jpg?auth=2d3265c23e57be51f07c83e45a8e59f28d7190deb0e4863ac5e6073cc2825a66"
-  },
-  {
-   "titulo": "Cie Automotive cierra 500 millones en compras en un año en plena ofensiva china",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/29/cie-automotive-cierra-500-millones-compras-ano-plena-ofensiva-china.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T08:58:51+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984473420457.jpg"
-  },
-  {
-   "titulo": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
-   "enlace": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T08:15:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WGNHJIWWXVBI3O56B3LBGMRWCU.JPG?auth=d621b61788ec1d910672891bb30f390faa808252042dbad3f629a90536b02555"
-  },
-  {
-   "titulo": "Grifols encuentra soporte en la directriz alcista dibujada con tiralíneas",
-   "enlace": "https://www.expansion.com/mercados/2026/12/29/grifols-encuentra-soporte-directriz-alcista-dibujada-tiralineas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T07:53:36+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985308063509.jpg"
-  },
-  {
-   "titulo": "El Ayuntamiento de Barcelona bate su récord de contratación y apunta a nuevos máximos",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/29/ayuntamiento-barcelona-bate-record-contratacion-apunta-nuevos-maximos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-29T05:01:28+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985204720457.jpg"
-  },
-  {
-   "titulo": "Agricultura achaca el desplome del precio en origen del aceite de oliva a “maniobras” de la industria",
-   "enlace": "https://elpais.com/economia/2026-12-29/agricultura-achaca-el-desplome-del-precio-en-origen-del-aceite-de-oliva-a-maniobras-de-la-industria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/46GC2WTM2VBVFHAQG65CLMSJ4Y.jpg?auth=91a9d4b4106552062f4295be1d676766af194423da64bef1df8bf8475db9d684"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0662,
-    "variacion": -0.14
+    "valor": 1.0597,
+    "variacion": -0.61
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83415,
-    "variacion": -0.15
+    "valor": 0.83448,
+    "variacion": 0.04
    },
    {
     "par": "EUR/JPY",
-    "valor": 173.57,
-    "variacion": -0.01
+    "valor": 172.23,
+    "variacion": -0.77
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.9242,
-    "variacion": 0.05
+    "valor": 0.921,
+    "variacion": -0.35
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.1143,
-    "variacion": -0.3
+    "valor": 7.0598,
+    "variacion": -0.77
    }
   ]
  }
