@@ -1,6 +1,177 @@
 {
- "actualizado": "2026-12-30T01:51:49+00:00",
+ "actualizado": "2026-12-30T09:17:35+00:00",
  "noticias": [
+  {
+   "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+   "enlace": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T08:44:28+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165"
+  },
+  {
+   "titulo": "Ferrovial, Elecnor y Rover se disputan electrificar el AVE polaco",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/30/ferrovial-elecnor-rover-disputan-electrificar-ave-polaco.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T08:32:41+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986195590034.jpg"
+  },
+  {
+   "titulo": "Azvi toma el control del mayor tren de carga de Uruguay",
+   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/30/azvi-toma-control-mayor-tren-carga-uruguay.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T08:32:18+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986195299831.jpg"
+  },
+  {
+   "titulo": "Los salarios subirán un 3,4% en 2027 y los trabajadores recuperarán un 1,2% de poder adquisitivo, según Adecco",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-salarios-subiran-34-2027-trabajadores-recuperaran-12-poder-adquisitivo-adecco-20261230092952.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T08:29:52+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230092952_120.jpg"
+  },
+  {
+   "titulo": "Reckitt pagará 400 millones para zanjar más del 80% de las demandas contra su filial Mead Johnson",
+   "enlace": "https://www.europapress.es/economia/noticia-reckitt-pagara-400-millones-zanjar-mas-80-demandas-contra-filial-mead-johnson-20261230092457.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T08:24:57+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230092457_120.jpg"
+  },
+  {
+   "titulo": "La tasa de ahorro de los hogares cae al 9,9% en el tercer trimestre, su nivel más bajo en casi cuatro años",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tasa-ahorro-hogares-cae-99-tercer-trimestre-nivel-mas-casi-cuatro-anos-20261230092300.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T08:23:00+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230092300_120.jpg"
+  },
+  {
+   "titulo": "Volkswagen encara su alianza con Gotion con un lastre de 90 millones",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/30/volkswagen-encara-alianza-gotion-lastre-90-millones.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T08:20:15+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986188020457.jpg"
+  },
+  {
+   "titulo": "Audax firma un contrato de financiación de 13 millones para una planta solar en Toledo",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/audax-firma-un-contrato-de-financiacion-de-13-millones-para-construir-una-planta-fotovoltaica-en-toledo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T08:16:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Q6BO37V4LZBB7DNFEXTAHOKXWM.jpg?auth=a72af7bce7e66fb2b822af41329732928e3acab88aa38ae73b1ff135b056a35e"
+  },
+  {
+   "titulo": "El Ibex 35 abre con un alza del 0,2% y roza los 19.600 puntos, con el crudo cayendo por debajo de 90 dólares",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-02-roza-19600-puntos-crudo-cayendo-debajo-90-dolares-20261230091554.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T08:15:54+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230091554_120.jpg"
+  },
+  {
+   "titulo": "El IPC se modera cinco décimas y cierra el año en el 3,5% por el descenso de los carburantes",
+   "enlace": "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T08:05:09+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986178997748.jpg"
+  },
+  {
+   "titulo": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T08:01:26+00:00",
+   "seccion": "Macroeconomía",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230090126_120_v2.jpg"
+  },
+  {
+   "titulo": "La tarifa del gas regulado individual sube un 8,5% y la vecinal, entre un 10,8% y un 14,5%, a partir de enero",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-tarifa-gas-regulado-individual-sube-85-vecinal-108-145-partir-enero-20261230085443.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-30T07:54:43+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230085443_120.jpg"
+  },
+  {
+   "titulo": "Tierras raras, la 'cara B' de la geopolítica en Wall Street",
+   "enlace": "https://www.expansion.com/mercados/2026/12/30/tierras-raras-cara-b-geopolitica-wall-street.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T07:18:58+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986151219434.jpg"
+  },
+  {
+   "titulo": "La Seguridad Social confirma que un jubilado puede trabajar por su cuenta y seguir cobrando su pensión si no gana más que el SMI",
+   "enlace": "https://www.expansion.com/economia/2026/12/30/seguridad-social-confirma-jubilado-trabajar-cuenta-seguir-cobrando-pension-gana-smi.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-30T07:08:33+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969838656556.jpg"
+  },
+  {
+   "titulo": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
+   "enlace": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5N3SL2M7IJHCRDMJBI4KBYUCYY.jpg?auth=5265b5f81ce8cabe02de8ed48ebb82dd2df88a587560b5929f984fd4b0eb47c1"
+  },
+  {
+   "titulo": "L’Oréal busca la belleza (y el dinero) con pinchazos",
+   "enlace": "https://elpais.com/economia/negocios/2026-12-30/loreal-busca-la-belleza-y-el-dinero-con-pinchazos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JPBN2SPYIVAPTKUA7TO6ZAHQX4.JPG?auth=6f350d6da60c7593da47da097f699c775753f241373923c619cf70f4e3924912"
+  },
+  {
+   "titulo": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+   "enlace": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YTSMLZBH3JGYHHC62VRMK4PUBM.jpg?auth=23158da5003121686039ddd2d64bd2de9d6d84c33d32053c21cb2f88de65e9a9"
+  },
+  {
+   "titulo": "Goldman Sachs apuesta por vender en 2027 su plataforma logística Newdock por 1.000 millones",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/goldman-sachs-apuesta-por-vender-en-2027-su-plataforma-logistica-newdock-por-1000-millones.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GECKS5EYXVDTNNMKOOCAB2R2MQ.jpg?auth=f5ce343474780b7629fdf5de6648b03f04f236f9abe8e35688879e52ba5efe9b"
+  },
+  {
+   "titulo": "El Supremo reactiva la pugna de Santa Bárbara contra los contratos de artillería de Indra y EM&E",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/el-supremo-reactiva-la-pugna-de-santa-barbara-contra-los-contratos-de-artilleria-de-indra-y-eme.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-30T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/XDHLG4OXSRFRXBRUV7QZFHZYGE.jpg?auth=153eac25c2472d9d1820669bd2f8f5420706f69d2f8ea2f8222e745792e129a0"
+  },
   {
    "titulo": "Pimco aconseja bonos de firmas sólidas para 2027",
    "enlace": "https://www.expansion.com/mercados/renta-fija/2026/12/29/pimco-aconseja-bonos-firmas-solidas-2027.html",
@@ -83,13 +254,13 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985757461702.jpg"
   },
   {
-   "titulo": "Crédito y Caución sufre un incidente de ciberseguridad que afecta a sus sistemas en España y Portugal",
-   "enlace": "https://www.europapress.es/economia/noticia-credito-caucion-sufre-incidente-ciberseguridad-afecta-sistemas-espana-portugal-20261229205852.html",
+   "titulo": "Lula nombra a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-lula-nombra-rossano-maranho-nuevo-consejero-delegado-banco-do-brasil-20261229205130.html",
    "fuente": "Europa Press",
-   "fecha": "2026-12-29T19:58:52+00:00",
-   "seccion": "España",
+   "fecha": "2026-12-29T19:51:30+00:00",
+   "seccion": "Internacional",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229205852_120.jpg"
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229205130_120.jpg"
   },
   {
    "titulo": "Indra y Airbus sostienen las cuentas de Sepi tras las pérdidas de Navantia",
@@ -108,24 +279,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985720046371.jpg"
-  },
-  {
-   "titulo": "Los CEOs de Anthropic, Google, Meta, OpenAI y SpaceX comparecerán en el Congreso de EEUU en febrero",
-   "enlace": "https://www.europapress.es/economia/noticia-ceos-anthropic-google-meta-openai-spacex-compareceran-congreso-eeuu-febrero-20261229192656.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T18:26:56+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229192656_120.jpg"
-  },
-  {
-   "titulo": "Seúl acusa a Corea del Norte de robar un récord de más de 6.500 millones en criptomonedas durante este año",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-seul-acusa-corea-norte-robar-record-mas-6500-millones-criptomonedas-ano-20261229183932.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T17:39:32+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Divisas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229183932_120.jpg"
   },
   {
    "titulo": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
@@ -173,15 +326,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/ZBBY5N4ORJEQNGHRIEOC2GUAIE.jpg?auth=897834a0cdeb048948438522e4c114dc590de36850315f77073d41cc29adf08d"
   },
   {
-   "titulo": "El Ibex 35 cierra en tablas en los 19.500 puntos con el crudo en 90 dólares ante la incertidumbre geopolítica",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-tablas-19500-puntos-crudo-90-dolares-incertidumbre-geopolitica-20261229180456.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T17:04:56+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229180456_120.jpg"
-  },
-  {
    "titulo": "Grupo Dia cierra la refinanciación de 650 millones de deuda con la posible vuelta a dividendos",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-29/grupo-dia-cierra-la-refinanciacion-de-650-millones-de-deuda-con-la-posible-vuelta-a-dividendos.html",
    "fuente": "Cinco Días",
@@ -189,15 +333,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/IDT3SDZV6FD3ZDXXAOP52SDDSE.jpg?auth=eaf7dc5e19f6a722cb121a599f1c4b8c4e9979fe03c075f9f09a7dda5b10bf19"
-  },
-  {
-   "titulo": "Colombia reduce las trabas burocráticas para importar paneles solares, baterías y otros equipos de generación",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-colombia-reduce-trabas-burocraticas-importar-paneles-solares-baterias-otros-equipos-generacion-20261229175008.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T16:50:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229175008_120.jpg"
   },
   {
    "titulo": "Amper cierra un contrato para modernizar la red de comunicaciones críticas de Omán",
@@ -290,15 +425,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985433888401.jpg"
   },
   {
-   "titulo": "El turismo afronta 2027 ante el reto de crecer más en valor y aliviar la presión sobre los destinos",
-   "enlace": "https://www.europapress.es/economia/noticia-turismo-afronta-2027-reto-crecer-mas-valor-aliviar-presion-destinos-20261229121849.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T11:18:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229121849_120.jpg"
-  },
-  {
    "titulo": "Euríbor hoy, 29 de diciembre | El euríbor diario sube al 3,380% y confirma la tendencia al alza del mes",
    "enlace": "https://www.expansion.com/mercados/euribor/2026/12/29/euribor-hoy-29-diciembre-euribor-diario-sube-3-380-confirma-tendencia-alza-mes.html",
    "fuente": "Expansión",
@@ -362,15 +488,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229102532_120.jpg"
   },
   {
-   "titulo": "Los precios de exportaciones e importaciones industriales registran en noviembre su mayor alza en cuatro años",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-precios-exportaciones-importaciones-industriales-registran-noviembre-mayor-alza-cuatro-anos-20261229100430.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T09:04:30+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229100430_120.jpg"
-  },
-  {
    "titulo": "Condenada una abogada a pagar 28.000 euros a un cliente por no comprobar si un piso podía alquilarse a turistas",
    "enlace": "https://elpais.com/economia/mis-derechos/2026-12-29/condenada-una-abogada-a-pagar-28000-euros-a-un-cliente-por-no-comprobar-si-un-piso-podia-alquilarse-a-turistas.html",
    "fuente": "Cinco Días",
@@ -423,123 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/46GC2WTM2VBVFHAQG65CLMSJ4Y.jpg?auth=91a9d4b4106552062f4295be1d676766af194423da64bef1df8bf8475db9d684"
-  },
-  {
-   "titulo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
-   "enlace": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:30:01+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FAOCR5G2I5G6NJFSLXBO6KA3WQ.jpg?auth=0201bedea193619bc858b2ac574ea4df24a40e706ac951050d9ebc151e601e6a"
-  },
-  {
-   "titulo": "Las desinversiones marcan el paso en OHLA",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-29/las-desinversiones-marcan-el-paso-en-ohla.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/3DBKT5DQTJHVJALKNANJUO5CY4.jpg?auth=1000933b7a5febd710d19c4b84acef62dddd88b2c2fe3267a17bf1c4f451c37b"
-  },
-  {
-   "titulo": "La marca blanca se come el turrón de los fabricantes",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-29/la-marca-blanca-se-come-el-turron-de-los-fabricantes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OFI3J7OLHNGPXJLSEDYYFZZTXY.jpg?auth=26bc15760a638030257274f09b8eb22221532bb137f831a760272657ee9e0afc"
-  },
-  {
-   "titulo": "El ataque de EE UU a Cuba aleja el regreso de las hoteleras españolas con un impacto millonario",
-   "enlace": "https://elpais.com/economia/2026-12-29/el-ataque-de-ee-uu-a-cuba-aleja-el-regreso-de-las-hoteleras-espanolas-con-un-impacto-millonario.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:15:00+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KTYSQSBMMBDILOPBKGBMWYHT5Q.jpg?auth=dfc576b60f09c9fc2e02e62fb607b926e521ad9db52b1a9b31f40786343affd3"
-  },
-  {
-   "titulo": "Radarseres reivindica el papel social de las empresas como motor de competitividad",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-29/radarseres-reivindica-el-papel-social-de-las-empresas-como-motor-de-competitividad.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JNMCHGA3CJBDREOACMBCAYHJDE.jpeg?auth=b8ad3d8c07550ccd5fdba6960ebf8a3bb96c5d60eb50eb3b6b147d2e543f5010"
-  },
-  {
-   "titulo": "El consumo de luz para IA se dispara mientras el PP plantea derogar el decreto de centros de datos",
-   "enlace": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UVX3NXVBCFBFXDTBJHU75K7S64.jpg?auth=f1416449fb034005cfc4d6d6dc35260f1d3fff8243446e157459099d9e676e14"
-  },
-  {
-   "titulo": "El sector energético, en la encrucijada política",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-29/el-sector-energetico-en-la-encrucijada-politica.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MBH5VPY35VIMPALLZMS5G2NXMM.jpg?auth=b19913f05b9da11f7b252d55f9b836fdedb61ef9999f5098d48d011b44c1eedf"
-  },
-  {
-   "titulo": "Las empresas no son responsables de las irregularidades por las llamadas comerciales realizadas por subcontratas",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-29/las-empresas-no-son-responsables-de-las-irregularidades-por-las-llamadas-comerciales-realizadas-por-subcontratas.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-29T04:15:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UEYWRLAG2VCUDPTP2TWZIIFVK4.png?auth=4cce8dd17c78c48dffe36403e230b0c25c27541d6349618f91b76402c1c2bf83"
-  },
-  {
-   "titulo": "Arrancan sin misterio las consultas para la investidura de Feijóo",
-   "enlace": "https://www.expansion.com/economia/politica/2026/12/29/arrancan-misterio-consultas-investidura-feijoo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T23:31:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985006483984.jpg"
-  },
-  {
-   "titulo": "Tensión bursátil en 2027 por los chips europeos y los de Estados Unidos",
-   "enlace": "https://www.expansion.com/inversion/2026/12/28/tension-bursatil-2027-chips-europeos-estados-unidos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T22:47:29+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984980335908.jpg"
-  },
-  {
-   "titulo": "Los valores del Ibex que afrontan 2027 más presionados por los bajistas",
-   "enlace": "https://www.expansion.com/mercados/2026/12/28/valores-ibex-afrontan-2027-presionados-bajistas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T22:07:05+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984956188401.jpg"
-  },
-  {
-   "titulo": "España-Cuba: un comercio bilateral reducido y menguante",
-   "enlace": "https://www.expansion.com/economia/2026/12/28/espana-cuba-comercio-bilateral-reducido-menguante.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T22:01:08+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984952549227.jpg"
-  },
-  {
-   "titulo": "PP-VOX heredan 425 millones en préstamos de riesgo de Sepi a empresas",
-   "enlace": "https://www.expansion.com/empresas/2026/12/28/pp-vox-heredan-425-millones-prestamos-riesgo-sepi-empresas.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-28T21:40:03+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984939883984.jpg"
   }
  ],
  "cambio": {
