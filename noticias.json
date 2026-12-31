@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-31T14:35:20+00:00",
+ "actualizado": "2026-12-31T21:22:50+00:00",
  "noticias": [
+  {
+   "titulo": "Varios bancos de Italia se ven obligados a paralizar sus servicios digitales hasta el 4 de enero tras un ciberataque",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T19:43:10+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/H3VFABKLHRFIZGH52RUVVJLVJA.jpg?auth=7f6b78220e126086cfd03eca737275fde9d16c4cce8e70e70dcb84e51b77a720"
+  },
+  {
+   "titulo": "Los vehículos ‘pick-up’ conquistan España",
+   "enlace": "https://www.expansion.com/empresas/motor/2026/12/31/vehiculos-pick-up-conquistan-espana.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T16:53:22+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987359831773.jpg"
+  },
+  {
+   "titulo": "Las mejores y peores inversiones de 2026",
+   "enlace": "https://www.expansion.com/mercados/2026/12/31/mejores-peores-inversiones-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T15:45:35+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987319253772.jpg"
+  },
+  {
+   "titulo": "Fedea constata una ralentización de las reformas del Plan de Recuperación por la falta de una mayoría estable",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fedea-constata-ralentizacion-reformas-plan-recuperacion-falta-mayoria-estable-20261231152953.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T14:29:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": null
+  },
   {
    "titulo": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
    "enlace": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
@@ -9,6 +45,24 @@
    "seccion": "Tus finanzas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987272445425.jpg"
+  },
+  {
+   "titulo": "La gran banca española ralentiza su avance en Bolsa en 2026, pero roza los 390.000 millones de capitalización",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-gran-banca-espanola-ralentiza-avance-bolsa-2026-roza-390000-millones-capitalizacion-20261231144053.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T13:40:53+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231144053_120.jpg"
+  },
+  {
+   "titulo": "Iberdrola cierra una década de subidas y supera los 150.000 millones de capitalización",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-iberdrola-cierra-decada-subidas-supera-150000-millones-capitalizacion-20261231143853.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T13:38:53+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231143853_120.jpg"
   },
   {
    "titulo": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
@@ -110,15 +164,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231120041_120.jpg"
   },
   {
-   "titulo": "Segovia, Zamora y Tarragona lideran la rentabilidad del alquiler en España, que cae al 5,61% en noviembre",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-segovia-zamora-tarragona-lideran-rentabilidad-alquiler-espana-cae-561-noviembre-20261231112449.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T10:24:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231112449_120.jpg"
-  },
-  {
    "titulo": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
    "enlace": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
    "fuente": "Cinco Días",
@@ -137,15 +182,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095936785.jpg"
   },
   {
-   "titulo": "AerCap y Air Europa crean una sociedad conjunta para financiar hasta 17 aviones Airbus A350",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-aercap-air-europa-crean-sociedad-conjunta-financiar-17-aviones-airbus-a350-20261231102304.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T09:23:04+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231102304_120.jpg"
-  },
-  {
    "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
    "enlace": "https://www.expansion.com/mercados/2026/12/31/petroleo-dispara-posible-escalada-eeuu-e-iran.html",
    "fuente": "Expansión",
@@ -155,15 +191,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987077219681.jpg"
   },
   {
-   "titulo": "El Ibex 35 amanece con una caída del 0,39%, hasta 19.485 puntos, en la última jornada del año",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-amanece-caida-039-19485-puntos-ultima-jornada-ano-20261231093008.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T08:30:08+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231093008_120.jpg"
-  },
-  {
    "titulo": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
    "fuente": "Cinco Días",
@@ -171,15 +198,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/LH6OADM3S5MWJOPPSRABBV3CBM.jpg?auth=f903ce46b907492e50f35a43339b24f4806ecd9f0feb22e1075529bad54c3e54"
-  },
-  {
-   "titulo": "Los aeropuertos españoles prevén 5.258 vuelos el día de Nochevieja",
-   "enlace": "https://www.europapress.es/economia/noticia-aeropuertos-espanoles-preven-5258-vuelos-dia-nochevieja-20261231085957.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T07:59:57+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231085957_120.jpg"
   },
   {
    "titulo": "Creuers del Port de Barcelona reduce ingresos y ganancias por la mayor competencia",
@@ -522,53 +540,35 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/FWFAJAZ65NGRVGXXENHO6TZKFU.jpg?auth=bb94a9a4526786de1482e1d2e84f58aae6f724b51fe175b04c24de7f8b0bcd5d"
-  },
-  {
-   "titulo": "El euro cumple 25 años y encara una nueva etapa marcada por los cambios tecnológicos",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-euro-cumple-25-anos-encara-nueva-etapa-marcada-cambios-tecnologicos-20261230131322.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T12:13:22+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-   "enlace": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T11:45:46+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
   }
  ],
  "cambio": {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "divisas": [
    {
     "par": "EUR/USD",
-    "valor": 1.0597,
-    "variacion": -0.61
+    "valor": 1.0585,
+    "variacion": -0.11
    },
    {
     "par": "EUR/GBP",
-    "valor": 0.83448,
-    "variacion": 0.04
+    "valor": 0.833,
+    "variacion": -0.18
    },
    {
     "par": "EUR/JPY",
-    "valor": 172.23,
-    "variacion": -0.77
+    "valor": 172.11,
+    "variacion": -0.07
    },
    {
     "par": "EUR/CHF",
-    "valor": 0.921,
-    "variacion": -0.35
+    "valor": 0.9209,
+    "variacion": -0.01
    },
    {
     "par": "EUR/CNY",
-    "valor": 7.0598,
-    "variacion": -0.77
+    "valor": 7.0565,
+    "variacion": -0.05
    }
   ]
  }
