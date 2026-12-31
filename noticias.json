@@ -1,6 +1,204 @@
 {
- "actualizado": "2026-12-31T06:15:08+00:00",
+ "actualizado": "2026-12-31T14:35:20+00:00",
  "noticias": [
+  {
+   "titulo": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
+   "enlace": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T14:27:37+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987272445425.jpg"
+  },
+  {
+   "titulo": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-31/amper-firma-un-contrato-de-110-millones-para-fabricar-contadores-de-agua-inteligentes.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T13:29:10+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BFGJFORGEJAYZLSYZ3NLHQTQMQ.jpg?auth=2f1ded60b0d4c9cfb4c898373e1f8f512df0469019f1a48f06ddae61fa473f6f"
+  },
+  {
+   "titulo": "Repsol lidera el Ibex 35 con una revalorización del 84,93% en 2026",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-repsol-lidera-ibex-35-revalorizacion-8493-2026-20261231142712.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T13:27:12+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231142712_120.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 cierra 2026 con un alza del 12,79% y encadena cuatro ejercicios consecutivos de subidas",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas-20261231142332.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T13:23:32+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231142332_120.jpg"
+  },
+  {
+   "titulo": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
+   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/31/euribor-despide-ano-3-335-nivel-alto-julio-2024.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T13:11:38+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982399726071.jpg"
+  },
+  {
+   "titulo": "Hacienda trabaja en un documento sobre el ciberataque a la AEAT para entregarlo al nuevo líder del ministerio",
+   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-hacienda-trabaja-documento-ciberataque-aeat-entregarlo-nuevo-lider-ministerio-20261231131854.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T12:18:54+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231131854_120.jpg"
+  },
+  {
+   "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+   "enlace": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T12:14:14+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/H4MBJ22NONDK5IRMVJICBTVFFY.jpg?auth=17a3cead771a76336d688719690db2281321fb48706b7bcd9576abc2d716d17d"
+  },
+  {
+   "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+   "enlace": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T12:06:15+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5ELYHVD6AVAY7O7SYSF56ICOJ4.jpg?auth=cc1deed0f2a44fef30d0aea2ee4361e744d405ecd2afc231bf4a7a8c029af0c7"
+  },
+  {
+   "titulo": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
+   "enlace": "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T11:55:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987181231773.jpg"
+  },
+  {
+   "titulo": "Las gestoras centran sus inversiones de 2027 en los ganadores de la IA y en la vuelta de la renta fija",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-gestoras-centran-inversiones-2027-ganadores-ia-vuelta-renta-fija-20261231123003.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T11:30:03+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta fija",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231123003_120.jpg"
+  },
+  {
+   "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
+   "enlace": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T11:09:22+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/P56Q3ZIQGRJX5IYILK26AXZ42U.jpg?auth=dae05500934246fec62aed0407e05009d27bf4a06fb7f24ebb53d2dd76536e29"
+  },
+  {
+   "titulo": "Los peajes de autopistas estatales subirán entre un 4,54% y un 5,67% en 2027 tras eliminarse las subvenciones",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T11:00:41+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231120041_120.jpg"
+  },
+  {
+   "titulo": "Segovia, Zamora y Tarragona lideran la rentabilidad del alquiler en España, que cae al 5,61% en noviembre",
+   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-segovia-zamora-tarragona-lideran-rentabilidad-alquiler-espana-cae-561-noviembre-20261231112449.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T10:24:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231112449_120.jpg"
+  },
+  {
+   "titulo": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
+   "enlace": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T09:36:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O7ZSK57BGJPVDHVNN7B7AKHBDI.jpg?auth=22773499e0fcc5158e05e8fde3cd38f1b79a51dc5df8f49fe5b84f34859cc639"
+  },
+  {
+   "titulo": "Mercadona, Lidl, Aldi o Dia: ¿qué supermercado ha abierto más tiendas en España en 2026?",
+   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/31/mercadona-lidl-aldi-dia-supermercado-abierto-tiendas-espana-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T09:33:27+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095936785.jpg"
+  },
+  {
+   "titulo": "AerCap y Air Europa crean una sociedad conjunta para financiar hasta 17 aviones Airbus A350",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-aercap-air-europa-crean-sociedad-conjunta-financiar-17-aviones-airbus-a350-20261231102304.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T09:23:04+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231102304_120.jpg"
+  },
+  {
+   "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
+   "enlace": "https://www.expansion.com/mercados/2026/12/31/petroleo-dispara-posible-escalada-eeuu-e-iran.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T09:02:12+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987077219681.jpg"
+  },
+  {
+   "titulo": "El Ibex 35 amanece con una caída del 0,39%, hasta 19.485 puntos, en la última jornada del año",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-amanece-caida-039-19485-puntos-ultima-jornada-ano-20261231093008.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T08:30:08+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231093008_120.jpg"
+  },
+  {
+   "titulo": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
+   "enlace": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T08:16:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LH6OADM3S5MWJOPPSRABBV3CBM.jpg?auth=f903ce46b907492e50f35a43339b24f4806ecd9f0feb22e1075529bad54c3e54"
+  },
+  {
+   "titulo": "Los aeropuertos españoles prevén 5.258 vuelos el día de Nochevieja",
+   "enlace": "https://www.europapress.es/economia/noticia-aeropuertos-espanoles-preven-5258-vuelos-dia-nochevieja-20261231085957.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T07:59:57+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231085957_120.jpg"
+  },
+  {
+   "titulo": "Creuers del Port de Barcelona reduce ingresos y ganancias por la mayor competencia",
+   "enlace": "https://www.expansion.com/catalunya/2026/12/31/creuers-port-barcelona-reduce-ingresos-ganancias-mayor-competencia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T07:48:20+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987032984073.jpg"
+  },
+  {
+   "titulo": "Valores estrella del sector que llega a 2027 más lanzado",
+   "enlace": "https://www.expansion.com/mercados/2026/12/31/valores-estrella-sector-llega-2027-lanzado.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-31T06:41:16+00:00",
+   "seccion": "Mercados",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17986992561582.jpg"
+  },
   {
    "titulo": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
    "enlace": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
@@ -27,6 +225,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/FBD6H5L4RVBS7PIX45X3746W3M.jpg?auth=d426a439c62872953cf2eceb8a9081d75f6037ec899c8fa2e046922b3174145a"
+  },
+  {
+   "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
+   "enlace": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2026-12-31T04:30:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AZVSAFLEQBCORHL4VAEUUUJPFM.jpg?auth=55dffa68edae1ffc790f7d4140236d424ad260bb9b1d3b0e4160e174fa69e7f7"
   },
   {
    "titulo": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
@@ -227,15 +434,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986601959948.png"
   },
   {
-   "titulo": "Los miembros de la Fed no dudan de la necesidad de nuevas subidas de tipos ante una inflación persistente",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-miembros-fed-no-dudan-necesidad-nuevas-subidas-tipos-inflacion-persistente-20261230203412.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T19:34:12+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230203412_120.jpg"
-  },
-  {
    "titulo": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
    "enlace": "https://elpais.com/us/2026-12-30/las-actas-de-la-reserva-federal-revelan-que-la-mayoria-de-gobernadores-auguran-mas-subidas-de-los-tipos-de-interes-en-2027.html",
    "fuente": "Cinco Días",
@@ -261,15 +459,6 @@
    "seccion": "Macroeconomía",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068"
-  },
-  {
-   "titulo": "El Ibex 35 fía los 19.600 puntos a la última jornada del año con el crudo en 87 dólares el barril",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-fia-19600-puntos-ultima-jornada-ano-crudo-87-dolares-barril-20261230180137.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T17:01:37+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230180137_120.jpg"
   },
   {
    "titulo": "Air Europa cancela sus vuelos a Cuba hasta el 4 de enero",
@@ -326,15 +515,6 @@
    "imagen": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f"
   },
   {
-   "titulo": "El empleo en el sector público crece a 3,7 millones de personas en septiembre y la temporalidad cae al 30,6%",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-empleo-sector-publico-crece-37-millones-personas-septiembre-temporalidad-cae-306-20261230135634.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T12:56:34+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230135634_120.jpg"
-  },
-  {
    "titulo": "Bankinter adquiere el Eurobuilding, el hotel que acoge a DiverXo",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-30/la-banca-privada-de-bankinter-adquiere-el-eurobuilding-el-hotel-que-acoge-a-diverxo.html",
    "fuente": "Cinco Días",
@@ -350,7 +530,7 @@
    "fecha": "2026-12-30T12:13:22+00:00",
    "seccion": "España",
    "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230131322_120.jpg"
+   "imagen": null
   },
   {
    "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
@@ -360,186 +540,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
-  },
-  {
-   "titulo": "España oficializa su candidatura para acoger la gigafactoría de IA",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/30/espana-oficializa-candidatura-acoger-gigafactoria-ia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T11:43:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986309886356.jpg"
-  },
-  {
-   "titulo": "La demanda de gas natural aumenta un 0,7% en 2026, impulsada por la generación para electricidad",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-demanda-gas-natural-aumenta-07-2026-impulsada-generacion-electricidad-20261230122227.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T11:22:27+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230122227_120.jpg"
-  },
-  {
-   "titulo": "Madrid lidera saldo positivo en cambios de domicilio de firmas hasta septiembre y Cataluña se sitúa a la cola",
-   "enlace": "https://www.europapress.es/economia/noticia-madrid-lidera-saldo-positivo-cambios-domicilio-firmas-septiembre-cataluna-situa-cola-20261230122113.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T11:21:13+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230122113_120.jpg"
-  },
-  {
-   "titulo": "Las compraventas de vivienda caen un 16,9% en noviembre y el precio de pisos sube un 14,5%, según los notarios",
-   "enlace": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventas-vivienda-caen-169-noviembre-precio-pisos-sube-145-notarios-20261230120713.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T11:07:13+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230120713_120.jpg"
-  },
-  {
-   "titulo": "La vivienda no admite más experimentos",
-   "enlace": "https://www.expansion.com/opinion/2026/12/30/vivienda-admite-experimentos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T10:51:17+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986278661315.jpg"
-  },
-  {
-   "titulo": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
-   "enlace": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T10:47:20+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TQ7XMPTSMNPWVFCDXZWNZX4NSI.jpg?auth=c04c5ab9e3b575396d20ef067367a75ccc5b96748f1648bb8c25ca46ab9b7e0e"
-  },
-  {
-   "titulo": "El superávit por cuenta corriente se desploma en octubre casi un 85%, hasta 1.200 millones",
-   "enlace": "https://www.expansion.com/economia/2026/12/30/superavit-cuenta-corriente-desploma-octubre-85-1-200-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T10:06:56+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967377932346.jpg"
-  },
-  {
-   "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
-   "enlace": "https://www.expansion.com/mercados/2026/12/30/kering-agrava-desplome-bolsa-polemicos-comentarios-ceo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T09:30:43+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986230283984.jpg"
-  },
-  {
-   "titulo": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia subirán un 4,5% en 2027",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-subiran-45-2027-20261230102753.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T09:27:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230102753_120.jpg"
-  },
-  {
-   "titulo": "El SMI sube un 5,3% a partir de este viernes, hasta los 1.286 euros mensuales",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T09:11:49+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230101149_120.jpg"
-  },
-  {
-   "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-   "enlace": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T08:44:28+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165"
-  },
-  {
-   "titulo": "Ferrovial, Elecnor y Rover se disputan electrificar el AVE polaco",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/30/ferrovial-elecnor-rover-disputan-electrificar-ave-polaco.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T08:32:41+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986195590034.jpg"
-  },
-  {
-   "titulo": "Azvi toma el control del mayor tren de carga de Uruguay",
-   "enlace": "https://www.expansion.com/empresas/transporte/2026/12/30/azvi-toma-control-mayor-tren-carga-uruguay.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T08:32:18+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986195299831.jpg"
-  },
-  {
-   "titulo": "Volkswagen encara su alianza con Gotion con un lastre de 90 millones",
-   "enlace": "https://www.expansion.com/empresas/motor/2026/12/30/volkswagen-encara-alianza-gotion-lastre-90-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T08:20:15+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986188020457.jpg"
-  },
-  {
-   "titulo": "Audax firma un contrato de financiación de 13 millones para una planta solar en Toledo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/audax-firma-un-contrato-de-financiacion-de-13-millones-para-construir-una-planta-fotovoltaica-en-toledo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T08:16:00+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/Q6BO37V4LZBB7DNFEXTAHOKXWM.jpg?auth=a72af7bce7e66fb2b822af41329732928e3acab88aa38ae73b1ff135b056a35e"
-  },
-  {
-   "titulo": "El IPC se modera cinco décimas y cierra el año en el 3,5% por el descenso de los carburantes",
-   "enlace": "https://www.expansion.com/economia/2026/12/30/ipc-modera-cinco-decimas-cierra-ano-3-5-descenso-carburantes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T08:05:09+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986178997748.jpg"
-  },
-  {
-   "titulo": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-30T08:01:26+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261230090126_120_v2.jpg"
-  },
-  {
-   "titulo": "Tierras raras, la 'cara B' de la geopolítica en Wall Street",
-   "enlace": "https://www.expansion.com/mercados/2026/12/30/tierras-raras-cara-b-geopolitica-wall-street.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T07:18:58+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986151219434.jpg"
-  },
-  {
-   "titulo": "La Seguridad Social confirma que un jubilado puede trabajar por su cuenta y seguir cobrando su pensión si no gana más que el SMI",
-   "enlace": "https://www.expansion.com/economia/2026/12/30/seguridad-social-confirma-jubilado-trabajar-cuenta-seguir-cobrando-pension-gana-smi.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T07:08:33+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969838656556.jpg"
-  },
-  {
-   "titulo": "Italia consolida el ‘sorpasso’ a España como mayor destino hotelero de Europa",
-   "enlace": "https://elpais.com/economia/2026-12-30/italia-consolida-el-sorpasso-a-espana-como-mayor-destino-hotelero-de-europa.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T04:30:01+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/KGD5YNRVUJBYBE77ANLPYKOIJA.jpg?auth=56f173d735d873caba800c2eb63e0aa98aa6b0da8bdd6922c731c0869f39c75a"
   }
  ],
  "cambio": {
