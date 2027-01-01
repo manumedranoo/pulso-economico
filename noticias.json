@@ -1,6 +1,186 @@
 {
- "actualizado": "2027-01-01T02:43:00+00:00",
+ "actualizado": "2027-01-01T10:59:26+00:00",
  "noticias": [
+  {
+   "titulo": "Base máxima de cotización en 2027: los salarios más altos pagarán una cuota extra más elevada que la de 2026",
+   "enlace": "https://www.expansion.com/economia/2027/01/01/base-maxima-cotizacion-2027-salarios-altos-pagaran-cuota-extra-elevada-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-01T10:39:48+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987999818463.jpg"
+  },
+  {
+   "titulo": "SMI sin IRPF, IVA anual para autónomos o prórroga del impuesto a banca, entre las novedades fiscales de 2027",
+   "enlace": "https://www.europapress.es/economia/fiscal-00347/noticia-smi-irpf-iva-anual-autonomos-prorroga-impuesto-banca-novedades-fiscales-2027-20270101111951.html",
+   "fuente": "Europa Press",
+   "fecha": "2027-01-01T10:19:51+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270101111951_120.jpg"
+  },
+  {
+   "titulo": "Cuota de autónomos en 2027: cuánto pagarán este año a la Seguridad Social",
+   "enlace": "https://www.expansion.com/economia/2027/01/01/cuota-autonomos-2027-cuanto-pagaran-ano-seguridad-social.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-01T10:18:59+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987987377610.jpg"
+  },
+  {
+   "titulo": "Los Presupuestos de 2023 se prorrogan por cuarta vez, a la espera de unas nuevas cuentas a comienzos de año",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-presupuestos-2023-prorrogan-cuarta-vez-espera-nuevas-cuentas-comienzos-ano-20270101110950.html",
+   "fuente": "Europa Press",
+   "fecha": "2027-01-01T10:09:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270101110950_120.jpg"
+  },
+  {
+   "titulo": "La edad de jubilación llega a los 67 años: ¿Cómo jubilarse a los 65 con el 100% de la pensión?",
+   "enlace": "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-01T09:53:23+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987971996271.jpg"
+  },
+  {
+   "titulo": "El sueldo de los funcionarios y las indemnizaciones por razón de residencia suben un 4,5% con el nuevo año",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-sueldo-funcionarios-indemnizaciones-razon-residencia-suben-45-nuevo-ano-20270101103049.html",
+   "fuente": "Europa Press",
+   "fecha": "2027-01-01T09:30:49+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270101103049_120.jpg"
+  },
+  {
+   "titulo": "Los autónomos pagarán este año cuotas de entre 206 y 609 euros mensuales dependiendo de sus ingresos",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-autonomos-pagaran-ano-cuotas-206-609-euros-mensuales-dependiendo-ingresos-20270101102650.html",
+   "fuente": "Europa Press",
+   "fecha": "2027-01-01T09:26:50+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270101102650_120.jpg"
+  },
+  {
+   "titulo": "Los salarios más altos pagarán desde hoy una cotización extra más elevada que la de 2026",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-salarios-mas-altos-pagaran-hoy-cotizacion-extra-mas-elevada-2026-20270101102050.html",
+   "fuente": "Europa Press",
+   "fecha": "2027-01-01T09:20:50+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Renta variable",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270101102050_120.jpg"
+  },
+  {
+   "titulo": "El SMI sube un 5,3% a partir de hoy, hasta los 1.286 euros mensuales",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-hoy-1286-euros-mensuales-20270101101448.html",
+   "fuente": "Europa Press",
+   "fecha": "2027-01-01T09:14:48+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20270101101448_120.jpg"
+  },
+  {
+   "titulo": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
+   "enlace": "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-01T08:33:31+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987923996479.jpg"
+  },
+  {
+   "titulo": "Barcelona destina 19 millones a comprar edificios, pisos y solares para VPO en 2026",
+   "enlace": "https://www.expansion.com/catalunya/2027/01/01/barcelona-destina-19-millones-comprar-edificios-pisos-solares-vpo-2026.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-01T08:16:27+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/01/17987913760701.jpg"
+  },
+  {
+   "titulo": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+   "enlace": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T07:40:57+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/KPVCDXKUAZLHBAMNF5FYVRZYVQ.jpg?auth=9681dddee76bd7d92f9e053f96193a1c4831c858ec3d427e0a8aee73d179d9ed"
+  },
+  {
+   "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+   "enlace": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:45:01+00:00",
+   "seccion": "Tus finanzas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DWODDDTT4RBH3IZ73JWGJBFUQI.jpg?auth=653c0eef14ff476cc70b9fc4f0e6fc09cad78057737ca3c3aa4e8361e2f9b025"
+  },
+  {
+   "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+   "enlace": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YID7RLHI6ZMT5NAMSZMFJXWCNQ.jpg?auth=f53d788f0226abbabf089e011fce418f1c56195138741868865339954a102f6b"
+  },
+  {
+   "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
+   "enlace": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/7A4SSSCXZNO65KSZH4RBTKMBGE.jpg?auth=8cd5f4be28bab2fe2fd4fcf47cd0e49774f933182b9a09c5c9d3458ea558997a"
+  },
+  {
+   "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
+   "enlace": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2EILHVSAMBH2XDXL5D2OUS2C7A.jpg?auth=3b58282499c55b3007f95ea838a1e305448b9bb7c3e6ef1eb3771f3a938667bf"
+  },
+  {
+   "titulo": "Las tres casas de la semana: antiguo cortijo de un príncipe árabe por 13 millones de euros",
+   "enlace": "https://elpais.com/economia/negocios/2027-01-01/las-tres-casas-de-la-semana-antiguo-cortijo-de-un-principe-arabe-por-13-millones-de-euros.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/G2EJ25MDLBF37MMXXJVPN6BTAU.jpg?auth=7a05d38b8ebc158f05cb2657c5f76fe1afcb36e8af5d8c3e0962f328e999a266"
+  },
+  {
+   "titulo": "El Gobierno cierra tras 20 años el fondo para tecnológicas que ayudó a financiar Cabify y BlaBlaCar",
+   "enlace": "https://cincodias.elpais.com/companias/2027-01-01/el-gobierno-cierra-tras-20-anos-el-fondo-para-tecnologicas-que-ayudo-a-financiar-cabify.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/GDXNMQ6VVZIQJCYHDLW37XEKJU.jpg?auth=39ea39f6d33102e4da430273b1a6d9f1aa328a35b5cc60b4687b76efb6947b1d"
+  },
+  {
+   "titulo": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
+   "enlace": "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/5OFBYLBSSZI6RDAQFYB5ZYO7EA.jpg?auth=07562d91b5b13f190456888fc05e9e21374329b534772883a8fdeddd72d99fcc"
+  },
+  {
+   "titulo": "El fundador de Gotham denuncia amenazas y pide al juez de Nueva York ocultar sus datos personales en el juicio con Grifols",
+   "enlace": "https://cincodias.elpais.com/companias/2027-01-01/el-fundador-de-gotham-denuncia-amenazas-y-pide-al-juez-de-nueva-york-ocultar-sus-datos-personales-en-el-juicio-con-grifols.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-01T04:15:00+00:00",
+   "seccion": "Empresas",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2HKI7J7KKZDU5MSYSPIBS7KU5Y.jpg?auth=957e35a2c347b7176b6cbf9b9e286436c4bd80842d394a99c99e1d4be67ee578"
+  },
   {
    "titulo": "Varios bancos de Italia se ven obligados a paralizar sus servicios digitales hasta el 4 de enero tras un ciberataque",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html",
@@ -29,15 +209,6 @@
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987319253772.jpg"
   },
   {
-   "titulo": "Fedea constata una ralentización de las reformas del Plan de Recuperación por la falta de una mayoría estable",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fedea-constata-ralentizacion-reformas-plan-recuperacion-falta-mayoria-estable-20261231152953.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T14:29:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
    "titulo": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
    "enlace": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
    "fuente": "Expansión",
@@ -56,15 +227,6 @@
    "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231144053_120.jpg"
   },
   {
-   "titulo": "Iberdrola cierra una década de subidas y supera los 150.000 millones de capitalización",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-iberdrola-cierra-decada-subidas-supera-150000-millones-capitalizacion-20261231143853.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T13:38:53+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231143853_120.jpg"
-  },
-  {
    "titulo": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
    "enlace": "https://cincodias.elpais.com/companias/2026-12-31/amper-firma-un-contrato-de-110-millones-para-fabricar-contadores-de-agua-inteligentes.html",
    "fuente": "Cinco Días",
@@ -72,24 +234,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/BFGJFORGEJAYZLSYZ3NLHQTQMQ.jpg?auth=2f1ded60b0d4c9cfb4c898373e1f8f512df0469019f1a48f06ddae61fa473f6f"
-  },
-  {
-   "titulo": "Repsol lidera el Ibex 35 con una revalorización del 84,93% en 2026",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-repsol-lidera-ibex-35-revalorizacion-8493-2026-20261231142712.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T13:27:12+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231142712_120.jpg"
-  },
-  {
-   "titulo": "El Ibex 35 cierra 2026 con un alza del 12,79% y encadena cuatro ejercicios consecutivos de subidas",
-   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas-20261231142332.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T13:23:32+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231142332_120.jpg"
   },
   {
    "titulo": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
@@ -135,15 +279,6 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987181231773.jpg"
-  },
-  {
-   "titulo": "Las gestoras centran sus inversiones de 2027 en los ganadores de la IA y en la vuelta de la renta fija",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-gestoras-centran-inversiones-2027-ganadores-ia-vuelta-renta-fija-20261231123003.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T11:30:03+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta fija",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231123003_120.jpg"
   },
   {
    "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
@@ -405,141 +540,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17986719789776.jpg"
-  },
-  {
-   "titulo": "Prosegur Cash ficha a un ex de Cabify como CEO de su filial Mobility",
-   "enlace": "https://www.expansion.com/empresas/2026/12/30/prosegur-cash-ficha-ex-cabify-ceo-filial-mobility.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T22:53:38+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986712131944.png"
-  },
-  {
-   "titulo": "EEUU acapara el 71% de las salidas a Bolsa mundiales",
-   "enlace": "https://www.expansion.com/empresas/banca/2026/12/30/eeuu-acapara-71-salidas-bolsa-mundiales.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T22:45:36+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Renta variable",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/20/17951326771565.jpg"
-  },
-  {
-   "titulo": "La Fed prevé nuevas subidas de tipos en el futuro, según las actas de su última reunión",
-   "enlace": "https://www.expansion.com/mercados/2026/12/30/fed-preve-nuevas-subidas-tipos-futuro-actas-ultima-reunion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T21:05:49+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968120156556.jpg"
-  },
-  {
-   "titulo": "Morgan Stanley cae por debajo del 5% en el capital de Grifols",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/30/morgan-stanley-cae-debajo-5-capital-grifols.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T20:20:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986619961315.jpg"
-  },
-  {
-   "titulo": "El CEO de Kering se disculpa tras llamar “vaca que ordeñar” al cliente",
-   "enlace": "https://www.expansion.com/empresas/2026/12/30/ceo-kering-disculpa-llamar-vaca-ordenar-cliente.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T19:50:05+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986601959948.png"
-  },
-  {
-   "titulo": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
-   "enlace": "https://elpais.com/us/2026-12-30/las-actas-de-la-reserva-federal-revelan-que-la-mayoria-de-gobernadores-auguran-mas-subidas-de-los-tipos-de-interes-en-2027.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T19:30:37+00:00",
-   "seccion": "Bancos centrales",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/IGPFXZNGPJPCHBZVHYUA54JMAA.jpg?auth=c26c759fd5a5dbe0b482e39494da89637adf54b9eb873920eed1755faf5bcfbb"
-  },
-  {
-   "titulo": "Amper acelera y cierra en EEUU su quinto contrato en quince días",
-   "enlace": "https://www.expansion.com/empresas/2026/12/30/amper-acelera-cierra-eeuu-quinto-contrato-quince-dias.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T18:44:34+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962885544340.jpg"
-  },
-  {
-   "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-   "enlace": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T17:09:42+00:00",
-   "seccion": "Macroeconomía",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068"
-  },
-  {
-   "titulo": "Air Europa cancela sus vuelos a Cuba hasta el 4 de enero",
-   "enlace": "https://elpais.com/economia/2026-12-30/air-europa-cancela-sus-vuelos-a-cuba-hasta-el-4-de-diciembre.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T14:58:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/WMTUWOTNAFDDBF3GNUYTKMDYEM.jpg?auth=b08d6d226534eb77c1bfded670075a07e50c1b1972c89cc71ef7cc9670ef297d"
-  },
-  {
-   "titulo": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
-   "enlace": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T14:43:49+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DIR7TLHKXNB47L5IYFPVJKORTQ.JPG?auth=f4213fe710e7b3c9b62ed560d5942263670a2d5e9f9e57c07fd3ead906aca065"
-  },
-  {
-   "titulo": "Enagás alcanza el 49,5% de la francesa Teréga al comprar un 18% a EDF por 311 millones",
-   "enlace": "https://www.expansion.com/empresas/energia/2026/12/30/enagas-alcanza-49-5-francesa-terega-comprar-18-edf-311-millones.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-30T13:17:43+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986366538583.jpg"
-  },
-  {
-   "titulo": "Aedas nombra a Jordi Argemí nuevo consejero delegado tras la salida de Borja García-Egotxeaga",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/aedas-nombra-a-jordi-argemi-nuevo-consejero-delegado-tras-la-salida-de-borja-garcia-egotxeaga.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T13:12:09+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/T3B7GJU6IRBE3OBAUKTWF67DJ4.jpg?auth=c3d4636d137b14afef94dd4cb610c48e751d5ddbfaf34ea854646cb0bab9928b"
-  },
-  {
-   "titulo": "Enagás completa la compra de otro 18% de la francesa Teréga por 311 millones",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/enagas-completa-la-compra-de-otro-18-de-la-francesa-terega-por-311-millones.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T13:08:54+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/G4M4A5XSJBLLLLVMW2KRPTURCA.jpg?auth=a5ef2464c4ca4e5ad30c9911e0bc299120152486baad262bdcdc4057ded5a715"
-  },
-  {
-   "titulo": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
-   "enlace": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T12:56:48+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f"
-  },
-  {
-   "titulo": "Bankinter adquiere el Eurobuilding, el hotel que acoge a DiverXo",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-30/la-banca-privada-de-bankinter-adquiere-el-eurobuilding-el-hotel-que-acoge-a-diverxo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-30T12:42:19+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FWFAJAZ65NGRVGXXENHO6TZKFU.jpg?auth=bb94a9a4526786de1482e1d2e84f58aae6f724b51fe175b04c24de7f8b0bcd5d"
   }
  ],
  "cambio": {
