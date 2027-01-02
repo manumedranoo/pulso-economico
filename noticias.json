@@ -1,6 +1,60 @@
 {
- "actualizado": "2027-01-02T00:41:49+00:00",
+ "actualizado": "2027-01-02T07:43:22+00:00",
  "noticias": [
+  {
+   "titulo": "¿Qué nos pasaría sin el euro?",
+   "enlace": "https://elpais.com/economia/2027-01-02/que-nos-pasaria-sin-el-euro.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/2J3WJZVXA5KTDEWWABIIP5OCH4.jpg?auth=c3386787747ecfe3b1ac666ec86e9e2e9544b66683287fb7bb9e13bd85064ef2"
+  },
+  {
+   "titulo": "Julio Segura, el “economista total”",
+   "enlace": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T04:45:01+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WTQ3EN7LGY4Q45EKF33T5GXNIQ.jpg?auth=525c9d6fb0036b931d41c46d5354fbf424d1eff76900471ff3dbe5d30c0af3dd"
+  },
+  {
+   "titulo": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+   "enlace": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T04:45:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3KHLE2OOIBFEDE7JT3MQWUJWRM.jpg?auth=9eec9967280d32dc3c12c5ce6e16d3dfc1e8d45dc9e2eb921ffdfecb073eb67f"
+  },
+  {
+   "titulo": "El bum de los trasteros o la cara b de la crisis de la vivienda: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
+   "enlace": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/MOT6WLGEVNHBZBL5XGPEI2KD54.jpg?auth=416bb7b3857f9926c80483e68e3961cd8034996344d4b95ac63ad5f6da90c2cb"
+  },
+  {
+   "titulo": "Se busca conductor: miles de puestos y pocos candidatos",
+   "enlace": "https://elpais.com/economia/negocios/2027-01-02/se-busca-conductor-miles-de-puestos-y-pocos-candidatos.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O6VBUS2225GJLBHY7U3DA3SMBY.jpg?auth=df49beb527394f9ca0fdf31408e6ef812f931768cc95b27c00c7d9021b2eee38"
+  },
+  {
+   "titulo": "Marruecos se abre al mar con sus megapuertos",
+   "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T04:30:00+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DADSHKHW45CZFEIH3SYHGQ5PGI.jpg?auth=415e710545f6cdad3cbc4773f6faad273baa58f3d6ab4785cb3384aa7001e699"
+  },
   {
    "titulo": "Diez valores duplican la subida del 12,8% del Ibex en 2026",
    "enlace": "https://www.expansion.com/mercados/2027/01/02/diez-valores-duplican-subida-12-8-ibex-2026.html",
@@ -477,69 +531,6 @@
    "seccion": "Empresas",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987032984073.jpg"
-  },
-  {
-   "titulo": "Valores estrella del sector que llega a 2027 más lanzado",
-   "enlace": "https://www.expansion.com/mercados/2026/12/31/valores-estrella-sector-llega-2027-lanzado.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31T06:41:16+00:00",
-   "seccion": "Mercados",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17986992561582.jpg"
-  },
-  {
-   "titulo": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
-   "enlace": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/JRHTMJIYWZEAZDIZJEEVDHFMWE.jpg?auth=74a4a34d09e379fd967fbc37bbe40ef6623266fa0bc502e278896b2d510e02f9"
-  },
-  {
-   "titulo": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5AGFI2RM5NBVVMG3GHX4IOYJAQ.jpg?auth=4371171fec18fac3fe79ca920baa926539e51f91cf1d4051ddeb5356f3f80e45"
-  },
-  {
-   "titulo": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
-   "enlace": "https://elpais.com/economia/2026-12-31/ultimo-dia-para-repostar-gasolina-con-20-centimos-de-descuento-que-mas-sube-y-baja-con-el-cambio-de-ano.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FBD6H5L4RVBS7PIX45X3746W3M.jpg?auth=d426a439c62872953cf2eceb8a9081d75f6037ec899c8fa2e046922b3174145a"
-  },
-  {
-   "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
-   "enlace": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/AZVSAFLEQBCORHL4VAEUUUJPFM.jpg?auth=55dffa68edae1ffc790f7d4140236d424ad260bb9b1d3b0e4160e174fa69e7f7"
-  },
-  {
-   "titulo": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-   "enlace": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T04:30:01+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/FH6USDEDKRC6BJE2EFTRVB3KHE.JPG?auth=1d0e68ef683ce77587367b04b523b2284053b1742fb955c3a314ace9b1e932df"
-  },
-  {
-   "titulo": "Denodl aplica IA al suelo para no malgastar agua",
-   "enlace": "https://elpais.com/economia/negocios/2026-12-31/denodl-aplica-ia-al-suelo-para-no-malgastar-agua.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T04:30:00+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/YEDPIOUTNNE4BJQJPLYHYM5PZ4.jpg?auth=0ab9efe1febaa26a7a11688dabb57773daf79190c0b2a0f9fec0342b18674ad3"
   }
  ],
  "cambio": {
