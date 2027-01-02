@@ -1,6 +1,60 @@
 {
- "actualizado": "2027-01-02T07:43:22+00:00",
+ "actualizado": "2027-01-02T15:18:20+00:00",
  "noticias": [
+  {
+   "titulo": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Trump justifica los ataques contra Irán: “Estados Unidos contraataca para ganar”",
+   "enlace": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T15:15:07+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JJGJIMW5HFFGVO2TCVOLIQHA3I.jpg?auth=10648bb58246e3fe2f99675ad4c54313a7b7f9e07bd055eacc0ac9308624fa93"
+  },
+  {
+   "titulo": "Miedo a una nueva escalada del precio del petróleo: ¿Hasta dónde puede llegar tras los ataques de EEUU e Israel contra Irán?",
+   "enlace": "https://www.expansion.com/economia/politica/2027/01/02/miedo-nueva-escalada-precio-petroleo-llegar-ataques-eeuu-e-israel-iran.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-02T13:44:23+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969779536015.jpg"
+  },
+  {
+   "titulo": "Feijóo pide contención y evitar una nueva escalada de violencia en Oriente Medio",
+   "enlace": "https://www.expansion.com/economia/politica/2027/01/02/feijoo-pide-contencion-evitar-nueva-escalada-violencia-oriente-medio.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-02T11:20:24+00:00",
+   "seccion": "España",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/02/17988888133102.jpg"
+  },
+  {
+   "titulo": "Los ataques sobre Irán amenazan con una nueva escalada del precio del petróleo",
+   "enlace": "https://elpais.com/economia/2027-01-02/los-ataques-sobre-iran-amenazan-con-una-nueva-escalada-del-precio-del-petroleo.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T11:17:11+00:00",
+   "seccion": "Mercados",
+   "subseccion": "Materias primas",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/O6LT2VIZSVFQVBCBNTR3DWQYOY.jpg?auth=4b519e8f35e0173ad8c30e80c98955b25aa19eac2dd8c052375ee91d8c58f6a4"
+  },
+  {
+   "titulo": "Al menos 58 muertos, entre ellos nueve menores, en los ataques de EEUU e Israel contra Irán",
+   "enlace": "https://www.expansion.com/economia/politica/2027/01/02/58-muertos-nueve-menores-ataques-eeuu-e-israel-iran.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-02T10:44:44+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/02/17988866740008.jpg"
+  },
+  {
+   "titulo": "Al menos 13 muertos y 24 heridos en Irak tras el ataque de EEUU e Israel contra Irán",
+   "enlace": "https://www.expansion.com/economia/politica/2027/01/02/13-muertos-24-heridos-irak-ataque-eeuu-e-israel-iran.html",
+   "fuente": "Expansión",
+   "fecha": "2027-01-02T07:44:23+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/02/17988758588401.jpg"
+  },
   {
    "titulo": "¿Qué nos pasaría sin el euro?",
    "enlace": "https://elpais.com/economia/2027-01-02/que-nos-pasaria-sin-el-euro.html",
@@ -54,6 +108,15 @@
    "seccion": "España",
    "subseccion": null,
    "imagen": "https://imagenes.elpais.com/resizer/v2/DADSHKHW45CZFEIH3SYHGQ5PGI.jpg?auth=415e710545f6cdad3cbc4773f6faad273baa58f3d6ab4785cb3384aa7001e699"
+  },
+  {
+   "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+   "enlace": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+   "fuente": "Cinco Días",
+   "fecha": "2027-01-02T02:41:36+00:00",
+   "seccion": "Internacional",
+   "subseccion": null,
+   "imagen": "https://imagenes.elpais.com/resizer/v2/FMPA3T4W2JAE3EF3SKSQNGLKLY.JPG?auth=00ef98621d7609766a8606331ef0cc239b257d837eb0b88bda0ce9db72d58588"
   },
   {
    "titulo": "Diez valores duplican la subida del 12,8% del Ibex en 2026",
@@ -414,123 +477,6 @@
    "seccion": "Mercados",
    "subseccion": null,
    "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987319253772.jpg"
-  },
-  {
-   "titulo": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
-   "enlace": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31T14:27:37+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987272445425.jpg"
-  },
-  {
-   "titulo": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-31/amper-firma-un-contrato-de-110-millones-para-fabricar-contadores-de-agua-inteligentes.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T13:29:10+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BFGJFORGEJAYZLSYZ3NLHQTQMQ.jpg?auth=2f1ded60b0d4c9cfb4c898373e1f8f512df0469019f1a48f06ddae61fa473f6f"
-  },
-  {
-   "titulo": "El Euríbor despide el año en el 3,335%, su nivel más alto desde julio de 2024",
-   "enlace": "https://www.expansion.com/mercados/euribor/2026/12/31/euribor-despide-ano-3-335-nivel-alto-julio-2024.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31T13:11:38+00:00",
-   "seccion": "Tus finanzas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982399726071.jpg"
-  },
-  {
-   "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-   "enlace": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T12:14:14+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/H4MBJ22NONDK5IRMVJICBTVFFY.jpg?auth=17a3cead771a76336d688719690db2281321fb48706b7bcd9576abc2d716d17d"
-  },
-  {
-   "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-   "enlace": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T12:06:15+00:00",
-   "seccion": "Internacional",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5ELYHVD6AVAY7O7SYSF56ICOJ4.jpg?auth=cc1deed0f2a44fef30d0aea2ee4361e744d405ecd2afc231bf4a7a8c029af0c7"
-  },
-  {
-   "titulo": "Hacienda garantiza que los ciberataques no han afectado a los datos de los contribuyentes y pide cautela a los ciudadanos",
-   "enlace": "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31T11:55:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987181231773.jpg"
-  },
-  {
-   "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
-   "enlace": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T11:09:22+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/P56Q3ZIQGRJX5IYILK26AXZ42U.jpg?auth=dae05500934246fec62aed0407e05009d27bf4a06fb7f24ebb53d2dd76536e29"
-  },
-  {
-   "titulo": "Los peajes de autopistas estatales subirán entre un 4,54% y un 5,67% en 2027 tras eliminarse las subvenciones",
-   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T11:00:41+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": null
-  },
-  {
-   "titulo": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
-   "enlace": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T09:36:24+00:00",
-   "seccion": "España",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/O7ZSK57BGJPVDHVNN7B7AKHBDI.jpg?auth=22773499e0fcc5158e05e8fde3cd38f1b79a51dc5df8f49fe5b84f34859cc639"
-  },
-  {
-   "titulo": "Mercadona, Lidl, Aldi o Dia: ¿qué supermercado ha abierto más tiendas en España en 2026?",
-   "enlace": "https://www.expansion.com/empresas/distribucion/2026/12/31/mercadona-lidl-aldi-dia-supermercado-abierto-tiendas-espana-2026.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31T09:33:27+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095936785.jpg"
-  },
-  {
-   "titulo": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
-   "enlace": "https://www.expansion.com/mercados/2026/12/31/petroleo-dispara-posible-escalada-eeuu-e-iran.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31T09:02:12+00:00",
-   "seccion": "Mercados",
-   "subseccion": "Materias primas",
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987077219681.jpg"
-  },
-  {
-   "titulo": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
-   "enlace": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
-   "fuente": "Cinco Días",
-   "fecha": "2026-12-31T08:16:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://imagenes.elpais.com/resizer/v2/LH6OADM3S5MWJOPPSRABBV3CBM.jpg?auth=f903ce46b907492e50f35a43339b24f4806ecd9f0feb22e1075529bad54c3e54"
-  },
-  {
-   "titulo": "Creuers del Port de Barcelona reduce ingresos y ganancias por la mayor competencia",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/31/creuers-port-barcelona-reduce-ingresos-ganancias-mayor-competencia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31T07:48:20+00:00",
-   "seccion": "Empresas",
-   "subseccion": null,
-   "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987032984073.jpg"
   }
  ],
  "cambio": {
